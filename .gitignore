@@ -1,12 +1,6 @@
 # Secrets (API keys) — never commit
 .env
 .env*
-*_backup*
-
-# Generated outputs
-logs/
-test_results/
-context_files/
 
 # Manuscript files
 *.docx
