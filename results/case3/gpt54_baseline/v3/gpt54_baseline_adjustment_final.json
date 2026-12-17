@@ -1,0 +1,167 @@
+[
+  {
+    "variable": "Cardiovascular disease diagnosis category",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Primary cardiovascular disease diagnosis or procedure category present at or before ICU admission, for the ICU patient before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Defines the cardiovascular disease population and captures clinically important differences in transfusion practice and mortality risk across cardiovascular conditions."
+  },
+  {
+    "variable": "Scottish residence indicator",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Whether the patient is resident in Scotland at the time of the ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Operationalizes the Scotland population restriction in DataLoch-linked Scottish routine data."
+  },
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at ICU admission, before early-ICU transfusion exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Age affects baseline mortality risk and may influence clinicians' transfusion thresholds."
+  },
+  {
+    "variable": "Hemoglobin concentration at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "First hemoglobin measurement at or immediately before ICU admission and before any early-ICU RBC transfusion",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "A key determinant of liberal versus restrictive transfusion and a strong predictor of mortality."
+  },
+  {
+    "variable": "Acute illness severity score at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Composite ICU severity score measured from physiology and clinical data at or near ICU admission before exposure",
+    "children": [
+      "physiological derangement measures",
+      "laboratory derangement measures",
+      "organ support indicators at admission"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Severity of acute illness at ICU admission"
+    ],
+    "rationale": "DataLoch is expected to contain ICU clinical data from which standard admission severity measures can be computed; this blocks confounding by baseline acuity."
+  },
+  {
+    "variable": "Active bleeding indicator",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Evidence of ongoing hemorrhage or acute blood loss at or just before ICU admission, before early-ICU transfusion exposure",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Can often be inferred from admission diagnoses, procedure codes, operative context, and early clinical documentation; bleeding strongly affects transfusion decisions and mortality."
+  },
+  {
+    "variable": "Frailty score",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-admission frailty or baseline functional vulnerability before the acute hospitalization",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Frailty or baseline functional status"
+    ],
+    "rationale": "A frailty measure may be derivable from linked prior healthcare use and diagnosis history; it captures baseline vulnerability affecting treatment intensity and mortality."
+  },
+  {
+    "variable": "Charlson comorbidity index",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Composite burden of chronic comorbidity based on diagnoses recorded before the index ICU admission",
+    "children": [
+      "myocardial infarction history",
+      "heart failure history",
+      "cerebrovascular disease history",
+      "chronic pulmonary disease",
+      "diabetes",
+      "kidney disease",
+      "liver disease",
+      "malignancy",
+      "other Charlson components"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Chronic comorbidity burden"
+    ],
+    "rationale": "A standard derivable summary of pre-existing disease burden from linked hospital records that captures important baseline confounding."
+  },
+  {
+    "variable": "Pre-admission antithrombotic use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of anticoagulant or antiplatelet medication before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Medication exposure influences bleeding risk, transfusion decisions, and mortality; linked prescribing data may record this directly."
+  },
+  {
+    "variable": "Source of ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Care location from which the patient entered ICU, such as emergency department, ward, theatre, or another hospital, measured before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Captures differences in case mix, urgency, and peri-procedural context that affect both transfusion practice and prognosis."
+  },
+  {
+    "variable": "Emergency admission indicator",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the hospital or ICU admission was emergency rather than elective, measured before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Urgency of presentation influences baseline risk and clinical thresholds for transfusion."
+  },
+  {
+    "variable": "Recent major surgery or invasive cardiovascular procedure indicator",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient underwent major surgery or an invasive cardiovascular procedure shortly before or at ICU admission, before early-ICU transfusion exposure",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Can be derived from procedure records and strongly predicts both transfusion strategy and mortality."
+  }
+]

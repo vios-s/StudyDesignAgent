@@ -1,0 +1,73 @@
+{
+  "ablation": "no_dag",
+  "metadata_db": "metadata_database/cfps_db/cfps_metadata.db",
+  "candidates": [
+    "baseline maternal smoking during pregnancy",
+    "maternal parity",
+    "mode of delivery",
+    "baseline household income",
+    "baseline family composition",
+    "baseline parental education",
+    "baseline social deprivation",
+    "baseline HOME score",
+    "baseline area of residence",
+    "baseline maternal IQ",
+    "birth size",
+    "baseline hospital stay duration",
+    "baseline ventilation duration",
+    "baseline nursery attendance",
+    "birth order"
+  ],
+  "adjustment_set": [
+    "baseline household income",
+    "baseline family composition",
+    "baseline parental education",
+    "baseline social deprivation",
+    "baseline area of residence",
+    "baseline maternal IQ",
+    "birth size",
+    "baseline nursery attendance",
+    "birth order"
+  ],
+  "eligibility_variables": [
+    "ethnicity",
+    "gestational age at birth",
+    "sex",
+    "birth weight",
+    "baseline maternal age",
+    "baseline age"
+  ],
+  "not_found": [
+    "baseline maternal smoking during pregnancy",
+    "maternal parity",
+    "mode of delivery",
+    "baseline HOME score",
+    "baseline hospital stay duration",
+    "baseline ventilation duration"
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "ethnicity": "direct_match",
+    "gestational age at birth": "direct_match",
+    "sex": "direct_match",
+    "birth weight": "direct_match",
+    "baseline maternal age": "direct_match",
+    "baseline age": "direct_match",
+    "baseline maternal smoking during pregnancy": "not_found",
+    "maternal parity": "not_found",
+    "baseline household income": "direct_match",
+    "baseline family composition": "derivable",
+    "baseline parental education": "direct_match",
+    "baseline social deprivation": "direct_match",
+    "baseline area of residence": "direct_match",
+    "baseline maternal IQ": "derivable",
+    "birth size": "direct_match",
+    "birth order": "derivable",
+    "mode of delivery": "not_found",
+    "baseline HOME score": "not_found",
+    "baseline hospital stay duration": "not_found",
+    "baseline ventilation duration": "not_found",
+    "baseline nursery attendance": "direct_match"
+  },
+  "timing_from_full_run": null
+}

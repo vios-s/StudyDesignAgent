@@ -1,0 +1,1470 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 9,
+  "reference_total": 14,
+  "method_total": 31,
+  "method_harmonised_total": 15,
+  "recall": 0.643,
+  "precision": 0.6,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Comorbidity",
+    "Diagnosis of cardiovascular disease",
+    "Severity of cardiovascular disease",
+    "ICU admission diagnosis",
+    "Operation urgency",
+    "SOFA score",
+    "Baseline haemoglobin concentration"
+  ],
+  "reference_only": [
+    "Ethnicity",
+    "Deprivation",
+    "Frailty",
+    "Prior hospital admission",
+    "Year of treatment"
+  ],
+  "method_only": [
+    "baseline smoking",
+    "baseline weight",
+    "diagnosis of anemia",
+    "baseline cardiopulmonary arrest",
+    "diagnosis of bleeding",
+    "early ICU care"
+  ],
+  "rows_for_review": 10,
+  "pair_votes": [
+    {
+      "method_variable": "age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline acute illness severity",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "parent": 5
+      }
+    },
+    {
+      "method_variable": "baseline haemoglobin level",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline primary disease",
+      "reference_variable": "ICU admission diagnosis",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "baseline procedure type",
+      "reference_variable": "Operation urgency",
+      "votes": 3,
+      "rules": {
+        "parent": 3
+      }
+    },
+    {
+      "method_variable": "baseline ventricular function",
+      "reference_variable": "Severity of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "cardiovascular disease",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "exact": 4,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of acute coronary syndrome",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of acute coronary syndrome",
+      "reference_variable": "ICU admission diagnosis",
+      "votes": 1,
+      "rules": {
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of atrial fibrillation",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of coronary artery disease",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of coronary artery disease",
+      "reference_variable": "Severity of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 2,
+        "parent": 3
+      }
+    },
+    {
+      "method_variable": "diagnosis of diabetes",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of heart failure",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of heart failure",
+      "reference_variable": "Severity of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 2,
+        "parent": 3
+      }
+    },
+    {
+      "method_variable": "diagnosis of hyperlipidemia",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of hypertension",
+      "reference_variable": "Comorbidity",
+      "votes": 1,
+      "rules": {
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of hypertension",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 4,
+      "rules": {
+        "synonym": 3,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of hypothyroidism",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of lung disease",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of malignancy",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of myocardial infarction",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of peripheral arterial disease",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of pulmonary hypertension",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 4,
+      "rules": {
+        "child": 1,
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "diagnosis of renal impairment",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of respiratory failure",
+      "reference_variable": "ICU admission diagnosis",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "diagnosis of shock",
+      "reference_variable": "ICU admission diagnosis",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "diagnosis of shock",
+      "reference_variable": "SOFA score",
+      "votes": 1,
+      "rules": {
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of stroke",
+      "reference_variable": "Comorbidity",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "diagnosis of stroke",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 1,
+      "rules": {
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "baseline cardiopulmonary arrest",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 3
+    },
+    {
+      "method_variable": "baseline cardiopulmonary arrest",
+      "reference_variable": "SOFA score",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline primary disease",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 3
+    },
+    {
+      "method_variable": "baseline primary disease",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 2
+    },
+    {
+      "method_variable": "baseline procedure type",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 4
+    },
+    {
+      "method_variable": "baseline procedure type",
+      "reference_variable": "Operation urgency",
+      "runs": 2
+    },
+    {
+      "method_variable": "diagnosis of acute coronary syndrome",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 1
+    },
+    {
+      "method_variable": "diagnosis of anemia",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "runs": 1
+    },
+    {
+      "method_variable": "diagnosis of anemia",
+      "reference_variable": "Comorbidity",
+      "runs": 1
+    },
+    {
+      "method_variable": "diagnosis of bleeding",
+      "reference_variable": "Comorbidity",
+      "runs": 2
+    },
+    {
+      "method_variable": "diagnosis of bleeding",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 3
+    },
+    {
+      "method_variable": "diagnosis of hypertension",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 1
+    },
+    {
+      "method_variable": "diagnosis of respiratory failure",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 2
+    },
+    {
+      "method_variable": "diagnosis of respiratory failure",
+      "reference_variable": "SOFA score",
+      "runs": 1
+    },
+    {
+      "method_variable": "diagnosis of shock",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 1
+    },
+    {
+      "method_variable": "diagnosis of shock",
+      "reference_variable": "SOFA score",
+      "runs": 2
+    }
+  ],
+  "judgements": [
+    {
+      "diagnosis of bleeding": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Bleeding, including gastrointestinal bleeding, is neither any listed reference variable nor an explicit component of one."
+      },
+      "diagnosis of renal impairment": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing renal impairment is a non-cardiovascular chronic condition before ICU admission, so it matches Comorbidity as one specific comorbidity measure."
+      },
+      "baseline ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Baseline ventricular function corresponds to left ventricular function/ejection fraction, which is a constituent of Severity of cardiovascular disease."
+      },
+      "baseline haemoglobin level": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline haemoglobin level is the same construct as baseline/pre-transfusion haemoglobin concentration before the transfusion strategy."
+      },
+      "baseline procedure type": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency",
+          "ICU admission diagnosis"
+        ],
+        "reason": "Procedure type is not the same as operation urgency or ICU admission diagnosis, but its vague definition could include surgery categories related to urgency or admission context without making that explicit."
+      },
+      "diagnosis of pulmonary hypertension": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pulmonary hypertension is not any listed reference variable and is not an explicit constituent of one."
+      },
+      "diagnosis of diabetes": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing diabetes is a non-cardiovascular chronic condition before ICU admission, so it matches Comorbidity as one specific comorbidity measure."
+      },
+      "diagnosis of hyperlipidemia": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing hyperlipidemia is a non-cardiovascular chronic condition before ICU admission, so it matches Comorbidity as one specific comorbidity measure."
+      },
+      "diagnosis of acute coronary syndrome": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Acute coronary syndrome is a type of cardiovascular disease diagnosis present at baseline, matching the reference construct of diagnosis/type of cardiovascular disease."
+      },
+      "diagnosis of respiratory failure": {
+        "matches": {
+          "ICU admission diagnosis": "synonym"
+        },
+        "unclear": [],
+        "reason": "Respiratory failure present at baseline/admission is a reason for ICU admission and therefore matches ICU admission diagnosis."
+      },
+      "cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "Cardiovascular disease is the same baseline disease construct as the reference cardiovascular disease diagnosis variable."
+      },
+      "baseline acute illness severity": {
+        "matches": {
+          "SOFA score": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline acute illness severity is a composite that explicitly includes SOFA score and APACHE II score as child variables."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline weight is not represented by any reference variable."
+      },
+      "diagnosis of anemia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anemia is not any listed reference variable and is distinct from measured baseline haemoglobin concentration."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Age is the same demographic construct as age at ICU admission."
+      },
+      "diagnosis of atrial fibrillation": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Atrial fibrillation is a type of cardiovascular disease diagnosis present before ICU admission, matching the reference diagnosis/type construct."
+      },
+      "diagnosis of stroke": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Stroke is not any listed reference variable and is not a non-cardiovascular comorbidity."
+      },
+      "diagnosis of coronary artery disease": {
+        "matches": {
+          "Severity of cardiovascular disease": "child",
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Coronary artery disease is a type of cardiovascular disease diagnosis, and its child variable on number of obstructed coronary vessels is a constituent of Severity of cardiovascular disease."
+      },
+      "diagnosis of lung disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing lung disease is a non-cardiovascular chronic condition before ICU admission, so it matches Comorbidity as one specific comorbidity measure."
+      },
+      "diagnosis of shock": {
+        "matches": {
+          "ICU admission diagnosis": "synonym"
+        },
+        "unclear": [],
+        "reason": "Shock present at baseline is a primary acute reason for ICU admission and therefore matches ICU admission diagnosis."
+      },
+      "diagnosis of heart failure": {
+        "matches": {
+          "Severity of cardiovascular disease": "child",
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Heart failure is a type of cardiovascular disease diagnosis, and heart failure severity/ejection fraction are constituents of Severity of cardiovascular disease."
+      },
+      "diagnosis of hypertension": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hypertension is a type of cardiovascular disease diagnosis present before ICU admission, matching the reference diagnosis/type construct."
+      },
+      "baseline cardiopulmonary arrest": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Cardiopulmonary arrest is not any listed reference variable and is not an explicit constituent of one."
+      },
+      "early ICU care": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Early ICU care describes setting/timing rather than any listed baseline covariate."
+      },
+      "diagnosis of malignancy": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing malignancy is a non-cardiovascular chronic condition before ICU admission, so it matches Comorbidity as one specific comorbidity measure."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Sex is the same recorded biological sex construct as the reference variable."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status is not represented by any reference variable."
+      },
+      "diagnosis of hypothyroidism": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing hypothyroidism is a non-cardiovascular chronic condition before ICU admission, so it matches Comorbidity as one specific comorbidity measure."
+      },
+      "diagnosis of peripheral arterial disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Peripheral arterial disease is a type of cardiovascular disease diagnosis present before ICU admission, matching the reference diagnosis/type construct."
+      },
+      "baseline primary disease": {
+        "matches": {
+          "ICU admission diagnosis": "synonym"
+        },
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "The main disease at baseline most directly corresponds to the primary reason for ICU admission, but the definition is broad enough that it could also refer to underlying cardiovascular disease without saying so explicitly."
+      },
+      "diagnosis of myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Myocardial infarction is a type of cardiovascular disease diagnosis present before or at ICU admission, matching the reference diagnosis/type construct."
+      }
+    },
+    {
+      "baseline procedure type": {
+        "matches": {
+          "Operation urgency": "parent"
+        },
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "The candidate is a composite procedural-context variable that explicitly includes elective, urgent, and emergency surgery, so it is a parent of operation urgency, but it is too vague to decide whether it also represents the primary ICU admission diagnosis."
+      },
+      "diagnosis of shock": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Shock is not the same construct as any reference variable, and no reference composite explicitly includes shock."
+      },
+      "diagnosis of diabetes": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Pre-existing diabetes is a non-cardiovascular chronic condition and therefore a child of the composite comorbidity variable."
+      },
+      "diagnosis of hyperlipidemia": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Pre-existing hyperlipidemia is a non-cardiovascular chronic condition and therefore a child of the composite comorbidity variable."
+      },
+      "baseline primary disease": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "This appears related to the main diagnosis, but the definition is too vague to determine whether it is specifically the reason for the current ICU admission."
+      },
+      "diagnosis of lung disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Pre-existing lung disease is a non-cardiovascular comorbidity and therefore a child of the composite comorbidity variable."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference after normalisation."
+      },
+      "diagnosis of coronary artery disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child",
+          "Severity of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Coronary artery disease is one type of cardiovascular disease, and the candidate explicitly includes number of obstructed coronary vessels, which is a constituent of cardiovascular disease severity."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference after normalisation."
+      },
+      "diagnosis of peripheral arterial disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Peripheral arterial disease is a type of cardiovascular disease and therefore a child of the cardiovascular disease diagnosis variable."
+      },
+      "diagnosis of renal impairment": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Pre-existing renal impairment is a non-cardiovascular chronic condition and therefore a child of the composite comorbidity variable."
+      },
+      "cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both refer to the patient's cardiovascular disease diagnosis/type at or before ICU admission despite different wording."
+      },
+      "early ICU care": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This describes the care setting and timing rather than any listed reference covariate."
+      },
+      "diagnosis of respiratory failure": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Respiratory failure could be a reason for ICU admission, but the definition does not say it is specifically the primary diagnosis for the current ICU admission."
+      },
+      "diagnosis of anemia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anemia as a diagnosis is not the same construct as baseline haemoglobin concentration, and no reference composite explicitly includes anemia."
+      },
+      "diagnosis of stroke": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Stroke is a cerebrovascular condition and therefore a type of cardiovascular disease within the cardiovascular disease diagnosis variable."
+      },
+      "baseline cardiopulmonary arrest": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Cardiopulmonary arrest may be the reason for ICU admission, but the candidate definition does not make clear whether it is the primary diagnosis for the current ICU admission rather than a history or baseline finding."
+      },
+      "diagnosis of malignancy": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Pre-existing malignancy is a non-cardiovascular comorbidity and therefore a child of the composite comorbidity variable."
+      },
+      "diagnosis of myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Myocardial infarction is a type of cardiovascular disease and therefore a child of the cardiovascular disease diagnosis variable."
+      },
+      "baseline haemoglobin level": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "Haemoglobin level and haemoglobin concentration here denote the same baseline pre-transfusion laboratory construct."
+      },
+      "diagnosis of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child",
+          "Severity of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Heart failure is a type of cardiovascular disease, and the candidate explicitly includes baseline ejection fraction, which corresponds to a listed constituent of cardiovascular disease severity."
+      },
+      "diagnosis of pulmonary hypertension": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Pulmonary hypertension is a cardiovascular disorder and therefore a child of the cardiovascular disease diagnosis variable."
+      },
+      "diagnosis of hypertension": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Hypertension is a cardiovascular disease and therefore a child of the cardiovascular disease diagnosis variable."
+      },
+      "diagnosis of acute coronary syndrome": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Acute coronary syndrome is a type of cardiovascular disease and therefore a child of the cardiovascular disease diagnosis variable."
+      },
+      "baseline ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Ventricular function corresponds to left ventricular function/ejection fraction, which is a constituent of cardiovascular disease severity."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline weight does not match any listed reference variable."
+      },
+      "diagnosis of atrial fibrillation": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Atrial fibrillation is a cardiovascular condition and therefore a child of the cardiovascular disease diagnosis variable."
+      },
+      "diagnosis of bleeding": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Bleeding could be the current reason for ICU admission, but the definition does not specify that it is the primary ICU admission diagnosis."
+      },
+      "diagnosis of hypothyroidism": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Pre-existing hypothyroidism is a non-cardiovascular comorbidity and therefore a child of the composite comorbidity variable."
+      },
+      "baseline acute illness severity": {
+        "matches": {
+          "SOFA score": "parent"
+        },
+        "unclear": [],
+        "reason": "The candidate is a composite acute-illness-severity construct that explicitly includes SOFA score as a child variable."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status does not match any listed reference variable."
+      }
+    },
+    {
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status is not the same construct as any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "diagnosis of hypertension": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Hypertension is clearly a non-cardiovascular-or-cardiovascular chronic diagnosis only for comorbidity if treated as a pre-existing non-cardiovascular condition, but whether this study's cardiovascular disease construct includes hypertension specifically is too vague to decide from the provided definitions."
+      },
+      "baseline haemoglobin level": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline haemoglobin level is the same pre-transfusion baseline haemoglobin construct as the reference variable despite wording differences between level and concentration."
+      },
+      "early ICU care": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This describes timing and setting of care rather than any listed baseline patient characteristic in the reference dictionary."
+      },
+      "diagnosis of coronary artery disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "Severity of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Coronary artery disease is a cardiovascular disease diagnosis and the candidate explicitly includes number of obstructed coronary vessels, a constituent of cardiovascular disease severity."
+      },
+      "diagnosis of diabetes": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing diabetes is a non-cardiovascular chronic condition and therefore matches the comorbidity construct."
+      },
+      "diagnosis of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "Severity of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Heart failure is a cardiovascular disease diagnosis and the candidate explicitly includes baseline ejection fraction, which is left ventricular function and thus a constituent of cardiovascular disease severity."
+      },
+      "cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate names the same cardiovascular disease diagnosis construct used to define the study population."
+      },
+      "diagnosis of stroke": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing stroke is a chronic non-cardiovascular condition and therefore falls under comorbidity."
+      },
+      "baseline ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Baseline ventricular function corresponds to left ventricular function, which is listed as a constituent of severity of cardiovascular disease."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same biological sex construct as the reference variable."
+      },
+      "diagnosis of lung disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing lung disease is a non-cardiovascular chronic condition and therefore matches comorbidity."
+      },
+      "diagnosis of hyperlipidemia": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hyperlipidemia is a pre-existing non-cardiovascular chronic condition and therefore matches comorbidity."
+      },
+      "diagnosis of bleeding": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis",
+          "Comorbidity"
+        ],
+        "reason": "Bleeding could be either a presenting reason for ICU admission or a pre-existing condition, and the candidate definition does not clearly fix which construct is intended."
+      },
+      "diagnosis of malignancy": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing malignancy is a non-cardiovascular chronic condition and therefore matches comorbidity."
+      },
+      "diagnosis of renal impairment": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing renal impairment is a non-cardiovascular chronic condition and therefore matches comorbidity."
+      },
+      "diagnosis of myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Myocardial infarction is a cardiovascular disease diagnosis and therefore matches the cardiovascular disease diagnosis construct."
+      },
+      "diagnosis of atrial fibrillation": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Atrial fibrillation is a cardiovascular disease diagnosis and therefore matches the cardiovascular disease diagnosis construct."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline weight is not the same construct as any reference variable and is not an explicit constituent of any listed composite reference variable."
+      },
+      "diagnosis of anemia": {
+        "matches": {},
+        "unclear": [
+          "Baseline haemoglobin concentration",
+          "Comorbidity"
+        ],
+        "reason": "Anemia is related to low haemoglobin and may be a chronic comorbidity, but a diagnosis is not the same construct as the pre-transfusion haemoglobin measurement and the definition does not make chronicity explicit enough to classify as comorbidity with confidence."
+      },
+      "diagnosis of shock": {
+        "matches": {
+          "ICU admission diagnosis": "synonym",
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Shock is a reason for ICU admission and also a manifestation of cardiovascular dysfunction within the illness severity score construct."
+      },
+      "baseline procedure type": {
+        "matches": {
+          "Operation urgency": "parent"
+        },
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "The candidate explicitly includes elective, urgent, and emergency surgery, which specifies operation urgency, but its broader procedure-type definition is too vague to know whether it also matches ICU admission diagnosis."
+      },
+      "baseline acute illness severity": {
+        "matches": {
+          "SOFA score": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite candidate explicitly includes SOFA score as a child variable, so it is a parent of the reference illness severity variable."
+      },
+      "diagnosis of hypothyroidism": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hypothyroidism is a pre-existing non-cardiovascular chronic condition and therefore matches comorbidity."
+      },
+      "baseline primary disease": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease",
+          "ICU admission diagnosis"
+        ],
+        "reason": "Primary disease could mean the underlying cardiovascular condition or the principal admission diagnosis, but the definition is too vague to choose between these constructs."
+      },
+      "diagnosis of pulmonary hypertension": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pulmonary hypertension is a cardiovascular disease diagnosis and therefore matches the cardiovascular disease diagnosis construct."
+      },
+      "diagnosis of peripheral arterial disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Peripheral arterial disease is a cardiovascular disease diagnosis and therefore matches the cardiovascular disease diagnosis construct."
+      },
+      "diagnosis of acute coronary syndrome": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Acute coronary syndrome is a cardiovascular disease diagnosis, but because it is described as a presenting acute event it could also be the ICU admission diagnosis and the candidate does not clearly separate those constructs."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same age-at-baseline construct as the reference variable."
+      },
+      "baseline cardiopulmonary arrest": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Cardiopulmonary arrest may be a presenting reason for ICU admission, but the definition also allows prior history, so the intended construct is too vague to decide."
+      },
+      "diagnosis of respiratory failure": {
+        "matches": {
+          "ICU admission diagnosis": "synonym"
+        },
+        "unclear": [],
+        "reason": "Respiratory failure at initial assessment or admission is a reason for ICU admission and therefore matches ICU admission diagnosis."
+      }
+    },
+    {
+      "diagnosis of anemia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anemia is neither the same construct as baseline haemoglobin concentration nor any other reference variable, and its child variables do not explicitly specify a reference variable."
+      },
+      "diagnosis of renal impairment": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing renal impairment is a non-cardiovascular chronic condition before ICU admission, so it matches the comorbidity construct."
+      },
+      "diagnosis of peripheral arterial disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Peripheral arterial disease is a type of cardiovascular disease diagnosis present before or at ICU admission."
+      },
+      "diagnosis of shock": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis",
+          "SOFA score"
+        ],
+        "reason": "Shock could be an admission diagnosis or a manifestation of acute illness severity, but the definition does not make either role explicit."
+      },
+      "diagnosis of lung disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing lung disease is a non-cardiovascular chronic condition before ICU admission, so it matches comorbidity."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status is not the same construct as any reference variable and is not a constituent of any listed composite reference variable."
+      },
+      "diagnosis of hypertension": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hypertension is a cardiovascular disease diagnosis and therefore matches the study-population cardiovascular diagnosis construct."
+      },
+      "cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "After normalization, this is the same construct as cardiovascular disease diagnosis/type at or before ICU admission."
+      },
+      "diagnosis of hypothyroidism": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hypothyroidism is a non-cardiovascular pre-existing chronic condition, so it matches comorbidity."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as age at ICU admission."
+      },
+      "baseline haemoglobin level": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "Haemoglobin level/concentration before transfusion is the same construct as the reference baseline haemoglobin concentration."
+      },
+      "early ICU care": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This describes care setting/timing rather than any listed reference covariate."
+      },
+      "baseline primary disease": {
+        "matches": {
+          "ICU admission diagnosis": "synonym"
+        },
+        "unclear": [],
+        "reason": "The main underlying disease or principal diagnosis at baseline corresponds to the reason for the current ICU admission."
+      },
+      "diagnosis of stroke": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing stroke is a non-cardiovascular chronic condition before ICU admission, so it matches comorbidity."
+      },
+      "baseline procedure type": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency",
+          "ICU admission diagnosis"
+        ],
+        "reason": "Procedure type may encode urgency or reason for ICU admission in some settings, but the definition does not state either explicitly."
+      },
+      "diagnosis of hyperlipidemia": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hyperlipidemia is a non-cardiovascular pre-existing chronic condition, so it matches comorbidity."
+      },
+      "diagnosis of bleeding": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis",
+          "Comorbidity"
+        ],
+        "reason": "Bleeding could be a presenting reason for ICU admission or a pre-existing condition, but the definition is not specific enough to decide."
+      },
+      "baseline cardiopulmonary arrest": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis",
+          "SOFA score"
+        ],
+        "reason": "Cardiopulmonary arrest may be an admission diagnosis or reflect acute severity, but neither relationship is made explicit enough for a match."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same demographic variable as sex recorded in the health record."
+      },
+      "diagnosis of atrial fibrillation": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Atrial fibrillation is a cardiovascular disease diagnosis present before the ICU period."
+      },
+      "baseline acute illness severity": {
+        "matches": {
+          "SOFA score": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite severity construct explicitly includes SOFA score and APACHE II score as child variables."
+      },
+      "diagnosis of myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Myocardial infarction is a type of cardiovascular disease diagnosis before or at ICU admission."
+      },
+      "diagnosis of respiratory failure": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis",
+          "SOFA score"
+        ],
+        "reason": "Respiratory failure could be an ICU admission diagnosis or part of acute illness severity, but the candidate does not explicitly specify either role."
+      },
+      "diagnosis of pulmonary hypertension": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pulmonary hypertension is a cardiovascular disease diagnosis and thus matches the cardiovascular diagnosis construct."
+      },
+      "diagnosis of coronary artery disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "Severity of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Coronary artery disease is itself a cardiovascular diagnosis, and the candidate explicitly includes number of obstructed coronary vessels, a constituent of cardiovascular disease severity."
+      },
+      "diagnosis of diabetes": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Diabetes is a non-cardiovascular chronic condition present before ICU admission, so it matches comorbidity."
+      },
+      "diagnosis of malignancy": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Malignancy is a non-cardiovascular pre-existing chronic condition, so it matches comorbidity."
+      },
+      "diagnosis of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "Severity of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Heart failure is a cardiovascular disease diagnosis, and the candidate explicitly includes baseline ejection fraction, which corresponds to a constituent of cardiovascular disease severity."
+      },
+      "baseline ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Ventricular function is a constituent of the composite cardiovascular disease severity reference variable via left ventricular function/ejection fraction."
+      },
+      "diagnosis of acute coronary syndrome": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Acute coronary syndrome is a type of cardiovascular disease diagnosis at baseline or admission."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Body weight is not the same construct as any reference variable and is not an explicit constituent of any listed composite reference variable."
+      }
+    },
+    {
+      "baseline ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Baseline ventricular function corresponds to left ventricular function/ejection fraction, which is an explicit constituent of the composite reference variable Severity of cardiovascular disease."
+      },
+      "diagnosis of peripheral arterial disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Peripheral arterial disease is a specific cardiovascular disease diagnosis, so it matches the reference construct of diagnosis/type of cardiovascular disease."
+      },
+      "diagnosis of bleeding": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Bleeding is not the same construct as any listed reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "baseline procedure type": {
+        "matches": {
+          "Operation urgency": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite candidate explicitly includes elective, urgent, and emergency surgery, thereby specifying operation urgency as one of its constituents."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Body weight does not match any reference variable by exact name, synonymy, child, or parent relation."
+      },
+      "diagnosis of anemia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anemia as a diagnosis is not the same construct as baseline haemoglobin concentration and does not match any other reference variable."
+      },
+      "baseline haemoglobin level": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline haemoglobin level is the same construct as baseline haemoglobin concentration before transfusion after normalising wording differences."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable name and construct."
+      },
+      "baseline cardiopulmonary arrest": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Cardiopulmonary arrest is not the same construct as any listed reference variable and is not an explicit constituent of a composite reference variable."
+      },
+      "diagnosis of stroke": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing stroke is a non-cardiovascular chronic condition present before ICU admission, so it matches the comorbidity construct."
+      },
+      "diagnosis of hypertension": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hypertension is a cardiovascular disease diagnosis, matching the reference construct for diagnosis/type of cardiovascular disease."
+      },
+      "diagnosis of atrial fibrillation": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Atrial fibrillation is a cardiovascular disease diagnosis, so it matches the diagnosis/type of cardiovascular disease reference variable."
+      },
+      "baseline acute illness severity": {
+        "matches": {
+          "SOFA score": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite candidate explicitly includes SOFA score and APACHE II score, so it is a parent of the reference SOFA score construct."
+      },
+      "diagnosis of hyperlipidemia": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hyperlipidemia is a pre-existing non-cardiovascular chronic condition, matching the comorbidity construct."
+      },
+      "early ICU care": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Early ICU care is a care setting/timing descriptor rather than any listed reference variable."
+      },
+      "diagnosis of renal impairment": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing renal impairment is a non-cardiovascular comorbidity present before ICU admission, matching the comorbidity construct."
+      },
+      "diagnosis of malignancy": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Malignancy is a pre-existing non-cardiovascular chronic condition, so it matches the comorbidity reference variable."
+      },
+      "cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate denotes the same cardiovascular disease diagnosis construct as the reference after normalising the wording."
+      },
+      "diagnosis of diabetes": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Diabetes is a pre-existing non-cardiovascular chronic condition and therefore matches the comorbidity construct."
+      },
+      "diagnosis of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure is itself a cardiovascular disease diagnosis and it is also an explicit constituent of the composite severity of cardiovascular disease reference via heart failure severity."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status does not match any listed reference variable by exact name, synonymy, child, or parent relation."
+      },
+      "diagnosis of respiratory failure": {
+        "matches": {
+          "ICU admission diagnosis": "synonym"
+        },
+        "unclear": [],
+        "reason": "Respiratory failure can serve as the primary reason for ICU admission, matching the ICU admission diagnosis construct."
+      },
+      "diagnosis of myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Myocardial infarction is a cardiovascular disease diagnosis, so it matches the diagnosis/type of cardiovascular disease reference."
+      },
+      "baseline primary disease": {
+        "matches": {
+          "ICU admission diagnosis": "synonym"
+        },
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Baseline primary disease most clearly matches the main diagnosis/reason for the current ICU admission, but it is too vague to decide whether it specifically means cardiovascular disease diagnosis."
+      },
+      "diagnosis of lung disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing lung disease is a non-cardiovascular chronic condition and therefore matches the comorbidity construct."
+      },
+      "diagnosis of coronary artery disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Coronary artery disease is a cardiovascular disease diagnosis and its extent is explicitly part of the composite severity of cardiovascular disease reference through number of obstructed coronary vessels."
+      },
+      "diagnosis of acute coronary syndrome": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "ICU admission diagnosis": "synonym"
+        },
+        "unclear": [],
+        "reason": "Acute coronary syndrome is both a cardiovascular disease diagnosis and a plausible primary diagnosis/reason for ICU admission."
+      },
+      "diagnosis of hypothyroidism": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hypothyroidism is a pre-existing non-cardiovascular chronic condition, matching the comorbidity construct."
+      },
+      "diagnosis of shock": {
+        "matches": {
+          "ICU admission diagnosis": "synonym"
+        },
+        "unclear": [
+          "SOFA score"
+        ],
+        "reason": "Shock is a common primary ICU admission diagnosis, but this candidate does not explicitly state the physiological scoring construct needed to decide a match to SOFA score."
+      },
+      "diagnosis of pulmonary hypertension": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pulmonary hypertension is a cardiovascular disease diagnosis, so it matches the diagnosis/type of cardiovascular disease reference."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age construct at ICU admission/baseline."
+      }
+    }
+  ]
+}

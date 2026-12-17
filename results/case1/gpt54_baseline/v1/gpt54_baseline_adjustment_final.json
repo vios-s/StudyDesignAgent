@@ -1,0 +1,202 @@
+[
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Woman's age at or before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Age affects likelihood of prophylaxis prescribing and risk of resistant infection."
+  },
+  {
+    "variable": "Female sex",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Patient sex, restricting the target population to women",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Defines the target population named in the question."
+  },
+  {
+    "variable": "Recurrent UTI status",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Whether the woman meets the target-population definition of recurrent urinary tract infection before exposure assignment",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Defines the target population; can be derived from repeated coded UTI episodes and/or repeated UTI antibiotic treatment records in primary care data."
+  },
+  {
+    "variable": "Prior UTI episode count",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of recorded UTI episodes for the woman during a pre-exposure baseline window",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Baseline recurrent UTI severity"
+    ],
+    "rationale": "Captures one key component of baseline rUTI severity that drives both prophylaxis use and resistance risk."
+  },
+  {
+    "variable": "Time since last UTI episode",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Time from the most recent recorded UTI episode to prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Baseline recurrent UTI severity"
+    ],
+    "rationale": "Captures recency of disease activity, another key component of baseline rUTI severity."
+  },
+  {
+    "variable": "Prior therapeutic antibiotic prescription count",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of non-prophylactic systemic antibiotic prescriptions for the woman before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior therapeutic antibiotic exposure"
+    ],
+    "rationale": "Prior antibiotic exposure is a major determinant of both future prophylaxis prescribing and resistance."
+  },
+  {
+    "variable": "Prior UTI antibiotic prescription count",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of antibiotic prescriptions linked to UTI treatment for the woman before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior therapeutic antibiotic exposure"
+    ],
+    "rationale": "More specific measure of prior treatment intensity for UTIs, helping block confounding by treatment history."
+  },
+  {
+    "variable": "Diabetes mellitus",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded diabetes diagnosis before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden"
+    ],
+    "rationale": "An important pre-existing condition associated with recurrent infection risk, prescribing decisions, and resistant infection."
+  },
+  {
+    "variable": "Chronic kidney disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded chronic kidney disease before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden"
+    ],
+    "rationale": "Influences infection risk, antibiotic choice, and healthcare exposure."
+  },
+  {
+    "variable": "Immunosuppression status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded immunosuppressive condition or treatment before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden"
+    ],
+    "rationale": "Affects susceptibility to infection and clinician propensity to prescribe prophylaxis."
+  },
+  {
+    "variable": "Care home residence",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the woman resided in a care home before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Associated with healthcare exposure, prescribing patterns, and resistant organisms."
+  },
+  {
+    "variable": "Pregnancy status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the woman was pregnant before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Pregnancy changes UTI management and antibiotic prescribing and may alter testing patterns."
+  },
+  {
+    "variable": "Prior resistant urine isolate",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any recorded resistant organism from a urine microbiology sample before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior resistant organism history"
+    ],
+    "rationale": "Directly captures prior resistance, a strong determinant of both prescribing and future resistance."
+  },
+  {
+    "variable": "Urinary catheter use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded urinary catheter use before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Urinary tract structural or functional abnormality"
+    ],
+    "rationale": "Available proxy for structural/functional urinary problems that increase both prophylaxis use and resistance risk."
+  },
+  {
+    "variable": "Neurogenic bladder diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded neurogenic bladder diagnosis before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Urinary tract structural or functional abnormality"
+    ],
+    "rationale": "Available marker of functional urinary tract abnormality relevant to both exposure and outcome."
+  }
+]

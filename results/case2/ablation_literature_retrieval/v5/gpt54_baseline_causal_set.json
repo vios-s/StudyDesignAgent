@@ -1,0 +1,183 @@
+[
+  {
+    "variable": "Country of residence",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Country in which the youth resides at the time of CFPS sampling",
+    "children": [],
+    "supporting_papers": []
+  },
+  {
+    "variable": "Age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Youth's age at the time cognitive performance is assessed",
+    "children": [],
+    "supporting_papers": [
+      "29677187",
+      "19946010",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's highest educational attainment before or at the child's birth, measured before breastfeeding duration is determined",
+    "children": [],
+    "supporting_papers": [
+      "29677187",
+      "19946010",
+      "28369793",
+      "40531703",
+      "37995276",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Paternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Father's highest educational attainment before or at the child's birth, measured before breastfeeding duration is determined",
+    "children": [],
+    "supporting_papers": [
+      "29677187",
+      "19946010",
+      "40531703",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Household socioeconomic status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Family socioeconomic position during the child's infancy, before or during the period when breastfeeding duration is determined",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "40531703",
+      "22716898",
+      "37995276"
+    ]
+  },
+  {
+    "variable": "Maternal cognitive ability",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's premorbid cognitive ability or intelligence, measured before the child's breastfeeding duration is determined",
+    "children": [],
+    "supporting_papers": [
+      "29100140",
+      "28369793"
+    ]
+  },
+  {
+    "variable": "Birth order",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "The child's birth order within the mother's children, determined at birth and therefore pre-exposure",
+    "children": [],
+    "supporting_papers": [
+      "29677187",
+      "19946010",
+      "28369793",
+      "37995276",
+      "22716898",
+      "40531703"
+    ]
+  },
+  {
+    "variable": "Maternal age at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's age when the child was born, measured at delivery and pre-exposure",
+    "children": [],
+    "supporting_papers": [
+      "29677187",
+      "19946010",
+      "28369793",
+      "40531703",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Maternal smoking during pregnancy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the mother smoked during pregnancy, measured before breastfeeding duration is determined",
+    "children": [],
+    "supporting_papers": [
+      "29677187",
+      "28369793",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Gestational age at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Completed weeks of gestation at the child's birth, measured at delivery and pre-exposure",
+    "children": [],
+    "supporting_papers": [
+      "29677187",
+      "19946010",
+      "28369793",
+      "37995276",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Birth weight",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Infant birth weight measured at delivery, before breastfeeding duration is determined",
+    "children": [],
+    "supporting_papers": [
+      "29677187",
+      "19946010",
+      "28369793",
+      "40531703",
+      "37995276",
+      "6423184",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Child's sex assigned at birth, measured at birth and pre-exposure",
+    "children": [],
+    "supporting_papers": [
+      "29677187",
+      "19946010",
+      "28369793",
+      "37995276"
+    ]
+  },
+  {
+    "variable": "Urban or rural residence in early life",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the child lived in an urban or rural area during infancy, before or during the period when breastfeeding duration is determined",
+    "children": [],
+    "supporting_papers": [
+      "29677187",
+      "19946010",
+      "28369793"
+    ]
+  }
+]

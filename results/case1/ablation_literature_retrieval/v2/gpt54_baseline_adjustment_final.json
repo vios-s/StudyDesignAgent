@@ -1,0 +1,185 @@
+[
+  {
+    "variable": "sex",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Recorded sex of the person, used to identify women in the source population",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "sex",
+        "check": "exists"
+      }
+    ],
+    "replaces": [],
+    "rationale": "SAIL primary care demographic data record sex and it directly defines the women-only target population.",
+    "supporting_papers": [
+      "20139213",
+      "34115162",
+      "22782199",
+      "21788542",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "age",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Age of the woman at cohort entry or initiation of prophylactic antibiotic use, measured before exposure",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Age is needed both to restrict to adults and to control confounding because age affects likelihood of prophylaxis and baseline resistance risk. In SAIL it is routinely derivable from date of birth and event dates, even if exact field names vary by source.",
+    "supporting_papers": [
+      "30037647",
+      "34115162",
+      "20139213",
+      "23166796",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "history of recurrent urinary tract infection burden",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Count of acute urinary tract infection episodes in the 12 months before cohort entry or prophylaxis initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "This defines recurrent UTI status for selection and also controls confounding because women with more frequent prior UTIs are more likely to receive prophylaxis and to have resistant organisms from cumulative treatment exposure. In SAIL this can be derived from GP and hospital UTI codes, antibiotic prescriptions, and timing rules similar to published SAIL work.",
+    "supporting_papers": [
+      "30037647",
+      "34115162",
+      "35264408",
+      "22782199",
+      "23166796",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "recent antibiotic use for urinary tract infection",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any therapeutic antibiotic prescribing for urinary tract infection in the 3 months before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Recent treatment antibiotic exposure is a strong predictor of resistance and also influences the decision to start prophylaxis. SAIL contains prescribing data and UTI-coded encounters, allowing derivation of recent UTI-related antibiotic use.",
+    "supporting_papers": [
+      "30037647",
+      "22782199",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "menopausal status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Menopausal state of the woman before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Menopausal status may affect recurrence risk, prescribing decisions, and resistance through care patterns. SAIL is unlikely to record menopause directly and reliably for all women, but it can be approximated from age bands or menopause-related codes. This serves as an available proxy for hormonal status.",
+    "supporting_papers": [
+      "34115162",
+      "35264408",
+      "22782199"
+    ]
+  },
+  {
+    "variable": "complicating urinary tract abnormality",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence before prophylaxis initiation of structural or functional urinary tract abnormality associated with recurrent urinary tract infection",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "These abnormalities affect both the indication for prophylaxis and the microbiology of infection. SAIL can derive this from diagnosis and procedure codes for urinary tract abnormalities, stones, reflux, obstruction, neuro-urological conditions, and relevant surgery, although completeness may vary.",
+    "supporting_papers": [
+      "34115162",
+      "35264408",
+      "22782199",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "diabetes mellitus",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Diagnosis of diabetes mellitus before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Diabetes increases UTI risk, may influence prophylaxis prescribing, and is associated with resistant infection risk. It is routinely captured in primary care records within SAIL.",
+    "supporting_papers": [
+      "22782199",
+      "23166796",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "chronic kidney disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Chronic kidney disease present before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Kidney dysfunction can influence antibiotic choice, prophylaxis use, healthcare contact, and resistance risk. In SAIL it can be derived from CKD diagnostic codes and renal function laboratory data where available.",
+    "supporting_papers": [
+      "30037647",
+      "34115162",
+      "35264408"
+    ]
+  },
+  {
+    "variable": "immunosuppressive medication use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of systemic immunosuppressive medication before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Immunosuppression affects infection risk and management intensity, including prophylaxis decisions. In SAIL this can be derived from prescribing records and relevant diagnoses, though outpatient specialist prescribing may be incompletely captured.",
+    "supporting_papers": [
+      "22782199",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "urinary catheter use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Evidence of intermittent or indwelling urinary catheter use before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Catheter use strongly affects both prophylaxis prescribing and resistance risk. SAIL can identify at least some catheter users from codes in primary and secondary care, though ascertainment may be incomplete.",
+    "supporting_papers": [
+      "22782199",
+      "30037647"
+    ]
+  }
+]

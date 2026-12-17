@@ -1,0 +1,162 @@
+[
+  {
+    "variable": "Cardiovascular disease",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the patient has cardiovascular disease consistent with the target population, assessed at or before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "33497698",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Scotland residence or treatment in Scotland",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the patient belongs to the Scottish population under study, operationalized through residence in Scotland or care delivered in Scotland",
+    "children": [],
+    "supporting_papers": []
+  },
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at the start of early ICU care, before the liberal versus restrictive RBC transfusion strategy is implemented",
+    "children": [],
+    "supporting_papers": [
+      "35957550",
+      "27481621",
+      "33497698",
+      "34782683",
+      "23708168",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient sex recorded before the start of early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "35957550",
+      "27481621",
+      "33497698",
+      "34782683",
+      "23708168",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Baseline hemoglobin concentration",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Hemoglobin concentration measured before the transfusion strategy decision window in early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "35957550",
+      "33497698",
+      "23708168",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Acute cardiovascular diagnosis at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Primary acute cardiovascular condition prompting ICU admission, measured before the transfusion strategy decision window",
+    "children": [],
+    "supporting_papers": [
+      "33497698",
+      "23708168",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Severity of acute illness",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Overall physiologic severity at ICU admission, before transfusion strategy is applied",
+    "children": [],
+    "supporting_papers": [
+      "35957550",
+      "33497698",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Active bleeding severity",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence and severity of active bleeding before or at the start of the early ICU transfusion decision window",
+    "children": [],
+    "supporting_papers": [
+      "34782683",
+      "23708168",
+      "37800309",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Chronic kidney disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing chronic kidney disease or renal impairment present before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "27481621",
+      "34782683",
+      "23708168",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Heart failure",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing heart failure or ventricular dysfunction present before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "27481621",
+      "34782683",
+      "23708168"
+    ]
+  },
+  {
+    "variable": "Coronary artery disease burden",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing ischemic heart disease including prior myocardial infarction or established coronary artery disease before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "35957550",
+      "34782683",
+      "23708168"
+    ]
+  },
+  {
+    "variable": "Hypertension",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing diagnosis of hypertension before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "35957550",
+      "34782683",
+      "23708168"
+    ]
+  }
+]

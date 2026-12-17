@@ -1,0 +1,197 @@
+[
+  {
+    "variable": "Cardiovascular disease",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient has pre-existing or presenting cardiovascular disease at or before ICU admission, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Defines the target population and also captures part of the confounding structure because the type and severity of cardiovascular disease influence both transfusion strategy and mortality."
+  },
+  {
+    "variable": "Acute Physiology Score",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "ICU admission acute physiological severity score measured from variables recorded at or shortly before ICU admission, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Severity of acute illness at ICU admission"
+    ],
+    "rationale": "DataLoch is expected to contain ICU data from Scottish critical care systems from which an admission severity score can be computed or obtained; this blocks confounding by baseline illness severity affecting both transfusion decisions and mortality."
+  },
+  {
+    "variable": "Number of failing organ systems at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of organ systems with dysfunction at or before ICU admission, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Severity of acute illness at ICU admission"
+    ],
+    "rationale": "Provides additional baseline severity control if a single summary score is incomplete; organ failure burden strongly affects both likelihood of liberal transfusion and mortality."
+  },
+  {
+    "variable": "Hemoglobin concentration at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "First hemoglobin value measured at or immediately before ICU admission, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Baseline anemia is a key determinant of transfusion threshold choice and is prognostic for mortality."
+  },
+  {
+    "variable": "Emergency admission status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the ICU admission followed an emergency presentation or emergency procedure, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Active bleeding at ICU admission",
+      "Recent major surgery or invasive procedure"
+    ],
+    "rationale": "Emergency status partially captures acute bleeding and urgent operative contexts that drive transfusion practice and mortality risk."
+  },
+  {
+    "variable": "Admission after surgery",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the ICU admission occurred immediately after an operative episode, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Recent major surgery or invasive procedure"
+    ],
+    "rationale": "Postoperative status is commonly recorded in ICU datasets and captures an important source of confounding through surgical blood loss, hemodynamic instability, and postoperative mortality risk."
+  },
+  {
+    "variable": "Cardiac surgery during index hospitalization",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient underwent cardiac surgery during the hospitalization leading to ICU admission, before early ICU transfusion decisions when surgery precedes ICU care",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Type and severity of cardiovascular disease",
+      "Recent major surgery or invasive procedure"
+    ],
+    "rationale": "Likely identifiable from linked hospital procedure coding and strongly related to both transfusion strategy and mortality."
+  },
+  {
+    "variable": "Acute coronary syndrome diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient has acute myocardial infarction or another acute coronary syndrome present by ICU admission, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Type and severity of cardiovascular disease"
+    ],
+    "rationale": "A major cardiovascular subtype that influences clinicians toward more liberal transfusion and is strongly prognostic for death."
+  },
+  {
+    "variable": "Heart failure diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient has heart failure documented before or at ICU admission, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Type and severity of cardiovascular disease"
+    ],
+    "rationale": "Heart failure affects oxygen delivery concerns, transfusion tolerance, and mortality risk."
+  },
+  {
+    "variable": "Peripheral vascular disease diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient has peripheral vascular disease documented before or at ICU admission, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Type and severity of cardiovascular disease"
+    ],
+    "rationale": "Captures atherosclerotic cardiovascular burden relevant to both treatment choice and prognosis."
+  },
+  {
+    "variable": "Cerebrovascular disease diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient has cerebrovascular disease documented before or at ICU admission, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Type and severity of cardiovascular disease"
+    ],
+    "rationale": "Another cardiovascular subtype that may alter transfusion thresholds and mortality risk."
+  },
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at ICU admission, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Pre-exposure treatment limitation status"
+    ],
+    "rationale": "Age is routinely available and is a strong proxy for treatment limitation decisions as well as mortality risk."
+  },
+  {
+    "variable": "Frailty score",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Baseline frailty assessed at or before hospital or ICU admission, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Pre-exposure treatment limitation status"
+    ],
+    "rationale": "Frailty is often captured in contemporary critical care data and proxies for pre-existing treatment ceilings while also predicting mortality."
+  },
+  {
+    "variable": "Residence in care home before admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient resided in a care home before the index hospital admission, before early ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Pre-exposure treatment limitation status"
+    ],
+    "rationale": "A proxy for baseline dependency and likelihood of treatment limitation decisions that also predicts mortality."
+  }
+]

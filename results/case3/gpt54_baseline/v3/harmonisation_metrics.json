@@ -1,0 +1,547 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 6,
+  "reference_total": 14,
+  "method_total": 12,
+  "method_harmonised_total": 12,
+  "recall": 0.429,
+  "precision": 0.5,
+  "matched_reference_variables": [
+    "Age",
+    "Frailty",
+    "Comorbidity",
+    "Diagnosis of cardiovascular disease",
+    "SOFA score",
+    "Baseline haemoglobin concentration"
+  ],
+  "reference_only": [
+    "Sex",
+    "Ethnicity",
+    "Deprivation",
+    "Prior hospital admission",
+    "Severity of cardiovascular disease",
+    "ICU admission diagnosis",
+    "Operation urgency",
+    "Year of treatment"
+  ],
+  "method_only": [
+    "Scottish residence indicator",
+    "Active bleeding indicator",
+    "Pre-admission antithrombotic use",
+    "Source of ICU admission",
+    "Emergency admission indicator",
+    "Recent major surgery or invasive cardiovascular procedure indicator"
+  ],
+  "rows_for_review": 8,
+  "pair_votes": [
+    {
+      "method_variable": "Acute illness severity score at ICU admission",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Cardiovascular disease diagnosis category",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Charlson comorbidity index",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Charlson comorbidity index",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 4,
+      "rules": {
+        "parent": 4
+      }
+    },
+    {
+      "method_variable": "Emergency admission indicator",
+      "reference_variable": "Operation urgency",
+      "votes": 1,
+      "rules": {
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "Frailty score",
+      "reference_variable": "Frailty",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Hemoglobin concentration at ICU admission",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "Emergency admission indicator",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 1
+    },
+    {
+      "method_variable": "Emergency admission indicator",
+      "reference_variable": "Operation urgency",
+      "runs": 4
+    },
+    {
+      "method_variable": "Pre-admission antithrombotic use",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 5
+    },
+    {
+      "method_variable": "Recent major surgery or invasive cardiovascular procedure indicator",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 1
+    },
+    {
+      "method_variable": "Recent major surgery or invasive cardiovascular procedure indicator",
+      "reference_variable": "Operation urgency",
+      "runs": 4
+    },
+    {
+      "method_variable": "Scottish residence indicator",
+      "reference_variable": "Deprivation",
+      "runs": 1
+    }
+  ],
+  "judgements": [
+    {
+      "Source of ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Source of ICU admission is a different construct from all reference variables and is not explicitly a constituent or composite of any of them."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hemoglobin at or immediately before ICU admission before any early-ICU transfusion is the same pre-exposure haemoglobin construct as baseline haemoglobin concentration, despite a slightly different timing description."
+      },
+      "Acute illness severity score at ICU admission": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "A composite ICU illness severity score at ICU admission matches the reference illness severity score construct, which explicitly includes alternative scores such as APACHE II as the same variable."
+      },
+      "Pre-admission antithrombotic use": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Pre-admission antithrombotic use is only mentioned indirectly in the definition of cardiovascular disease diagnosis, so it is unclear whether this candidate is intended as that diagnosis construct or merely a related component."
+      },
+      "Scottish residence indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Residence in Scotland is not the same as deprivation, ethnicity, or any other reference construct and is not an explicit constituent relationship."
+      },
+      "Active bleeding indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding before ICU transfusion does not match any listed reference variable and is not an explicit child or parent of one."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable Age after normalisation."
+      },
+      "Charlson comorbidity index": {
+        "matches": {
+          "Comorbidity": "synonym",
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Charlson comorbidity index is a measure of baseline comorbidity burden and it also explicitly includes cardiovascular-diagnosis constituents such as myocardial infarction and heart failure."
+      },
+      "Recent major surgery or invasive cardiovascular procedure indicator": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency",
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "This candidate may relate to preceding surgery or cardiovascular procedure categories, but it does not clearly identify surgical urgency or clearly equal the cardiovascular diagnosis construct."
+      },
+      "Emergency admission indicator": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency"
+        ],
+        "reason": "Emergency admission may sometimes reflect urgency of a preceding operation, but it is not clearly the same construct because it could refer to hospital or ICU admission rather than surgery."
+      },
+      "Frailty score": {
+        "matches": {
+          "Frailty": "synonym"
+        },
+        "unclear": [],
+        "reason": "A pre-admission frailty score is the same baseline frailty construct regardless of the specific scoring method."
+      },
+      "Cardiovascular disease diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Primary cardiovascular disease diagnosis or procedure category at or before ICU admission is the same cardiovascular disease diagnosis/type construct as the reference variable."
+      }
+    },
+    {
+      "Scottish residence indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Scottish residence is a geographic residence indicator and does not by itself denote area-level socioeconomic deprivation or any other reference variable."
+      },
+      "Charlson comorbidity index": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "The Charlson comorbidity index is a measure of pre-existing chronic comorbidity burden, matching the non-cardiovascular comorbidity construct rather than cardiovascular disease itself."
+      },
+      "Cardiovascular disease diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the type of cardiovascular disease present before or at ICU admission, which is the same construct as diagnosis of cardiovascular disease."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as age at ICU admission."
+      },
+      "Source of ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Source of ICU admission is distinct from ICU admission diagnosis, prior hospital admission, operation urgency, and the other reference variables."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "A haemoglobin value at or immediately before ICU admission before any early-ICU transfusion is the same pre-exposure haemoglobin construct used as baseline, despite a slightly different timing description."
+      },
+      "Acute illness severity score at ICU admission": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "A composite ICU illness severity score at admission is the same construct as the reference illness severity score, which explicitly allows SOFA or another ICU severity score such as APACHE II."
+      },
+      "Active bleeding indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding is not any of the listed reference variables and is not a stated constituent of them."
+      },
+      "Pre-admission antithrombotic use": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Pre-admission antithrombotic use is not itself a reference variable, but the cardiovascular disease diagnosis definition mentions cardiac drug exposure without enough detail to know whether antithrombotics are included."
+      },
+      "Recent major surgery or invasive cardiovascular procedure indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Recent surgery or invasive procedure is related to care context but does not equal operation urgency or any other reference variable."
+      },
+      "Emergency admission indicator": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency"
+        ],
+        "reason": "Emergency admission may or may not correspond to urgency of a preceding operation, but the candidate combines hospital or ICU admission urgency and does not clearly identify surgical urgency."
+      },
+      "Frailty score": {
+        "matches": {
+          "Frailty": "synonym"
+        },
+        "unclear": [],
+        "reason": "A pre-admission frailty score is the same underlying construct as baseline frailty."
+      }
+    },
+    {
+      "Frailty score": {
+        "matches": {
+          "Frailty": "synonym"
+        },
+        "unclear": [],
+        "reason": "Frailty score denotes the same pre-admission frailty construct as the reference Frailty, despite different wording and possible measurement scale."
+      },
+      "Cardiovascular disease diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same baseline cardiovascular disease diagnosis/type construct used to define the study population, just expressed as categories."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation, both meaning age at ICU admission."
+      },
+      "Acute illness severity score at ICU admission": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "A composite ICU admission illness severity score measured before exposure matches the reference construct, which explicitly treats SOFA or another ICU illness severity score such as APACHE II as the same variable."
+      },
+      "Scottish residence indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Residence in Scotland is not the same as ethnicity or area-level deprivation and does not meet any matching rule for the reference variables."
+      },
+      "Active bleeding indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Ongoing bleeding is not any listed reference variable and is not explicitly a child or parent of one."
+      },
+      "Recent major surgery or invasive cardiovascular procedure indicator": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency"
+        ],
+        "reason": "Recent surgery/procedure is related to but does not clearly equal operation urgency, and the definition is too vague to decide that pair while no other reference variable is matched."
+      },
+      "Emergency admission indicator": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency"
+        ],
+        "reason": "Emergency admission may reflect urgency of preceding surgery for some patients but could also refer to non-surgical admission urgency, so that pair is unclear and no other match is supported."
+      },
+      "Source of ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Admission source is a different construct from the listed reference variables and is not an explicit child or parent of any of them."
+      },
+      "Pre-admission antithrombotic use": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Cardiac drug exposure is part of the cardiovascular disease definition, but this candidate covers antithrombotic medication broadly and does not make clear whether it specifically encodes that reference construct."
+      },
+      "Charlson comorbidity index": {
+        "matches": {
+          "Comorbidity": "synonym",
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Charlson index is a measure of baseline comorbidity burden and explicitly includes cardiovascular disease components such as myocardial infarction and heart failure, so it matches Comorbidity and is a composite parent of Diagnosis of cardiovascular disease."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both variables are the pre-transfusion haemoglobin measured before early ICU transfusion, differing only in timing wording and exact measurement moment."
+      }
+    },
+    {
+      "Emergency admission indicator": {
+        "matches": {
+          "Operation urgency": "synonym"
+        },
+        "unclear": [],
+        "reason": "Emergency versus elective admission captures the urgency of the preceding surgery/admission context and is therefore a synonym of operation urgency, not any other listed reference variable."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hemoglobin measured at or immediately before ICU admission before any early ICU transfusion is the same construct as baseline/pre-transfusion haemoglobin despite a slightly different timing description."
+      },
+      "Source of ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Admission source is not the same construct as ICU admission diagnosis, prior hospital admission, or any other reference variable."
+      },
+      "Scottish residence indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Residence in Scotland is not the same as deprivation, ethnicity, or any other reference variable."
+      },
+      "Charlson comorbidity index": {
+        "matches": {
+          "Comorbidity": "synonym",
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "The Charlson index is a measure of comorbidity burden matching comorbidity, and because it explicitly includes cardiovascular components such as myocardial infarction and heart failure history it is also a parent of diagnosis of cardiovascular disease."
+      },
+      "Cardiovascular disease diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as cardiovascular disease diagnosis/type at or before ICU admission."
+      },
+      "Frailty score": {
+        "matches": {
+          "Frailty": "synonym"
+        },
+        "unclear": [],
+        "reason": "A pre-admission frailty score measures the same underlying frailty construct before the acute illness."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "Acute illness severity score at ICU admission": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition explicitly treats SOFA and other ICU illness severity scores at admission as the same variable."
+      },
+      "Active bleeding indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding is not the same construct as baseline haemoglobin, ICU admission diagnosis, or any other reference variable."
+      },
+      "Recent major surgery or invasive cardiovascular procedure indicator": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency"
+        ],
+        "reason": "Recent surgery/procedure is related to but not clearly the same as operation urgency, and the definition does not specify whether any operation was elective or emergency."
+      },
+      "Pre-admission antithrombotic use": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Antithrombotic use may relate to cardiovascular disease but the reference specifies cardiac drug exposure only within the broader diagnosis construct, so medication use alone is too vague to decide a match."
+      }
+    },
+    {
+      "Source of ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Source of ICU admission is a different construct from ethnicity, deprivation, haemoglobin, operation urgency, year, sex, prior admission, cardiovascular diagnosis, age, cardiovascular severity, comorbidity, SOFA score, frailty, and ICU admission diagnosis."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Age exactly matches the reference variable Age after normalisation and the definitions agree on age at ICU admission."
+      },
+      "Emergency admission indicator": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency",
+          "ICU admission diagnosis"
+        ],
+        "reason": "Emergency versus elective admission may reflect surgical urgency or the reason for ICU admission, but the definition is too vague to determine either match."
+      },
+      "Active bleeding indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding at or before ICU admission is not the same construct as any reference variable and is not stated as a constituent of any composite reference variable."
+      },
+      "Cardiovascular disease diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same underlying construct as diagnosis or type of cardiovascular disease at or before ICU admission, despite different wording and coding."
+      },
+      "Recent major surgery or invasive cardiovascular procedure indicator": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency"
+        ],
+        "reason": "Recent surgery or procedure is related to but does not explicitly give urgency, so only a possible but unclear link to Operation urgency can be made."
+      },
+      "Acute illness severity score at ICU admission": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The candidate is an ICU admission illness severity score, which the reference defines to include alternative ICU severity scores such as APACHE II as the same variable."
+      },
+      "Scottish residence indicator": {
+        "matches": {},
+        "unclear": [
+          "Deprivation"
+        ],
+        "reason": "Residence in Scotland could be used to derive area-level deprivation but is not itself deprivation, and the definition is too vague to decide a direct match."
+      },
+      "Pre-admission antithrombotic use": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Cardiac drug exposure is said to be part of the cardiovascular disease diagnosis definition, but antithrombotic use alone may or may not be included, so the match is unclear."
+      },
+      "Frailty score": {
+        "matches": {
+          "Frailty": "synonym"
+        },
+        "unclear": [],
+        "reason": "Frailty score is the same underlying construct as baseline frailty before the acute illness, regardless of the measurement scale used."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same haemoglobin construct measured before early ICU transfusion, differing only in timing specification relative to the first transfusion."
+      },
+      "Charlson comorbidity index": {
+        "matches": {
+          "Comorbidity": "synonym",
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Charlson index is a measure of overall comorbidity burden matching Comorbidity, and as a composite it explicitly includes cardiovascular disease components such as myocardial infarction, heart failure, and cerebrovascular disease."
+      }
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "variable": "Youth age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Age of the respondent at cognitive assessment, to identify youths in the target population",
+    "children": []
+  },
+  {
+    "variable": "Country of residence",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Whether the respondent resides in China, to identify the population of youths in China",
+    "children": []
+  },
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Sex of the youth, measured at or before birth and therefore before breastfeeding duration",
+    "children": []
+  },
+  {
+    "variable": "Birth year",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Calendar year in which the youth was born, measured before breastfeeding duration",
+    "children": []
+  },
+  {
+    "variable": "Birth order",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "The youth's order among the mother's live births, determined at birth and before breastfeeding duration",
+    "children": []
+  },
+  {
+    "variable": "Maternal age at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's age when the youth was born, measured at the time of birth and before breastfeeding duration",
+    "children": []
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's highest educational attainment completed before the youth's birth or before breastfeeding decisions were made",
+    "children": []
+  },
+  {
+    "variable": "Paternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Father's highest educational attainment completed before the youth's birth or before breastfeeding decisions were made",
+    "children": []
+  },
+  {
+    "variable": "Household socioeconomic status at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Material and social resources of the youth's household around the time of birth, before breastfeeding duration is determined",
+    "children": []
+  },
+  {
+    "variable": "Maternal cognitive ability",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's underlying cognitive ability prior to the youth's birth, which may affect both breastfeeding duration and the youth's cognitive performance",
+    "children": []
+  },
+  {
+    "variable": "Maternal smoking during pregnancy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the mother smoked while pregnant with the youth, before breastfeeding duration begins",
+    "children": []
+  },
+  {
+    "variable": "Gestational age at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Duration of the pregnancy for the youth, determined at birth and before breastfeeding duration",
+    "children": []
+  },
+  {
+    "variable": "Birthweight",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Weight of the youth at birth, measured at birth and before breastfeeding duration",
+    "children": []
+  },
+  {
+    "variable": "Region of residence at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Geographic region in China where the youth's household resided at the time of birth, before breastfeeding duration",
+    "children": []
+  }
+]

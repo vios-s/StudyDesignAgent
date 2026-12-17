@@ -1,0 +1,80 @@
+{
+  "adjustment_set": [
+    "diagnosis of heart failure",
+    "baseline antiplatelet exposure",
+    "diagnosis of myocardial infarction",
+    "baseline surgery type",
+    "diagnosis of peripheral arterial disease",
+    "diagnosis of pulmonary disease",
+    "baseline hemoglobin",
+    "diagnosis of anemia",
+    "diagnosis of renal failure",
+    "diagnosis of stroke or TIA",
+    "diagnosis of cancer",
+    "baseline age",
+    "baseline intubation",
+    "diagnosis of atrial fibrillation",
+    "baseline BMI",
+    "ethnicity",
+    "diagnosis of cerebrovascular accident",
+    "baseline anticoagulant exposure",
+    "baseline renal function",
+    "diagnosis of diabetes mellitus",
+    "baseline anticoagulant or antiplatelet count",
+    "baseline shock",
+    "sex",
+    "baseline smoking",
+    "baseline bleeding",
+    "diagnosis of hypertension",
+    "baseline coronary revascularization"
+  ],
+  "eligibility_variables": [
+    "diagnosis of cardiovascular diseases"
+  ],
+  "hidden_variables": [],
+  "assumptions": [
+    {
+      "variable": "baseline left ventricular ejection fraction",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline left ventricular ejection fraction' is needed to block confounding between 'liberal red blood cell transfusion exposure' and 'mortality' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline left ventricular ejection fraction' is negligible."
+    }
+  ],
+  "refinement_log": [
+    {
+      "variable": "baseline left ventricular ejection fraction",
+      "action": "assumed_not_found"
+    }
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "diagnosis of heart failure": "direct_match",
+    "baseline antiplatelet exposure": "direct_match",
+    "diagnosis of myocardial infarction": "direct_match",
+    "baseline surgery type": "direct_match",
+    "diagnosis of peripheral arterial disease": "direct_match",
+    "diagnosis of pulmonary disease": "direct_match",
+    "baseline hemoglobin": "derivable",
+    "diagnosis of anemia": "direct_match",
+    "diagnosis of renal failure": "direct_match",
+    "baseline left ventricular ejection fraction": "not_found",
+    "diagnosis of stroke or TIA": "direct_match",
+    "diagnosis of cancer": "direct_match",
+    "baseline age": "direct_match",
+    "baseline intubation": "direct_match",
+    "diagnosis of atrial fibrillation": "direct_match",
+    "baseline BMI": "direct_match",
+    "ethnicity": "direct_match",
+    "diagnosis of cerebrovascular accident": "direct_match",
+    "baseline anticoagulant exposure": "direct_match",
+    "baseline renal function": "direct_match",
+    "diagnosis of diabetes mellitus": "direct_match",
+    "baseline anticoagulant or antiplatelet count": "derivable",
+    "baseline shock": "direct_match",
+    "sex": "direct_match",
+    "baseline smoking": "direct_match",
+    "baseline bleeding": "direct_match",
+    "diagnosis of hypertension": "direct_match",
+    "baseline coronary revascularization": "direct_match",
+    "diagnosis of cardiovascular diseases": "direct_match"
+  }
+}

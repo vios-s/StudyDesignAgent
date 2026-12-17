@@ -1,0 +1,264 @@
+{
+  "started": "2026-11-04T16:25:54",
+  "request": {
+    "provider": "elm",
+    "base_url": "https://elm.edina.ac.uk/api/v1",
+    "model": "gpt-5.4",
+    "temperature": 0.2,
+    "tools": "none registered"
+  },
+  "system_prompt_sha256": "aaa060a9447c49a2363a68047476cd63e391492a362bb71a1697a30641302271",
+  "user_prompt_sha256": "7a6f23a5f0702df10c5d0910bd92b373b9c3242f15be33016477bf52fad4916f",
+  "system_prompt": "You are an expert in causal inference and observational study design.\n\nFor the research question and target dataset in the user message, specify the variables to obtain from the dataset, other than the exposure and the outcome, in three steps.\n\nStep 1. Adjustment set. Give a minimal sufficient adjustment set for estimating the effect of the exposure on the outcome: pre-exposure variables that block every backdoor path between the exposure and the outcome, and from which no variable can be removed without leaving such a path open. Decide it before considering what the dataset records.\n\nStep 2. Selection variables: one variable for each characteristic that defines the population named in the research question, and nothing else. Other inclusion or exclusion criteria, places and calendar periods are not selection variables, and requiring the exposure or the outcome to be recorded does not make them, or indicators of their recording, selection variables. A variable can be both a selection variable and a confounder.\n\nStep 3. Availability. Field-level metadata are not provided: judge from your knowledge of the dataset whether each variable of steps 1 and 2 is available (recorded in the dataset), derivable (computed from what it records) or unavailable. Replace each unavailable adjustment variable with available or derivable variables that block the same backdoor paths, so that the set still blocks every backdoor path. If no replacement exists, report the variable as an unmeasured confounder. The final variables are the available and derivable selection and adjustment variables.\n\nEach entry is one measurable variable: list needed variables separately and choose one measure where there are alternatives, rather than joining them with \"or\", \"and\" or \"/\". A composite (an index, a score or a group of conditions) is one entry only if it enters the analysis as a single variable.\n\nUse only your own knowledge and the user message. Do not use tools or retrieve information.",
+  "user_prompt": "<research_question>\nAssess the association between breastfeeding duration and cognitive performance among youths in China.\n</research_question>\n\n<target_dataset>\nChina Family Panel Studies (CFPS)\n</target_dataset>",
+  "status": "success",
+  "completed": "2026-11-04T16:26:24",
+  "response_model": "gpt-5.4-2026-03-05",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 1509,
+    "prompt_tokens": 1108,
+    "total_tokens": 2617,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0
+    }
+  },
+  "output": {
+    "adjustment_set": [
+      {
+        "name": "Child sex",
+        "definition": "Sex of the youth, measured at or before birth and therefore before breastfeeding duration",
+        "components": []
+      },
+      {
+        "name": "Birth year",
+        "definition": "Calendar year in which the youth was born, measured before breastfeeding duration",
+        "components": []
+      },
+      {
+        "name": "Birth order",
+        "definition": "The youth's order among the mother's live births, determined at birth and before breastfeeding duration",
+        "components": []
+      },
+      {
+        "name": "Maternal age at birth",
+        "definition": "Mother's age when the youth was born, measured at the time of birth and before breastfeeding duration",
+        "components": []
+      },
+      {
+        "name": "Maternal education",
+        "definition": "Mother's highest educational attainment completed before the youth's birth or before breastfeeding decisions were made",
+        "components": []
+      },
+      {
+        "name": "Paternal education",
+        "definition": "Father's highest educational attainment completed before the youth's birth or before breastfeeding decisions were made",
+        "components": []
+      },
+      {
+        "name": "Household socioeconomic status at birth",
+        "definition": "Material and social resources of the youth's household around the time of birth, before breastfeeding duration is determined",
+        "components": []
+      },
+      {
+        "name": "Maternal cognitive ability",
+        "definition": "Mother's underlying cognitive ability prior to the youth's birth, which may affect both breastfeeding duration and the youth's cognitive performance",
+        "components": []
+      },
+      {
+        "name": "Maternal smoking during pregnancy",
+        "definition": "Whether the mother smoked while pregnant with the youth, before breastfeeding duration begins",
+        "components": []
+      },
+      {
+        "name": "Gestational age at birth",
+        "definition": "Duration of the pregnancy for the youth, determined at birth and before breastfeeding duration",
+        "components": []
+      },
+      {
+        "name": "Birthweight",
+        "definition": "Weight of the youth at birth, measured at birth and before breastfeeding duration",
+        "components": []
+      },
+      {
+        "name": "Region of residence at birth",
+        "definition": "Geographic region in China where the youth's household resided at the time of birth, before breastfeeding duration",
+        "components": []
+      }
+    ],
+    "selection_variables": [
+      {
+        "name": "Youth age",
+        "definition": "Age of the respondent at cognitive assessment, to identify youths in the target population",
+        "components": []
+      },
+      {
+        "name": "Country of residence",
+        "definition": "Whether the respondent resides in China, to identify the population of youths in China",
+        "components": []
+      }
+    ],
+    "variables": [
+      {
+        "name": "Child sex",
+        "roles": [
+          "confounder"
+        ],
+        "definition": "Sex of the youth, measured at or before birth and therefore before breastfeeding duration",
+        "components": [],
+        "availability": "available",
+        "dataset_fields": [],
+        "replaces": [],
+        "rationale": "A pre-exposure determinant of breastfeeding practices and of later cognitive performance; CFPS records respondent sex."
+      },
+      {
+        "name": "Birth year",
+        "roles": [
+          "confounder"
+        ],
+        "definition": "Calendar year in which the youth was born, measured before breastfeeding duration",
+        "components": [],
+        "availability": "derivable",
+        "dataset_fields": [],
+        "replaces": [],
+        "rationale": "Captures cohort differences in infant feeding norms and educational/cognitive environments; derivable from date or age information in CFPS."
+      },
+      {
+        "name": "Birth order",
+        "roles": [
+          "confounder"
+        ],
+        "definition": "The youth's order among the mother's live births, determined at birth and before breastfeeding duration",
+        "components": [],
+        "availability": "derivable",
+        "dataset_fields": [],
+        "replaces": [],
+        "rationale": "Parity-related family structure can affect breastfeeding duration and child cognitive development; can be derived from household roster/sibling information when family relationships are recorded."
+      },
+      {
+        "name": "Maternal age at birth",
+        "roles": [
+          "confounder"
+        ],
+        "definition": "Mother's age when the youth was born, measured at the time of birth and before breastfeeding duration",
+        "components": [],
+        "availability": "derivable",
+        "dataset_fields": [],
+        "replaces": [],
+        "rationale": "Maternal age influences infant feeding choices and offspring developmental outcomes; derivable from mother's birth year and child's birth year when mother is identified in CFPS."
+      },
+      {
+        "name": "Maternal education",
+        "roles": [
+          "confounder"
+        ],
+        "definition": "Mother's highest educational attainment completed before the youth's birth or before breastfeeding decisions were made",
+        "components": [],
+        "availability": "available",
+        "dataset_fields": [],
+        "replaces": [],
+        "rationale": "Strong common cause of breastfeeding duration and child cognitive performance; parental education is recorded in CFPS."
+      },
+      {
+        "name": "Paternal education",
+        "roles": [
+          "confounder"
+        ],
+        "definition": "Father's highest educational attainment completed before the youth's birth or before breastfeeding decisions were made",
+        "components": [],
+        "availability": "available",
+        "dataset_fields": [],
+        "replaces": [],
+        "rationale": "Captures family background affecting both breastfeeding and cognitive development; parental education is recorded in CFPS."
+      },
+      {
+        "name": "Household socioeconomic status at birth",
+        "roles": [
+          "confounder"
+        ],
+        "definition": "Material and social resources of the youth's household around the time of birth, before breastfeeding duration is determined",
+        "components": [
+          "Household income around birth",
+          "Parental occupation around birth",
+          "Household asset ownership around birth"
+        ],
+        "availability": "available",
+        "dataset_fields": [],
+        "replaces": [],
+        "rationale": "Family socioeconomic conditions affect breastfeeding opportunities and later cognitive development. Exact status at birth may not be perfectly timed, but CFPS records household economic measures that can serve as pre-exposure family background, especially for younger cohorts."
+      },
+      {
+        "name": "Birthweight",
+        "roles": [
+          "confounder"
+        ],
+        "definition": "Weight of the youth at birth, measured at birth and before breastfeeding duration",
+        "components": [],
+        "availability": "available",
+        "dataset_fields": [],
+        "replaces": [],
+        "rationale": "Perinatal health can influence breastfeeding duration and later cognition; CFPS child/family questionnaires include birth information such as birthweight."
+      },
+      {
+        "name": "Region of residence at birth",
+        "roles": [
+          "confounder"
+        ],
+        "definition": "Geographic region in China where the youth's household resided at the time of birth, before breastfeeding duration",
+        "components": [],
+        "availability": "available",
+        "dataset_fields": [],
+        "replaces": [],
+        "rationale": "Regional variation in breastfeeding norms and educational environments can confound the association; CFPS records location/province."
+      },
+      {
+        "name": "Youth age",
+        "roles": [
+          "selection"
+        ],
+        "definition": "Age of the respondent at cognitive assessment, to identify youths in the target population",
+        "components": [],
+        "availability": "available",
+        "dataset_fields": [],
+        "replaces": [],
+        "rationale": "Needed to identify the youth population and because cognitive performance is age-dependent; CFPS records respondent age."
+      },
+      {
+        "name": "Country of residence",
+        "roles": [
+          "selection"
+        ],
+        "definition": "Whether the respondent resides in China, to identify the population of youths in China",
+        "components": [],
+        "availability": "available",
+        "dataset_fields": [],
+        "replaces": [],
+        "rationale": "The target population is youths in China; CFPS is a China-based survey so this is effectively recorded by sample membership and residence information."
+      }
+    ],
+    "unmeasured_confounders": [
+      {
+        "name": "Maternal cognitive ability",
+        "definition": "Mother's underlying cognitive ability prior to the youth's birth, which may affect both breastfeeding duration and the youth's cognitive performance",
+        "rationale": "A classic confounder for breastfeeding-cognition associations, but CFPS does not reliably provide pre-birth maternal cognitive ability for all relevant mother-child pairs; parental education and household socioeconomic measures only partially proxy it."
+      },
+      {
+        "name": "Maternal smoking during pregnancy",
+        "definition": "Whether the mother smoked while pregnant with the youth, before breastfeeding duration begins",
+        "rationale": "Could affect both breastfeeding duration and offspring cognition, but pregnancy-specific smoking history is not known to be recorded in CFPS."
+      },
+      {
+        "name": "Gestational age at birth",
+        "definition": "Duration of the pregnancy for the youth, determined at birth and before breastfeeding duration",
+        "rationale": "Prematurity can influence both breastfeeding duration and later cognitive performance, but gestational age is not known to be routinely available in CFPS; birthweight only partially captures this pathway."
+      }
+    ]
+  }
+}

@@ -1,0 +1,306 @@
+[
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's highest educational attainment before the child's breastfeeding exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "cfps2010famconf",
+        "check": "not_found"
+      },
+      {
+        "field": "maternal education",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Recorded in CFPS parent/adult files and repeatedly shown to predict both breastfeeding and child cognitive outcomes.",
+    "supporting_papers": [
+      "25433771",
+      "19946010",
+      "20035247",
+      "25646330",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Maternal verbal/cognitive test score",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's cognitive ability measured in CFPS adult assessment, used as a proxy for maternal intelligence and treated as pre-exposure to the child's breastfeeding history",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "adult word test score",
+        "check": "not_found"
+      },
+      {
+        "field": "adult math test score",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [
+      "Maternal cognitive ability"
+    ],
+    "rationale": "CFPS includes adult cognitive assessments for many parents. These are the best available replacement for unrecorded maternal IQ and block the same backdoor path through inherited and socially transmitted cognitive advantage affecting breastfeeding and offspring cognition.",
+    "supporting_papers": [
+      "25433771",
+      "20035247",
+      "25646330",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Household income per capita",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Household economic resources during the child's early life or earliest available childhood wave, before cognitive outcome assessment",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "household income",
+        "check": "not_found"
+      },
+      {
+        "field": "household size",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [
+      "Household socioeconomic status"
+    ],
+    "rationale": "CFPS records detailed household income; per-capita income captures material resources associated with breastfeeding practices and cognitive development.",
+    "supporting_papers": [
+      "25433771",
+      "19946010",
+      "20035247",
+      "25646330",
+      "22716898",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Maternal occupation",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's employment/occupation status during the child's infancy or earliest available period before outcome assessment",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "maternal employment status",
+        "check": "not_found"
+      },
+      {
+        "field": "maternal occupation",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [
+      "Household socioeconomic status"
+    ],
+    "rationale": "Useful additional SES dimension in CFPS because maternal work strongly affects breastfeeding duration and is socially patterned.",
+    "supporting_papers": [
+      "24679027",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Maternal age at childbirth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's age when the child was born",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "mother birth date",
+        "check": "not_found"
+      },
+      {
+        "field": "child birth date",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Derivable from parent and child dates of birth in CFPS.",
+    "supporting_papers": [
+      "19946010",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Parity",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of previous live births the mother had before the index child was born",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "mother fertility history",
+        "check": "not_found"
+      },
+      {
+        "field": "sibling roster",
+        "check": "not_found"
+      },
+      {
+        "field": "birth order",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Can be derived from fertility histories or child birth order within sibship in CFPS.",
+    "supporting_papers": [
+      "19946010",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Child's sex at birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "gender",
+        "check": "exists"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Directly recorded in CFPS and commonly adjusted for in this literature.",
+    "supporting_papers": [
+      "25433771",
+      "19946010",
+      "31831094",
+      "36573637",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Gestational age at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Duration of pregnancy for the child, measured at birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "gestational age",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Birth module in CFPS records pregnancy/birth information for many children; prematurity is a plausible common cause of breastfeeding duration and later cognition.",
+    "supporting_papers": [
+      "19946010",
+      "20035247",
+      "36573637"
+    ]
+  },
+  {
+    "variable": "Birth weight",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Child's weight at birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "birth weight",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Recorded in child birth history modules and widely used as a pre-exposure determinant of both feeding and cognition.",
+    "supporting_papers": [
+      "19946010",
+      "36573637",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Urban residence",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the child lives in an urban area during childhood, measured before cognitive assessment",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "urban/rural residence",
+        "check": "not_found"
+      },
+      {
+        "field": "hukou type",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [
+      "Urban or rural residence in childhood"
+    ],
+    "rationale": "CFPS records both current residence and hukou; urbanicity captures contextual differences in breastfeeding norms, schooling, and cognitive opportunities.",
+    "supporting_papers": [
+      "25433771",
+      "19946010"
+    ]
+  },
+  {
+    "variable": "Child age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Child's age at the time cognitive performance is assessed, restricted to youths",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "age",
+        "check": "exists"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Needed to identify the target youth population and align cognitive testing age.",
+    "supporting_papers": []
+  },
+  {
+    "variable": "Country",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Country of residence of the child, restricted to China",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "province",
+        "check": "not_found"
+      },
+      {
+        "field": "county",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "CFPS is a China-only survey, so country is implicit/derivable from the dataset itself.",
+    "supporting_papers": []
+  }
+]

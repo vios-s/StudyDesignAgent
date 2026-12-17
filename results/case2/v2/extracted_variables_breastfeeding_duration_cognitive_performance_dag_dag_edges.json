@@ -1,0 +1,597 @@
+[
+  {
+    "from": "sex",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Sex-related developmental differences can influence cognitive test performance.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "number of birth complications",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Perinatal complications can injure the neonatal brain or create hypoxic stress.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Ethnic disparities in opportunity and chronic social stress can shape cognitive development.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Child sex may influence feeding decisions through cultural preferences and caregiving practices.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Ethnic cultural norms and practices can shape infant feeding decisions.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "breastfeeding duration",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Breastfeeding may improve later cognition through nutritional and early developmental benefits.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "birth weight",
+    "score": 1.0,
+    "reason": "Longer gestation allows more time for fetal mass growth before delivery.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "diagnosis of intrauterine growth restriction",
+    "to": "birth weight",
+    "score": 1.0,
+    "reason": "Restricted fetal growth directly lowers weight at birth.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "birth weight",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Lower birth weight can reflect impaired fetal growth linked to reduced brain development and later cognition.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "birth weight",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Smaller or medically fragile infants may have feeding difficulties that alter breastfeeding duration.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "birth order",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Birth order may affect parental time allocation and the home language environment.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "birth order",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Birth order can affect breastfeeding through maternal experience and competing childcare demands.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "birth length",
+    "score": 1.0,
+    "reason": "Longer gestation allows more fetal linear growth before birth.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "diagnosis of intrauterine growth restriction",
+    "to": "birth length",
+    "score": 1.0,
+    "reason": "Restricted fetal growth directly lowers birth length.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "baseline social deprivation",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Deprivation can limit stimulation, nutrition, and educational opportunities.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social deprivation",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Socioeconomic hardship can reduce support for breastfeeding and increase early weaning.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline school type",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "School type can reflect differences in school quality and learning opportunity.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline school grade",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Higher grade level generally means more instruction and practiced cognitive skills.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline residence location",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Residence affects school access, enrichment opportunities, and environmental exposures relevant to cognition.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline residence location",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Urban-rural and regional context influence work patterns, support, and access to formula.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline pubertal development",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Pubertal stage is associated with brain maturation and test performance.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline physical or mental limitation on childhood or school activity",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Functional limitations may directly reduce cognitive test performance.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental warmth",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Warm, responsive caregiving supports learning and socio-cognitive development.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental occupation",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Occupational class influences home resources and developmental opportunities.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental occupation",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Parental work demands and workplace conditions can constrain breastfeeding duration.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental monitoring",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Parental monitoring can support school engagement and reduce behaviors that interfere with learning.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental marital status",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Family stability can influence stress exposure and consistency of developmental support.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental marital status",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Partnered family structure can provide practical support that helps sustain breastfeeding.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental marital status",
+    "to": "baseline paternal presence in home",
+    "score": 1.0,
+    "reason": "Parents in a stable union are more likely to live with the father in the home.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "More educated parents often provide richer language exposure and academic support.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "More educated parents may have greater knowledge of breastfeeding benefits and maintain breastfeeding longer.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "baseline parental occupation",
+    "score": 1.0,
+    "reason": "Educational attainment helps determine occupational opportunities.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental attentiveness",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Attentive parents may better identify and respond to learning and developmental needs.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Parental age is related to family stability and parenting resources that may affect development.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Older parents may have more stability and parenting experience that support breastfeeding.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline number of pregnancy complication",
+    "to": "gestational age at birth",
+    "score": 1.0,
+    "reason": "Pregnancy complications can trigger spontaneous or indicated earlier delivery.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline number of pregnancy complication",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Pregnancy complications can impair fetal oxygenation and brain development.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline number of pregnancy complication",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Pregnancy complications may disrupt recovery and interfere with breastfeeding establishment.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal socioeconomic status",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal social position shapes caregiving resources and the developmental environment.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal socioeconomic status",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Maternal social position affects breastfeeding knowledge, support, and work flexibility.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental occupation",
+    "to": "baseline maternal socioeconomic status",
+    "score": 1.0,
+    "reason": "Parental occupation contributes to maternal socioeconomic position through status, income, and working conditions.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "baseline maternal smoking during pregnancy",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Maternal smoking is associated with reduced lactation and shorter breastfeeding duration.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal smoking during pregnancy",
+    "to": "birth weight",
+    "score": 1.0,
+    "reason": "Maternal smoking restricts fetal growth through reduced placental oxygen and nutrient delivery.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal reading",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal literacy supports richer language input and better educational support in the home.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal reading",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Maternal literacy may improve understanding of infant feeding guidance.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "baseline maternal reading",
+    "score": 1.0,
+    "reason": "More education generally improves literacy and reading ability.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "baseline maternal parity",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Mothers with previous children may have more breastfeeding experience and confidence.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal parity",
+    "to": "birth order",
+    "score": 1.0,
+    "reason": "Maternal parity determines how many children were born before the index child.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "baseline maternal parity",
+    "score": 1.0,
+    "reason": "Older parents have had more time to have previous children.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "baseline maternal mid-upper arm circumference",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Better maternal nutritional reserves may support milk production and breastfeeding persistence.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal height",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal stature reflects intergenerational nutrition and biology related to developmental potential.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal height",
+    "to": "birth weight",
+    "score": 1.0,
+    "reason": "Maternal stature reflects biological and nutritional factors related to fetal growth potential.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal gestational weight gain",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal nutrition during pregnancy affects fetal nutrient supply important for brain development.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal gestational weight gain",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Maternal nutritional status around pregnancy may affect postpartum lactation capacity.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal fish intake",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal fish intake provides nutrients such as DHA that support fetal brain development.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal BMI",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal metabolic status during pregnancy can shape the fetal neurodevelopmental environment.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal BMI",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Maternal adiposity is associated with delayed lactogenesis and breastfeeding difficulties.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household size",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Crowded households may reduce quiet study space and individual attention.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household income",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Higher household income can improve nutrition, educational resources, and developmental opportunities.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household income",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Household resources affect leave, support, and feeding options relevant to breastfeeding continuation.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household income",
+    "to": "baseline social deprivation",
+    "score": 1.0,
+    "reason": "Lower income directly contributes to material deprivation.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental occupation",
+    "to": "baseline household income",
+    "score": 1.0,
+    "reason": "Parental occupation strongly influences wages and employment-related resources.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "baseline maternal socioeconomic status",
+    "to": "baseline household income",
+    "score": 1.0,
+    "reason": "Maternal socioeconomic position contributes to overall household financial resources.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "baseline household head occupation",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Household-head occupational class influences household resources and educational opportunity.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household head occupation",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Household-head occupation affects work conditions, income security, and the ability to sustain breastfeeding.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household head occupation",
+    "to": "baseline household income",
+    "score": 1.0,
+    "reason": "The household head's occupation contributes substantially to family income.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "baseline hospitalisation duration",
+    "score": 1.0,
+    "reason": "Earlier birth is associated with more neonatal morbidity and longer initial hospitalization.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "baseline height",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Height can reflect long-term nutrition and health that correlate with neurodevelopment.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline global cognition",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Earlier general cognitive ability tends to predict later cognitive test performance.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline environmental hygiene score",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Poor hygiene and sanitation can increase illness burden and hinder healthy development.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline environmental hygiene score",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Poor sanitation can make replacement feeding riskier and thereby encourage longer breastfeeding.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social deprivation",
+    "to": "baseline environmental hygiene score",
+    "score": 1.0,
+    "reason": "More deprived households tend to have poorer sanitation and living conditions.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "baseline residence location",
+    "to": "baseline environmental hygiene score",
+    "score": 1.0,
+    "reason": "Residence influences sanitation, water access, and environmental conditions.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "baseline emotional support",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Emotional security can improve attention, motivation, and learning.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline education level",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "A child’s attained schooling directly affects test performance through learned skills and test familiarity.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline cord blood polychlorinated biphenyl level",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Prenatal PCB exposure is neurotoxic to the developing brain.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline cord blood DDT level",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Prenatal DDT exposure may disrupt neurodevelopment.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline cord blood DDE level",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Prenatal DDE exposure may impair neurodevelopment through endocrine and neurotoxic effects.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline cognitive stimulation",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "A more stimulating environment promotes language, memory, and executive development.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline child seafood consumption",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Child seafood intake may support brain function through beneficial nutrients.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "baseline bloodstream infection count",
+    "score": 1.0,
+    "reason": "Prematurity increases invasive care and immune vulnerability, raising neonatal infection risk.",
+    "votes": "A→B:0, B→A:2, None:0"
+  },
+  {
+    "from": "baseline alcohol during pregnancy",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Prenatal alcohol exposure is directly harmful to the developing brain.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline age",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Older youths generally have more mature cognition and more accumulated learning.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "The child's BMI may affect cognition through pathways involving health, sleep, and inflammation.",
+    "votes": "A→B:2, B→A:0, None:0"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "NICU admission",
+    "score": 1.0,
+    "reason": "Premature infants are more physiologically immature and more likely to require intensive neonatal care.",
+    "votes": "A→B:0, B→A:2, None:0"
+  }
+]

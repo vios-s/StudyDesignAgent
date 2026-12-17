@@ -1,0 +1,67 @@
+{
+  "adjustment_set": [
+    "baseline household income",
+    "ethnicity",
+    "gestational age at birth",
+    "sex",
+    "baseline social deprivation",
+    "baseline parental education",
+    "birth order",
+    "birth size",
+    "baseline area of residence",
+    "birth weight",
+    "baseline family composition",
+    "baseline maternal IQ",
+    "baseline maternal age"
+  ],
+  "eligibility_variables": [
+    "ethnicity",
+    "gestational age at birth",
+    "sex",
+    "birth weight",
+    "baseline maternal age",
+    "baseline age"
+  ],
+  "hidden_variables": [],
+  "assumptions": [
+    {
+      "variable": "baseline maternal smoking during pregnancy",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline maternal smoking during pregnancy' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline maternal smoking during pregnancy' is negligible."
+    },
+    {
+      "variable": "maternal parity",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'maternal parity' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'maternal parity' is negligible."
+    }
+  ],
+  "refinement_log": [
+    {
+      "variable": "baseline maternal smoking during pregnancy",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "maternal parity",
+      "action": "assumed_not_found"
+    }
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "baseline household income": "direct_match",
+    "ethnicity": "direct_match",
+    "gestational age at birth": "direct_match",
+    "baseline maternal smoking during pregnancy": "not_found",
+    "maternal parity": "not_found",
+    "sex": "direct_match",
+    "baseline social deprivation": "direct_match",
+    "baseline parental education": "direct_match",
+    "birth order": "derivable",
+    "birth size": "direct_match",
+    "baseline area of residence": "direct_match",
+    "birth weight": "direct_match",
+    "baseline family composition": "derivable",
+    "baseline maternal IQ": "derivable",
+    "baseline maternal age": "direct_match",
+    "baseline age": "direct_match"
+  }
+}

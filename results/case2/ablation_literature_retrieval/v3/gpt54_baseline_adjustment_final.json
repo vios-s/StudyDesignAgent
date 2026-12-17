@@ -1,0 +1,368 @@
+[
+  {
+    "variable": "Child age at cognitive assessment",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Child's age when cognitive performance is measured",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Needed because cognitive test performance varies strongly with age and age can also correlate with breastfeeding patterns across birth cohorts or survey waves. CFPS records age/date of birth and interview timing.",
+    "supporting_papers": [
+      "29677187",
+      "37218453",
+      "40457895",
+      "26651091",
+      "22579785"
+    ]
+  },
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Child's biological sex",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "A standard pre-exposure determinant of both infant feeding patterns and later cognitive outcomes; directly recorded in CFPS.",
+    "supporting_papers": [
+      "29677187",
+      "40208849",
+      "38408669",
+      "26082928",
+      "26651091",
+      "35928843",
+      "35211192",
+      "29794831",
+      "22579785",
+      "22579785"
+    ]
+  },
+  {
+    "variable": "Maternal education level",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's highest educational attainment by the time of the child's birth or early childhood",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Strong proxy for family cognitive and socioeconomic environment and repeatedly identified as a key confounder of breastfeeding-cognition associations. CFPS records parental education.",
+    "supporting_papers": [
+      "39767950",
+      "29677187",
+      "40208849",
+      "38408669",
+      "26082928",
+      "26651091",
+      "37218453",
+      "35928843",
+      "29794831",
+      "40457895",
+      "22579785",
+      "25433771",
+      "31831094",
+      "19653092"
+    ]
+  },
+  {
+    "variable": "Paternal education level",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Father's highest educational attainment by the time of the child's birth or early childhood",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Captures additional family socioeconomic and cognitive background beyond maternal education. Available in CFPS household roster/adult files.",
+    "supporting_papers": [
+      "29677187",
+      "26082928",
+      "39767950",
+      "26651091",
+      "22579785",
+      "31831094"
+    ]
+  },
+  {
+    "variable": "Maternal cognitive ability proxy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Available proxy for mother's cognitive ability before the child's cognitive assessment",
+    "children": [
+      "Maternal years of schooling",
+      "Maternal occupation",
+      "Maternal reading ability if available"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Maternal cognitive ability"
+    ],
+    "rationale": "CFPS is unlikely to contain a direct maternal IQ measure for all mothers, but it does contain strong proxies such as education and occupation, and in some waves literacy/cognitive items. These help block the same backdoor paths through inherited and environmental cognitive advantage that direct maternal IQ would address.",
+    "supporting_papers": [
+      "38408669",
+      "38408669",
+      "26651091",
+      "37218453",
+      "40457895",
+      "22579785",
+      "25433771",
+      "29100140",
+      "19653092"
+    ]
+  },
+  {
+    "variable": "Household income per capita",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Household economic resources during the child's infancy or earliest available childhood period, scaled per household member",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Household socioeconomic position"
+    ],
+    "rationale": "CFPS records household income and composition, allowing derivation of per-capita income as a measure of socioeconomic position relevant to breastfeeding choices and cognitive development.",
+    "supporting_papers": [
+      "39767950",
+      "29677187",
+      "40208849",
+      "38408669",
+      "26082928",
+      "26651091",
+      "37218453",
+      "35928843",
+      "29794831",
+      "40457895",
+      "37425439",
+      "29100140",
+      "19653092"
+    ]
+  },
+  {
+    "variable": "Parental occupation status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Occupational class or employment status of parents during the child's early life",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Household socioeconomic position"
+    ],
+    "rationale": "Available in CFPS and complements income/education to capture socioeconomic position affecting both infant feeding and later cognition.",
+    "supporting_papers": [
+      "29677187",
+      "39767950",
+      "40208849",
+      "26082928",
+      "28616424",
+      "40457895"
+    ]
+  },
+  {
+    "variable": "Urban or rural residence",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the household resided in an urban or rural area during the child's infancy or early childhood",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Important in China because breastfeeding norms, formula access, schooling, and cognitive opportunities differ by urbanicity. CFPS records residence type/community.",
+    "supporting_papers": [
+      "29677187",
+      "28616424",
+      "37218453",
+      "19946010",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Maternal age at child's birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's age in years when the child was born",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Can be derived from maternal and child dates of birth in CFPS; associated with breastfeeding practices and child developmental environment.",
+    "supporting_papers": [
+      "29677187",
+      "40208849",
+      "38408669",
+      "26082928",
+      "26651091",
+      "28616424",
+      "37218453",
+      "22579785",
+      "31831094"
+    ]
+  },
+  {
+    "variable": "Parity",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of prior live births the mother had before the index child",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Derivable from household birth histories or sibling roster information in CFPS; influences breastfeeding experience and family resource allocation.",
+    "supporting_papers": [
+      "38408669",
+      "26651091",
+      "37218453",
+      "31831094"
+    ]
+  },
+  {
+    "variable": "Birth order",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "The child's order among the mother's live births",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Derivable from sibling/birth history information in CFPS and relevant to both breastfeeding duration and cognitive stimulation/resources.",
+    "supporting_papers": [
+      "29677187",
+      "26082928",
+      "28616424"
+    ]
+  },
+  {
+    "variable": "Gestational age at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Completed gestational weeks at birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "CFPS child or birth history modules commonly include preterm/full-term or gestational timing information; needed because prematurity affects feeding and cognition.",
+    "supporting_papers": [
+      "29677187",
+      "40208849",
+      "26082928",
+      "26651091",
+      "28616424",
+      "37218453",
+      "22579785",
+      "31831094"
+    ]
+  },
+  {
+    "variable": "Birth weight",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Birth weight of the child",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Commonly recorded in CFPS child modules; a pre-exposure marker of neonatal health associated with both breastfeeding and later cognition.",
+    "supporting_papers": [
+      "29677187",
+      "40208849",
+      "26082928",
+      "26651091",
+      "28616424",
+      "37218453",
+      "35928843",
+      "22579785",
+      "31831094"
+    ]
+  },
+  {
+    "variable": "Maternal smoking during pregnancy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any tobacco smoking by the mother during pregnancy with the index child",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Likely available from maternal retrospective health/behavior items in CFPS; relevant because it predicts both infant feeding and neurodevelopment.",
+    "supporting_papers": [
+      "29677187",
+      "40208849",
+      "38408669",
+      "26651091",
+      "39767950",
+      "25433771"
+    ]
+  },
+  {
+    "variable": "Home cognitive stimulation proxy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Available proxy for cognitive stimulation and learning support in the child's home during early childhood",
+    "children": [
+      "Number of books in home if available",
+      "Parent-child reading or educational activities if available",
+      "Household educational resources if available"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Home cognitive stimulation"
+    ],
+    "rationale": "CFPS does not administer HOME-SF as such, but it includes household educational resources and parent-child activity items in some waves, which can proxy the same backdoor paths through enriched home environment.",
+    "supporting_papers": [
+      "39767950",
+      "38408669",
+      "26651091",
+      "40457895",
+      "29794831",
+      "26651091",
+      "34424455"
+    ]
+  },
+  {
+    "variable": "Country of residence",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Country of residence identifying children living in China",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Defines the target population named in the question. In CFPS this is effectively fixed because the survey is conducted in China, but province/community identifiers make this measurable.",
+    "supporting_papers": []
+  },
+  {
+    "variable": "Youth age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Age at assessment used to restrict the analytic sample to youths",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Needed to operationalize the population term 'youths'. The exact age range can be defined analytically from CFPS age/date of birth variables.",
+    "supporting_papers": []
+  }
+]

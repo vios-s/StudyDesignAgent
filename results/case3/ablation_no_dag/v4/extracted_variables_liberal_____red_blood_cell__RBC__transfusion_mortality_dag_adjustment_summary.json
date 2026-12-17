@@ -1,0 +1,58 @@
+{
+  "ablation": "no_dag",
+  "metadata_db": "metadata_database/dataloch_db/dataloch_metadata.db",
+  "candidates": [
+    "baseline haemoglobin",
+    "age",
+    "sex",
+    "diagnosis of pre-existing disease",
+    "baseline cardiac procedure type",
+    "baseline EQ-5D result",
+    "baseline ventricular function",
+    "hospitalisation",
+    "other healthcare contact",
+    "ethnicity"
+  ],
+  "adjustment_set": [
+    "baseline haemoglobin",
+    "age",
+    "sex",
+    "diagnosis of pre-existing disease",
+    "baseline cardiac procedure type",
+    "baseline ventricular function",
+    "hospitalisation",
+    "other healthcare contact",
+    "ethnicity"
+  ],
+  "eligibility_variables": [
+    "diagnosis of cardiovascular disease"
+  ],
+  "not_found": [
+    "baseline EQ-5D result"
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "diagnosis of cardiovascular disease": "direct_match",
+    "baseline haemoglobin": "derivable",
+    "age": "derivable",
+    "sex": "direct_match",
+    "diagnosis of pre-existing disease": "direct_match",
+    "baseline cardiac procedure type": "direct_match",
+    "baseline ventricular function": "direct_match",
+    "ethnicity": "direct_match",
+    "baseline EQ-5D result": "not_found",
+    "hospitalisation": "direct_match",
+    "other healthcare contact": "direct_match"
+  },
+  "timing_from_full_run": {
+    "baseline haemoglobin": "concurrent",
+    "age": "pre",
+    "sex": "pre",
+    "diagnosis of pre-existing disease": "pre",
+    "baseline cardiac procedure type": "concurrent",
+    "baseline ventricular function": "pre",
+    "hospitalisation": "post",
+    "other healthcare contact": "post",
+    "ethnicity": "pre"
+  }
+}

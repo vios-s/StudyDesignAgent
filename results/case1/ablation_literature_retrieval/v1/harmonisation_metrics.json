@@ -1,0 +1,558 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 7,
+  "reference_total": 14,
+  "method_total": 13,
+  "method_harmonised_total": 10,
+  "recall": 0.5,
+  "precision": 0.7,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Diagnosis of rUTIs",
+    "Urinary tract catheterisation",
+    "Immunosuppression",
+    "Co-morbidities",
+    "UTI antibiotic exposure / UTIs (at baseline)"
+  ],
+  "reference_only": [
+    "Ethnic group",
+    "Frailty",
+    "General Practice antibiotic prescribing rate",
+    "Social deprivation",
+    "UTI-related hospitalisation (at baseline)",
+    "Urine growth at study entry",
+    "Evidence of urine antibiotic resistance at study entry"
+  ],
+  "method_only": [
+    "neurogenic bladder",
+    "smoking status",
+    "recent non-prophylactic antibiotic use"
+  ],
+  "rows_for_review": 0,
+  "pair_votes": [
+    {
+      "method_variable": "age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "chronic kidney disease stage 3 to 5",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "clean intermittent catheterization",
+      "reference_variable": "Urinary tract catheterisation",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "diabetes mellitus",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "immunosuppression",
+      "reference_variable": "Immunosuppression",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "number of urinary tract infections in the previous 12 months",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "recurrent urinary tract infection status",
+      "reference_variable": "Diagnosis of rUTIs",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "urinary tract stone disease",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "urinary tract structural abnormality",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    }
+  ],
+  "unclear_pairs": [],
+  "judgements": [
+    {
+      "urinary tract stone disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract stone disease is a constituent comorbidity explicitly listed under the composite reference variable Co-morbidities."
+      },
+      "number of urinary tract infections in the previous 12 months": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of UTIs in the prior 12 months is the same construct as baseline UTIs before the index date, differing only in look-back window and coding."
+      },
+      "diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "clean intermittent catheterization": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Clean intermittent catheterization is a type of urinary catheter use and therefore indicates the same construct of prior urinary tract catheterisation."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation of naming."
+      },
+      "immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference have the same variable name and construct."
+      },
+      "recurrent urinary tract infection status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "Meeting the recurrent UTI definition before cohort entry is the same construct as diagnosis of rUTIs."
+      },
+      "neurogenic bladder": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Neurogenic bladder does not exactly match, synonymise with, or explicitly form part of any listed reference variable."
+      },
+      "recent non-prophylactic antibiotic use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Recent non-prophylactic antibiotic use for any indication is not the same as any listed reference variable and is not an explicit child or parent of one."
+      },
+      "chronic kidney disease stage 3 to 5": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities, and stage 3 to 5 is a coded form of that condition."
+      },
+      "smoking status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status does not match any reference variable by exact name, synonym, or explicit child/parent relation."
+      },
+      "urinary tract structural abnormality": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract structural abnormality is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation of naming."
+      }
+    },
+    {
+      "number of urinary tract infections in the previous 12 months": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as baseline UTIs before study entry, differing only in being measured as a 12-month count of episodes."
+      },
+      "chronic kidney disease stage 3 to 5": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities, so this candidate is its child."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation of wording and timing around study entry."
+      },
+      "smoking status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "No reference variable corresponds to smoking status or a composite that explicitly includes it."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference Sex after normalisation."
+      },
+      "recurrent urinary tract infection status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both denote whether the woman meets the recurrent UTI case definition before cohort entry/index date."
+      },
+      "diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is explicitly listed as a constituent of the composite reference variable Co-morbidities, so this candidate is its child."
+      },
+      "neurogenic bladder": {
+        "matches": {},
+        "unclear": [],
+        "reason": "No reference variable matches neurogenic bladder or explicitly includes it as a constituent."
+      },
+      "immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference Immunosuppression after normalisation."
+      },
+      "clean intermittent catheterization": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Clean intermittent catheterization is a form of urinary catheter use before study entry, which is the same construct as the reference variable."
+      },
+      "recent non-prophylactic antibiotic use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "The references include UTI-specific antibiotic exposure and practice-level prescribing rate, but not recent individual non-prophylactic antibiotic use for any indication."
+      },
+      "urinary tract stone disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract stone is explicitly listed as a constituent of the composite reference variable Co-morbidities, so this candidate is its child."
+      },
+      "urinary tract structural abnormality": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract structural abnormality is explicitly listed as a constituent of the composite reference variable Co-morbidities, so this candidate is its child."
+      }
+    },
+    {
+      "urinary tract structural abnormality": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract structural abnormality is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Sex matches the reference variable Sex after normalisation of capitalisation."
+      },
+      "recurrent urinary tract infection status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "This candidate denotes whether the woman meets the recurrent UTI definition, which is the same construct as diagnosis of rUTIs."
+      },
+      "diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus corresponds to Diabetes, which is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Age matches the reference variable Age exactly after normalisation."
+      },
+      "immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "Immunosuppression matches the reference variable Immunosuppression exactly."
+      },
+      "recent non-prophylactic antibiotic use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This candidate refers to recent systemic antibiotic use for any indication and does not match any reference variable under the allowed rules."
+      },
+      "urinary tract stone disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract stone disease corresponds to Urinary tract stone, which is explicitly listed as a constituent of Co-morbidities."
+      },
+      "chronic kidney disease stage 3 to 5": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease stage 3 to 5 is a form of Chronic kidney disease, which is explicitly listed as a constituent of Co-morbidities."
+      },
+      "clean intermittent catheterization": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Clean intermittent catheterization is a type of urinary tract catheter use, so it measures the same construct for the same person as the reference variable."
+      },
+      "neurogenic bladder": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Neurogenic bladder is related to urinary tract problems but is not the same as, nor explicitly a constituent of, any reference variable."
+      },
+      "smoking status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status does not correspond to any reference variable in the dictionary."
+      },
+      "number of urinary tract infections in the previous 12 months": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of UTIs in the prior 12 months is a measurement of urinary tract infections before the index date, the same construct as the baseline UTI exposure reference variable."
+      }
+    },
+    {
+      "number of urinary tract infections in the previous 12 months": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as baseline UTIs before the index date, differing only in being coded as a 12-month count of episodes."
+      },
+      "chronic kidney disease stage 3 to 5": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly a constituent of the composite reference variable Co-morbidities, so this candidate is its child."
+      },
+      "urinary tract stone disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract stone is explicitly listed as a constituent of the composite reference variable Co-morbidities, and stone disease refers to that same constituent."
+      },
+      "urinary tract structural abnormality": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "It exactly matches the same-named reference construct and is also an explicit constituent of the composite Co-morbidities reference variable."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "neurogenic bladder": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Neurogenic bladder is not the same as, nor explicitly a constituent of, any reference variable."
+      },
+      "smoking status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status does not correspond to any reference variable."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-baseline construct after normalisation."
+      },
+      "recurrent urinary tract infection status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same recurrent UTI definition as the reference, expressed as status rather than diagnosis."
+      },
+      "diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference use the same construct and name after normalisation."
+      },
+      "recent non-prophylactic antibiotic use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Recent antibiotic use for any indication is not the same as any reference variable and is not explicitly a constituent of one."
+      },
+      "clean intermittent catheterization": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Clean intermittent catheterization is a type of urinary catheter use before study entry, so it is the same construct as the reference despite narrower wording."
+      }
+    },
+    {
+      "recurrent urinary tract infection status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as diagnosis of recurrent UTIs, differing only in phrasing as a status/indicator of meeting the same recurrence definition before entry."
+      },
+      "urinary tract stone disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract stone is explicitly a constituent of the composite reference variable Co-morbidities, so this candidate matches that composite as a child."
+      },
+      "diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is explicitly listed as a constituent of the composite reference variable Co-morbidities, so this candidate is its child."
+      },
+      "recent non-prophylactic antibiotic use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This refers to recent systemic antibiotic use for any indication and does not equal, synonymise, or explicitly decompose any reference variable."
+      },
+      "chronic kidney disease stage 3 to 5": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of Co-morbidities, and this staged form is a measurement/coding of that constituent."
+      },
+      "immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name is the same as the reference variable after normalisation."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name is identical to the reference variable after normalisation."
+      },
+      "smoking status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status is not represented by any reference variable under the allowed matching rules."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name is identical to the reference variable after normalisation."
+      },
+      "clean intermittent catheterization": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Clean intermittent catheterization is a form of urinary catheter use before entry, so it represents the same construct as evidence of urinary tract catheterisation."
+      },
+      "urinary tract structural abnormality": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract structural abnormality is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "number of urinary tract infections in the previous 12 months": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of UTIs in the previous 12 months is a measurement/coding of the same construct as UTIs before the index date."
+      },
+      "neurogenic bladder": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Neurogenic bladder may relate clinically to urinary tract problems but it is not the same as, nor explicitly a constituent of, any reference variable."
+      }
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 7,
+  "reference_total": 14,
+  "method_total": 12,
+  "method_harmonised_total": 10,
+  "recall": 0.5,
+  "precision": 0.7,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Comorbidity",
+    "Diagnosis of cardiovascular disease",
+    "Operation urgency",
+    "SOFA score",
+    "Baseline haemoglobin concentration"
+  ],
+  "reference_only": [
+    "Ethnicity",
+    "Deprivation",
+    "Frailty",
+    "Prior hospital admission",
+    "Severity of cardiovascular disease",
+    "ICU admission diagnosis",
+    "Year of treatment"
+  ],
+  "method_only": [
+    "Red blood cell units transfused before ICU admission",
+    "Scotland treatment indicator",
+    "ICU admission record"
+  ],
+  "rows_for_review": 4,
+  "pair_votes": [
+    {
+      "method_variable": "Acute illness severity score",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Chronic kidney disease diagnosis",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "child": 4,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "Emergency cardiac surgery during indexed admission",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 3,
+      "rules": {
+        "parent": 2,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "Emergency cardiac surgery during indexed admission",
+      "reference_variable": "Operation urgency",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "parent": 2
+      }
+    },
+    {
+      "method_variable": "Heart failure diagnosis",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 4,
+      "rules": {
+        "child": 4
+      }
+    },
+    {
+      "method_variable": "Heart failure diagnosis",
+      "reference_variable": "Severity of cardiovascular disease",
+      "votes": 2,
+      "rules": {
+        "child": 2
+      }
+    },
+    {
+      "method_variable": "Hemoglobin concentration nearest ICU admission",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Primary cardiovascular diagnosis category",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Serum creatinine concentration nearest ICU admission",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "Sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "Emergency cardiac surgery during indexed admission",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 1
+    },
+    {
+      "method_variable": "Heart failure diagnosis",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 1
+    },
+    {
+      "method_variable": "Heart failure diagnosis",
+      "reference_variable": "Severity of cardiovascular disease",
+      "runs": 2
+    },
+    {
+      "method_variable": "Primary cardiovascular diagnosis category",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 1
+    }
+  ],
+  "judgements": [
+    {
+      "Emergency cardiac surgery during indexed admission": {
+        "matches": {
+          "Operation urgency": "synonym",
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "This variable captures whether the ICU admission followed urgent or emergency cardiac surgery, matching operation urgency and also a composite cardiovascular diagnosis/type that explicitly includes cardiac surgery versus non-surgical cardiovascular admission."
+      },
+      "Acute illness severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "A pre-exposure ICU severity score summarizing physiologic derangement at admission is the same construct as the reference illness severity score, regardless of which validated score is used."
+      },
+      "Primary cardiovascular diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the patient's type of cardiovascular disease before or at ICU admission, which is the same construct as diagnosis of cardiovascular disease."
+      },
+      "Red blood cell units transfused before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior transfused RBC units before ICU admission are not the same as, nor an explicit component of, any reference variable."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "Heart failure diagnosis": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [
+          "Severity of cardiovascular disease"
+        ],
+        "reason": "Heart failure diagnosis is a constituent type of cardiovascular disease, but diagnosis alone is insufficient to determine whether it also represents heart failure severity."
+      },
+      "Hemoglobin concentration nearest ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is haemoglobin measured before early ICU transfusion strategy classification, which is the same pre-exposure construct as baseline haemoglobin concentration despite a slightly different timing description."
+      },
+      "Chronic kidney disease diagnosis": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is one non-cardiovascular chronic condition and therefore a constituent of the broader comorbidity construct."
+      },
+      "ICU admission record": {
+        "matches": {},
+        "unclear": [],
+        "reason": "An indicator that the episode includes an ICU admission does not match any listed baseline reference variable."
+      },
+      "Scotland treatment indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Location in Scotland is not the same as any reference variable and does not explicitly define one of their constituents."
+      },
+      "Serum creatinine concentration nearest ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Creatinine is explicitly one physiological component of the SOFA illness severity score."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-ICU-admission variable after normalisation."
+      }
+    },
+    {
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same construct as the reference variable Sex, differing only by identical wording and timing around ICU admission."
+      },
+      "Chronic kidney disease diagnosis": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a specific non-cardiovascular chronic condition present before ICU admission, so it is a constituent of the broader Comorbidity reference variable."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same age-at-ICU-admission construct as the reference Age variable."
+      },
+      "Hemoglobin concentration nearest ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same pre-exposure haemoglobin construct measured before early ICU transfusion strategy classification, which matches baseline/pre-transfusion haemoglobin despite slightly different wording."
+      },
+      "Emergency cardiac surgery during indexed admission": {
+        "matches": {
+          "Operation urgency": "parent"
+        },
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "By explicitly combining emergency or urgent surgery status with cardiac surgery context, the candidate includes Operation urgency as a constituent, but it is unclear whether it should also be taken as specifying the cardiovascular diagnosis construct."
+      },
+      "Acute illness severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The candidate is a pre-exposure ICU illness severity score at or near admission, which matches the reference definition that allows SOFA or another ICU severity score such as APACHE II."
+      },
+      "Primary cardiovascular diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "The candidate is the type of cardiovascular disease for the indexed ICU admission, which is the same construct as the reference cardiovascular disease diagnosis/type variable."
+      },
+      "Heart failure diagnosis": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child",
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure is both a specific cardiovascular diagnosis within the broader diagnosis construct and, through heart failure severity being a listed constituent, a constituent of cardiovascular disease severity."
+      },
+      "Red blood cell units transfused before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior transfusion during the indexed hospitalization does not meet any exact, synonym, child, or parent relation to the listed reference variables."
+      },
+      "ICU admission record": {
+        "matches": {},
+        "unclear": [],
+        "reason": "An indicator that the indexed episode includes ICU admission does not match any listed reference variable under the allowed rules."
+      },
+      "Scotland treatment indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Location in Scotland is not the same as any listed reference variable and does not stand in a child or parent relation to them."
+      },
+      "Serum creatinine concentration nearest ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Creatinine is explicitly one constituent of the renal function component included within the composite SOFA score reference variable."
+      }
+    },
+    {
+      "Serum creatinine concentration nearest ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Creatinine is explicitly a renal-function constituent of the composite SOFA score, so the candidate matches SOFA as a child variable."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference Age after normalisation."
+      },
+      "Hemoglobin concentration nearest ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both variables are haemoglobin measured before early ICU transfusion classification, which is the same construct despite slightly different timing wording and spelling."
+      },
+      "Primary cardiovascular diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "A primary cardiovascular diagnosis category is the same construct as the cardiovascular disease diagnosis/type used to define the study population."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable Sex."
+      },
+      "Heart failure diagnosis": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Heart failure is explicitly included within the cardiovascular-disease severity construct, while the candidate wording does not make clear whether it is intended as disease type itself or only one manifestation."
+      },
+      "ICU admission record": {
+        "matches": {},
+        "unclear": [],
+        "reason": "An indicator that the episode includes an ICU admission does not match any reference variable under the stated rules."
+      },
+      "Scotland treatment indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Location in Scotland is not the same construct as any reference variable such as year of treatment or deprivation."
+      },
+      "Emergency cardiac surgery during indexed admission": {
+        "matches": {
+          "Operation urgency": "synonym"
+        },
+        "unclear": [],
+        "reason": "This candidate captures whether the surgery preceding ICU admission was emergency or urgent, which is the same operative-urgency construct."
+      },
+      "Red blood cell units transfused before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior transfused RBC units are not the same construct as any listed reference variable and are not an explicit child or parent of one."
+      },
+      "Chronic kidney disease diagnosis": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a non-cardiovascular chronic condition present before ICU admission and therefore falls under the comorbidity construct."
+      },
+      "Acute illness severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition states that another ICU illness severity score such as APACHE II counts as the same variable as SOFA, so a pre-exposure ICU severity score matches by synonym."
+      }
+    },
+    {
+      "Scotland treatment indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is a location indicator and does not match any reference variable by exact name, synonym, child, or parent definition."
+      },
+      "Acute illness severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "A pre-exposure ICU severity score at or near admission is the same construct as the reference illness severity score, which explicitly allows SOFA or another ICU severity score such as APACHE II."
+      },
+      "Emergency cardiac surgery during indexed admission": {
+        "matches": {
+          "Operation urgency": "synonym",
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "This variable encodes both the urgency of preceding surgery and whether the indexed admission is for cardiac surgery, which falls within operation urgency and the cardiovascular disease diagnosis/type construct."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalization."
+      },
+      "Chronic kidney disease diagnosis": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a specific non-cardiovascular chronic condition and therefore a constituent of the broader comorbidity construct."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalization."
+      },
+      "Serum creatinine concentration nearest ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Creatinine is explicitly listed as part of the renal function component of the composite SOFA score."
+      },
+      "Hemoglobin concentration nearest ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same haemoglobin construct measured before or at the start of ICU care prior to transfusion strategy classification, despite slightly different timing wording."
+      },
+      "Primary cardiovascular diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "It clearly matches the type of cardiovascular disease, but it is unclear whether it also serves as the overall ICU admission diagnosis rather than only the cardiovascular component."
+      },
+      "Heart failure diagnosis": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [
+          "Severity of cardiovascular disease"
+        ],
+        "reason": "Heart failure is a specific cardiovascular disease type and thus a constituent of the broader diagnosis construct, but diagnosis alone does not determine whether severity is being measured."
+      },
+      "ICU admission record": {
+        "matches": {},
+        "unclear": [],
+        "reason": "An indicator that an ICU admission occurred does not match the reason for ICU admission or any other reference variable."
+      },
+      "Red blood cell units transfused before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior RBC transfusion count is not the same construct as any listed reference variable and is not an explicit child or parent of them."
+      }
+    },
+    {
+      "Emergency cardiac surgery during indexed admission": {
+        "matches": {
+          "Operation urgency": "parent",
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite candidate explicitly includes urgent or emergency surgery matching Operation urgency and cardiac surgery/non-surgical cardiovascular admission matching the cardiovascular disease diagnosis construct."
+      },
+      "Hemoglobin concentration nearest ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same pre-exposure haemoglobin construct as baseline/pre-transfusion haemoglobin, differing only in timing wording around ICU admission."
+      },
+      "Scotland treatment indicator": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Being treated in Scotland is a geographic treatment-context indicator and does not match ethnicity, deprivation, year of treatment, or any other reference construct by the stated rules."
+      },
+      "Heart failure diagnosis": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure diagnosis is a specific cardiovascular disease diagnosis and therefore a constituent of the broader diagnosis of cardiovascular disease variable."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same age-at-ICU-admission construct as the reference after trivial wording differences are normalised."
+      },
+      "ICU admission record": {
+        "matches": {},
+        "unclear": [],
+        "reason": "An indicator that an episode includes ICU admission does not match any listed reference variable."
+      },
+      "Primary cardiovascular diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as cardiovascular disease diagnosis/type at or before ICU admission, just expressed as a category variable."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same sex construct as the reference."
+      },
+      "Red blood cell units transfused before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pre-ICU transfusion amount is not the same construct as any reference variable and is not a stated constituent of any composite reference variable."
+      },
+      "Serum creatinine concentration nearest ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Creatinine is an explicit renal-function constituent of the SOFA score composite."
+      },
+      "Acute illness severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "A pre-exposure ICU illness severity score at admission matches the reference construct, which explicitly treats SOFA and alternative ICU severity scores such as APACHE II as the same variable."
+      },
+      "Chronic kidney disease diagnosis": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a non-cardiovascular chronic condition present before ICU admission and thus a constituent of comorbidity."
+      }
+    }
+  ]
+}

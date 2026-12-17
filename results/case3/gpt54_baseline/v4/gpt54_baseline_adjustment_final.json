@@ -1,0 +1,282 @@
+[
+  {
+    "variable": "cardiovascular disease diagnosis",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Recorded diagnosis indicating the patient had cardiovascular disease before or at ICU admission for the ICU episode under study",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Defines the target population and captures the underlying cardiovascular condition relevant to both treatment choice and mortality."
+  },
+  {
+    "variable": "age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Strong determinant of mortality and likely influences transfusion thresholds and clinician preference."
+  },
+  {
+    "variable": "sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient sex recorded before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "frailty or baseline functional status"
+    ],
+    "rationale": "Not a full substitute for frailty, but in routine critical care data it is commonly available and may partially account for baseline risk differences when direct frailty measures are absent."
+  },
+  {
+    "variable": "Scottish treatment location",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the ICU admission occurred in Scotland",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Operationalizes the Scotland population in DataLoch, which is a Scottish data environment."
+  },
+  {
+    "variable": "hemoglobin concentration at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "First hemoglobin measurement at or immediately before ICU admission, prior to early-ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Key driver of liberal versus restrictive transfusion and predictor of mortality."
+  },
+  {
+    "variable": "acute physiology severity score at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Composite ICU severity measure calculated from physiological variables at or near ICU admission before early transfusion strategy is implemented",
+    "children": [
+      "physiological observations",
+      "laboratory results",
+      "organ support indicators"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "severity of acute illness at ICU admission"
+    ],
+    "rationale": "Routine ICU datasets linked within DataLoch commonly support derivation of admission severity scores that capture acute illness severity."
+  },
+  {
+    "variable": "active bleeding diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded evidence of hemorrhage or bleeding present before or at ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Bleeding strongly affects transfusion intensity and mortality risk."
+  },
+  {
+    "variable": "cardiovascular disease subtype",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Specific pre-existing or acute cardiovascular diagnosis category before or at ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "type and severity of cardiovascular disease before ICU admission"
+    ],
+    "rationale": "Available diagnosis codes can distinguish major cardiovascular conditions relevant to prognosis and transfusion decisions."
+  },
+  {
+    "variable": "vasopressor use at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of vasopressor or inotropic support at or immediately before ICU admission, prior to early transfusion strategy",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "type and severity of cardiovascular disease before ICU admission",
+      "severity of acute illness at ICU admission"
+    ],
+    "rationale": "Captures hemodynamic instability and severity not fully represented by diagnosis codes alone."
+  },
+  {
+    "variable": "mechanical ventilation at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Receipt of invasive mechanical ventilation at or immediately before ICU admission, prior to early transfusion strategy",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "severity of acute illness at ICU admission"
+    ],
+    "rationale": "Proxy for critical illness severity and organ failure affecting both treatment and mortality."
+  },
+  {
+    "variable": "renal replacement therapy at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Receipt of renal replacement therapy at or immediately before ICU admission, prior to early transfusion strategy",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "severity of acute illness at ICU admission",
+      "chronic comorbidity burden"
+    ],
+    "rationale": "Captures severe acute or chronic renal dysfunction associated with mortality and transfusion practice."
+  },
+  {
+    "variable": "admission after cardiac surgery",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Indicator that the ICU admission followed cardiac surgery before exposure assessment",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "pre-ICU surgery or procedure causing blood loss"
+    ],
+    "rationale": "Major determinant of peri-ICU bleeding, transfusion practice, and mortality in cardiovascular patients."
+  },
+  {
+    "variable": "admission after non-cardiac major surgery",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Indicator that the ICU admission followed major non-cardiac surgery before exposure assessment",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "pre-ICU surgery or procedure causing blood loss"
+    ],
+    "rationale": "Captures operative blood loss risk and postoperative mortality risk when specific procedure detail is limited."
+  },
+  {
+    "variable": "Charlson comorbidity index",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Composite burden of chronic comorbidity based on diagnoses recorded before the ICU admission",
+    "children": [
+      "diagnosis history used to compute Charlson index"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "chronic comorbidity burden"
+    ],
+    "rationale": "Widely derivable from linked hospital diagnosis data and captures baseline disease burden affecting both exposure and outcome."
+  },
+  {
+    "variable": "history of chronic kidney disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing chronic kidney disease diagnosed before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "chronic comorbidity burden"
+    ],
+    "rationale": "Important specific comorbidity associated with anemia, transfusion, and mortality."
+  },
+  {
+    "variable": "history of chronic heart failure",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing chronic heart failure diagnosed before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "type and severity of cardiovascular disease before ICU admission",
+      "chronic comorbidity burden"
+    ],
+    "rationale": "Specific cardiovascular severity marker relevant to transfusion tolerance and mortality."
+  },
+  {
+    "variable": "history of ischemic heart disease or myocardial infarction",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing ischemic heart disease or prior myocardial infarction diagnosed before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "type and severity of cardiovascular disease before ICU admission"
+    ],
+    "rationale": "Specific cardiovascular subtype influencing clinicians' transfusion thresholds and prognosis."
+  },
+  {
+    "variable": "history of cerebrovascular disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing cerebrovascular disease diagnosed before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "chronic comorbidity burden"
+    ],
+    "rationale": "Part of baseline vascular disease burden associated with mortality risk."
+  },
+  {
+    "variable": "pre-ICU anticoagulant use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of anticoagulant medication before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "pre-ICU antithrombotic medication use"
+    ],
+    "rationale": "Affects bleeding risk, transfusion need, and mortality."
+  },
+  {
+    "variable": "pre-ICU antiplatelet use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of antiplatelet medication before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "pre-ICU antithrombotic medication use"
+    ],
+    "rationale": "Affects bleeding risk and clinicians' transfusion decisions in cardiovascular patients."
+  }
+]

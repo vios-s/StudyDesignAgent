@@ -1,0 +1,376 @@
+[
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Woman's age at initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "WDSD date of birth",
+        "check": "not_found"
+      },
+      {
+        "field": "cohort entry date",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Age affects likelihood of receiving prophylaxis and baseline probability of resistant organisms; SAIL records date of birth and event dates, allowing age calculation.",
+    "supporting_papers": [
+      "22329638",
+      "22782199",
+      "19042940",
+      "34115162",
+      "38950943",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "Menopausal status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the woman is likely premenopausal or peri/postmenopausal at initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Menopausal status influences recurrent UTI risk and management. SAIL is unlikely to record menopause directly and consistently, but it can be approximated from age bands or menopause/HRT codes in primary care records.",
+    "supporting_papers": [
+      "22329638",
+      "22782199",
+      "19042940",
+      "34115162",
+      "36182683",
+      "21788542"
+    ]
+  },
+  {
+    "variable": "Number of urinary tract infections in the previous 12 months",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Count of acute UTI episodes experienced by the woman during the 12 months before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "WLGP Read-coded UTI consultations",
+        "check": "not_found"
+      },
+      {
+        "field": "PEDW ICD-10 UTI admissions",
+        "check": "not_found"
+      },
+      {
+        "field": "primary care antibiotic prescribing dates",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "This variable defines recurrent UTI and also captures severity/frequency that strongly drives prophylaxis prescribing and resistance risk. It is derivable in SAIL using the same linked primary and secondary care records used in prior SAIL work.",
+    "supporting_papers": [
+      "22329638",
+      "22782199",
+      "19042940",
+      "34115162",
+      "38950943",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "Complicating urinary tract abnormality",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence before prophylactic antibiotic initiation of structural or functional urinary tract abnormalities associated with complicated or recurrent UTI",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "WLGP Read codes",
+        "check": "not_found"
+      },
+      {
+        "field": "PEDW ICD-10 codes",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Such abnormalities affect both the decision to prescribe prophylaxis and the risk of resistant infection. In SAIL these conditions are not a single field but can be derived from diagnosis code histories.",
+    "supporting_papers": [
+      "22329638",
+      "22782199",
+      "19042940",
+      "30776166",
+      "38950943",
+      "21788542"
+    ]
+  },
+  {
+    "variable": "Diabetes mellitus",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of diabetes mellitus before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "WLGP Read codes",
+        "check": "not_found"
+      },
+      {
+        "field": "PEDW ICD-10 codes",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Diabetes is a host factor for recurrent/complicated UTI and may influence prescribing and resistance. It is routinely ascertainable from linked diagnosis records in SAIL.",
+    "supporting_papers": [
+      "22782199",
+      "19042940",
+      "38950943",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "Urinary catheter use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any indwelling or intermittent urinary catheter use before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "WLGP Read codes",
+        "check": "not_found"
+      },
+      {
+        "field": "procedure/device codes",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Catheter use changes infection ecology and prescribing decisions. SAIL studies have used catheter codes as exclusions/characteristics, so this is derivable from coded records.",
+    "supporting_papers": [
+      "22782199",
+      "19042940",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "Immunosuppression",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Evidence before prophylactic antibiotic initiation of immunosuppressive medication use or immunocompromising condition",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "WLGP Read codes",
+        "check": "not_found"
+      },
+      {
+        "field": "primary care prescribing records",
+        "check": "not_found"
+      },
+      {
+        "field": "PEDW ICD-10 codes",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Impaired host response can influence both prophylaxis use and resistance risk. In SAIL this is best derived from diagnosis and prescribing histories rather than a single field.",
+    "supporting_papers": [
+      "22782199",
+      "19042940",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "Antibiotic use in the previous 3 months",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any systemic antibiotic prescribed to the woman during the 3 months before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "WLGP prescribing records",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Recent antibiotic exposure is a direct determinant of resistance and may prompt prophylaxis. SAIL primary care prescribing data support derivation of recent exposure windows.",
+    "supporting_papers": [
+      "22782199",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "Trimethoprim susceptibility of most recent pre-exposure urine isolate",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Laboratory susceptibility result for trimethoprim on the most recent urine culture isolate before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "WRRS urine culture organism and susceptibility results",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [
+      "Baseline urine culture susceptibility to the prophylactic antibiotic"
+    ],
+    "rationale": "SAIL WRRS contains organism and susceptibility data, but the exact prophylactic drug may vary and susceptibility testing is incomplete for some drugs. Trimethoprim is a common prophylactic antibiotic and is widely tested, so it can proxy baseline resistance burden on the backdoor path through prior infection severity and clinician choice.",
+    "supporting_papers": [
+      "22329638",
+      "38950943",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "Nitrofurantoin susceptibility of most recent pre-exposure urine isolate",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Laboratory susceptibility result for nitrofurantoin on the most recent urine culture isolate before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "WRRS urine culture organism and susceptibility results",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [
+      "Baseline urine culture susceptibility to the prophylactic antibiotic"
+    ],
+    "rationale": "Nitrofurantoin is another common prophylactic option and is commonly reported in urine susceptibility panels in SAIL-linked WRRS data. Including it helps capture clinician selection based on prior susceptibility and baseline resistance risk.",
+    "supporting_papers": [
+      "22329638",
+      "38950943",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "Cefalexin susceptibility of most recent pre-exposure urine isolate",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Laboratory susceptibility result for cefalexin on the most recent urine culture isolate before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "WRRS urine culture organism and susceptibility results",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [
+      "Baseline urine culture susceptibility to the prophylactic antibiotic"
+    ],
+    "rationale": "Cefalexin is also used for prophylaxis in practice. Where available in WRRS, it helps represent pre-exposure organism susceptibility that may influence prophylaxis choice and subsequent measured resistance.",
+    "supporting_papers": [
+      "22329638",
+      "38950943",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "Female sex",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Recorded sex of the person",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "WDSD sex",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Directly recorded in SAIL demographic data and defines the women named in the research question.",
+    "supporting_papers": [
+      "38950943",
+      "34115162",
+      "35264408",
+      "21788542",
+      "19042940"
+    ]
+  },
+  {
+    "variable": "Adult age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the person is aged 18 years or older at cohort entry",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "WDSD date of birth",
+        "check": "not_found"
+      },
+      {
+        "field": "cohort entry date",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "The population is adult women; adulthood is derived from age at cohort entry using date of birth and event date.",
+    "supporting_papers": [
+      "38950943",
+      "30776166",
+      "34115162",
+      "35264408"
+    ]
+  },
+  {
+    "variable": "Recurrent urinary tract infection",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the woman met the recurrent UTI definition before cohort entry",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "WLGP Read-coded UTI consultations",
+        "check": "not_found"
+      },
+      {
+        "field": "PEDW ICD-10 UTI admissions",
+        "check": "not_found"
+      },
+      {
+        "field": "primary care antibiotic prescribing dates",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "This is the defining population characteristic and is derivable in SAIL using linked primary care, hospital, and prescribing records, as demonstrated in prior SAIL work.",
+    "supporting_papers": [
+      "38950943",
+      "30776166",
+      "34115162",
+      "35264408",
+      "22329638",
+      "22782199",
+      "21788542",
+      "19042940"
+    ]
+  }
+]

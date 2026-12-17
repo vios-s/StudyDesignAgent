@@ -1,0 +1,1088 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 11,
+  "reference_total": 13,
+  "method_total": 32,
+  "method_harmonised_total": 34,
+  "recall": 0.846,
+  "precision": 0.324,
+  "matched_reference_variables": [
+    "Age",
+    "Child sex",
+    "Child ethnicity",
+    "Gestational age",
+    "Birth order",
+    "Maternal age",
+    "Paternal age",
+    "Maternal education",
+    "Paternal education",
+    "Household income",
+    "Residence"
+  ],
+  "reference_only": [
+    "Birth year",
+    "Cooking fuel"
+  ],
+  "method_only": [
+    "baseline household size",
+    "baseline cognitive stimulation",
+    "baseline parental warmth",
+    "baseline physical or mental limitation on childhood or school activity",
+    "baseline BMI",
+    "diagnosis of intrauterine growth restriction",
+    "baseline parental marital status",
+    "baseline parental occupation",
+    "baseline height",
+    "baseline paternal presence in home",
+    "baseline parental monitoring",
+    "baseline parental attentiveness",
+    "baseline maternal fish intake",
+    "baseline maternal seafood intake",
+    "baseline maternal BMI",
+    "baseline maternal height",
+    "baseline school grade",
+    "baseline school type",
+    "baseline child seafood consumption",
+    "maternal psychological distress",
+    "baseline education level",
+    "baseline household head occupation",
+    "birth weight"
+  ],
+  "rows_for_review": 1,
+  "pair_votes": [
+    {
+      "method_variable": "baseline age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "synonym": 2,
+        "exact": 3
+      }
+    },
+    {
+      "method_variable": "baseline household income",
+      "reference_variable": "Household income",
+      "votes": 5,
+      "rules": {
+        "synonym": 1,
+        "exact": 4
+      }
+    },
+    {
+      "method_variable": "baseline parental age",
+      "reference_variable": "Maternal age",
+      "votes": 5,
+      "rules": {
+        "parent": 5
+      }
+    },
+    {
+      "method_variable": "baseline parental age",
+      "reference_variable": "Paternal age",
+      "votes": 5,
+      "rules": {
+        "parent": 5
+      }
+    },
+    {
+      "method_variable": "baseline parental education",
+      "reference_variable": "Maternal education",
+      "votes": 5,
+      "rules": {
+        "parent": 5
+      }
+    },
+    {
+      "method_variable": "baseline parental education",
+      "reference_variable": "Paternal education",
+      "votes": 5,
+      "rules": {
+        "parent": 5
+      }
+    },
+    {
+      "method_variable": "baseline residence location",
+      "reference_variable": "Residence",
+      "votes": 5,
+      "rules": {
+        "synonym": 2,
+        "exact": 3
+      }
+    },
+    {
+      "method_variable": "birth order",
+      "reference_variable": "Birth order",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "ethnicity",
+      "reference_variable": "Child ethnicity",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "exact": 1
+      }
+    },
+    {
+      "method_variable": "gestational age at birth",
+      "reference_variable": "Gestational age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "sex",
+      "reference_variable": "Child sex",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "exact": 2
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "baseline education level",
+      "reference_variable": "Maternal education",
+      "runs": 4
+    },
+    {
+      "method_variable": "baseline education level",
+      "reference_variable": "Paternal education",
+      "runs": 4
+    }
+  ],
+  "judgements": [
+    {
+      "birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "'birth order' is the same construct as the reference variable Birth order after normalization."
+      },
+      "baseline household income": {
+        "matches": {
+          "Household income": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline household income is the same household income construct as the reference variable, differing only by timing and wording."
+      },
+      "baseline parental marital status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental marital status does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "Gestational age at birth is the same construct as Gestational age after normalization."
+      },
+      "baseline cognitive stimulation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Cognitive stimulation does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline education level": {
+        "matches": {},
+        "unclear": [
+          "Maternal education",
+          "Paternal education"
+        ],
+        "reason": "Education level is too vague about whose education is measured, so it cannot be decided whether it refers to maternal or paternal education."
+      },
+      "baseline parental warmth": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental warmth does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline parental attentiveness": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental attentiveness does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline parental education": {
+        "matches": {
+          "Maternal education": "parent",
+          "Paternal education": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline parental education is a composite that explicitly includes baseline maternal education and baseline paternal education as constituents."
+      },
+      "ethnicity": {
+        "matches": {
+          "Child ethnicity": "synonym"
+        },
+        "unclear": [],
+        "reason": "In this child-focused setting, ethnicity refers to the youth's ethnicity, the same construct as Child ethnicity."
+      },
+      "baseline maternal BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal BMI does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline parental monitoring": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental monitoring does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline maternal height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal height does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline paternal presence in home": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Paternal presence in home does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline school type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "School type does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "diagnosis of intrauterine growth restriction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Intrauterine growth restriction does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline household size": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Household size does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline maternal fish intake": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal fish intake does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline residence location": {
+        "matches": {
+          "Residence": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline residence location denotes the same residence construct as the reference variable, including urban versus rural residential category."
+      },
+      "baseline physical or mental limitation on childhood or school activity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Physical or mental limitation on childhood or school activity does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Height does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline school grade": {
+        "matches": {},
+        "unclear": [],
+        "reason": "School grade does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline child seafood consumption": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Child seafood consumption does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline maternal seafood intake": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal seafood intake does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline parental age": {
+        "matches": {
+          "Maternal age": "parent",
+          "Paternal age": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline parental age is a composite that explicitly includes maternal age at birth and paternal age at birth as constituents."
+      },
+      "baseline parental occupation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental occupation does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "maternal psychological distress": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal psychological distress does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "baseline household head occupation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Household head occupation does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "sex": {
+        "matches": {
+          "Child sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Sex is defined here as the biological sex of the child participant, the same construct as Child sex."
+      },
+      "baseline age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline age is the child's age at the relevant assessment timepoint and is the same age construct as the reference variable."
+      }
+    },
+    {
+      "baseline residence location": {
+        "matches": {
+          "Residence": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline residence location denotes the household's place or category of residence such as urban versus rural, which is the same construct as Residence though measured at baseline rather than cognitive assessment."
+      },
+      "baseline maternal fish intake": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline maternal fish intake is a maternal dietary exposure and does not match any reference variable."
+      },
+      "baseline parental warmth": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental warmth is a parenting or psychosocial construct and does not match any reference variable."
+      },
+      "baseline cognitive stimulation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline cognitive stimulation is a home or developmental environment construct and does not match any reference variable."
+      },
+      "baseline child seafood consumption": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline child seafood consumption is a child dietary exposure and does not match any reference variable."
+      },
+      "baseline school grade": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline school grade is an educational stage measure and does not match any reference variable."
+      },
+      "birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight is a neonatal size measure and does not match any reference variable."
+      },
+      "baseline maternal seafood intake": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline maternal seafood intake is a maternal dietary exposure and does not match any reference variable."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline BMI is an anthropometric measure and does not match any reference variable."
+      },
+      "baseline household size": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline household size measures household composition and does not match any reference variable."
+      },
+      "baseline paternal presence in home": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline paternal presence in home is a family structure variable and does not match any reference variable."
+      },
+      "baseline parental age": {
+        "matches": {
+          "Maternal age": "parent",
+          "Paternal age": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline parental age is a composite parental-age variable that explicitly includes maternal age at birth and paternal age at birth as child variables."
+      },
+      "baseline household income": {
+        "matches": {
+          "Household income": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline household income is the same variable as Household income after normalisation of timing wording and baseline naming."
+      },
+      "baseline maternal height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline maternal height is an anthropometric measure and does not match any reference variable."
+      },
+      "baseline parental education": {
+        "matches": {
+          "Paternal education": "parent",
+          "Maternal education": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline parental education is a composite education variable that explicitly includes baseline maternal education and baseline paternal education as child variables."
+      },
+      "ethnicity": {
+        "matches": {
+          "Child ethnicity": "synonym"
+        },
+        "unclear": [],
+        "reason": "In this youth-focused context, ethnicity refers to the participant child's ethnicity, the same construct as Child ethnicity."
+      },
+      "diagnosis of intrauterine growth restriction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Diagnosis of intrauterine growth restriction is an obstetric condition and does not match any reference variable."
+      },
+      "baseline age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline age is the participant child's age at the assessment timepoint, which matches Age after normalisation."
+      },
+      "baseline household head occupation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline household head occupation is an occupation-based socioeconomic variable and does not match any reference variable."
+      },
+      "sex": {
+        "matches": {
+          "Child sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Sex is defined here as the biological sex of the child participant, which is the same construct as Child sex."
+      },
+      "gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "Gestational age at birth is the same variable as Gestational age after normalisation of wording."
+      },
+      "baseline physical or mental limitation on childhood or school activity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline physical or mental limitation on childhood or school activity is a functional limitation variable and does not match any reference variable."
+      },
+      "maternal psychological distress": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal psychological distress is a maternal mental health construct and does not match any reference variable."
+      },
+      "baseline height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline height is an anthropometric measure and does not match any reference variable."
+      },
+      "baseline parental attentiveness": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental attentiveness is a parenting behavior construct and does not match any reference variable."
+      },
+      "baseline parental marital status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental marital status is a family structure characteristic and does not match any reference variable."
+      },
+      "baseline parental monitoring": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental monitoring is a parenting behavior construct and does not match any reference variable."
+      },
+      "baseline school type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline school type is an educational setting variable and does not match any reference variable."
+      },
+      "birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "Birth order is the same variable as the reference Birth order."
+      },
+      "baseline parental occupation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental occupation is a socioeconomic occupation variable and does not match any reference variable."
+      },
+      "baseline maternal BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline maternal BMI is an anthropometric measure and does not match any reference variable."
+      },
+      "baseline education level": {
+        "matches": {},
+        "unclear": [
+          "Paternal education",
+          "Maternal education"
+        ],
+        "reason": "Baseline education level is too vague about whose education is measured, so it cannot be determined whether it corresponds to maternal or paternal education."
+      }
+    },
+    {
+      "baseline parental age": {
+        "matches": {
+          "Maternal age": "parent",
+          "Paternal age": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite candidate explicitly includes maternal age at birth and paternal age at birth as child variables, so it is a parent of both reference variables."
+      },
+      "baseline age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "In this youth-focused context the candidate denotes the child's age at baseline, which is the same construct as age of the youth at assessment despite a different time label and coding variants."
+      },
+      "gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "After normalization, the candidate name is the same construct as gestational age and the definition matches exactly."
+      },
+      "birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight is a different birth characteristic from all listed reference variables and does not explicitly contain any of them."
+      },
+      "baseline household size": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Household size is not the same as any reference variable and does not explicitly specify any listed reference variable as a constituent."
+      },
+      "baseline parental warmth": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental warmth is not the same construct as any reference variable and has no explicit constituent overlap with them."
+      },
+      "baseline physical or mental limitation on childhood or school activity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Functional limitation is distinct from all listed reference variables and does not explicitly include any of them."
+      },
+      "ethnicity": {
+        "matches": {
+          "Child ethnicity": "synonym"
+        },
+        "unclear": [],
+        "reason": "In this child-focused dataset, unlabeled ethnicity refers to the youth's ethnicity, which is the same construct as the child ethnicity reference."
+      },
+      "diagnosis of intrauterine growth restriction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Intrauterine growth restriction is a distinct obstetric diagnosis and not the same as any listed reference variable."
+      },
+      "baseline parental marital status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental marital status is a different family structure construct from all listed reference variables."
+      },
+      "baseline maternal seafood intake": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal seafood intake is not the same construct as any reference variable and does not explicitly include one."
+      },
+      "baseline maternal fish intake": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal fish intake is not the same construct as any reference variable and does not explicitly include one."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI is not the same construct as any reference variable and does not explicitly contain any listed reference variable."
+      },
+      "birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same normalized name and definition as the birth order reference variable."
+      },
+      "baseline child seafood consumption": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Child seafood consumption is not the same construct as any listed reference variable and does not explicitly include one."
+      },
+      "baseline household income": {
+        "matches": {
+          "Household income": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same normalized construct as household income, with baseline timing treated as a measurement variant of the same household income definition."
+      },
+      "sex": {
+        "matches": {
+          "Child sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "The candidate is explicitly defined as biological sex of the child participant, the same construct as child sex."
+      },
+      "baseline school type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "School type is distinct from all listed reference variables and does not explicitly include any of them."
+      },
+      "baseline parental monitoring": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental monitoring is a different parenting construct from all listed reference variables."
+      },
+      "baseline maternal height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal height is not the same as any listed reference variable and has no explicit constituent relation to them."
+      },
+      "baseline residence location": {
+        "matches": {
+          "Residence": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate denotes place of residence, including urban versus rural category, which is the same normalized construct as residence."
+      },
+      "baseline cognitive stimulation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Cognitive stimulation is a distinct psychosocial exposure not matching any listed reference variable."
+      },
+      "baseline maternal BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal BMI is not the same construct as any listed reference variable and does not explicitly include one."
+      },
+      "baseline parental occupation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental occupation is a different socioeconomic construct from all listed reference variables."
+      },
+      "baseline household head occupation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Household head occupation is distinct from all listed reference variables and does not explicitly include any of them."
+      },
+      "baseline education level": {
+        "matches": {},
+        "unclear": [
+          "Maternal education",
+          "Paternal education"
+        ],
+        "reason": "The candidate states only education level at baseline without specifying whose education it is, so it is too vague to determine whether it matches maternal or paternal education."
+      },
+      "maternal psychological distress": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal psychological distress is a different maternal mental health construct from all listed reference variables."
+      },
+      "baseline parental attentiveness": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental attentiveness is a distinct parenting behavior construct and does not match any listed reference variable."
+      },
+      "baseline paternal presence in home": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Paternal presence in home is a family structure variable distinct from all listed reference variables."
+      },
+      "baseline school grade": {
+        "matches": {},
+        "unclear": [],
+        "reason": "School grade is an educational stage variable that does not match any listed reference variable."
+      },
+      "baseline parental education": {
+        "matches": {
+          "Maternal education": "parent",
+          "Paternal education": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite candidate explicitly includes baseline maternal education and baseline paternal education as child variables, so it is a parent of both references."
+      },
+      "baseline height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Height is not the same construct as any listed reference variable and does not explicitly include one."
+      }
+    },
+    {
+      "baseline maternal BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline maternal BMI is a maternal anthropometric measure and does not match any reference variable."
+      },
+      "baseline household income": {
+        "matches": {
+          "Household income": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline household income matches Household income by exact construct despite the baseline timing wording."
+      },
+      "baseline school type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline school type is an educational setting variable and does not match any reference variable."
+      },
+      "birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight is a neonatal size measure and does not match any reference variable."
+      },
+      "baseline maternal fish intake": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline maternal fish intake is a maternal diet variable and does not match any reference variable."
+      },
+      "baseline parental age": {
+        "matches": {
+          "Paternal age": "parent",
+          "Maternal age": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline parental age is a composite that explicitly includes maternal age at birth and paternal age at birth as constituents."
+      },
+      "baseline height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline height is an anthropometric measure and does not match any reference variable."
+      },
+      "baseline household head occupation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline household head occupation is an occupation variable and does not match any reference variable."
+      },
+      "baseline parental occupation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental occupation is a parental occupation composite and does not match any reference variable."
+      },
+      "baseline paternal presence in home": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline paternal presence in home is a family structure measure and does not match any reference variable."
+      },
+      "gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "Gestational age at birth matches Gestational age by exact construct."
+      },
+      "ethnicity": {
+        "matches": {
+          "Child ethnicity": "synonym"
+        },
+        "unclear": [],
+        "reason": "In this youth-focused setting, ethnicity denotes the child's ethnicity, matching Child ethnicity as the same construct."
+      },
+      "baseline education level": {
+        "matches": {},
+        "unclear": [
+          "Maternal education",
+          "Paternal education"
+        ],
+        "reason": "Baseline education level names education but does not specify whose education is measured, so its correspondence to maternal or paternal education is unclear."
+      },
+      "diagnosis of intrauterine growth restriction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Intrauterine growth restriction is an obstetric diagnosis and does not match any reference variable."
+      },
+      "baseline cognitive stimulation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline cognitive stimulation is a psychosocial exposure and does not match any reference variable."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline BMI is a body size measure and does not match any reference variable."
+      },
+      "birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "Birth order matches the reference Birth order exactly."
+      },
+      "baseline maternal height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline maternal height is a maternal anthropometric measure and does not match any reference variable."
+      },
+      "baseline maternal seafood intake": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline maternal seafood intake is a maternal diet variable and does not match any reference variable."
+      },
+      "baseline school grade": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline school grade is an educational stage variable and does not match any reference variable."
+      },
+      "sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Sex matches Child sex exactly in this child-focused dataset."
+      },
+      "baseline parental education": {
+        "matches": {
+          "Maternal education": "parent",
+          "Paternal education": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline parental education is a composite that explicitly includes baseline maternal education and baseline paternal education."
+      },
+      "maternal psychological distress": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal psychological distress is a maternal mental health variable and does not match any reference variable."
+      },
+      "baseline age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline age matches Age by exact construct as age of the youth at assessment/baseline."
+      },
+      "baseline parental warmth": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental warmth is a parenting behavior measure and does not match any reference variable."
+      },
+      "baseline child seafood consumption": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline child seafood consumption is a child diet variable and does not match any reference variable."
+      },
+      "baseline physical or mental limitation on childhood or school activity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This functional limitation variable does not match any reference variable."
+      },
+      "baseline parental marital status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental marital status is a family structure variable and does not match any reference variable."
+      },
+      "baseline parental attentiveness": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental attentiveness is a parenting behavior measure and does not match any reference variable."
+      },
+      "baseline parental monitoring": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental monitoring is a parenting behavior measure and does not match any reference variable."
+      },
+      "baseline residence location": {
+        "matches": {
+          "Residence": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline residence location matches Residence as the same residential location construct."
+      },
+      "baseline household size": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline household size is a household composition measure and does not match any reference variable."
+      }
+    },
+    {
+      "baseline maternal BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline maternal BMI does not correspond to any reference variable by name, synonym, constituent relation, or composite relation."
+      },
+      "diagnosis of intrauterine growth restriction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Diagnosis of intrauterine growth restriction is not the same construct as any reference variable and is not a constituent or composite of them."
+      },
+      "birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "Birth order exactly matches the reference variable Birth order after normalisation."
+      },
+      "baseline paternal presence in home": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline paternal presence in home is a family structure variable that does not match any listed reference variable."
+      },
+      "baseline age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline age matches Age exactly because the candidate definition specifies participant/child age at baseline, corresponding to age at assessment."
+      },
+      "gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "Gestational age at birth exactly matches Gestational age after normalisation."
+      },
+      "baseline school grade": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline school grade is an educational-stage measure and does not match any reference variable."
+      },
+      "maternal psychological distress": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal psychological distress is not represented among the reference variables and has no constituent/composite relation to them."
+      },
+      "baseline maternal height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline maternal height does not match any reference variable by construct or composition."
+      },
+      "baseline school type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline school type is not the same construct as any reference variable and is not a child or parent of one."
+      },
+      "baseline parental marital status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental marital status is not included among the reference variables and has no supported child or parent match."
+      },
+      "baseline parental monitoring": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental monitoring does not correspond to any reference variable."
+      },
+      "baseline child seafood consumption": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline child seafood consumption is a dietary variable not represented in the reference dictionary."
+      },
+      "baseline height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline height does not match any reference variable and its definition does not specify a relation to one."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline BMI is not the same construct as any reference variable and is not a constituent or composite of them."
+      },
+      "baseline cognitive stimulation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline cognitive stimulation is not represented by any reference variable."
+      },
+      "baseline household income": {
+        "matches": {
+          "Household income": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline household income exactly matches Household income, with baseline corresponding to measurement at assessment and household/family income treated as equivalent."
+      },
+      "baseline maternal seafood intake": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline maternal seafood intake is not the same construct as any reference variable."
+      },
+      "baseline household head occupation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline household head occupation is a socioeconomic variable absent from the reference list."
+      },
+      "baseline parental warmth": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental warmth does not match any reference variable by definition or composition."
+      },
+      "baseline physical or mental limitation on childhood or school activity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline physical or mental limitation on childhood or school activity is not represented among the reference variables."
+      },
+      "baseline parental age": {
+        "matches": {
+          "Maternal age": "parent",
+          "Paternal age": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline parental age is a composite that explicitly includes maternal age at birth and paternal age at birth as child variables, so it is a parent of both reference variables."
+      },
+      "baseline parental education": {
+        "matches": {
+          "Maternal education": "parent",
+          "Paternal education": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline parental education is a composite that explicitly includes baseline maternal education and baseline paternal education, so it is a parent of both reference variables."
+      },
+      "sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Sex exactly matches Child sex because the candidate definition specifies the biological sex of the child participant."
+      },
+      "ethnicity": {
+        "matches": {
+          "Child ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "Ethnicity exactly matches Child ethnicity because the candidate definition refers to the child's ethnic background in this child-focused context."
+      },
+      "baseline maternal fish intake": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline maternal fish intake is not represented among the reference variables."
+      },
+      "baseline household size": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline household size is a household composition measure that does not match any reference variable."
+      },
+      "baseline parental attentiveness": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental attentiveness does not correspond to any reference variable."
+      },
+      "baseline parental occupation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parental occupation is not the same construct as any listed reference variable and does not explicitly specify one as a constituent."
+      },
+      "baseline residence location": {
+        "matches": {
+          "Residence": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline residence location exactly matches Residence because both refer to the child's/household's residential location such as urban versus rural at assessment."
+      },
+      "baseline education level": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline education level is too nonspecific and does not identify maternal or paternal education or any other reference construct."
+      },
+      "birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight is a neonatal measurement not included among the reference variables and is not a constituent or composite of them."
+      }
+    }
+  ]
+}

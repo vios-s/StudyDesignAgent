@@ -1,0 +1,165 @@
+[
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Sex of the youth, measured before breastfeeding duration is determined",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Likely recorded directly in CFPS demographic files and is a standard pre-exposure common cause through social patterning of breastfeeding and cognitive development."
+  },
+  {
+    "variable": "Birth year",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Calendar year in which the youth was born, measured before breastfeeding duration is determined",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Likely recorded directly or derivable from age and survey year. Controls cohort effects in breastfeeding norms and cognitive testing context."
+  },
+  {
+    "variable": "Birth order",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Order of the child among the mother's live births, measured at birth",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Can often be derived from household roster and sibling information or direct fertility history. Related to breastfeeding practices and child cognitive environment."
+  },
+  {
+    "variable": "Multiple birth status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the youth was part of a multiple birth pregnancy, measured at birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Commonly asked in child or retrospective birth modules; affects breastfeeding difficulty and later development."
+  },
+  {
+    "variable": "Birthweight",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Weight of the youth at birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Gestational age at birth"
+    ],
+    "rationale": "CFPS is more likely to record birthweight than gestational age. Birthweight captures part of fetal growth and prematurity-related confounding affecting both breastfeeding duration and cognition."
+  },
+  {
+    "variable": "Maternal age at delivery",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's age when the youth was born",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Can be derived from mother's birth year/date and child's birth year/date when mother is identified. Associated with breastfeeding behavior and offspring cognition."
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's educational attainment before the youth's birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Standard CFPS adult background variable; strong determinant of infant feeding and child cognitive environment."
+  },
+  {
+    "variable": "Paternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Father's educational attainment before the youth's birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Standard parental background variable; captures family human capital related to both exposure and outcome."
+  },
+  {
+    "variable": "Household socioeconomic status at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Material and social resources of the youth's household at the time of birth, measured before breastfeeding duration is determined",
+    "children": [
+      "Household income around birth",
+      "Parental occupation around birth"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Exact SES at birth may not be directly recorded, but retrospective or early-life household economic indicators can often be approximated from parental occupation histories and household economic information. Blocks confounding by family resources."
+  },
+  {
+    "variable": "Urban or rural residence at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the youth's household resided in an urban or rural area at the time of birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "CFPS records hukou and residence context; urban-rural context shapes breastfeeding norms and educational/cognitive opportunities."
+  },
+  {
+    "variable": "Maternal depressive symptoms",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's depressive symptom level measured in CFPS adult survey, used as a proxy for maternal mental health around childbirth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Maternal mental health around childbirth"
+    ],
+    "rationale": "Perinatal mental health is unlikely to be directly recorded retrospectively, but maternal depressive symptoms are available and can partially proxy stable vulnerability affecting breastfeeding and parenting/cognitive environment."
+  },
+  {
+    "variable": "Youth age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Age of the person whose cognitive performance is assessed, at the time of outcome measurement",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "The target population is youths; age is needed to identify members of that population within CFPS."
+  },
+  {
+    "variable": "Country",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Country of residence of the youth at the time of CFPS sampling",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "CFPS is a China study, so country is effectively derivable from the sampling frame and identifies the named population characteristic."
+  }
+]

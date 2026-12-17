@@ -1,0 +1,90 @@
+[
+  {
+    "variable": "Youth age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Age of the respondent at cognitive assessment, for identifying youths in the target population",
+    "children": []
+  },
+  {
+    "variable": "Country",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Country of residence of the respondent, for identifying youths in China",
+    "children": []
+  },
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Sex of the youth, measured at or before birth and before breastfeeding duration",
+    "children": []
+  },
+  {
+    "variable": "Birth year",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Calendar year in which the youth was born, measured before breastfeeding duration",
+    "children": []
+  },
+  {
+    "variable": "Birth order",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "The youth's order among siblings, determined at birth and before breastfeeding duration",
+    "children": []
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Highest educational attainment of the youth's mother, measured before or at the time of the youth's infancy and before breastfeeding duration is completed",
+    "children": []
+  },
+  {
+    "variable": "Household socioeconomic status at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Material and social resources of the youth's household during infancy, before or during the breastfeeding period",
+    "children": []
+  },
+  {
+    "variable": "Maternal cognitive ability",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's underlying cognitive ability prior to the youth's breastfeeding period",
+    "children": []
+  },
+  {
+    "variable": "Maternal smoking during pregnancy or infancy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's tobacco use during pregnancy or the youth's infancy, before breastfeeding duration is completed",
+    "children": []
+  },
+  {
+    "variable": "Gestational age at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Duration of gestation for the youth, determined at birth and before breastfeeding duration",
+    "children": []
+  },
+  {
+    "variable": "Birthweight",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Weight of the youth at birth, measured at birth and before breastfeeding duration",
+    "children": []
+  }
+]

@@ -1,0 +1,401 @@
+[
+  {
+    "from": "diagnosis of pre-eclampsia",
+    "to": "gestational age at birth",
+    "score": 1.0,
+    "reason": "Pre-eclampsia often leads to medically indicated early delivery.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of intrauterine growth restriction",
+    "to": "small for gestational age",
+    "score": 1.0,
+    "reason": "Pathologic fetal growth restriction commonly results in being small for gestational age.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of pre-eclampsia",
+    "to": "diagnosis of intrauterine growth restriction",
+    "score": 1.0,
+    "reason": "Placental insufficiency in pre-eclampsia can restrict fetal growth.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Sex affects neurodevelopmental trajectories and cognitive test performance.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "parental marital status",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Two-parent stability can improve supervision, resources, and cognitive stimulation.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Shorter gestation reduces brain maturation before birth and raises risk of later neurodevelopmental impairment.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Ethnicity can shape language environment, social disadvantage, and educational opportunity.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Infant sex may influence caregiving practices and breastfeeding duration.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "parental marital status",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Partner support and household stability can affect a mother's ability to continue breastfeeding.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Preterm infants often have feeding immaturity and hospitalization that disrupt breastfeeding and shorten duration.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Ethnicity shapes cultural norms and family expectations around infant feeding.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "breastfeeding duration",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Longer breastfeeding may support neurodevelopment through breast milk nutrients and mother-infant interaction.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "birth order",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Birth order can alter how parental time and cognitive stimulation are distributed across siblings.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "birth order",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Maternal prior childrearing experience and competing demands can alter breastfeeding continuation.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social class",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Social class affects access to nutrition, schooling, and cognitively enriching environments.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social class",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Social class shapes breastfeeding norms, working conditions, and access to lactation support.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline residence",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Residence influences school quality, environmental exposures, and developmental opportunities.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline residence",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Urban-rural residence influences feeding norms and access to breastfeeding support or substitutes.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline paternal education",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "More educated fathers may contribute genetic and environmental advantages for learning.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline paternal education",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Paternal education can affect family knowledge and support for continued breastfeeding.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline paternal education",
+    "to": "baseline social class",
+    "score": 1.0,
+    "reason": "Higher paternal education tends to increase occupational status and family social position.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Parental age influences parenting resources and the developmental home environment.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Parental age influences parenting experience, breastfeeding intentions, and persistence.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "baseline older sibling count",
+    "score": 1.0,
+    "reason": "Older parents have had more time to have previous children.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline occupation",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Occupation reflects socioeconomic position and shapes household resources and the learning environment.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline paternal education",
+    "to": "baseline occupation",
+    "score": 1.0,
+    "reason": "Paternal education helps determine occupational opportunities.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline maternal education",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal education shapes the home learning environment, language stimulation, and educational support.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal education",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Maternal education affects breastfeeding knowledge, attitudes, and persistence.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal education",
+    "to": "baseline social class",
+    "score": 1.0,
+    "reason": "Higher maternal education tends to increase access to higher-status social positions.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal education",
+    "to": "baseline occupation",
+    "score": 1.0,
+    "reason": "Educational attainment helps determine the kinds of jobs and occupational status available to mothers.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household income",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Higher income can improve nutrition, schooling, and enriching developmental environments.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household income",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Household income affects work constraints, formula affordability, and access to breastfeeding support.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline paternal education",
+    "to": "baseline household income",
+    "score": 1.0,
+    "reason": "Higher paternal education tends to increase earning capacity and household income.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline occupation",
+    "to": "baseline household income",
+    "score": 1.0,
+    "reason": "Occupation strongly affects wages and employment income.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline maternal education",
+    "to": "baseline household income",
+    "score": 1.0,
+    "reason": "Higher maternal education tends to improve earning potential and household economic resources.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "baseline birth anthropometry",
+    "score": 1.0,
+    "reason": "Shorter gestation reduces time for fetal growth and lowers birth size measures.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of intrauterine growth restriction",
+    "to": "baseline birth anthropometry",
+    "score": 1.0,
+    "reason": "Restricted fetal growth directly lowers birth weight, length, and head circumference.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of pre-eclampsia",
+    "to": "mode of delivery",
+    "score": 0.8,
+    "reason": "Pre-eclampsia often leads to induction or cesarean delivery for safety.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "small for gestational age",
+    "to": "cognitive performance",
+    "score": 0.8,
+    "reason": "Restricted fetal growth is associated with poorer later cognitive development.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of intrauterine growth restriction",
+    "to": "cognitive performance",
+    "score": 0.8,
+    "reason": "Chronic fetal undernutrition and hypoxia can impair brain development.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "small for gestational age",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Growth-restricted infants may have feeding difficulties or clinical concerns that alter breastfeeding duration.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "mode of delivery",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Cesarean or instrumental delivery can delay skin-to-skin contact and lactogenesis, shortening breastfeeding duration.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of pre-eclampsia",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Maternal illness and obstetric complications from pre-eclampsia can delay lactogenesis and hinder breastfeeding continuation.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline residence",
+    "to": "baseline social class",
+    "score": 0.8,
+    "reason": "Urban versus rural residence affects access to higher-status occupations and social standing.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "birth order",
+    "score": 0.8,
+    "reason": "Older parents have had more time to have previous children, making later birth order more likely.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline occupation",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Occupational demands and leave conditions can affect breastfeeding continuation.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline occupation",
+    "to": "baseline social class",
+    "score": 0.8,
+    "reason": "Occupation is a major determinant of social class.",
+    "votes": "A→B:4, B→A:1, None:0"
+  },
+  {
+    "from": "baseline infant feeding",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Initial feeding pattern determines whether breastfeeding is established and therefore how long it can continue.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline residence",
+    "to": "baseline household income",
+    "score": 0.8,
+    "reason": "Urban versus rural residence changes access to labor markets and earning opportunities.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "maternal gestational weight gain",
+    "to": "baseline birth anthropometry",
+    "score": 0.8,
+    "reason": "Inadequate gestational weight gain can limit fetal nutrient supply and reduce birth size.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline birth anthropometry",
+    "to": "cognitive performance",
+    "score": 0.8,
+    "reason": "Smaller birth size reflects poorer fetal growth associated with reduced brain development.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "maternal gestational weight gain",
+    "to": "diagnosis of intrauterine growth restriction",
+    "score": 0.6,
+    "reason": "Inadequate gestational weight gain can reflect limited nutrient supply and contribute to fetal growth restriction.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline residence",
+    "score": 0.6,
+    "reason": "Ethnic groups are unevenly distributed across regions and urban-rural settings.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "diagnosis of pre-eclampsia",
+    "score": 0.6,
+    "reason": "Advanced maternal age increases the risk of hypertensive disorders in pregnancy.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "parental marital status",
+    "to": "baseline older sibling count",
+    "score": 0.6,
+    "reason": "Stable unions can increase the likelihood of having additional children before the index child.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline older sibling count",
+    "to": "breastfeeding duration",
+    "score": 0.6,
+    "reason": "Having more older siblings may indicate greater parity and competing caregiving demands that affect breastfeeding duration.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "baseline household income",
+    "score": 0.6,
+    "reason": "Older parents often have greater accumulated earnings and assets.",
+    "votes": "A→B:0, B→A:3, None:2"
+  }
+]

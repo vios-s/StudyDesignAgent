@@ -1,0 +1,1430 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 10,
+  "reference_total": 14,
+  "method_total": 37,
+  "method_harmonised_total": 31,
+  "recall": 0.714,
+  "precision": 0.323,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Ethnicity",
+    "Comorbidity",
+    "Diagnosis of cardiovascular disease",
+    "Severity of cardiovascular disease",
+    "ICU admission diagnosis",
+    "Operation urgency",
+    "SOFA score",
+    "Baseline haemoglobin concentration"
+  ],
+  "reference_only": [
+    "Deprivation",
+    "Frailty",
+    "Prior hospital admission",
+    "Year of treatment"
+  ],
+  "method_only": [
+    "diagnosis of anemia",
+    "baseline BMI",
+    "baseline coronary artery bypass grafting",
+    "baseline smoking",
+    "baseline surgery type",
+    "baseline aspirin exposure",
+    "fluid administration",
+    "prior percutaneous coronary intervention",
+    "baseline heparin exposure",
+    "baseline systolic blood pressure",
+    "baseline clopidogrel exposure",
+    "baseline warfarin exposure",
+    "angiogram within past year",
+    "baseline hematocrit",
+    "baseline leukocyte count",
+    "tissue perfusion measurement",
+    "baseline diagnosis",
+    "baseline surgical procedure",
+    "baseline diagnostic category",
+    "beta-blocker exposure",
+    "baseline anesthetic drug exposure"
+  ],
+  "rows_for_review": 11,
+  "pair_votes": [
+    {
+      "method_variable": "age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline ICU admission diagnosis",
+      "reference_variable": "ICU admission diagnosis",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline aspirin exposure",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 1,
+      "rules": {
+        "parent": 1
+      }
+    },
+    {
+      "method_variable": "baseline cardiac drug exposure",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 4,
+      "rules": {
+        "parent": 1,
+        "child": 2,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "baseline clopidogrel exposure",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 1,
+      "rules": {
+        "parent": 1
+      }
+    },
+    {
+      "method_variable": "baseline comorbid condition",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "exact": 1
+      }
+    },
+    {
+      "method_variable": "baseline comorbid condition",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "parent": 5
+      }
+    },
+    {
+      "method_variable": "baseline comorbid condition",
+      "reference_variable": "ICU admission diagnosis",
+      "votes": 5,
+      "rules": {
+        "parent": 5
+      }
+    },
+    {
+      "method_variable": "baseline hemoglobin concentration",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline left ventricular function",
+      "reference_variable": "Severity of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "baseline mechanical ventilation",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "baseline number of coronary vessel obstruction",
+      "reference_variable": "Severity of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "baseline operative urgency",
+      "reference_variable": "Operation urgency",
+      "votes": 5,
+      "rules": {
+        "exact": 4,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "baseline renal function",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "baseline warfarin exposure",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 1,
+      "rules": {
+        "parent": 1
+      }
+    },
+    {
+      "method_variable": "beta-blocker exposure",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 1,
+      "rules": {
+        "parent": 1
+      }
+    },
+    {
+      "method_variable": "coagulation measurement",
+      "reference_variable": "SOFA score",
+      "votes": 4,
+      "rules": {
+        "child": 3,
+        "parent": 1
+      }
+    },
+    {
+      "method_variable": "diagnosis of cardiovascular disease",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "diagnosis of stable angina",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 4,
+      "rules": {
+        "child": 4
+      }
+    },
+    {
+      "method_variable": "ethnicity",
+      "reference_variable": "Ethnicity",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "illness severity score",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "exact": 1
+      }
+    },
+    {
+      "method_variable": "sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "baseline cardiac drug exposure",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline diagnosis",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 5
+    },
+    {
+      "method_variable": "baseline diagnosis",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 5
+    },
+    {
+      "method_variable": "baseline diagnostic category",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 4
+    },
+    {
+      "method_variable": "baseline diagnostic category",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 5
+    },
+    {
+      "method_variable": "baseline surgery type",
+      "reference_variable": "Operation urgency",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline surgical procedure",
+      "reference_variable": "Operation urgency",
+      "runs": 2
+    },
+    {
+      "method_variable": "coagulation measurement",
+      "reference_variable": "SOFA score",
+      "runs": 1
+    }
+  ],
+  "judgements": [
+    {
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "'sex' is the same variable as reference 'Sex' after normalisation."
+      },
+      "prior percutaneous coronary intervention": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior PCI is a specific cardiovascular procedure history and does not equal, synonymise, or explicitly form part of any reference variable."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI is not the same construct as any reference variable and is not listed as a constituent of any composite reference variable."
+      },
+      "baseline renal function": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Baseline renal function is a constituent of the SOFA score because renal function is explicitly included among its components."
+      },
+      "angiogram within past year": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Recent angiography is a procedure-history variable that does not match any reference construct under the stated rules."
+      },
+      "baseline surgical procedure": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency"
+        ],
+        "reason": "This refers to the operation itself, not clearly its urgency, so a match to Operation urgency cannot be decided from the vague definition."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and construct as the reference cardiovascular disease diagnosis variable."
+      },
+      "baseline coronary artery bypass grafting": {
+        "matches": {},
+        "unclear": [],
+        "reason": "CABG history or planned surgery is a specific procedure and does not itself match any reference variable."
+      },
+      "baseline heparin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Heparin exposure is not one of the reference variables and is not an explicit constituent of a composite reference variable."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "'ethnicity' is the same variable as reference 'Ethnicity' after normalisation."
+      },
+      "baseline comorbid condition": {
+        "matches": {
+          "Comorbidity": "synonym",
+          "Diagnosis of cardiovascular disease": "parent",
+          "ICU admission diagnosis": "parent"
+        },
+        "unclear": [],
+        "reason": "It is a comorbidity-burden construct and explicitly includes cardiovascular diagnoses and traumatic injury among its child variables, so it matches those referenced constructs as constituents."
+      },
+      "baseline operative urgency": {
+        "matches": {
+          "Operation urgency": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline operative urgency is the same construct as urgency of operation after normalisation."
+      },
+      "baseline cardiac drug exposure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Cardiac drug exposure is explicitly stated to be part of the reference definition of Diagnosis of cardiovascular disease, so this composite candidate specifies that reference constituent."
+      },
+      "tissue perfusion measurement": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Tissue perfusion measures such as lactate or central venous oxygen saturation are not reference variables and are not explicit constituents of a reference composite."
+      },
+      "baseline surgery type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Type of surgery is different from urgency of surgery and does not otherwise match any reference variable."
+      },
+      "baseline clopidogrel exposure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Clopidogrel is a cardiac drug exposure, and cardiac drug exposure is explicitly part of the reference definition of Diagnosis of cardiovascular disease."
+      },
+      "fluid administration": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Fluid administration is a treatment variable not represented by any reference variable."
+      },
+      "baseline left ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Left ventricular function is explicitly listed as a constituent of Severity of cardiovascular disease."
+      },
+      "illness severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference defines SOFA score to include another ICU illness severity score such as APACHE II, making this the same construct."
+      },
+      "baseline number of coronary vessel obstruction": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Number of obstructed coronary vessels is explicitly listed as a constituent of Severity of cardiovascular disease."
+      },
+      "beta-blocker exposure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Beta-blocker exposure is a cardiac drug exposure, which is explicitly part of the reference definition of Diagnosis of cardiovascular disease."
+      },
+      "baseline warfarin exposure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Warfarin exposure is a cardiac drug exposure, which is explicitly part of the reference definition of Diagnosis of cardiovascular disease."
+      },
+      "baseline diagnostic category": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "A generic baseline diagnostic grouping could be the ICU admission diagnosis or another diagnosis construct, so the match is too vague to decide."
+      },
+      "baseline anesthetic drug exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anesthetic exposure is not a reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "diagnosis of stable angina": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Stable angina is a specific cardiovascular disease diagnosis and therefore a constituent of the broader cardiovascular disease diagnosis construct."
+      },
+      "baseline aspirin exposure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Aspirin exposure is a cardiac drug exposure, which the reference definition includes as part of Diagnosis of cardiovascular disease."
+      },
+      "diagnosis of anemia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anemia is not the same construct as baseline haemoglobin concentration and does not match any other reference variable under the rules."
+      },
+      "baseline systolic blood pressure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Systolic blood pressure is not explicitly named as a reference variable or as a constituent sufficient for matching any composite reference variable."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking history is not represented among the reference variables."
+      },
+      "baseline leukocyte count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Leukocyte count is not any reference variable and is not an explicit constituent of a reference composite."
+      },
+      "baseline hematocrit": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hematocrit is related to but not the same construct as haemoglobin concentration, so it does not match under the rules."
+      },
+      "baseline mechanical ventilation": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly included in the respiratory function constituent of the SOFA score."
+      },
+      "baseline diagnosis": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease",
+          "ICU admission diagnosis"
+        ],
+        "reason": "This generic diagnosis variable is too vague to determine whether it refers to cardiovascular disease diagnosis, ICU admission diagnosis, or another diagnosis construct."
+      },
+      "baseline hemoglobin concentration": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as Baseline haemoglobin concentration after normalising spelling and capitalisation."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as the reference ICU admission diagnosis variable after normalisation."
+      },
+      "coagulation measurement": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Coagulation, represented for example by platelet count, is explicitly a constituent of the SOFA score."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "'age' is the same variable as reference 'Age' after normalisation."
+      }
+    },
+    {
+      "prior percutaneous coronary intervention": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior PCI is a specific procedure history and does not exactly match, share the same definition with, or explicitly compose any reference variable."
+      },
+      "baseline surgical procedure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline surgical procedure refers to the operation performed and is distinct from operation urgency or ICU admission diagnosis without explicitly specifying either."
+      },
+      "baseline renal function": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Baseline renal function is a constituent domain of the SOFA score, whose definition explicitly includes renal function via creatinine, urine output, or dialysis."
+      },
+      "angiogram within past year": {
+        "matches": {},
+        "unclear": [],
+        "reason": "A prior angiogram is a specific procedure history and does not match any listed reference construct."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI is not represented by any reference variable and does not explicitly correspond to a constituent of one."
+      },
+      "baseline left ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Left ventricular function is explicitly listed as a constituent of severity of cardiovascular disease."
+      },
+      "diagnosis of anemia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anemia diagnosis is not the same construct as baseline haemoglobin concentration and is not part of any reference variable definition."
+      },
+      "tissue perfusion measurement": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Tissue perfusion measures such as lactate or central venous oxygen saturation are not reference variables nor explicit constituents of one."
+      },
+      "baseline number of coronary vessel obstruction": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Number of obstructed coronary vessels is explicitly listed as a constituent of severity of cardiovascular disease."
+      },
+      "coagulation measurement": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Coagulation is an explicit constituent domain of the SOFA score, including platelet count in its definition."
+      },
+      "baseline surgery type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Surgery type classifies the operative procedure and does not match operation urgency or another reference variable."
+      },
+      "diagnosis of stable angina": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Stable angina is a specific cardiovascular diagnosis but does not exactly match the broader diagnosis of cardiovascular disease reference variable."
+      },
+      "baseline anesthetic drug exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anesthetic drug exposure is not any listed reference variable and is not an explicit constituent of one."
+      },
+      "baseline systolic blood pressure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Systolic blood pressure alone is not the same construct as the SOFA score and is not an explicit listed constituent of any reference variable."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Sex exactly matches the reference variable Sex after normalisation."
+      },
+      "baseline diagnostic category": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis",
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Baseline diagnostic category is too vague to determine whether it denotes the ICU admission reason, cardiovascular disease diagnosis, or some other grouping."
+      },
+      "baseline clopidogrel exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Clopidogrel exposure is not itself a reference variable and is only related, not identical, to the cardiovascular disease diagnosis construct."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status is not represented among the reference variables."
+      },
+      "baseline warfarin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Warfarin exposure does not match any reference variable and is not an explicit constituent of one."
+      },
+      "beta-blocker exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Beta-blocker exposure is not itself a reference variable and does not share the same definition as any listed reference construct."
+      },
+      "baseline coronary artery bypass grafting": {
+        "matches": {},
+        "unclear": [],
+        "reason": "CABG is a specific procedure and does not match any reference variable such as operation urgency or cardiovascular diagnosis."
+      },
+      "baseline heparin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Heparin exposure is not a listed reference variable and is not an explicit constituent of one."
+      },
+      "fluid administration": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Fluid administration is a treatment variable not represented by any reference variable."
+      },
+      "illness severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The SOFA reference variable is defined to include another ICU illness severity score such as APACHE II, so illness severity score has the same construct definition."
+      },
+      "baseline aspirin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Aspirin exposure is not itself any listed reference variable."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "Ethnicity exactly matches the reference variable Ethnicity after normalisation."
+      },
+      "baseline comorbid condition": {
+        "matches": {
+          "Comorbidity": "synonym",
+          "ICU admission diagnosis": "parent",
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline comorbid condition is the same construct as comorbidity overall and, because it explicitly includes traumatic injury and multiple cardiovascular diagnoses among its children, it is also a parent of those reference variables."
+      },
+      "baseline hemoglobin concentration": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline hemoglobin concentration exactly matches Baseline haemoglobin concentration after spelling normalisation."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "Diagnosis of cardiovascular disease exactly matches the reference variable of the same name."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Age exactly matches the reference variable Age after normalisation."
+      },
+      "baseline cardiac drug exposure": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "The reference definition for diagnosis of cardiovascular disease states cardiac drug exposure is part of that construct, but the candidate is too vague to know whether it denotes that same combined construct or only medication use."
+      },
+      "baseline mechanical ventilation": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly included within the respiratory function constituent of the SOFA score."
+      },
+      "baseline diagnosis": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis",
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Baseline diagnosis is too broad to determine whether it refers to the ICU admission reason, cardiovascular disease diagnosis, or another diagnosis altogether."
+      },
+      "baseline hematocrit": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hematocrit is a distinct laboratory measure and not the same construct as baseline haemoglobin concentration or any other reference variable."
+      },
+      "baseline operative urgency": {
+        "matches": {
+          "Operation urgency": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline operative urgency exactly matches Operation urgency after normalisation."
+      },
+      "baseline leukocyte count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Leukocyte count is not a listed reference variable and is not an explicit constituent of one."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline ICU admission diagnosis exactly matches ICU admission diagnosis after normalisation."
+      }
+    },
+    {
+      "fluid administration": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Fluid administration is a treatment/intervention and does not match any reference variable by exact name, synonymy, child, or parent relation."
+      },
+      "baseline diagnosis": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease",
+          "ICU admission diagnosis"
+        ],
+        "reason": "Baseline diagnosis is too vague to determine whether it refers specifically to cardiovascular disease, the ICU admission diagnosis, or some other diagnosis construct."
+      },
+      "diagnosis of anemia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anemia diagnosis is not the same construct as baseline haemoglobin concentration and does not match any listed reference variable."
+      },
+      "baseline clopidogrel exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Clopidogrel exposure does not correspond to any reference variable and is not explicitly part of a candidate-reference child or parent relation."
+      },
+      "baseline surgical procedure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline surgical procedure is about procedure type rather than the urgency of surgery and does not match any reference variable."
+      },
+      "tissue perfusion measurement": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Tissue perfusion measurement and its children do not correspond to any reference variable or explicit constituent thereof."
+      },
+      "prior percutaneous coronary intervention": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior PCI is a specific past procedure and does not match prior hospital admission, diagnosis of cardiovascular disease, or any other reference variable under the allowed rules."
+      },
+      "baseline number of coronary vessel obstruction": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Count of obstructed coronary vessels is explicitly a constituent of the composite reference variable severity of cardiovascular disease."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "Ethnicity exactly matches the reference variable after normalisation."
+      },
+      "baseline aspirin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Aspirin exposure does not match any reference variable and is not itself the cardiovascular disease diagnosis construct."
+      },
+      "baseline operative urgency": {
+        "matches": {
+          "Operation urgency": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline operative urgency is the same construct as operation urgency after normalisation of wording."
+      },
+      "baseline left ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Left ventricular function is explicitly listed as a constituent of severity of cardiovascular disease."
+      },
+      "baseline comorbid condition": {
+        "matches": {
+          "Comorbidity": "synonym",
+          "Diagnosis of cardiovascular disease": "parent",
+          "ICU admission diagnosis": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline comorbid condition is the comorbidity construct overall, and its explicitly listed child diagnoses include cardiovascular disease diagnoses and traumatic injury, which specify those reference variables as constituents."
+      },
+      "baseline mechanical ventilation": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly included within the respiratory constituent of the composite SOFA score reference variable."
+      },
+      "diagnosis of stable angina": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Stable angina is a specific cardiovascular disease diagnosis and therefore a constituent of the broader diagnosis of cardiovascular disease reference variable."
+      },
+      "baseline surgery type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Surgery type is distinct from operation urgency and does not match any other reference variable."
+      },
+      "coagulation measurement": {
+        "matches": {},
+        "unclear": [
+          "SOFA score"
+        ],
+        "reason": "Coagulation measurement includes platelet count, a SOFA constituent, but the composite candidate does not clearly specify whether it is intended as that specific constituent or a broader unrelated coagulation construct."
+      },
+      "beta-blocker exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Beta-blocker exposure is a medication-use variable and does not match any reference variable under the permitted rules."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Age exactly matches the reference variable after normalisation."
+      },
+      "baseline systolic blood pressure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Systolic blood pressure alone is not the same as any listed reference variable and is not explicitly a constituent listed for matching except as part of cardiovascular SOFA definition through mean arterial pressure, which is a different measure."
+      },
+      "baseline coronary artery bypass grafting": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Coronary artery bypass grafting is a specific surgery and does not match any reference variable by the stated rules."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Sex exactly matches the reference variable after normalisation."
+      },
+      "angiogram within past year": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Recent angiogram is a procedure-history variable and does not correspond to any reference variable."
+      },
+      "baseline hemoglobin concentration": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline hemoglobin concentration is the same variable as baseline haemoglobin concentration after normalising spelling."
+      },
+      "baseline hematocrit": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hematocrit is a different laboratory measure from haemoglobin concentration and does not match any other reference variable."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "Diagnosis of cardiovascular disease exactly matches the reference variable."
+      },
+      "baseline heparin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Heparin exposure does not match any reference variable under the allowed rules."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline ICU admission diagnosis is the same construct as ICU admission diagnosis after normalisation."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI does not correspond to any reference variable."
+      },
+      "baseline warfarin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Warfarin exposure does not match any reference variable under the allowed rules."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status is not represented among the reference variables."
+      },
+      "baseline renal function": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Renal function is explicitly a constituent of the composite SOFA score reference variable."
+      },
+      "baseline leukocyte count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Leukocyte count does not match any reference variable or explicit constituent thereof."
+      },
+      "baseline anesthetic drug exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anesthetic drug exposure does not correspond to any reference variable."
+      },
+      "baseline cardiac drug exposure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Cardiac drug exposure is stated to be part of the definition of the diagnosis of cardiovascular disease reference variable."
+      },
+      "baseline diagnostic category": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease",
+          "ICU admission diagnosis"
+        ],
+        "reason": "Baseline diagnostic category is too nonspecific to decide whether it refers to cardiovascular disease type, ICU admission diagnosis, or another classification."
+      },
+      "illness severity score": {
+        "matches": {
+          "SOFA score": "exact"
+        },
+        "unclear": [],
+        "reason": "Illness severity score is an alias of the SOFA score reference variable and the reference definition explicitly treats other ICU illness severity scores as the same construct."
+      }
+    },
+    {
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as the reference variable Ethnicity after normalisation."
+      },
+      "baseline number of coronary vessel obstruction": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Number of obstructed coronary vessels is explicitly listed as a constituent of Severity of cardiovascular disease."
+      },
+      "baseline systolic blood pressure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Systolic blood pressure is not any reference variable and is not an explicitly listed constituent match for any composite reference variable."
+      },
+      "angiogram within past year": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior angiography is not any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "baseline heparin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Heparin exposure is not any reference variable and does not explicitly specify a reference variable as a constituent."
+      },
+      "prior percutaneous coronary intervention": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior PCI is not the same construct as any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "baseline diagnosis": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis",
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "The term baseline diagnosis is too vague to determine whether it means ICU admission diagnosis, cardiovascular disease diagnosis, or something else."
+      },
+      "baseline clopidogrel exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Clopidogrel exposure is not any reference variable and does not explicitly specify a reference variable as a constituent."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as Age after normalisation."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI is not any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status is not any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "fluid administration": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Fluid administration is not any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as Diagnosis of cardiovascular disease after normalisation."
+      },
+      "diagnosis of anemia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anemia diagnosis is not any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "baseline anesthetic drug exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anesthetic drug exposure is not any reference variable and does not explicitly specify a reference variable as a constituent."
+      },
+      "illness severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition states that another ICU illness severity score counts as the same variable as SOFA score."
+      },
+      "baseline aspirin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Aspirin exposure is not any reference variable and does not explicitly specify a reference variable as a constituent."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as Sex after normalisation."
+      },
+      "baseline operative urgency": {
+        "matches": {
+          "Operation urgency": "synonym"
+        },
+        "unclear": [],
+        "reason": "Operative urgency is the same construct as the urgency of the surgery preceding ICU admission."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as ICU admission diagnosis after normalisation."
+      },
+      "baseline renal function": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Renal function is explicitly listed as a constituent domain of SOFA score."
+      },
+      "baseline coronary artery bypass grafting": {
+        "matches": {},
+        "unclear": [],
+        "reason": "CABG history or status is not any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "baseline surgical procedure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Surgical procedure is not any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "coagulation measurement": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Coagulation is explicitly listed as a constituent domain of SOFA score."
+      },
+      "baseline diagnostic category": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis",
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Diagnostic category is too vague to determine whether it refers to ICU admission diagnosis, cardiovascular disease type, or another classification."
+      },
+      "baseline leukocyte count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Leukocyte count is not any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "baseline warfarin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Warfarin exposure is not any reference variable and does not explicitly specify a reference variable as a constituent."
+      },
+      "tissue perfusion measurement": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Tissue perfusion measures are not any reference variable and are not explicit constituents of any composite reference variable."
+      },
+      "baseline hemoglobin concentration": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as Baseline haemoglobin concentration after normalisation of spelling."
+      },
+      "beta-blocker exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Beta-blocker exposure is not any reference variable and does not explicitly specify a reference variable as a constituent."
+      },
+      "baseline surgery type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Surgery type is not any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "baseline left ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Left ventricular function is explicitly listed as a constituent of Severity of cardiovascular disease."
+      },
+      "baseline comorbid condition": {
+        "matches": {
+          "Comorbidity": "synonym",
+          "ICU admission diagnosis": "parent",
+          "Diagnosis of cardiovascular disease": "parent"
+        },
+        "unclear": [],
+        "reason": "Comorbid condition is the same construct as comorbidity burden, and this composite also explicitly includes traumatic injury and several cardiovascular disease diagnoses as child variables."
+      },
+      "baseline mechanical ventilation": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly included within the respiratory function constituent of SOFA score."
+      },
+      "baseline hematocrit": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hematocrit is not the same construct as haemoglobin concentration and is not an explicit constituent of any composite reference variable."
+      },
+      "baseline cardiac drug exposure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition for Diagnosis of cardiovascular disease states that cardiac drug exposure is part of the definition, so this is treated as the same construct."
+      },
+      "diagnosis of stable angina": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Stable angina is a specific type of cardiovascular disease and therefore a constituent of the broader cardiovascular disease diagnosis variable."
+      }
+    },
+    {
+      "baseline comorbid condition": {
+        "matches": {
+          "Comorbidity": "exact",
+          "Diagnosis of cardiovascular disease": "parent",
+          "ICU admission diagnosis": "parent"
+        },
+        "unclear": [],
+        "reason": "This is a comorbidity burden construct matching Comorbidity, and its explicit child diagnoses include cardiovascular diseases plus traumatic injury/infection diagnoses that specify constituents or examples of the cardiovascular-diagnosis and ICU-admission-diagnosis reference variables."
+      },
+      "baseline systolic blood pressure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Systolic blood pressure does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "baseline renal function": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Renal function is an explicit constituent of the SOFA score reference variable."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking history does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "baseline surgical procedure": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency"
+        ],
+        "reason": "It is a surgical procedure variable, but the definition is too vague to decide whether it captures the urgency of the operation rather than only procedure type."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as ICU admission diagnosis with only a baseline wording difference."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Age is the same variable as the reference Age after normalisation."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same cardiovascular disease diagnosis construct as the reference variable."
+      },
+      "baseline heparin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Heparin exposure does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "baseline aspirin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Aspirin exposure does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "baseline number of coronary vessel obstruction": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Number of obstructed coronary vessels is an explicit constituent of the composite reference variable Severity of cardiovascular disease."
+      },
+      "baseline leukocyte count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Leukocyte count does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "diagnosis of anemia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anemia diagnosis does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "baseline operative urgency": {
+        "matches": {
+          "Operation urgency": "exact"
+        },
+        "unclear": [],
+        "reason": "Operative urgency is the same construct as operation urgency after normalisation."
+      },
+      "baseline diagnosis": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease",
+          "ICU admission diagnosis"
+        ],
+        "reason": "This diagnosis variable is too generic to determine whether it refers specifically to cardiovascular disease or to the primary ICU admission diagnosis."
+      },
+      "beta-blocker exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Beta-blocker exposure does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "baseline mechanical ventilation": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly included within the respiratory-function constituent of the SOFA score reference variable."
+      },
+      "angiogram within past year": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior angiography does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "Ethnicity is the same variable as the reference Ethnicity."
+      },
+      "baseline warfarin exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Warfarin exposure does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "baseline clopidogrel exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Clopidogrel exposure does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Sex is the same variable as the reference Sex."
+      },
+      "tissue perfusion measurement": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Tissue perfusion measures such as lactate or central venous oxygen saturation are not any reference variable nor explicit constituents of one."
+      },
+      "illness severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The SOFA score reference explicitly defines illness severity score at ICU admission and states that alternative ICU severity scores such as APACHE II count as the same variable."
+      },
+      "baseline cardiac drug exposure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Cardiac drug exposure is stated to be part of the definition of the reference variable Diagnosis of cardiovascular disease."
+      },
+      "baseline coronary artery bypass grafting": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Coronary artery bypass grafting does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "baseline surgery type": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency"
+        ],
+        "reason": "Surgery type concerns operative category rather than clearly urgency, and the definition does not let us decide whether operation urgency is encoded within it."
+      },
+      "fluid administration": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Fluid administration does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "diagnosis of stable angina": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Stable angina is a specific cardiovascular disease and therefore a constituent of the broader reference variable Diagnosis of cardiovascular disease."
+      },
+      "baseline hematocrit": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hematocrit is not the same construct as baseline haemoglobin concentration and is not an explicit child or parent of any reference variable."
+      },
+      "baseline hemoglobin concentration": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same baseline haemoglobin construct as the reference, differing only by spelling and wording."
+      },
+      "baseline anesthetic drug exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Anesthetic drug exposure does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "baseline left ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Left ventricular function is an explicit constituent of the composite reference variable Severity of cardiovascular disease."
+      },
+      "coagulation measurement": {
+        "matches": {
+          "SOFA score": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite explicitly includes platelet count, which is a constituent of the SOFA score reference variable."
+      },
+      "prior percutaneous coronary intervention": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior PCI does not match any reference variable exactly, as a synonym, or as an explicit child or parent."
+      },
+      "baseline diagnostic category": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease",
+          "ICU admission diagnosis"
+        ],
+        "reason": "The term diagnostic category is too vague to determine whether it refers specifically to cardiovascular disease or to the primary ICU admission diagnosis."
+      }
+    }
+  ]
+}

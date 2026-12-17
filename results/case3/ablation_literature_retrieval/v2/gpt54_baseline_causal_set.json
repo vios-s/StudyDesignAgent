@@ -1,0 +1,186 @@
+[
+  {
+    "variable": "cardiovascular disease",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the patient has cardiovascular disease, corresponding to the population named in the research question, assessed before exposure",
+    "children": [],
+    "supporting_papers": [
+      "33497698"
+    ]
+  },
+  {
+    "variable": "Scotland residence or treatment location in Scotland",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the patient belongs to the Scotland population under study, operationalized by residence or care delivered in Scotland before exposure",
+    "children": [],
+    "supporting_papers": []
+  },
+  {
+    "variable": "age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at the start of early ICU care, before the transfusion strategy is implemented",
+    "children": [],
+    "supporting_papers": [
+      "32312299",
+      "9971864",
+      "29130845",
+      "40525290"
+    ]
+  },
+  {
+    "variable": "sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient sex recorded before the start of early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "27481621",
+      "29130845",
+      "40525290"
+    ]
+  },
+  {
+    "variable": "baseline hemoglobin concentration",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Hemoglobin concentration measured before or at the start of early ICU care and before exposure classification",
+    "children": [],
+    "supporting_papers": [
+      "27481621",
+      "29130845",
+      "40525290"
+    ]
+  },
+  {
+    "variable": "acute illness severity score",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Overall severity of acute physiological derangement at ICU admission or at the start of early ICU care, measured before exposure",
+    "children": [],
+    "supporting_papers": [
+      "32312299",
+      "9971864",
+      "40525290"
+    ]
+  },
+  {
+    "variable": "cardiovascular disease subtype",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Primary cardiovascular condition prompting ICU care, measured before exposure",
+    "children": [],
+    "supporting_papers": [
+      "33497698"
+    ]
+  },
+  {
+    "variable": "chronic heart failure",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "History of chronic heart failure before the ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "25270275",
+      "33497698"
+    ]
+  },
+  {
+    "variable": "ischemic heart disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "History of myocardial infarction, angina, coronary revascularization, or other established ischemic coronary disease before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "25270275",
+      "33497698"
+    ]
+  },
+  {
+    "variable": "chronic kidney disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing chronic renal impairment before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "27481621",
+      "32312299",
+      "29130845",
+      "40525290"
+    ]
+  },
+  {
+    "variable": "chronic pulmonary disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing chronic pulmonary disease before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "27481621",
+      "29130845"
+    ]
+  },
+  {
+    "variable": "diabetes mellitus",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing diabetes mellitus before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "27481621",
+      "32312299",
+      "29130845"
+    ]
+  },
+  {
+    "variable": "active hematologic malignancy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of active hematologic cancer before the start of early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "25270275"
+    ]
+  },
+  {
+    "variable": "pre-ICU bleeding or hemorrhagic shock",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Evidence of active bleeding or hemorrhagic shock before or at the start of early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "32312299",
+      "30871608",
+      "25058216",
+      "25270275"
+    ]
+  },
+  {
+    "variable": "pre-ICU RBC transfusion",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any red blood cell transfusion received before the start of early ICU care during the index hospital episode",
+    "children": [],
+    "supporting_papers": [
+      "30871608",
+      "25270275"
+    ]
+  }
+]

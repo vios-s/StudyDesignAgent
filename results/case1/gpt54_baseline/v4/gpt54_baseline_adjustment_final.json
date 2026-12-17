@@ -1,0 +1,214 @@
+[
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Woman's age before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Age is routinely recorded in SAIL-linked primary care and influences both prophylactic prescribing and risk of resistant infection."
+  },
+  {
+    "variable": "Sex",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Recorded sex of the person, used to identify women in the target population",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Sex is routinely recorded and directly defines the target population of women."
+  },
+  {
+    "variable": "History of recurrent UTI",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Pre-exposure evidence that the woman has recurrent urinary tract infections, based on counts and timing of prior UTI episodes before prophylactic antibiotic initiation",
+    "children": [
+      "Number of prior UTI diagnoses",
+      "Dates of prior UTI diagnoses",
+      "Number of prior UTI antibiotic treatment episodes",
+      "Dates of prior UTI antibiotic treatment episodes"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "The target population is women with rUTIs. In SAIL this is likely derivable from repeated coded UTI episodes and/or repeated UTI treatment records over time. It also partly captures baseline recurrence tendency that confounds prescribing and resistance."
+  },
+  {
+    "variable": "Number of prior UTI episodes",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of the woman's UTI episodes before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Baseline propensity for recurrent UTI severity"
+    ],
+    "rationale": "Repeated prior UTI episodes are a practical proxy for underlying rUTI severity and recurrence tendency, which is unlikely to be directly recorded as a single field."
+  },
+  {
+    "variable": "Time since first recorded UTI",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Elapsed time from the woman's first recorded UTI to prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Baseline propensity for recurrent UTI severity"
+    ],
+    "rationale": "Longer documented history of UTI recurrence helps capture chronicity of rUTI severity and prescribing indication."
+  },
+  {
+    "variable": "Prior UTI-related hospital admission count",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of hospital admissions for urinary tract infection or related upper urinary infection before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Baseline propensity for recurrent UTI severity",
+      "Healthcare utilization"
+    ],
+    "rationale": "Hospital-treated UTI history captures both severity of recurrent infection and intensity of healthcare contact."
+  },
+  {
+    "variable": "Charlson comorbidity index",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Composite comorbidity score for the woman before prophylactic antibiotic initiation",
+    "children": [
+      "Diagnoses contributing to Charlson comorbidity index"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden affecting infection risk and prescribing"
+    ],
+    "rationale": "SAIL contains linked diagnosis data from which a standard comorbidity index can be derived to summarize chronic disease burden."
+  },
+  {
+    "variable": "Diabetes mellitus diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the woman had diagnosed diabetes before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden affecting infection risk and prescribing"
+    ],
+    "rationale": "Diabetes is a particularly relevant comorbidity for UTI risk, recurrence, and resistant infection and is typically identifiable from coded records."
+  },
+  {
+    "variable": "Chronic kidney disease diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the woman had diagnosed chronic kidney disease before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden affecting infection risk and prescribing"
+    ],
+    "rationale": "Kidney disease affects infection risk, antibiotic choice, and prophylaxis decisions and is usually derivable from coded diagnoses."
+  },
+  {
+    "variable": "Care-home residence",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the woman resided in a care home before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "In SAIL, residence in a care home may be derivable through linked address or residence information and is relevant to both antibiotic exposure and resistance risk."
+  },
+  {
+    "variable": "Number of systemic antibiotic prescriptions in prior 12 months",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of all systemic antibiotic prescriptions issued to the woman in the 12 months before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior antibiotic exposure"
+    ],
+    "rationale": "Prior antibiotic exposure is a key driver of resistance and strongly related to future prophylactic prescribing; prescribing records should support this derivation."
+  },
+  {
+    "variable": "Number of UTI antibiotic prescriptions in prior 12 months",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of antibiotic prescriptions issued for treatment of UTI in the 12 months before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior antibiotic exposure",
+      "Baseline propensity for recurrent UTI severity"
+    ],
+    "rationale": "This more specifically captures treatment burden for recurrent UTI and resulting selection pressure for resistance."
+  },
+  {
+    "variable": "Prior urine culture with resistant isolate",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the woman had any urine culture before prophylactic antibiotic initiation showing resistance of a urinary pathogen to at least one tested antibiotic",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior urinary pathogen resistance history"
+    ],
+    "rationale": "If microbiology linkage is present in SAIL, prior resistant isolates can be identified and are direct predictors of both prophylaxis choice and future resistance."
+  },
+  {
+    "variable": "Number of general practice consultations in prior 12 months",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of the woman's primary care consultations in the 12 months before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Healthcare utilization"
+    ],
+    "rationale": "Consultation frequency captures healthcare-seeking and opportunity for both prescribing and microbiological testing."
+  },
+  {
+    "variable": "Number of urine cultures performed in prior 12 months",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of urine specimens from the woman sent for microbiological culture before prophylactic antibiotic initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Healthcare utilization"
+    ],
+    "rationale": "Testing intensity affects detection of resistance and is associated with clinical severity and management style."
+  }
+]

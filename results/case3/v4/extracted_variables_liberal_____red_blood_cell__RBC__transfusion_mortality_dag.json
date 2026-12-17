@@ -1,0 +1,258 @@
+[
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "roles": [
+      "treatment"
+    ],
+    "knowledge_card": "Type: treatment exposure/strategy. A liberal red blood cell transfusion exposure refers to receipt of, assignment to, or definition of a transfusion strategy in which red blood cells are administered at a higher hemoglobin threshold or earlier than under a restrictive strategy. In this PECO, it is the study treatment anchor and includes equivalent phrasing such as liberal transfusion strategy.",
+    "source_passages": [
+      "To assess the incremental cost and cost-effectiveness of a restrictive versus a liberal red blood cell transfusion threshold after cardiac surgery.",
+      "To compare the effects of erythropoietin and two transfusion thresholds (7 and 10 g/dl) on neurological recovery after TBI.",
+      "Eligible patients were randomly assigned in a 1:1 ratio to 1 of 2 transfusion strategies: a restrictive group (transfusion triggered at hemoglobin <7 g/dL) or a liberal group (transfusion triggered at hemoglobin <9 g/dL)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621",
+      "25058216",
+      "40525290"
+    ],
+    "frequency": 3,
+    "construct": "liberal red blood cell transfusion strategy",
+    "person": "subject"
+  },
+  {
+    "variable": "mortality",
+    "roles": [
+      "outcome"
+    ],
+    "knowledge_card": "Type: quantitative concept. Description: Mortality refers to all deaths occurring or reported within a given population, often measured over a specific period of time. In medicine and public health, it is used to describe the frequency or rate of death associated with a disease, condition, or population.",
+    "source_passages": [
+      "However, analyses of a secondary outcome, mortality at 90 days, found a borderline significant difference between the groups (4.2% of patients in the restrictive group died vs 2.6% of patients in the liberal group, p=0.045) creating uncertainty about recommending restrictive transfusion after cardiac surgery.",
+      "The three primary safety outcomes for the transfusion threshold comparison were mortality, the incidence of Adult Respiratory Distress Syndrome (ARDS), and the incidence of infections (total number of incidences of pneumonia, bacteremia, urinary tract infection, and ventriculitis).",
+      "The secondary outcomes mirrored those of the main study and included: 28-day mortality; distribution of GOS-E in the restrictive and in the liberal group; ICU and hospital length of stay; incidence of organ failure, evaluated through daily assessment of Sequential Organ Failure Assessment score and composite outcome, defined as the 28-day occurrence of death and/or organ failure."
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621",
+      "25058216",
+      "40525290"
+    ],
+    "frequency": 3,
+    "construct": "mortality",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline haemoglobin",
+    "roles": [
+      "covariate",
+      "selection_variable",
+      "treatment_definition"
+    ],
+    "knowledge_card": "Type: laboratory measurement. Description: Hemoglobin concentration measured at baseline before subsequent changes occur. In this PECO, it includes perioperative or postoperative baseline hemoglobin used for eligibility, treatment definition, or risk adjustment. Hemoglobin is the oxygen-carrying protein in red blood cells, and this value reflects baseline anemia status and transfusion threshold context.",
+    "source_passages": [
+      "2003 patients aged >16 years undergoing non-emergency cardiac surgery with a postoperative haemoglobin of <9 g/dL.",
+      "Restrictive (transfuse if haemoglobin <7.5 g/dL) or liberal (transfuse if haemoglobin <9 g/dL) threshold during hospitalisation after surgery.",
+      "Demographic and Injury Characteristics of Patients\nED Hemoglobin (g/dl), median (25th-75th)",
+      "Patients were eligible for inclusion if they had a Glasgow Coma Scale (GCS) score of ≤13, an anticipated ICU stay of at least 3 days, and a hemoglobin level ≤9 g/dL (measured by a validated point-of-care test) within 10 days after the initial injury.",
+      "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission."
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621",
+      "25058216",
+      "40525290"
+    ],
+    "frequency": 3,
+    "construct": "baseline haemoglobin",
+    "person": "subject"
+  },
+  {
+    "variable": "age",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: demographic characteristic. Description: Age is the length of time a patient has lived since birth. In this ICU cardiovascular population, it represents the patient's age at study entry or eligibility assessment and is used as a baseline patient characteristic for selection and risk adjustment because prognosis, treatment decisions, and mortality risk vary by age.",
+    "source_passages": [
+      "Age at operation (<75 vs ≥75 years);",
+      "Baseline information on age, gender, and type and severity of injury were obtained on admission.\nDemographic and Injury Characteristics of Patients\nAge, median (25th-75th)",
+      "The TRAIN study enrolled adult patients (aged ≥18 years) admitted to the ICU with traumatic brain injury, subarachnoid hemorrhage, or ICH within the first 10 days following injury.",
+      "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents."
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621",
+      "25058216",
+      "40525290"
+    ],
+    "frequency": 3,
+    "construct": "age",
+    "person": "subject"
+  },
+  {
+    "variable": "sex",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: organism attribute / demographic characteristic. Sex refers to the biological classification of an organism based on the totality of reproductive structures, functions, phenotype, and genotype that distinguish male and female organisms. In clinical and research settings, sex is used as a baseline characteristic because it can influence physiology, disease risk, presentation, and treatment response.",
+    "source_passages": [
+      "Sex (males vs females);",
+      "Baseline information on age, gender, and type and severity of injury were obtained on admission.\nDemographic and Injury Characteristics of Patients\nGender, n (%)",
+      "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents."
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621",
+      "25058216",
+      "40525290"
+    ],
+    "frequency": 3,
+    "construct": "sex",
+    "person": "subject"
+  },
+  {
+    "variable": "diagnosis of pre-existing disease",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: disease category. Description: A category of diseases or medical conditions that were already present before the current ICU care episode or study baseline. It captures prior diagnosed illness/comorbidity status that may influence eligibility, treatment decisions, and prognosis, rather than any one specific disease.",
+    "source_passages": [
+      "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease.",
+      "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents."
+    ],
+    "children": [
+      "diagnosis of diabetes",
+      "diagnosis of lung disease",
+      "diagnosis of renal impairment"
+    ],
+    "paper_ids": [
+      "25058216",
+      "40525290",
+      "27481621"
+    ],
+    "frequency": 3,
+    "construct": "pre-existing disease",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline non-emergency cardiac surgery",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: procedure context. Description: Non-emergency cardiac surgery indicates that the patient is undergoing or eligible for a planned or non-emergent heart operation rather than an emergency life-saving procedure. It describes the urgency and clinical context of the cardiac operation at baseline, not the specific operation category.",
+    "source_passages": [
+      "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16 years having non-emergency cardiac surgery, whose Hb dropped to <9 g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5 g/dL) or a liberal threshold (transfuse if Hb<9 g/dL)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621"
+    ],
+    "frequency": 1,
+    "construct": "baseline non-emergency cardiac surgery",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline cardiac procedure type",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: procedure classification. Description: Cardiac procedure type refers to the category of heart-related procedure performed, such as coronary artery bypass grafting, valve surgery, catheter-based intervention, or device implantation. In this ICU cardiovascular population, it captures the specific kind of cardiac procedure associated with the patient's baseline clinical episode.",
+    "source_passages": [
+      "Subgroup analyses were conducted to investigate whether cost-effectiveness results varied between the prespecified participant subgroups used for the effectiveness analyses:",
+      "Resource use per participant to 3 months from surgery"
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621"
+    ],
+    "frequency": 1,
+    "construct": "baseline cardiac procedure type",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline EQ-5D result",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: patient-reported outcome measure. Description: Baseline EQ-5D result is the patient's initial score or health profile on the EQ-5D questionnaire, recorded at or before the start of ICU care. It measures baseline health-related quality of life across domains including mobility, self-care, usual activities, pain/discomfort, and anxiety/depression.",
+    "source_passages": [
+      "The analysis of QALYs required baseline utility to be modelled as a covariate; the correlation between baseline and 3-month EQ-5D-3L utilities was assumed to be ≥0.3."
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621"
+    ],
+    "frequency": 1,
+    "construct": "baseline health-related quality of life",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline ventricular function",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: cardiac function measurement. Description: Baseline ventricular function is the pre-treatment assessment of how well a cardiac ventricle, usually the left ventricle, fills and pumps blood at the initial evaluation. It reflects cardiac performance at baseline and is used to characterize underlying cardiovascular status before subsequent care or outcomes.",
+    "source_passages": [
+      "Preoperative ventricular function (good vs moderate or poor)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621"
+    ],
+    "frequency": 1,
+    "construct": "baseline ventricular function",
+    "person": "subject"
+  },
+  {
+    "variable": "hospitalisation",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: health care activity. Description: Hospitalisation is the event or state of being admitted to a hospital for inpatient care during the current illness episode. It refers to the occurrence of hospital admission itself, not the duration of that admission.",
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621"
+    ],
+    "frequency": 1,
+    "construct": "hospitalisation",
+    "person": "subject"
+  },
+  {
+    "variable": "other healthcare contact",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: health care activity. Description: Other healthcare contact refers to an interaction or encounter between a patient and healthcare services that does not fall into a more specific predefined category. It is an administrative or clinical classification term used to record healthcare-related contact rather than a disease, symptom, or procedure.",
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621"
+    ],
+    "frequency": 1,
+    "construct": "other healthcare contact",
+    "person": "subject"
+  },
+  {
+    "variable": "ethnicity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: population group / demographic characteristic. Description: Ethnicity refers to a group of people who share a common cultural heritage, traditions, or social background that distinguishes them from other groups. In medicine and research, ethnicity is used as a demographic variable to describe populations and study differences in health, risk factors, and outcomes.",
+    "source_passages": [
+      "Race/ethnicity was also collected as a baseline factor that might affect access to rehabilitation and other resources that could contribute to improved outcome.\nDemographic and Injury Characteristics of Patients\nRace/Ethnicity, n (%)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "25058216"
+    ],
+    "frequency": 1,
+    "construct": "ethnicity",
+    "person": "subject"
+  }
+]

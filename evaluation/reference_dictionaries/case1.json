@@ -1,0 +1,144 @@
+{
+  "case": "I",
+  "research_question": "Estimate the effect of prophylactic antibiotic use on antibiotic resistance in women with rUTIs.",
+  "reference_study": "Sanyaolu L, et al. Prophylactic antibiotics to prevent recurrent urinary tract infections and risk of antibiotic resistance: target trial emulation with the SAIL Databank. Lancet Obstet Gynaecol Womens Health 2026;2:e209-e217. doi:10.1016/S3050-5038(25)00178-5",
+  "notes": [
+    "Derived only from the reference study (main text, Table 1, Figure 1). Its appendix (pp 4-5, 12-13: DAG, minimal adjustment set) and the code lists of its reference 4 were not available when this dictionary was drafted.",
+    "Index date: the date the rUTI definition was first met. Baseline look-back: 12 months before the index date unless stated.",
+    "Definitions state the construct (what is measured, for whom, and when relative to study entry) in the reference study's words; how the study measured or coded it (look-back window, data source, codes, categories, instrument) is in 'measurement', which is a record only and is not shown to the harmonisation judge. Aliases are other names for the construct, from the reference study's wording or the variable's own name, and carry no measurement detail."
+  ],
+  "variables": [
+    {
+      "name": "Age",
+      "aliases": ["baseline age", "age at study entry"],
+      "role": "confounder",
+      "definition": "Age at study entry (index date).",
+      "measurement": "Continuous, entered as linear and quadratic terms in the weighting model; adults aged 18 years or older (inclusion criterion).",
+      "constituents": [],
+      "source": "Methods (eligibility; statistical analysis); Table 1"
+    },
+    {
+      "name": "Sex",
+      "aliases": ["biological sex"],
+      "role": "eligibility",
+      "definition": "Sex; the study includes women only.",
+      "measurement": "Recorded as female in the Welsh Demographic Service Dataset; inclusion criterion.",
+      "constituents": [],
+      "source": "Methods (eligibility)"
+    },
+    {
+      "name": "Diagnosis of rUTIs",
+      "aliases": ["diagnosis of recurrent urinary tract infections", "recurrent urinary tract infection diagnosis", "recurrent uti diagnosis"],
+      "role": "eligibility",
+      "definition": "Recurrent urinary tract infections: two or more acute UTIs within 6 months, or three or more within 12 months. The date the definition is first met is the index date.",
+      "measurement": "Inclusion criterion; defines the index date. An acute UTI is a UTI Read code with a UTI-related antibiotic on the same day in primary care, or a UTI-related ICD-10 code during a hospital admission; UTIs coded within 28 days of each other count as one episode.",
+      "constituents": [],
+      "source": "Methods (eligibility; definitions)"
+    },
+    {
+      "name": "Urinary tract catheterisation",
+      "aliases": ["urinary tract catheterization", "urinary catheterisation", "urinary catheterization"],
+      "role": "eligibility",
+      "definition": "Evidence of urinary catheter use before study entry.",
+      "measurement": "Exclusion criterion.",
+      "constituents": [],
+      "source": "Methods (exclusion criteria); Figure 1"
+    },
+    {
+      "name": "Ethnic group",
+      "aliases": ["ethnicity", "race and ethnicity"],
+      "role": "potential confounder (in the DAG; left out of the final model because 33% were missing)",
+      "definition": "Ethnic group.",
+      "measurement": "White, Mixed, Asian, Black, Other.",
+      "constituents": [],
+      "source": "Methods (statistical analysis); Table 1"
+    },
+    {
+      "name": "Frailty",
+      "aliases": ["frailty status"],
+      "role": "confounder",
+      "definition": "Frailty at study entry.",
+      "measurement": "Electronic frailty index (eFI): fit, mild, moderate or severe frailty.",
+      "constituents": [],
+      "source": "Methods (potential confounders); Table 1"
+    },
+    {
+      "name": "General Practice antibiotic prescribing rate",
+      "aliases": ["gp antibiotic prescribing rate", "practice antibiotic prescribing rate"],
+      "role": "confounder",
+      "definition": "Antibiotic prescribing rate of the woman's general practice.",
+      "measurement": "Continuous, entered as linear and quadratic terms.",
+      "constituents": [],
+      "source": "Methods (potential confounders; statistical analysis)"
+    },
+    {
+      "name": "Immunosuppression",
+      "aliases": ["immunocompromised status", "immune suppression"],
+      "role": "confounder",
+      "definition": "Evidence of immunosuppression before the index date.",
+      "measurement": "Yes or no.",
+      "constituents": [],
+      "source": "Methods (potential confounders); Table 1"
+    },
+    {
+      "name": "Co-morbidities",
+      "aliases": ["comorbidities", "comorbidity"],
+      "role": "confounder",
+      "definition": "Recorded comorbid conditions; the study refers to its reference 4 for their definitions.",
+      "measurement": "Each condition yes or no.",
+      "constituents": [
+        {"name": "Diabetes", "source": "Methods (potential confounders); Table 1"},
+        {"name": "Urinary tract stone", "source": "Methods (potential confounders: evidence of a urinary tract stone); Table 1"},
+        {"name": "Urinary tract structural abnormality", "source": "Methods (potential confounders: evidence of a urinary tract abnormality); Table 1"},
+        {"name": "Chronic kidney disease", "source": "Table 1 only"},
+        {"name": "Dementia", "source": "Table 1 only"}
+      ],
+      "source": "Methods (potential confounders); Table 1"
+    },
+    {
+      "name": "Social deprivation",
+      "aliases": ["socioeconomic deprivation", "deprivation", "social deprivation index"],
+      "role": "confounder",
+      "definition": "Area-level social deprivation.",
+      "measurement": "Welsh Index of Multiple Deprivation (WIMD) quintile, 1 (most deprived) to 5 (least deprived).",
+      "constituents": [],
+      "source": "Methods (potential confounders); Table 1"
+    },
+    {
+      "name": "UTI-related hospitalisation (at baseline)",
+      "aliases": ["baseline uti-related hospitalisation", "uti related hospitalisation at baseline", "baseline uti hospitalization", "prior uti related hospitalisation"],
+      "role": "confounder",
+      "definition": "UTI-related hospitalisations before the index date.",
+      "measurement": "Count in the 12 months before the index date, entered as linear and quadratic terms.",
+      "constituents": [],
+      "source": "Methods (potential confounders; statistical analysis)"
+    },
+    {
+      "name": "UTI antibiotic exposure / UTIs (at baseline)",
+      "aliases": ["uti antibiotic exposure or utis at baseline", "baseline uti antibiotic exposure", "baseline utis", "utis at baseline", "general practice diagnosed and treated utis", "total urinary tract infections before study entry"],
+      "role": "confounder",
+      "definition": "Urinary tract infections before the index date.",
+      "measurement": "Count of UTIs diagnosed and treated in general practice (a UTI Read code with a UTI-related antibiotic on the same day) in the 12 months before the index date, entered as linear and quadratic terms; reported as total UTIs in the 12 months before study entry.",
+      "constituents": [],
+      "source": "Methods (potential confounders; statistical analysis); Table 1"
+    },
+    {
+      "name": "Urine growth at study entry",
+      "aliases": ["baseline urine growth", "baseline urine culture growth", "bacterial growth on urine culture", "most recent urine culture result"],
+      "role": "confounder",
+      "definition": "Bacterial growth in the urine before the index date.",
+      "measurement": "Urine culture: result of the most recent urine culture in the 12 months before the index date: no growth; growth of 1-2 organisms; mixed or heavy mixed growth; no recent sample.",
+      "constituents": [],
+      "source": "Methods (potential confounders); Table 1"
+    },
+    {
+      "name": "Evidence of urine antibiotic resistance at study entry",
+      "aliases": ["urine antibiotic resistance at study entry", "baseline urine antibiotic resistance", "history of uropathogen antibiotic resistance"],
+      "role": "confounder",
+      "definition": "Evidence of uropathogen antibiotic resistance on urine culture before the index date.",
+      "measurement": "Yes or no; resistance in the 12 months before the index date recorded in the Welsh Results Reports Service, to trimethoprim, nitrofurantoin, cefalexin, amoxicillin, pivmecillinam, fosfomycin, ciprofloxacin or co-amoxiclav (the antibiotics of the study's resistance outcomes).",
+      "constituents": [],
+      "source": "Methods (potential confounders; outcomes); Table 1"
+    }
+  ]
+}

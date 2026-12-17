@@ -1,0 +1,220 @@
+[
+  {
+    "variable": "Cardiovascular disease diagnosis",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Presence of cardiovascular disease in the patient before or at the index ICU admission, defining membership in the target population",
+    "children": [],
+    "supporting_papers": [
+      "26653625",
+      "33497698",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Scotland residence or treatment location in Scotland",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the patient received care within Scotland, defining the geographic target population",
+    "children": [],
+    "supporting_papers": []
+  },
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at or before ICU admission, measured before the transfusion strategy exposure period begins",
+    "children": [],
+    "supporting_papers": [
+      "9971864",
+      "23708168",
+      "26653625",
+      "37952133"
+    ]
+  },
+  {
+    "variable": "Sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient sex recorded before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "33468068",
+      "39826701",
+      "39348705"
+    ]
+  },
+  {
+    "variable": "Baseline hemoglobin concentration",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Hemoglobin level measured before the early-ICU transfusion strategy is initiated, using the last value before or at ICU admission and before post-ICU-admission transfusions",
+    "children": [],
+    "supporting_papers": [
+      "9971864",
+      "33468068",
+      "23708168",
+      "26653625",
+      "37952133",
+      "39348705",
+      "39485351"
+    ]
+  },
+  {
+    "variable": "Acute severity of illness at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Overall physiologic severity measured before the exposure period, at or within the first hours of ICU admission and before post-admission transfusion decisions",
+    "children": [],
+    "supporting_papers": [
+      "9971864",
+      "20940381",
+      "26653625"
+    ]
+  },
+  {
+    "variable": "Cardiovascular disease subtype at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Primary cardiovascular condition prompting ICU care, classified before the transfusion strategy exposure period begins",
+    "children": [],
+    "supporting_papers": [
+      "23708168",
+      "26653625",
+      "37952133",
+      "33497698"
+    ]
+  },
+  {
+    "variable": "History of heart failure",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing heart failure diagnosed before the index ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "20940381",
+      "40135329",
+      "37952133"
+    ]
+  },
+  {
+    "variable": "History of myocardial infarction",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any myocardial infarction diagnosed before the index ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "23708168",
+      "20940381",
+      "37952133",
+      "39826701"
+    ]
+  },
+  {
+    "variable": "Chronic kidney disease severity",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-exposure renal dysfunction status present before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "26653625",
+      "39826701",
+      "37952133",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Diabetes mellitus",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Diabetes diagnosed before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "33468068",
+      "23708168",
+      "20940381",
+      "26653625",
+      "39826701",
+      "37952133"
+    ]
+  },
+  {
+    "variable": "Hypertension",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Hypertension diagnosed before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "33468068",
+      "20940381",
+      "26653625",
+      "39826701",
+      "37952133"
+    ]
+  },
+  {
+    "variable": "Prior coronary revascularization",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "History before ICU admission of percutaneous coronary intervention or coronary artery bypass grafting",
+    "children": [],
+    "supporting_papers": [
+      "23708168",
+      "39826701",
+      "37952133"
+    ]
+  },
+  {
+    "variable": "Active bleeding at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Evidence of ongoing bleeding present before or at ICU admission and before early-ICU transfusion decisions",
+    "children": [],
+    "supporting_papers": [
+      "23708168",
+      "37952133",
+      "39348705",
+      "39485351"
+    ]
+  },
+  {
+    "variable": "Pre-ICU red blood cell transfusion",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any RBC transfusion received before ICU admission or before the start of the early-ICU exposure period",
+    "children": [],
+    "supporting_papers": [
+      "40159118",
+      "39826701",
+      "39485351"
+    ]
+  },
+  {
+    "variable": "Use of invasive mechanical ventilation at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mechanical ventilation already in use before the early-ICU transfusion strategy is applied",
+    "children": [],
+    "supporting_papers": [
+      "9971864",
+      "40159118",
+      "39485351"
+    ]
+  }
+]

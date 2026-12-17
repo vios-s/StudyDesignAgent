@@ -1,0 +1,629 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 8,
+  "reference_total": 14,
+  "method_total": 15,
+  "method_harmonised_total": 13,
+  "recall": 0.571,
+  "precision": 0.615,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Diagnosis of rUTIs",
+    "Urinary tract catheterisation",
+    "Immunosuppression",
+    "Co-morbidities",
+    "UTI antibiotic exposure / UTIs (at baseline)",
+    "Evidence of urine antibiotic resistance at study entry"
+  ],
+  "reference_only": [
+    "Ethnic group",
+    "Frailty",
+    "General Practice antibiotic prescribing rate",
+    "Social deprivation",
+    "UTI-related hospitalisation (at baseline)",
+    "Urine growth at study entry"
+  ],
+  "method_only": [
+    "Time since last UTI episode",
+    "Prior therapeutic antibiotic prescription count",
+    "Care home residence",
+    "Pregnancy status",
+    "Neurogenic bladder diagnosis"
+  ],
+  "rows_for_review": 2,
+  "pair_votes": [
+    {
+      "method_variable": "Age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Chronic kidney disease",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "Diabetes mellitus",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "Female sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Immunosuppression status",
+      "reference_variable": "Immunosuppression",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Prior UTI antibiotic prescription count",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Prior UTI episode count",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Prior resistant urine isolate",
+      "reference_variable": "Evidence of urine antibiotic resistance at study entry",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Recurrent UTI status",
+      "reference_variable": "Diagnosis of rUTIs",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "exact": 1
+      }
+    },
+    {
+      "method_variable": "Time since last UTI episode",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 1,
+      "rules": {
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "Urinary catheter use",
+      "reference_variable": "Urinary tract catheterisation",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "Prior therapeutic antibiotic prescription count",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "runs": 1
+    }
+  ],
+  "judgements": [
+    {
+      "Recurrent UTI status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as diagnosis of recurrent urinary tract infections, expressed as whether the woman meets the rUTI definition before exposure assignment."
+      },
+      "Prior UTI episode count": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of prior UTI episodes is the same baseline UTI-history construct despite different coding from the reference variable."
+      },
+      "Pregnancy status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pregnancy is not represented by any reference variable under the exact, synonym, child, or parent rules."
+      },
+      "Care home residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Care home residence does not match any reference variable by name, definition, or constituent structure."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Female sex": {
+        "matches": {
+          "Sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Female sex is the same person-level sex construct as the reference variable, just restricted to the female category."
+      },
+      "Prior therapeutic antibiotic prescription count": {
+        "matches": {},
+        "unclear": [
+          "UTI antibiotic exposure / UTIs (at baseline)"
+        ],
+        "reason": "This is clearly prior antibiotic use, but the definition does not state whether prescriptions were for UTIs, so its match to the baseline UTI antibiotic exposure construct is uncertain."
+      },
+      "Time since last UTI episode": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Recency of the most recent prior UTI is another measurement of the same baseline prior-UTI construct."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Neurogenic bladder diagnosis": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Neurogenic bladder is not named or included as a constituent of any reference variable."
+      },
+      "Immunosuppression status": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "After normalisation, immunosuppression status is the same variable as Immunosuppression."
+      },
+      "Prior resistant urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "A prior resistant organism in urine microbiology is the same construct as evidence of urine antibiotic resistance before the index date."
+      },
+      "Prior UTI antibiotic prescription count": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of prior antibiotic prescriptions linked to UTI treatment is the same baseline UTI antibiotic exposure construct measured differently."
+      },
+      "Urinary catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Urinary catheter use before study entry is the same construct as urinary tract catheterisation."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-baseline variable aside from minor wording differences about timing."
+      }
+    },
+    {
+      "Prior UTI episode count": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as baseline UTIs before the index/exposure date, differing only in being expressed as a count."
+      },
+      "Immunosuppression status": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "After normalisation, this is the same variable as immunosuppression before study entry."
+      },
+      "Female sex": {
+        "matches": {
+          "Sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Female sex is the same construct as sex for the same person, just fixed to the women-only category."
+      },
+      "Prior resistant urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "A prior resistant organism in urine microbiology is the same underlying construct as baseline evidence of urine antibiotic resistance."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and definition as age at study entry/initiation after normalisation."
+      },
+      "Recurrent UTI status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "Meeting the recurrent UTI definition before exposure assignment is the same construct as diagnosis of rUTIs."
+      },
+      "Time since last UTI episode": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is related to prior UTIs but is not the same construct, nor a stated child or parent of any reference variable."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Urinary catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Urinary catheter use before exposure is the same construct as urinary tract catheterisation before study entry."
+      },
+      "Prior therapeutic antibiotic prescription count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This describes prior non-prophylactic antibiotic prescribing generally and does not match any reference variable exactly, synonymously, or as an explicit child/parent."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Pregnancy status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pregnancy is not represented by any reference variable and is not an explicit child or parent of one."
+      },
+      "Neurogenic bladder diagnosis": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Neurogenic bladder diagnosis is not named or defined as any reference variable or explicit constituent of one."
+      },
+      "Care home residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Care home residence does not correspond to any reference variable under the allowed matching rules."
+      },
+      "Prior UTI antibiotic prescription count": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "UTI-linked antibiotic prescriptions before exposure capture the same baseline UTI/UTI-antibiotic-exposure construct, just measured as a count of treated episodes."
+      }
+    },
+    {
+      "Time since last UTI episode": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is a timing measure since the most recent UTI and is not the same construct as any reference variable, including baseline UTI occurrence/count."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same age-at-baseline construct as the reference variable."
+      },
+      "Immunosuppression status": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "After normalisation, this is the same immunosuppression construct measured before index/exposure assignment."
+      },
+      "Neurogenic bladder diagnosis": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Neurogenic bladder is not listed as a reference variable and is not explicitly a constituent of any composite reference variable."
+      },
+      "Care home residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Care home residence does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "Prior therapeutic antibiotic prescription count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Overall prior non-prophylactic antibiotic prescribing is not the same construct as baseline UTI antibiotic exposure/UTIs, GP prescribing rate, or any other reference variable."
+      },
+      "Female sex": {
+        "matches": {
+          "Sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Female sex is the same person-level sex construct as the reference variable, just restricted to one category."
+      },
+      "Recurrent UTI status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "Meeting the recurrent UTI definition is the same construct as diagnosis of recurrent UTIs."
+      },
+      "Prior UTI antibiotic prescription count": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "UTI-linked antibiotic prescription count is a measure of the same baseline UTI antibiotic exposure construct, allowing different coding/counting under the synonym rule."
+      },
+      "Prior resistant urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "A prior resistant urine isolate is the same construct as evidence of urine antibiotic resistance before the index date."
+      },
+      "Urinary catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Urinary catheter use is the same construct as urinary tract catheterisation before study entry."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus matches the constituent Diabetes within the composite reference variable Co-morbidities."
+      },
+      "Pregnancy status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pregnancy is not represented by any reference variable and is not an explicit constituent of a composite reference variable."
+      },
+      "Prior UTI episode count": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of prior UTI episodes is the same baseline UTI occurrence construct as the reference variable, despite different coding."
+      }
+    },
+    {
+      "Immunosuppression status": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "'Immunosuppression status' is the same construct as reference 'Immunosuppression' after normalising wording, and both refer to pre-index/pre-exposure immunosuppression."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus is a constituent comorbid condition explicitly listed under the composite reference variable 'Co-morbidities'."
+      },
+      "Prior UTI antibiotic prescription count": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same baseline construct of prior UTI-related antibiotic exposure, differing only in coding as a count of prescriptions."
+      },
+      "Urinary catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Urinary catheter use and urinary tract catheterisation have the same definition of prior urinary catheter use."
+      },
+      "Care home residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Care home residence does not meet any exact, synonym, child, or parent rule for the listed reference variables."
+      },
+      "Prior resistant urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "A prior resistant organism from urine microbiology is the same construct as baseline evidence of urine antibiotic resistance."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference both denote age at baseline/study entry."
+      },
+      "Prior UTI episode count": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of prior UTI episodes is the same baseline UTI-history construct as the reference, just measured as a count."
+      },
+      "Pregnancy status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pregnancy status does not match any reference variable by exact name, synonym, child, or parent relation."
+      },
+      "Female sex": {
+        "matches": {
+          "Sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Female sex is the same underlying construct as sex, with the candidate specifying the category present in this women-only study."
+      },
+      "Recurrent UTI status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "Meeting the recurrent UTI definition before exposure assignment is the same construct as diagnosis of rUTIs."
+      },
+      "Time since last UTI episode": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Time since last UTI episode is related to but not the same as any listed reference variable and is neither a child nor parent of one."
+      },
+      "Prior therapeutic antibiotic prescription count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Non-prophylactic systemic antibiotic prescription count is broader than UTI-specific antibiotic exposure and does not explicitly match any reference variable."
+      },
+      "Neurogenic bladder diagnosis": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Neurogenic bladder diagnosis is not listed as a constituent or synonym of any reference variable."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable 'Co-morbidities'."
+      }
+    },
+    {
+      "Time since last UTI episode": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is a timing measure since the most recent UTI and not the same construct as any reference variable, including baseline UTI occurrence/exposure."
+      },
+      "Pregnancy status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pregnancy is not named, aliased, defined, or included as a constituent of any reference variable."
+      },
+      "Neurogenic bladder diagnosis": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Neurogenic bladder is not explicitly a reference variable or stated constituent of any composite reference variable."
+      },
+      "Recurrent UTI status": {
+        "matches": {
+          "Diagnosis of rUTIs": "exact"
+        },
+        "unclear": [],
+        "reason": "Recurrent UTI status is the same construct as diagnosis of recurrent urinary tract infections after normalising wording."
+      },
+      "Care home residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Care home residence does not match any reference variable by exact name, synonym, child, or parent relation."
+      },
+      "Immunosuppression status": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "Immunosuppression status is the same variable as Immunosuppression after normalising the added word status."
+      },
+      "Prior therapeutic antibiotic prescription count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Non-prophylactic antibiotic prescription count is related to but not the same as baseline UTIs or UTI-linked antibiotic exposure, and it is not any other reference variable."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference have the same name and definition apart from minor timing wording."
+      },
+      "Prior resistant urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Any prior resistant organism from a urine sample is the same construct as baseline evidence of urine antibiotic resistance despite different phrasing."
+      },
+      "Female sex": {
+        "matches": {
+          "Sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Female sex is the same construct as Sex for the same person, just coded as the female category only."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Prior UTI antibiotic prescription count": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of prior UTI-linked antibiotic prescriptions is a measure of the same baseline construct of UTI antibiotic exposure, differing only in coding."
+      },
+      "Prior UTI episode count": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of prior UTI episodes is a measure of the same baseline construct of UTIs before study entry, differing only in coding/window detail."
+      },
+      "Urinary catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Urinary catheter use and urinary tract catheterisation denote the same construct before study entry."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus corresponds to Diabetes, which is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      }
+    }
+  ]
+}

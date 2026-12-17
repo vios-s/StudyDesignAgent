@@ -1,0 +1,533 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 6,
+  "reference_total": 14,
+  "method_total": 13,
+  "method_harmonised_total": 12,
+  "recall": 0.429,
+  "precision": 0.5,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Diagnosis of rUTIs",
+    "Immunosuppression",
+    "Co-morbidities",
+    "UTI antibiotic exposure / UTIs (at baseline)"
+  ],
+  "reference_only": [
+    "Urinary tract catheterisation",
+    "Ethnic group",
+    "Frailty",
+    "General Practice antibiotic prescribing rate",
+    "Social deprivation",
+    "UTI-related hospitalisation (at baseline)",
+    "Urine growth at study entry",
+    "Evidence of urine antibiotic resistance at study entry"
+  ],
+  "method_only": [
+    "Time since most recent prior UTI episode",
+    "Number of prior antibiotic prescriptions",
+    "Cumulative duration of prior antibiotic treatment",
+    "Time since most recent antibiotic prescription",
+    "Primary care consultation count",
+    "Urine culture testing history"
+  ],
+  "rows_for_review": 4,
+  "pair_votes": [
+    {
+      "method_variable": "Age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Chronic kidney disease",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "Diabetes mellitus",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "History of recurrent UTI",
+      "reference_variable": "Diagnosis of rUTIs",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Immunosuppression",
+      "reference_variable": "Immunosuppression",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Number of prior UTI episodes",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Time since most recent prior UTI episode",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 2,
+      "rules": {
+        "synonym": 2
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "Urine culture testing history",
+      "reference_variable": "Evidence of urine antibiotic resistance at study entry",
+      "runs": 1
+    },
+    {
+      "method_variable": "Urine culture testing history",
+      "reference_variable": "Urine growth at study entry",
+      "runs": 1
+    }
+  ],
+  "judgements": [
+    {
+      "Immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as the reference variable, with the candidate giving diagnosis and medication-based operationalisations of immunosuppression before the index date."
+      },
+      "Number of prior UTI episodes": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of prior UTI episodes is a measurement/coding variant of baseline UTIs before the index date, which the reference explicitly allows."
+      },
+      "Time since most recent prior UTI episode": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Time since the most recent prior UTI is another way of measuring the same construct of prior UTIs before baseline."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable, both referring to patient sex."
+      },
+      "Number of prior antibiotic prescriptions": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This captures overall prior systemic antibiotic prescribing and does not match any reference variable that is specifically about UTIs, GP-level prescribing, or other listed constructs."
+      },
+      "History of recurrent UTI": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "This refers to the same construct of recurrent urinary tract infection status before or at index, despite using history/evidence wording rather than diagnosis wording."
+      },
+      "Time since most recent antibiotic prescription": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is prior overall antibiotic exposure timing and does not match any listed reference variable exactly or by definition."
+      },
+      "Urine culture testing history": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Having urine culture tests or their frequency is distinct from the reference variables about urine growth or antibiotic resistance results on those cultures."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Primary care consultation count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Consultation frequency is not any listed reference construct and is not a constituent of a listed composite reference variable."
+      },
+      "Cumulative duration of prior antibiotic treatment": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is overall prior antibiotic exposure duration and does not match the listed reference variables."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable, age at or just before the index date."
+      }
+    },
+    {
+      "Number of prior UTI episodes": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of prior UTI episodes is the same construct as baseline UTIs before the index date, differing only in measurement/coding."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "Primary care consultation count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Primary care consultation count does not match any reference variable by exact name, synonymy, or explicit child/parent composition."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "History of recurrent UTI": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both refer to the woman's recurrent UTI status/diagnosis before the index date, despite slightly different wording and operational detail."
+      },
+      "Time since most recent prior UTI episode": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Recency of the last prior UTI is related to but not the same as any reference variable and is not an explicit child or parent of one."
+      },
+      "Time since most recent antibiotic prescription": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Recency of prior antibiotic prescribing does not match any reference variable by definition or explicit composition."
+      },
+      "Number of prior antibiotic prescriptions": {
+        "matches": {},
+        "unclear": [],
+        "reason": "A count of prior antibiotic prescriptions is not the same construct as any listed reference variable and is not an explicit child or parent of one."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Urine culture testing history": {
+        "matches": {},
+        "unclear": [],
+        "reason": "History of urine culture testing is distinct from urine growth or urine antibiotic resistance results and is not an explicit child or parent of any reference variable."
+      },
+      "Immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "Cumulative duration of prior antibiotic treatment": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Total prior antibiotic treatment duration does not match any reference variable by exact name, synonymy, or explicit child/parent composition."
+      }
+    },
+    {
+      "Cumulative duration of prior antibiotic treatment": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is prior systemic antibiotic exposure overall and does not match any reference variable, which are about UTIs, urine findings, demographics, comorbidities, or practice-level prescribing."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same age-at-baseline construct as the reference variable."
+      },
+      "History of recurrent UTI": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "A prior history/evidence of recurrent UTI is the same construct as recurrent UTI diagnosis before the index date."
+      },
+      "Time since most recent prior UTI episode": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Recency of the last UTI episode is not the same construct as baseline UTIs overall and does not match any listed reference variable."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same sex construct as the reference variable."
+      },
+      "Number of prior antibiotic prescriptions": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is prior antibiotic exposure overall rather than UTI count, urine resistance, or any other listed reference construct."
+      },
+      "Urine culture testing history": {
+        "matches": {},
+        "unclear": [
+          "Urine growth at study entry",
+          "Evidence of urine antibiotic resistance at study entry"
+        ],
+        "reason": "Prior urine culture testing is related to but not itself the same as baseline urine growth or resistance, and the definition is too vague to know whether these results are explicitly included."
+      },
+      "Immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same immunosuppression construct as the reference variable."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus matches the Diabetes constituent explicitly listed within the composite reference variable Co-morbidities."
+      },
+      "Time since most recent antibiotic prescription": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This measures recency of antibiotic use and does not match any reference variable provided."
+      },
+      "Primary care consultation count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Healthcare consultation frequency is not the same construct as any listed reference variable, including general practice antibiotic prescribing rate."
+      },
+      "Number of prior UTI episodes": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of prior UTI episodes is the same baseline prior-UTI construct as the reference, differing only in coding/measurement."
+      }
+    },
+    {
+      "Number of prior UTI episodes": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of prior UTI episodes is the same underlying construct as UTIs before the index date, differing only by measurement format."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference name the same construct of immunosuppression before study entry/index date."
+      },
+      "Cumulative duration of prior antibiotic treatment": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is prior systemic antibiotic exposure duration, which is not any reference variable and is not restricted to UTI episodes or GP prescribing rate."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable Age at study entry/index date."
+      },
+      "Time since most recent antibiotic prescription": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Recency of any prior antibiotic prescription is not represented by any reference variable."
+      },
+      "Primary care consultation count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Primary care consultation frequency is not any listed reference variable."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable Sex."
+      },
+      "History of recurrent UTI": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both refer to the same construct of recurrent urinary tract infection status before the index date, despite different wording and ascertainment details."
+      },
+      "Time since most recent prior UTI episode": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is still the same underlying construct of prior UTIs before index date, measured as recency rather than count or presence."
+      },
+      "Number of prior antibiotic prescriptions": {
+        "matches": {},
+        "unclear": [],
+        "reason": "A count of prior systemic antibiotic prescriptions is not equivalent to any listed reference variable."
+      },
+      "Urine culture testing history": {
+        "matches": {},
+        "unclear": [],
+        "reason": "History of urine culture testing is distinct from urine culture growth results or antibiotic resistance findings and does not match any reference variable."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      }
+    },
+    {
+      "History of recurrent UTI": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "This denotes the same construct as recurrent UTI diagnosis/status before index, even if operationalised from prior diagnoses or treated episodes rather than the exact study rule date."
+      },
+      "Immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same variable name and definition as the reference after normalisation, with diagnosis and medication use as operational details."
+      },
+      "Time since most recent prior UTI episode": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is a timing measure about prior UTIs and does not equal, synonymise, or explicitly compose any reference variable."
+      },
+      "Urine culture testing history": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Testing history concerns whether or how often cultures were performed, which is distinct from urine growth or urine antibiotic resistance results and does not explicitly include them as constituents."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Number of prior antibiotic prescriptions": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is overall prior antibiotic prescribing count and does not match the GP prescribing rate or the baseline UTI/UTI-antibiotic-exposure reference as defined."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-study-entry construct after normalisation."
+      },
+      "Primary care consultation count": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Consultation count is not the same as any reference variable and is not an explicit constituent of a composite reference."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and definition as the reference variable after normalisation."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus corresponds to Diabetes, which is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Cumulative duration of prior antibiotic treatment": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Total prior antibiotic-treatment duration is distinct from all reference variables and does not explicitly specify any of them as constituents."
+      },
+      "Number of prior UTI episodes": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same underlying construct of UTIs before index date, measured here as a count rather than as a generic baseline history variable."
+      },
+      "Time since most recent antibiotic prescription": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Recency of any antibiotic prescription is not the same as any reference variable and does not explicitly compose one."
+      }
+    }
+  ]
+}

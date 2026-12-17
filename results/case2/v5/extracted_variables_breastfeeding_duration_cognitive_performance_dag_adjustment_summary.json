@@ -1,0 +1,204 @@
+{
+  "adjustment_set": [
+    "baseline maternal IQ",
+    "baseline paternal occupation",
+    "baseline residence",
+    "diagnosis of maternal depression",
+    "baseline social class",
+    "baseline maternal height",
+    "ethnicity",
+    "gestational age at birth",
+    "birth order",
+    "maternal ethnicity",
+    "baseline number of older sibling",
+    "birth weight",
+    "baseline household income",
+    "baseline parental age",
+    "baseline maternal BMI",
+    "baseline parental education",
+    "sex",
+    "birth weight for gestational age",
+    "baseline parental marital status",
+    "baseline maternal employment status"
+  ],
+  "eligibility_variables": [
+    "baseline age"
+  ],
+  "hidden_variables": [
+    "diagnosis of maternal pre-eclampsia",
+    "Apgar score"
+  ],
+  "assumptions": [
+    {
+      "variable": "baseline smoking during pregnancy",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline smoking during pregnancy' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline smoking during pregnancy' is negligible."
+    },
+    {
+      "variable": "baseline maternal folic acid intake",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline maternal folic acid intake' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline maternal folic acid intake' is negligible."
+    },
+    {
+      "variable": "diagnosis of maternal pre-pregnancy diabetes",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'diagnosis of maternal pre-pregnancy diabetes' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'diagnosis of maternal pre-pregnancy diabetes' is negligible."
+    },
+    {
+      "variable": "baseline maternal passive smoking",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline maternal passive smoking' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline maternal passive smoking' is negligible."
+    },
+    {
+      "variable": "baseline household head occupation",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline household head occupation' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline household head occupation' is negligible."
+    },
+    {
+      "variable": "baseline maternal mid-upper arm circumference",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline maternal mid-upper arm circumference' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline maternal mid-upper arm circumference' is negligible."
+    },
+    {
+      "variable": "birth head circumference",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'birth head circumference' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'birth head circumference' is negligible."
+    },
+    {
+      "variable": "diagnosis of fetal distress",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'diagnosis of fetal distress' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'diagnosis of fetal distress' is negligible."
+    }
+  ],
+  "refinement_log": [
+    {
+      "variable": "baseline smoking during pregnancy",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "diagnosis of maternal pre-eclampsia",
+      "action": "hidden",
+      "new_adjustment_set": [
+        "baseline maternal IQ",
+        "baseline paternal occupation",
+        "baseline residence",
+        "diagnosis of maternal depression",
+        "baseline maternal folic acid intake",
+        "diagnosis of maternal pre-pregnancy diabetes",
+        "baseline social class",
+        "baseline maternal height",
+        "ethnicity",
+        "baseline maternal passive smoking",
+        "gestational age at birth",
+        "birth order",
+        "baseline household head occupation",
+        "baseline maternal mid-upper arm circumference",
+        "Apgar score",
+        "maternal ethnicity",
+        "baseline number of older sibling",
+        "birth weight",
+        "baseline household income",
+        "baseline parental age",
+        "mode of delivery",
+        "baseline maternal BMI",
+        "baseline parental education",
+        "sex",
+        "birth weight for gestational age",
+        "baseline parental marital status",
+        "diagnosis of fetal distress",
+        "baseline maternal employment status"
+      ]
+    },
+    {
+      "variable": "baseline maternal folic acid intake",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "diagnosis of maternal pre-pregnancy diabetes",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline maternal passive smoking",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline household head occupation",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline maternal mid-upper arm circumference",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "Apgar score",
+      "action": "hidden",
+      "new_adjustment_set": [
+        "baseline maternal IQ",
+        "baseline paternal occupation",
+        "baseline residence",
+        "diagnosis of maternal depression",
+        "baseline social class",
+        "baseline maternal height",
+        "birth head circumference",
+        "ethnicity",
+        "gestational age at birth",
+        "birth order",
+        "maternal ethnicity",
+        "baseline number of older sibling",
+        "birth weight",
+        "baseline household income",
+        "baseline parental age",
+        "baseline maternal BMI",
+        "baseline parental education",
+        "sex",
+        "birth weight for gestational age",
+        "baseline parental marital status",
+        "diagnosis of fetal distress",
+        "baseline maternal employment status"
+      ]
+    },
+    {
+      "variable": "birth head circumference",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "diagnosis of fetal distress",
+      "action": "assumed_not_found"
+    }
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "baseline maternal IQ": "derivable",
+    "baseline paternal occupation": "direct_match",
+    "baseline residence": "direct_match",
+    "diagnosis of maternal depression": "derivable",
+    "baseline smoking during pregnancy": "not_found",
+    "diagnosis of maternal pre-eclampsia": "not_found",
+    "diagnosis of maternal pre-pregnancy diabetes": "not_found",
+    "baseline social class": "direct_match",
+    "ethnicity": "direct_match",
+    "gestational age at birth": "direct_match",
+    "birth order": "derivable",
+    "baseline household head occupation": "not_found",
+    "Apgar score": "not_found",
+    "maternal ethnicity": "derivable",
+    "baseline number of older sibling": "derivable",
+    "birth weight": "direct_match",
+    "baseline household income": "direct_match",
+    "baseline parental age": "direct_match",
+    "mode of delivery": "not_found",
+    "baseline maternal BMI": "derivable",
+    "baseline parental education": "direct_match",
+    "sex": "direct_match",
+    "baseline parental marital status": "direct_match",
+    "baseline maternal employment status": "derivable",
+    "baseline age": "direct_match",
+    "baseline maternal folic acid intake": "not_found",
+    "baseline maternal height": "derivable",
+    "baseline maternal passive smoking": "not_found",
+    "baseline maternal mid-upper arm circumference": "not_found",
+    "birth weight for gestational age": "derivable",
+    "diagnosis of fetal distress": "not_found",
+    "birth head circumference": "not_found"
+  }
+}

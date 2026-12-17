@@ -1,0 +1,142 @@
+[
+  {
+    "variable": "Child age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Child's age at the time cognitive performance is assessed, restricted to youths",
+    "children": [],
+    "supporting_papers": []
+  },
+  {
+    "variable": "Country",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Country of residence of the child, restricted to China",
+    "children": [],
+    "supporting_papers": []
+  },
+  {
+    "variable": "Maternal cognitive ability",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's general cognitive ability measured before or independent of the child's breastfeeding exposure",
+    "children": [],
+    "supporting_papers": [
+      "25433771",
+      "20035247",
+      "25646330",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's highest educational attainment before the child's breastfeeding exposure",
+    "children": [],
+    "supporting_papers": [
+      "25433771",
+      "19946010",
+      "20035247",
+      "25646330",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Household socioeconomic status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Family socioeconomic resources during pregnancy or infancy, before breastfeeding duration is determined",
+    "children": [],
+    "supporting_papers": [
+      "25433771",
+      "19946010",
+      "20035247",
+      "25646330",
+      "22716898",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Maternal age at childbirth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's age when the child was born",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Parity",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of previous live births the mother had before the index child was born",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Child's sex at birth",
+    "children": [],
+    "supporting_papers": [
+      "25433771",
+      "19946010",
+      "31831094",
+      "36573637",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Gestational age at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Duration of pregnancy for the child, measured at birth",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "20035247",
+      "36573637"
+    ]
+  },
+  {
+    "variable": "Birth weight",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Child's weight at birth",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "36573637",
+      "22716898"
+    ]
+  },
+  {
+    "variable": "Urban or rural residence in childhood",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the child lives in an urban or rural area during childhood, reflecting social context preceding cognitive assessment and correlated with infant feeding norms",
+    "children": [],
+    "supporting_papers": [
+      "25433771",
+      "19946010"
+    ]
+  }
+]

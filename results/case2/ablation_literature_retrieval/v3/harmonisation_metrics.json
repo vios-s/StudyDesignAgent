@@ -1,0 +1,696 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 9,
+  "reference_total": 13,
+  "method_total": 17,
+  "method_harmonised_total": 15,
+  "recall": 0.692,
+  "precision": 0.6,
+  "matched_reference_variables": [
+    "Age",
+    "Child sex",
+    "Gestational age",
+    "Birth order",
+    "Maternal age",
+    "Maternal education",
+    "Paternal education",
+    "Household income",
+    "Residence"
+  ],
+  "reference_only": [
+    "Child ethnicity",
+    "Birth year",
+    "Paternal age",
+    "Cooking fuel"
+  ],
+  "method_only": [
+    "Maternal cognitive ability proxy",
+    "Parental occupation status",
+    "Birth weight",
+    "Maternal smoking during pregnancy",
+    "Home cognitive stimulation proxy",
+    "Country of residence"
+  ],
+  "rows_for_review": 2,
+  "pair_votes": [
+    {
+      "method_variable": "Birth order",
+      "reference_variable": "Birth order",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Child age at cognitive assessment",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Child sex",
+      "reference_variable": "Child sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Gestational age at birth",
+      "reference_variable": "Gestational age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Household income per capita",
+      "reference_variable": "Household income",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "exact": 2
+      }
+    },
+    {
+      "method_variable": "Maternal age at child's birth",
+      "reference_variable": "Maternal age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Maternal cognitive ability proxy",
+      "reference_variable": "Maternal education",
+      "votes": 2,
+      "rules": {
+        "parent": 2
+      }
+    },
+    {
+      "method_variable": "Maternal education level",
+      "reference_variable": "Maternal education",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Parity",
+      "reference_variable": "Birth order",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "Paternal education level",
+      "reference_variable": "Paternal education",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Urban or rural residence",
+      "reference_variable": "Residence",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Youth age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 4,
+        "synonym": 1
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "Maternal cognitive ability proxy",
+      "reference_variable": "Maternal education",
+      "runs": 1
+    }
+  ],
+  "judgements": [
+    {
+      "Maternal education level": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Maternal education level is the same construct as maternal educational attainment after normalisation of wording."
+      },
+      "Paternal education level": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Paternal education level is the same construct as paternal educational attainment after normalisation of wording."
+      },
+      "Gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "Gestational age at birth is the same variable as gestational age at birth after normalisation."
+      },
+      "Birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable Birth order."
+      },
+      "Maternal age at child's birth": {
+        "matches": {
+          "Maternal age": "exact"
+        },
+        "unclear": [],
+        "reason": "Maternal age at child's birth is the same construct as mother's age at the youth's birth."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable Child sex."
+      },
+      "Household income per capita": {
+        "matches": {
+          "Household income": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both refer to household income scaled per household member, with only timing of measurement differing."
+      },
+      "Maternal cognitive ability proxy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This candidate concerns maternal cognitive ability proxies and does not match any reference variable by exactness, synonymy, child, or parent relation."
+      },
+      "Urban or rural residence": {
+        "matches": {
+          "Residence": "exact"
+        },
+        "unclear": [],
+        "reason": "Urban or rural residence is the same construct as residence after normalisation and matches the reference definition."
+      },
+      "Youth age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Youth age is the same construct as age at assessment after normalisation."
+      },
+      "Parity": {
+        "matches": {
+          "Birth order": "synonym"
+        },
+        "unclear": [],
+        "reason": "Number of prior live births before the index child determines the child's birth order, so these are the same construct coded differently."
+      },
+      "Birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight does not match any reference variable under the allowed rules."
+      },
+      "Parental occupation status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental occupation status is not any listed reference variable and does not explicitly contain one as a constituent."
+      },
+      "Maternal smoking during pregnancy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal smoking during pregnancy does not match any reference variable under the allowed rules."
+      },
+      "Home cognitive stimulation proxy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Home cognitive stimulation proxy is not represented among the reference variables and has no supported child or parent relation to them."
+      },
+      "Child age at cognitive assessment": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Child age at cognitive assessment is the same construct as age of the youth at the cognitive assessment."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence is a different construct from the listed residence variable, which is urban versus rural within household location."
+      }
+    },
+    {
+      "Youth age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "'Youth age' denotes the same construct as age of the youth at cognitive assessment, differing only in wording and candidate definition context."
+      },
+      "Parity": {
+        "matches": {
+          "Birth order": "synonym"
+        },
+        "unclear": [],
+        "reason": "Given the definition as number of prior live births before the index child, parity identifies the child's birth order for the same mother."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference have the same normalized name and definition."
+      },
+      "Paternal education level": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "After normalization, 'Paternal education level' matches paternal educational attainment exactly."
+      },
+      "Maternal education level": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "After normalization, 'Maternal education level' matches maternal educational attainment exactly."
+      },
+      "Parental occupation status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental occupation status is not the same as, nor explicitly composed of, any reference variable."
+      },
+      "Child age at cognitive assessment": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as age of the youth at assessment."
+      },
+      "Maternal cognitive ability proxy": {
+        "matches": {
+          "Maternal education": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite explicitly includes maternal years of schooling, which matches maternal education, so the candidate is a parent of that reference variable."
+      },
+      "Birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference have the same name and definition."
+      },
+      "Urban or rural residence": {
+        "matches": {
+          "Residence": "exact"
+        },
+        "unclear": [],
+        "reason": "Urban/rural residence is the same construct as the reference residence variable after normalization."
+      },
+      "Home cognitive stimulation proxy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This proxy does not match any reference variable by exactness, synonymy, child, or parent relation."
+      },
+      "Household income per capita": {
+        "matches": {
+          "Household income": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same construct as annual household income per capita, differing only in minor wording and timing detail."
+      },
+      "Maternal age at child's birth": {
+        "matches": {
+          "Maternal age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as mother's age at the youth's birth."
+      },
+      "Gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as gestational age at birth in the reference list."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence is distinct from the listed reference variables and is not an explicit composite relation with any of them."
+      },
+      "Birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight does not match any reference variable in the dictionary."
+      },
+      "Maternal smoking during pregnancy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal smoking during pregnancy does not match any reference variable in the dictionary."
+      }
+    },
+    {
+      "Parity": {
+        "matches": {
+          "Birth order": "synonym"
+        },
+        "unclear": [],
+        "reason": "Parity here is defined as the number of prior live births before the index child, which is the same construct as the child's birth order."
+      },
+      "Child age at cognitive assessment": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as age of the youth at the cognitive assessment, differing only by phrasing."
+      },
+      "Home cognitive stimulation proxy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This candidate describes home stimulation measures that do not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "Birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable."
+      },
+      "Maternal cognitive ability proxy": {
+        "matches": {},
+        "unclear": [
+          "Maternal education"
+        ],
+        "reason": "This composite proxy includes maternal years of schooling, which could specify maternal education, but the definition is too vague to determine whether the candidate explicitly includes the reference variable as a constituent."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable."
+      },
+      "Household income per capita": {
+        "matches": {
+          "Household income": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both denote household income per capita, with timing differences allowed under the synonym rule."
+      },
+      "Paternal education level": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as father's educational attainment, with only a wording difference."
+      },
+      "Maternal education level": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as mother's educational attainment, with only a wording difference."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence is not the same as the reference residence variable, which is urban versus rural residential location."
+      },
+      "Maternal smoking during pregnancy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This candidate does not match any reference variable by exact name, synonym, child, or parent rules."
+      },
+      "Birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight is not present among the reference variables."
+      },
+      "Maternal age at child's birth": {
+        "matches": {
+          "Maternal age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as mother's age at the youth's birth."
+      },
+      "Youth age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Youth age at assessment is the same construct as the reference age variable."
+      },
+      "Gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as gestational age at birth, differing only by wording."
+      },
+      "Parental occupation status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental occupation status does not match any reference variable listed."
+      },
+      "Urban or rural residence": {
+        "matches": {
+          "Residence": "exact"
+        },
+        "unclear": [],
+        "reason": "Urban or rural residence is the same construct as the reference residence variable."
+      }
+    },
+    {
+      "Parity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parity is the number of prior live births and is not the same construct as any reference variable, including birth order."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence (China) is not the same construct as household urban/rural residence and does not match any reference variable."
+      },
+      "Parental occupation status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental occupation status is a different construct from all listed reference variables and no reference variable is a constituent of it."
+      },
+      "Maternal smoking during pregnancy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal smoking during pregnancy does not correspond to any reference variable in the dictionary."
+      },
+      "Birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "Birth order is the same variable name and construct as the reference Birth order after normalisation."
+      },
+      "Birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight is not represented by any reference variable."
+      },
+      "Child age at cognitive assessment": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Child age at cognitive assessment is the same construct as youth age at the cognitive assessment."
+      },
+      "Paternal education level": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Paternal education level is the same construct as father's educational attainment."
+      },
+      "Gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "Gestational age at birth is the same construct as gestational age at birth in the reference dictionary."
+      },
+      "Youth age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Youth age denotes the same construct as age of the youth at cognitive assessment."
+      },
+      "Maternal education level": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Maternal education level is the same construct as mother's educational attainment."
+      },
+      "Maternal cognitive ability proxy": {
+        "matches": {
+          "Maternal education": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite explicitly includes Maternal years of schooling, which matches Maternal education, so the candidate is a parent of that reference variable."
+      },
+      "Household income per capita": {
+        "matches": {
+          "Household income": "exact"
+        },
+        "unclear": [],
+        "reason": "Household income per capita is the same construct as annual household income per capita, despite a different time window."
+      },
+      "Home cognitive stimulation proxy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Home cognitive stimulation proxy does not match any reference variable or explicitly include one as a constituent."
+      },
+      "Maternal age at child's birth": {
+        "matches": {
+          "Maternal age": "exact"
+        },
+        "unclear": [],
+        "reason": "Maternal age at child's birth is the same construct as mother's age at the youth's birth."
+      },
+      "Urban or rural residence": {
+        "matches": {
+          "Residence": "exact"
+        },
+        "unclear": [],
+        "reason": "Urban or rural residence is the same construct as household urban/rural residence."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Child sex is the same variable name and construct as the reference Child sex."
+      }
+    },
+    {
+      "Maternal cognitive ability proxy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This composite of maternal schooling, occupation, and reading ability does not exactly match, synonymously match, or explicitly specify any reference variable as a constituent."
+      },
+      "Youth age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Youth age is the same construct as age of the youth at assessment despite wording differences."
+      },
+      "Gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "Gestational age at birth is the same variable as gestational age at birth after normalisation."
+      },
+      "Household income per capita": {
+        "matches": {
+          "Household income": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same household income construct measured per capita, differing only in timing window from the reference definition."
+      },
+      "Maternal smoking during pregnancy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal smoking during pregnancy does not match any listed reference variable under the allowed rules."
+      },
+      "Birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight does not match any listed reference variable under the allowed rules."
+      },
+      "Maternal education level": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Maternal education level is the same construct as maternal educational attainment after normalisation."
+      },
+      "Home cognitive stimulation proxy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This home environment composite does not exactly match, synonymously match, or explicitly specify any reference variable as a constituent."
+      },
+      "Birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "Birth order is the same variable as the reference birth order."
+      },
+      "Child age at cognitive assessment": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Child age at cognitive assessment is the same construct as age of the youth at the cognitive assessment."
+      },
+      "Paternal education level": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Paternal education level is the same construct as paternal educational attainment after normalisation."
+      },
+      "Parity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parity as number of prior live births is related to but not the same construct as the child's birth order, so it does not match any reference variable."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Child sex exactly matches the reference variable Child sex."
+      },
+      "Maternal age at child's birth": {
+        "matches": {
+          "Maternal age": "exact"
+        },
+        "unclear": [],
+        "reason": "Maternal age at child's birth is the same construct as mother's age at the youth's birth."
+      },
+      "Parental occupation status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parental occupation status does not match any listed reference variable under the allowed rules."
+      },
+      "Urban or rural residence": {
+        "matches": {
+          "Residence": "exact"
+        },
+        "unclear": [],
+        "reason": "Urban or rural residence is the same construct as household residence after normalisation."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence is not the same construct as urban or rural residence and does not match any other reference variable."
+      }
+    }
+  ]
+}

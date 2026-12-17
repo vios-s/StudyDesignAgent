@@ -1,0 +1,909 @@
+[
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "roles": [
+      "treatment"
+    ],
+    "frequency": 3,
+    "knowledge_card": "Type: treatment exposure/strategy. A liberal red blood cell transfusion exposure refers to receipt of, assignment to, or definition of a transfusion strategy in which red blood cells are administered at a higher hemoglobin threshold or earlier than under a restrictive strategy. In this PECO, it is the study treatment anchor and includes equivalent phrasing such as liberal transfusion strategy.",
+    "paper_ids": [
+      "27481621",
+      "25058216",
+      "40525290"
+    ],
+    "source_passages": [
+      "To assess the incremental cost and cost-effectiveness of a restrictive versus a liberal red blood cell transfusion threshold after cardiac surgery.",
+      "To compare the effects of erythropoietin and two transfusion thresholds (7 and 10 g/dl) on neurological recovery after TBI.",
+      "Eligible patients were randomly assigned in a 1:1 ratio to 1 of 2 transfusion strategies: a restrictive group (transfusion triggered at hemoglobin <7 g/dL) or a liberal group (transfusion triggered at hemoglobin <9 g/dL)."
+    ]
+  },
+  {
+    "variable": "mortality",
+    "roles": [
+      "outcome"
+    ],
+    "frequency": 3,
+    "knowledge_card": "Type: quantitative concept. Description: Mortality refers to all deaths occurring or reported within a given population, often measured over a specific period of time. In medicine and public health, it is used to describe the frequency or rate of death associated with a disease, condition, or population.",
+    "paper_ids": [
+      "27481621",
+      "25058216",
+      "40525290"
+    ],
+    "source_passages": [
+      "However, analyses of a secondary outcome, mortality at 90 days, found a borderline significant difference between the groups (4.2% of patients in the restrictive group died vs 2.6% of patients in the liberal group, p=0.045) creating uncertainty about recommending restrictive transfusion after cardiac surgery.",
+      "The three primary safety outcomes for the transfusion threshold comparison were mortality, the incidence of Adult Respiratory Distress Syndrome (ARDS), and the incidence of infections (total number of incidences of pneumonia, bacteremia, urinary tract infection, and ventriculitis).",
+      "The secondary outcomes mirrored those of the main study and included: 28-day mortality; distribution of GOS-E in the restrictive and in the liberal group; ICU and hospital length of stay; incidence of organ failure, evaluated through daily assessment of Sequential Organ Failure Assessment score and composite outcome, defined as the 28-day occurrence of death and/or organ failure."
+    ]
+  },
+  {
+    "variable": "baseline haemoglobin",
+    "roles": [
+      "covariate",
+      "selection_variable",
+      "treatment_definition"
+    ],
+    "frequency": 3,
+    "knowledge_card": "Type: laboratory measurement. Description: Hemoglobin concentration measured at baseline before subsequent changes occur. In this PECO, it includes perioperative or postoperative baseline hemoglobin used for eligibility, treatment definition, or risk adjustment. Hemoglobin is the oxygen-carrying protein in red blood cells, and this value reflects baseline anemia status and transfusion threshold context.",
+    "paper_ids": [
+      "27481621",
+      "25058216",
+      "40525290"
+    ],
+    "source_passages": [
+      "2003 patients aged >16 years undergoing non-emergency cardiac surgery with a postoperative haemoglobin of <9 g/dL.",
+      "Restrictive (transfuse if haemoglobin <7.5 g/dL) or liberal (transfuse if haemoglobin <9 g/dL) threshold during hospitalisation after surgery.",
+      "Demographic and Injury Characteristics of Patients\nED Hemoglobin (g/dl), median (25th-75th)",
+      "Patients were eligible for inclusion if they had a Glasgow Coma Scale (GCS) score of ≤13, an anticipated ICU stay of at least 3 days, and a hemoglobin level ≤9 g/dL (measured by a validated point-of-care test) within 10 days after the initial injury.",
+      "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission."
+    ]
+  },
+  {
+    "variable": "age",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "frequency": 3,
+    "knowledge_card": "Type: demographic characteristic. Description: Age is the length of time a patient has lived since birth. In this ICU cardiovascular population, it represents the patient's age at study entry or eligibility assessment and is used as a baseline patient characteristic for selection and risk adjustment because prognosis, treatment decisions, and mortality risk vary by age.",
+    "paper_ids": [
+      "27481621",
+      "25058216",
+      "40525290"
+    ],
+    "source_passages": [
+      "Age at operation (<75 vs ≥75 years);",
+      "Baseline information on age, gender, and type and severity of injury were obtained on admission.\nDemographic and Injury Characteristics of Patients\nAge, median (25th-75th)",
+      "The TRAIN study enrolled adult patients (aged ≥18 years) admitted to the ICU with traumatic brain injury, subarachnoid hemorrhage, or ICH within the first 10 days following injury.",
+      "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents."
+    ]
+  },
+  {
+    "variable": "sex",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 3,
+    "knowledge_card": "Type: organism attribute / demographic characteristic. Sex refers to the biological classification of an organism based on the totality of reproductive structures, functions, phenotype, and genotype that distinguish male and female organisms. In clinical and research settings, sex is used as a baseline characteristic because it can influence physiology, disease risk, presentation, and treatment response.",
+    "paper_ids": [
+      "27481621",
+      "25058216",
+      "40525290"
+    ],
+    "source_passages": [
+      "Sex (males vs females);",
+      "Baseline information on age, gender, and type and severity of injury were obtained on admission.\nDemographic and Injury Characteristics of Patients\nGender, n (%)",
+      "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents."
+    ]
+  },
+  {
+    "variable": "baseline glucose",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 2,
+    "knowledge_card": "Type: laboratory measurement. Description: Baseline glucose is the blood glucose concentration measured at the start of clinical assessment or study follow-up. It provides an initial reference for evaluating glucose metabolism and comparing later glucose measurements.",
+    "paper_ids": [
+      "25058216",
+      "40525290"
+    ],
+    "source_passages": [
+      "Demographic and Injury Characteristics of Patients\nED Glucose (mmol/L), median (25th-75th)",
+      "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission."
+    ]
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "frequency": 2,
+    "knowledge_card": "Type: clinical assessment score. Description: The baseline Glasgow Coma Scale score recorded at initial assessment, measuring level of consciousness using eye, verbal, and motor responses. It is used to quantify neurological status at presentation and may serve as either an eligibility or adjustment variable.",
+    "paper_ids": [
+      "25058216",
+      "40525290"
+    ],
+    "source_passages": [
+      "Demographic and Injury Characteristics of Patients\nEnrollment sum GCSc, n (%)",
+      "Patients were eligible for inclusion if they had a Glasgow Coma Scale (GCS) score of ≤13, an anticipated ICU stay of at least 3 days, and a hemoglobin level ≤9 g/dL (measured by a validated point-of-care test) within 10 days after the initial injury.",
+      "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission."
+    ]
+  },
+  {
+    "variable": "diagnosis of pre-existing disease",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "frequency": 2,
+    "knowledge_card": "Type: disease category. Description: A category of diseases or medical conditions that were already present before the current ICU care episode or study baseline. It captures prior diagnosed illness/comorbidity status that may influence eligibility, treatment decisions, and prognosis, rather than any one specific disease.",
+    "paper_ids": [
+      "25058216",
+      "40525290"
+    ],
+    "source_passages": [
+      "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease.",
+      "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents."
+    ]
+  },
+  {
+    "variable": "baseline pupil reactivity",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 2,
+    "knowledge_card": "Type: clinical examination finding / neurologic assessment parameter. Description: Baseline pupil reactivity is the initial bedside assessment of the pupils’ response to light, including whether constriction is normal, sluggish, or absent. It reflects neurologic function at the start of ICU care and serves as a pre-treatment reference examination finding.",
+    "paper_ids": [
+      "25058216",
+      "40525290"
+    ],
+    "source_passages": [
+      "The GCS and pupillary reactivity obtained in the emergency center after resuscitation was used for the baseline neurological assessment.\nDemographic and Injury Characteristics of Patients\nED pupil reactivity, n (%)",
+      "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission."
+    ]
+  },
+  {
+    "variable": "red blood cell exposure",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: exposure event. Red blood cell exposure refers to having been exposed to or having received red blood cells, typically in a transfusion-related clinical context. As a covariate, it captures prior or concurrent exposure to red blood cells without specifying a liberal versus restrictive strategy.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ]
+  },
+  {
+    "variable": "blood product exposure",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: exposure category. Blood product exposure refers to receipt of therapeutic blood-derived products such as red blood cells, plasma, platelets, or cryoprecipitate. It is a broader transfusion-related exposure class than red blood cell exposure alone.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ]
+  },
+  {
+    "variable": "blood saving technique",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: medical technique. A blood saving technique is a clinical or procedural method used to reduce blood loss or decrease the need for transfusion, such as intraoperative conservation approaches or other blood management methods.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ]
+  },
+  {
+    "variable": "baseline non-emergency cardiac surgery",
+    "roles": [
+      "selection_variable"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: procedure context. Description: Non-emergency cardiac surgery indicates that the patient is undergoing or eligible for a planned or non-emergent heart operation rather than an emergency life-saving procedure. It describes the urgency and clinical context of the cardiac operation at baseline, not the specific operation category.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16 years having non-emergency cardiac surgery, whose Hb dropped to <9 g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5 g/dL) or a liberal threshold (transfuse if Hb<9 g/dL)."
+    ]
+  },
+  {
+    "variable": "baseline cardiac procedure type",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: procedure classification. Description: Cardiac procedure type refers to the category of heart-related procedure performed, such as coronary artery bypass grafting, valve surgery, catheter-based intervention, or device implantation. In this ICU cardiovascular population, it captures the specific kind of cardiac procedure associated with the patient's baseline clinical episode.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Subgroup analyses were conducted to investigate whether cost-effectiveness results varied between the prespecified participant subgroups used for the effectiveness analyses:",
+      "Resource use per participant to 3 months from surgery"
+    ]
+  },
+  {
+    "variable": "baseline surgery",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: procedure history/status. Description: Baseline surgery refers to the presence of surgery at the start of the study or clinical assessment. It is a broad surgical variable indicating that an operation occurred or is part of the baseline clinical context, without specifying that the surgery was cardiac or identifying the procedure type.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "Demographic and Injury Characteristics of Patients\nSurgery on admission, n (%)"
+    ]
+  },
+  {
+    "variable": "baseline sodium",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: laboratory measurement. Description: Baseline sodium is the blood or serum sodium concentration measured at the start of clinical assessment or study follow-up. It serves as an initial reference for electrolyte status and helps assess fluid balance and related physiologic disturbances.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission."
+    ]
+  },
+  {
+    "variable": "baseline EQ-5D result",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: patient-reported outcome measure. Description: Baseline EQ-5D result is the patient's initial score or health profile on the EQ-5D questionnaire, recorded at or before the start of ICU care. It measures baseline health-related quality of life across domains including mobility, self-care, usual activities, pain/discomfort, and anxiety/depression.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "The analysis of QALYs required baseline utility to be modelled as a covariate; the correlation between baseline and 3-month EQ-5D-3L utilities was assumed to be ≥0.3."
+    ]
+  },
+  {
+    "variable": "baseline Acute Physiology and Chronic Health Evaluation score",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical severity score. Description: Baseline Acute Physiology and Chronic Health Evaluation score is the patient's initial APACHE score at the start of ICU care. It summarizes acute physiologic derangement and chronic health status to quantify illness severity and support prognosis assessment.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission."
+    ]
+  },
+  {
+    "variable": "diagnosis of diabetes",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: disease. Description: Clinical diagnosis of diabetes mellitus, a chronic metabolic disease characterized by hyperglycemia due to impaired insulin secretion, impaired insulin action, or both, present as a pre-existing comorbid condition before the current ICU illness episode.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Preoperative diagnosis of diabetes (none vs diet, oral medication or insulin controlled);"
+    ]
+  },
+  {
+    "variable": "diagnosis of lung disease",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: disease category. Description: Clinical diagnosis of a pre-existing pulmonary disease category, comprising disorders affecting the lungs or respiratory system that existed before the current ICU illness episode.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Preoperative diagnosis of lung disease (none vs chronic pulmonary disease or asthma);"
+    ]
+  },
+  {
+    "variable": "diagnosis of renal impairment",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: disease or syndrome. Description: Renal impairment is reduced kidney function, meaning the kidneys have diminished ability to filter waste, regulate fluid and electrolyte balance, and maintain other normal renal functions. In this ICU cardiovascular population, it represents a pre-existing or baseline kidney dysfunction covariate.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Preoperative renal impairment (estimated glomerular filtration rate ≤60 mL/min vs estimated glomerular filtration rate >60 mL/min);"
+    ]
+  },
+  {
+    "variable": "baseline renal replacement therapy",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: therapeutic procedure. Description: Renal replacement therapy is treatment that substitutes for impaired kidney function by removing waste products and excess fluid, such as dialysis or related modalities. In this context, it represents a baseline treatment/exposure fact indicating that the patient was receiving kidney support therapy.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication."
+    ]
+  },
+  {
+    "variable": "baseline ventricular function",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: cardiac function measurement. Description: Baseline ventricular function is the pre-treatment assessment of how well a cardiac ventricle, usually the left ventricle, fills and pumps blood at the initial evaluation. It reflects cardiac performance at baseline and is used to characterize underlying cardiovascular status before subsequent care or outcomes.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Preoperative ventricular function (good vs moderate or poor)."
+    ]
+  },
+  {
+    "variable": "baseline hemodynamic instability",
+    "roles": [
+      "treatment_definition"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical finding. Description: Baseline hemodynamic instability is unstable circulatory status present at the initial assessment, characterized by inadequate or fluctuating blood pressure, heart rate, or tissue perfusion. It represents early cardiovascular instability at the start of care.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "During the acute post-injury recovery period (until intracranial pressure monitoring and ventilatory support were no longer required), the assigned hemoglobin threshold was maintained with transfusion of leukoreduced PRBCs. In patients who were actively bleeding, as may occur in the early post-injury period and during surgical procedures for intracranial injuries, hemodynamic instability was also used as an indication for transfusion in both transfusion threshold arms."
+    ]
+  },
+  {
+    "variable": "baseline prehospital hypotension",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical finding. Description: Baseline prehospital hypotension is low arterial blood pressure documented before hospital arrival at the initial stage of care. It indicates early circulatory compromise and is used to assess severity before in-hospital treatment.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "Demographic and Injury Characteristics of Patients\nPrehospital hypotension, n (%)"
+    ]
+  },
+  {
+    "variable": "baseline prehospital hypoxia",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical finding. Description: Baseline prehospital hypoxia is low blood oxygenation identified before hospital arrival at the initial assessment. It reflects early respiratory or perfusion compromise and characterizes the patient's condition before in-hospital treatment.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "Demographic and Injury Characteristics of Patients\nPrehospital hypoxia, n (%)\nIn the absence of evidence to the contrary, multiple imputation for missing 6-month GOS data was performed assuming data were missing at random using chained equations (mice package in R). The imputation was based on a logistic regression model with baseline covariates transfusion threshold group, ISS, the IMPACT lab model score, presence of hypoxia, the treatment group (Epo versus placebo), and presence of epidural hematoma.\nTable 4 details the results of the logistic regression analyses where the GOS was adjusted for pre-specified covariates and for the presence of prehospital hypoxia, which was more common in the placebo treated patients."
+    ]
+  },
+  {
+    "variable": "other complication",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical event category. Description: A broad category of complications occurring during the inpatient hospital stay, referring to additional medical or surgical problems that arise after admission and affect treatment, recovery, or outcomes. This category contains nonspecific or uncategorized in-hospital complications rather than a single named disease or event.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ]
+  },
+  {
+    "variable": "serious infectious or ischaemic event",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: adverse clinical event term. A serious infectious or ischaemic event refers to a major medical complication involving either a severe infection or tissue injury caused by reduced blood supply. Infectious events may include conditions such as sepsis or severe pneumonia, while ischaemic events may include stroke, myocardial infarction, or other organ damage due to impaired circulation. In clinical care and research, this term is used to capture important harmful outcomes that can significantly affect health or survival.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ]
+  },
+  {
+    "variable": "inpatient length of stay",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: health care utilization measure. Description: Inpatient length of stay is the total duration of a hospital admission, typically measured in days from admission to discharge. It reflects resource use and may also correlate with illness severity, complications, and recovery during the current hospitalization.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ]
+  },
+  {
+    "variable": "hospitalisation",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: health care activity. Description: Hospitalisation is the event or state of being admitted to a hospital for inpatient care during the current illness episode. It refers to the occurrence of hospital admission itself, not the duration of that admission.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ]
+  },
+  {
+    "variable": "fluid exposure",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: finding. Fluid exposure refers to contact with a fluid or liquid substance, typically noted as an exposure event in a clinical or occupational context. In medical usage, it often describes exposure to bodily fluids or other liquids that may be relevant for health risk assessment, contamination, or infection control.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ]
+  },
+  {
+    "variable": "emergency department attendance",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: healthcare encounter / clinical finding. Description: This term refers to a visit or presentation to a hospital emergency department for assessment or treatment. In clinical records and research, it is used to document that a person attended emergency care, regardless of whether the visit was urgent, non-urgent, or resulted in admission.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ]
+  },
+  {
+    "variable": "outpatient appointment",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: health care activity. An outpatient appointment is a scheduled visit for medical evaluation, treatment, or follow-up in which the patient receives care without being admitted to the hospital. It typically takes place in a clinic, office, or hospital outpatient department. This term refers to routine or specialty care encounters where the patient comes for the visit and leaves the same day.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ]
+  },
+  {
+    "variable": "other healthcare contact",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: health care activity. Description: Other healthcare contact refers to an interaction or encounter between a patient and healthcare services that does not fall into a more specific predefined category. It is an administrative or clinical classification term used to record healthcare-related contact rather than a disease, symptom, or procedure.",
+    "paper_ids": [
+      "27481621"
+    ],
+    "source_passages": [
+      "Resource use per participant to 3 months from surgery"
+    ]
+  },
+  {
+    "variable": "diagnosis of closed head injury",
+    "roles": [
+      "selection_variable"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: diagnosis. Description: A closed head injury is traumatic injury to the head without penetrating skull injury. This variable indicates that the patient had this diagnosis present at study entry or initial assessment as an eligibility or baseline clinical condition.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "The study population included patients admitted to the two level 1 trauma centers in Houston with a closed head injury who were not able to follow commands after resuscitation and could be enrolled within 6 hours of injury."
+    ]
+  },
+  {
+    "variable": "baseline head computed tomography Marshall score",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: imaging severity score. Description: The Marshall CT score is a classification derived from head computed tomography findings to grade the severity of traumatic brain injury, based on features such as mass lesions, swelling, and midline shift. This variable refers to the score measured on the initial head CT.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "The initial CT scan was classified by the Marshall scoring system, and additional factors of basal cistern compression, midline shift, the presence of subarachnoid hemorrhage and epidural hematoma were noted.\nDemographic and Injury Characteristics of Patients\nED Marshall CT scan category, n(%)"
+    ]
+  },
+  {
+    "variable": "baseline head computed tomography subarachnoid hemorrhage",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: imaging finding. Description: This variable indicates the presence of subarachnoid hemorrhage on the initial head computed tomography scan. Subarachnoid hemorrhage is bleeding into the subarachnoid space surrounding the brain.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "The initial CT scan was classified by the Marshall scoring system, and additional factors of basal cistern compression, midline shift, the presence of subarachnoid hemorrhage and epidural hematoma were noted.\nDemographic and Injury Characteristics of Patients\nED CT scan, subarachnoid hemorrhage present, n (%)"
+    ]
+  },
+  {
+    "variable": "baseline head computed tomography epidural hematoma",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: imaging finding. Description: This variable indicates the presence of an epidural hematoma on the initial head computed tomography scan. An epidural hematoma is a traumatic collection of blood between the skull and dura mater.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "The initial CT scan was classified by the Marshall scoring system, and additional factors of basal cistern compression, midline shift, the presence of subarachnoid hemorrhage and epidural hematoma were noted.\nDemographic and Injury Characteristics of Patients\nED CT scan, epidural hematoma present, n (%)\nIn the absence of evidence to the contrary, multiple imputation for missing 6-month GOS data was performed assuming data were missing at random using chained equations (mice package in R). The imputation was based on a logistic regression model with baseline covariates transfusion threshold group, ISS, the IMPACT lab model score, presence of hypoxia, the treatment group (Epo versus placebo), and presence of epidural hematoma."
+    ]
+  },
+  {
+    "variable": "diagnosis of spontaneous intracerebral hemorrhage",
+    "roles": [
+      "selection_variable"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: diagnosis. Description: Spontaneous intracerebral hemorrhage is nontraumatic bleeding within the brain parenchyma, commonly related to hypertension or vascular abnormalities. This variable indicates that the diagnosis was present at study entry or initial assessment.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "For this secondary analysis, only patients with spontaneous ICH from the initial cohort were included."
+    ]
+  },
+  {
+    "variable": "baseline hydrocephalus",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical finding. Description: Hydrocephalus is abnormal accumulation of cerebrospinal fluid within the brain ventricular system, often causing ventricular enlargement and raised intracranial pressure. This variable refers to hydrocephalus present at the initial assessment.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission."
+    ]
+  },
+  {
+    "variable": "baseline hematoma volume",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: imaging measurement. Description: Hematoma volume is the measured size of an intracranial blood collection on baseline imaging, typically CT or MRI. This variable captures the initial volume before treatment or follow-up and is used to assess hemorrhage severity and prognosis.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "We also collected data on hematoma volume (eg, ≤30 or >30 mL), the presence of intraventricular hemorrhage, and location of the ICH.",
+      "In a multivariate analysis, adjusted for hematoma volume >30 mL, presence of hydrocephalus on admission, and GCS on admission, being randomized to a liberal transfusion strategy (odds ratio, 2.31 [95% CI, 0.89–5.99]; P=0.082) was not significantly associated with the primary outcome (Table S2)."
+    ]
+  },
+  {
+    "variable": "baseline intraventricular hemorrhage",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: imaging finding. Description: Intraventricular hemorrhage is bleeding into the cerebral ventricular system. This variable refers to its presence or extent on the initial clinical or imaging assessment before treatment or follow-up.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "We also collected data on hematoma volume (eg, ≤30 or >30 mL), the presence of intraventricular hemorrhage, and location of the ICH."
+    ]
+  },
+  {
+    "variable": "baseline intracerebral hemorrhage location",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: imaging assessment. Description: This variable records the anatomical location of intracerebral hemorrhage on the initial evaluation, such as lobar, deep, brainstem, or cerebellar. Hemorrhage location is an important descriptor of the presenting bleed and informs severity, cause, and prognosis.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "We also collected data on hematoma volume (eg, ≤30 or >30 mL), the presence of intraventricular hemorrhage, and location of the ICH."
+    ]
+  },
+  {
+    "variable": "baseline inability to follow commands",
+    "roles": [
+      "selection_variable"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical assessment finding. Description: This term refers to a patient’s pre-existing or initial inability to understand, process, or carry out simple verbal or motor instructions at baseline. It is used in neurological and functional assessment to describe impaired responsiveness or cognition present before a procedure, treatment, or change in condition. The term describes a clinical finding rather than a specific disease.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "The study population included patients admitted to the two level 1 trauma centers in Houston with a closed head injury who were not able to follow commands after resuscitation and could be enrolled within 6 hours of injury."
+    ]
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score with fixed dilated pupil",
+    "roles": [
+      "selection_variable"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical assessment finding. Description: A baseline neurological assessment combining the Glasgow Coma Scale score with the presence of a fixed dilated pupil. It captures initial level of consciousness together with an abnormal pupillary finding that may indicate severe neurological injury or raised intracranial pressure.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease."
+    ]
+  },
+  {
+    "variable": "baseline motor Glasgow Coma Scale score",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical assessment score. Description: The baseline motor component of the Glasgow Coma Scale, reflecting the patient's best motor response to commands or stimuli at initial assessment. It is a specific subscore used to assess neurological status and severity.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "Demographic and Injury Characteristics of Patients\nEnrollment motor GCSb, n (%)"
+    ]
+  },
+  {
+    "variable": "baseline penetrating trauma",
+    "roles": [
+      "selection_variable"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: injury. Description: A penetrating traumatic injury present at the initial assessment, where an object pierces the skin and enters underlying tissues. This is a baseline injury characteristic used for eligibility or cohort definition before treatment and follow-up.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease."
+    ]
+  },
+  {
+    "variable": "baseline systemic injury severity",
+    "roles": [
+      "selection_variable"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical assessment measure. Description: The overall severity of bodily injury present at the initial assessment, considering the extent of trauma across the body rather than a single site. It is a baseline measure of trauma burden used for initial characterization and selection.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease."
+    ]
+  },
+  {
+    "variable": "baseline injury mechanism",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical characteristic. Description: The documented mechanism or cause of injury at the initial assessment, describing how the trauma occurred, such as blunt or penetrating injury. It is a baseline trauma characteristic used for case-mix description and adjustment.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "Demographic and Injury Characteristics of Patients\nMechanism of Injury, n (%)"
+    ]
+  },
+  {
+    "variable": "baseline injury severity score",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: score. Description: The Injury Severity Score (ISS) measured at the initial assessment after trauma. ISS is an anatomical trauma severity score that quantifies overall injury burden, with higher values indicating more severe injury. It is used for baseline risk adjustment and prognosis.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "The Injury Severity Score (ISS) was calculated prior to randomization by the research team.\nAs a secondary analysis of GOS, study drug group and transfusion threshold group were separately compared using logistic regression, adjusted for pre-specified covariates of injury severity: the ISS and the IMPACT probability lab model predictions of unfavorable outcome described by Steyerberg et al.\nDemographic and Injury Characteristics of Patients\nInjury Severity Score, median (25th-75th)"
+    ]
+  },
+  {
+    "variable": "baseline IMPACT probability of poor outcome",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: prognostic risk score. Description: The baseline predicted probability of an unfavorable outcome estimated using the IMPACT prognostic model, commonly applied in traumatic brain injury. It summarizes early clinical risk before treatment effects or later changes occur.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "As a secondary analysis of GOS, study drug group and transfusion threshold group were separately compared using logistic regression, adjusted for pre-specified covariates of injury severity: the ISS and the IMPACT probability lab model predictions of unfavorable outcome described by Steyerberg et al.\nDemographic and Injury Characteristics of Patients\nIMPACT probability of poor outcome, mean (sd)\nPre-specified covariates were injury severity score and IMPACT probability of poor outcome."
+    ]
+  },
+  {
+    "variable": "baseline pregnancy",
+    "roles": [
+      "selection_variable"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical status / demographic-obstetric variable. Description: This term most likely refers to pregnancy status at baseline, meaning whether a person was pregnant at the start of a study, clinical assessment, or treatment period. It is not a specific disease, but a contextual variable used to describe initial patient status.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease."
+    ]
+  },
+  {
+    "variable": "ethnicity",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: population group / demographic characteristic. Description: Ethnicity refers to a group of people who share a common cultural heritage, traditions, or social background that distinguishes them from other groups. In medicine and research, ethnicity is used as a demographic variable to describe populations and study differences in health, risk factors, and outcomes.",
+    "paper_ids": [
+      "25058216"
+    ],
+    "source_passages": [
+      "Race/ethnicity was also collected as a baseline factor that might affect access to rehabilitation and other resources that could contribute to improved outcome.\nDemographic and Injury Characteristics of Patients\nRace/Ethnicity, n (%)"
+    ]
+  },
+  {
+    "variable": "baseline anticoagulant and antiplatelet agent exposure",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: drug class exposure. Description: exposure before ICU care or at study baseline to anticoagulant and/or antiplatelet medications, meaning medicines that reduce coagulation or platelet aggregation and can influence bleeding risk, thrombosis risk, transfusion decisions, and outcomes.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents."
+    ]
+  },
+  {
+    "variable": "baseline antiepileptic medication exposure",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: drug class exposure. Description: exposure before ICU care or at study baseline to antiepileptic medications, also called anticonvulsants, a class of drugs used mainly for seizure disorders and sometimes other neurologic or psychiatric indications.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication."
+    ]
+  },
+  {
+    "variable": "Sequential Organ Failure Assessment score",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: clinical severity score/finding. Sequential Organ Failure Assessment score is a scoring system used to evaluate the degree of dysfunction across multiple organ systems, especially in critically ill patients. It helps assess illness severity and estimate risk of poor outcomes, including mortality, over time.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission."
+    ]
+  },
+  {
+    "variable": "baseline admission source",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: administrative/clinical data element. Baseline admission source refers to the origin or setting from which a patient was admitted at the initial assessment or study baseline, such as home, another hospital, or a care facility. It is used to document the patient’s starting point for clinical care, reporting, or research comparisons.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission."
+    ]
+  },
+  {
+    "variable": "mechanical ventilation",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: therapeutic procedure. Mechanical ventilation is a method of mechanically assisting or replacing spontaneous breathing by using a powered device, such as a ventilator, to move oxygenated air into the lungs. It is used when a patient cannot breathe adequately on their own or needs respiratory support. This procedure may partially assist breathing or fully control ventilation.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication."
+    ]
+  },
+  {
+    "variable": "intracranial pressure monitoring",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: monitoring procedure. Description: Intracranial pressure monitoring is a clinical monitoring procedure used to measure and track pressure within the skull, typically in critically ill patients at risk of elevated intracranial pressure or brain injury. It provides physiologic information to guide neurocritical care management.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication."
+    ]
+  },
+  {
+    "variable": "intracranial hypertension-related second-tier therapy",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: treatment strategy. Description: Intracranial hypertension-related second-tier therapy refers to advanced treatment interventions used to control elevated intracranial pressure when initial or first-line measures are insufficient. This construct captures escalation of neurocritical care treatment for severe intracranial hypertension.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication."
+    ]
+  },
+  {
+    "variable": "intracranial hypertension-related salvage therapy",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: therapeutic intervention. Description: Intracranial hypertension-related salvage therapy refers to rescue treatment used for severe or refractory intracranial hypertension when standard management has failed. It captures aggressive interventions intended to rapidly reduce intracranial pressure and limit further neurologic injury.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "Subgroup exploratory analyses according to age, GCS at randomization, Sequential Organ Failure Assessment score, ICH volume, presence of intraventricular hemorrhage, presence of hydrocephalus, intracranial pressure monitoring within 48 hours from admission, intracranial hypertension salvage therapies, and sepsis were also performed for the primary outcome."
+    ]
+  },
+  {
+    "variable": "sepsis",
+    "roles": [
+      "covariate"
+    ],
+    "frequency": 1,
+    "knowledge_card": "Type: disease / syndrome. Sepsis is a serious systemic illness caused by a proven or suspected infection that triggers a widespread inflammatory response in the body. It can lead to organ dysfunction and, in severe cases, septic shock with persistent low blood pressure despite fluid treatment. Sepsis is a medical emergency because it can rapidly damage multiple organs and become life-threatening.",
+    "paper_ids": [
+      "40525290"
+    ],
+    "source_passages": [
+      "Subgroup exploratory analyses according to age, GCS at randomization, Sequential Organ Failure Assessment score, ICH volume, presence of intraventricular hemorrhage, presence of hydrocephalus, intracranial pressure monitoring within 48 hours from admission, intracranial hypertension salvage therapies, and sepsis were also performed for the primary outcome."
+    ]
+  }
+]

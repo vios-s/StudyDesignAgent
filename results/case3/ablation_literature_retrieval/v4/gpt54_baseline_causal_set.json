@@ -1,0 +1,155 @@
+[
+  {
+    "variable": "cardiovascular disease",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the patient has cardiovascular disease, measured before or at ICU admission, corresponding to the target population named in the question",
+    "children": [],
+    "supporting_papers": [
+      "27481621"
+    ]
+  },
+  {
+    "variable": "Scotland residence or treatment location",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the patient belongs to the Scotland population of interest, operationalized by residence in Scotland or care delivered in Scotland",
+    "children": [],
+    "supporting_papers": []
+  },
+  {
+    "variable": "age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at or before ICU admission, measured before the transfusion strategy during early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "40525290",
+      "25058216",
+      "27481621"
+    ]
+  },
+  {
+    "variable": "sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient sex recorded before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "40525290",
+      "25058216",
+      "27481621"
+    ]
+  },
+  {
+    "variable": "cardiovascular disease subtype",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Type of pre-existing cardiovascular disease that defines the indication context before early ICU transfusion decisions, measured before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "27481621"
+    ]
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Hemoglobin concentration measured before or at the start of early ICU care and before the transfusion strategy is implemented",
+    "children": [],
+    "supporting_papers": [
+      "40525290",
+      "25058216",
+      "27481621"
+    ]
+  },
+  {
+    "variable": "acute illness severity",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Overall severity of acute physiological derangement before the transfusion strategy during early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "40525290",
+      "25058216"
+    ]
+  },
+  {
+    "variable": "active bleeding severity",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Severity of ongoing hemorrhage before or at the start of early ICU care, prior to transfusion decisions",
+    "children": [],
+    "supporting_papers": [
+      "25058216"
+    ]
+  },
+  {
+    "variable": "reason for ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Primary acute diagnosis or syndrome leading to ICU admission, measured before the transfusion strategy",
+    "children": [],
+    "supporting_papers": [
+      "40525290",
+      "25058216",
+      "27481621"
+    ]
+  },
+  {
+    "variable": "pre-ICU surgery",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Major surgical procedure preceding ICU admission and transfusion decisions, measured before early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "25058216",
+      "27481621"
+    ]
+  },
+  {
+    "variable": "pre-ICU anticoagulant use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of anticoagulant medication before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "40525290"
+    ]
+  },
+  {
+    "variable": "pre-ICU antiplatelet use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of antiplatelet medication before ICU admission",
+    "children": [],
+    "supporting_papers": [
+      "40525290"
+    ]
+  },
+  {
+    "variable": "chronic comorbidity burden",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Burden of major pre-existing chronic diseases present before ICU admission other than the cardiovascular disease defining the study population",
+    "children": [],
+    "supporting_papers": [
+      "40525290",
+      "25058216",
+      "27481621"
+    ]
+  }
+]

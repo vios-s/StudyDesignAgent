@@ -1,0 +1,305 @@
+[
+  {
+    "variable": "Cardiovascular disease",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Presence of cardiovascular disease in the patient before or at ICU admission, defining the target population and affecting prognosis and transfusion practice",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Defines the target population named in the question and is expected to be ascertainable from linked hospital diagnostic and procedure records."
+  },
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at start of ICU admission, before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Recorded routinely in ICU and administrative records; affects both mortality risk and transfusion thresholds."
+  },
+  {
+    "variable": "Hemoglobin concentration at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient hemoglobin level measured before the early ICU transfusion decision",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Core determinant of liberal versus restrictive transfusion and likely available from linked laboratory data."
+  },
+  {
+    "variable": "Acute physiology score",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Summary severity score based on physiological derangement at ICU admission, measured before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Severity of acute illness at ICU admission"
+    ],
+    "rationale": "Scottish ICU data linked within DataLoch are expected to include ICU severity scoring; this captures major confounding by acute illness severity."
+  },
+  {
+    "variable": "Use of mechanical ventilation at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient was invasively mechanically ventilated at or immediately before ICU admission, before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Severity of acute illness at ICU admission"
+    ],
+    "rationale": "Recorded in ICU datasets and complements physiology score for organ support intensity."
+  },
+  {
+    "variable": "Use of vasoactive support at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient was receiving vasopressor or inotropic support at or immediately before ICU admission, before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Severity of acute illness at ICU admission"
+    ],
+    "rationale": "Recorded in ICU datasets and captures hemodynamic instability influencing both transfusion and mortality."
+  },
+  {
+    "variable": "Renal support at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient was receiving acute renal replacement therapy at or immediately before ICU admission, before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Severity of acute illness at ICU admission"
+    ],
+    "rationale": "Recorded in ICU datasets and captures severe multiorgan failure."
+  },
+  {
+    "variable": "Admission type",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether ICU admission followed elective surgery, emergency surgery, or medical admission, measured before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Source of ICU admission / admitting context"
+    ],
+    "rationale": "Usually recorded in ICU administrative data and strongly related to bleeding risk, transfusion practice, and mortality."
+  },
+  {
+    "variable": "Source location before ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Hospital location or transfer source immediately before ICU admission, such as operating theatre, emergency department, ward, or another hospital, measured before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Source of ICU admission / admitting context"
+    ],
+    "rationale": "Common ICU administrative field that refines admitting context."
+  },
+  {
+    "variable": "Heart failure diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing heart failure diagnosed before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Type and severity of cardiovascular disease"
+    ],
+    "rationale": "Ascertainable from linked hospital diagnostic coding and relevant to both mortality and transfusion tolerance."
+  },
+  {
+    "variable": "Ischemic heart disease or acute coronary syndrome diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing or presenting ischemic heart disease or acute coronary syndrome before ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Type and severity of cardiovascular disease"
+    ],
+    "rationale": "Likely available from diagnosis coding and central to transfusion decision-making in cardiovascular disease."
+  },
+  {
+    "variable": "Cardiac arrhythmia diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing clinically significant arrhythmia before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Type and severity of cardiovascular disease"
+    ],
+    "rationale": "Available from diagnosis coding and associated with prognosis."
+  },
+  {
+    "variable": "Valvular heart disease diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing valvular heart disease before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Type and severity of cardiovascular disease"
+    ],
+    "rationale": "Available from diagnosis coding and may influence hemodynamic reserve and management."
+  },
+  {
+    "variable": "Peripheral vascular disease diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing peripheral vascular disease before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Type and severity of cardiovascular disease"
+    ],
+    "rationale": "Available from diagnosis coding and marks systemic vascular disease burden."
+  },
+  {
+    "variable": "Recent cardiac surgery or procedure",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Cardiac surgery or invasive cardiac procedure during the admission and before the early ICU transfusion decision",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Type and severity of cardiovascular disease"
+    ],
+    "rationale": "Derivable from linked procedure records and highly relevant to bleeding and transfusion practice."
+  },
+  {
+    "variable": "Chronic kidney disease diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing chronic kidney disease before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Chronic comorbidity burden"
+    ],
+    "rationale": "Available from diagnosis coding and associated with anemia, transfusion, and mortality."
+  },
+  {
+    "variable": "Chronic lung disease diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing chronic lung disease before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Chronic comorbidity burden"
+    ],
+    "rationale": "Available from diagnosis coding and associated with illness severity and mortality."
+  },
+  {
+    "variable": "Chronic liver disease diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing chronic liver disease before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Chronic comorbidity burden"
+    ],
+    "rationale": "Available from diagnosis coding and associated with coagulopathy, bleeding, and mortality."
+  },
+  {
+    "variable": "Diabetes mellitus diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing diabetes mellitus before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Chronic comorbidity burden"
+    ],
+    "rationale": "Available from diagnosis coding and associated with cardiovascular risk and outcomes."
+  },
+  {
+    "variable": "Malignancy diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing malignancy before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Chronic comorbidity burden"
+    ],
+    "rationale": "Available from diagnosis coding and associated with anemia, bleeding risk, and mortality."
+  },
+  {
+    "variable": "Pre-ICU anticoagulant use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of therapeutic anticoagulant medication before ICU admission and before exposure",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Pre-ICU antithrombotic medication use"
+    ],
+    "rationale": "Likely derivable from prescribing or medicines reconciliation data if linked; affects bleeding and transfusion decisions."
+  },
+  {
+    "variable": "Pre-ICU antiplatelet use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of antiplatelet medication before ICU admission and before exposure",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Pre-ICU antithrombotic medication use"
+    ],
+    "rationale": "Likely derivable from prescribing or medicines reconciliation data if linked; affects bleeding and transfusion decisions."
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "variable": "Cardiovascular disease",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Presence of cardiovascular disease in the patient at or before ICU admission",
+    "children": []
+  },
+  {
+    "variable": "Residence in Scotland",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Patient residence in Scotland for the population named in the research question",
+    "children": []
+  },
+  {
+    "variable": "Severity of acute illness at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient's physiological derangement and overall acute illness severity measured before the transfusion strategy during early ICU care",
+    "children": []
+  },
+  {
+    "variable": "Active bleeding at or before ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence and severity of ongoing hemorrhage before the early-ICU transfusion decision",
+    "children": []
+  },
+  {
+    "variable": "Hemoglobin concentration at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient's hemoglobin level measured before the early-ICU transfusion decision",
+    "children": []
+  },
+  {
+    "variable": "Type of cardiovascular disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Underlying cardiovascular condition present before ICU admission that defines the cardiovascular disease subgroup and influences transfusion decisions and mortality risk",
+    "children": []
+  },
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at ICU admission, before the early-ICU transfusion decision",
+    "children": []
+  },
+  {
+    "variable": "Frailty or baseline functional status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient's pre-admission frailty or functional reserve before the hospitalization",
+    "children": []
+  },
+  {
+    "variable": "Chronic comorbidity burden",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing non-cardiovascular chronic diseases present before ICU admission that affect both transfusion practice and mortality",
+    "children": []
+  },
+  {
+    "variable": "Pre-ICU antithrombotic therapy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of anticoagulant or antiplatelet medication before ICU admission",
+    "children": []
+  },
+  {
+    "variable": "Source of ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Location or care setting from which the patient was admitted to ICU, measured before the early-ICU transfusion decision",
+    "children": []
+  },
+  {
+    "variable": "Emergency cardiac or major surgery before or at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the ICU admission followed emergency cardiac surgery or other major surgery preceding the early-ICU transfusion decision",
+    "children": []
+  }
+]

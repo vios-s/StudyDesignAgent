@@ -1,0 +1,338 @@
+[
+  {
+    "variable": "baseline father education",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: socioeconomic variable. Description: Baseline father education is the father's highest attained level of education measured at the start of the study. It is a family socioeconomic indicator that may shape household resources, learning environment, and child developmental outcomes.",
+    "source_passages": [
+      "Father’s education also has a positive and significant impact."
+    ],
+    "children": [],
+    "paper_ids": [
+      "22716898"
+    ],
+    "frequency": 1,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "parity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: reproductive history variable. Description: Number of pregnancies reaching viable gestation or resulting in birth. In this child cognition PECO it functions as a maternal reproductive history covariate that may relate to family context and infant feeding patterns.",
+    "source_passages": [
+      "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+      "Regression co-efficient (β) is the effect size (SD) per category increase in breast feeding (<3, 3-5, 6-8., 9-11, 12-17 and 18+ months), and age at introduction of complementary foods (<4, 4, 5, 6+ months); Model1 adjusted for sex, gestation and child’s age at the time of study; Model 2 adjusted for model 1 parameters + SLI, parent’s education; Model 3 adjusted for model 2 parameters + parity, maternal age at pregnancy, rural/urban residence; Model 4 adjusted for model 3 parameters + child’s birthweight; Model 5 adjusted for model 4 parameters + child’s current body mass index and height."
+    ],
+    "children": [],
+    "paper_ids": [
+      "31831094",
+      "19946010"
+    ],
+    "frequency": 2,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline residence",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: demographic/environmental variable. Description: The participant's place of residence or residential area at baseline, such as household location, community, region, or urban/rural setting. It captures the living environment at study start and may reflect geographic, social, and environmental influences on development and cognitive outcomes.",
+    "source_passages": [
+      "Regression co-efficient (β) is the effect size (SD) per category increase in breast feeding (<3, 3-5, 6-8., 9-11, 12-17 and 18+ months), and age at introduction of complementary foods (<4, 4, 5, 6+ months); Model1 adjusted for sex, gestation and child’s age at the time of study; Model 2 adjusted for model 1 parameters + SLI, parent’s education; Model 3 adjusted for model 2 parameters + parity, maternal age at pregnancy, rural/urban residence; Model 4 adjusted for model 3 parameters + child’s birthweight; Model 5 adjusted for model 4 parameters + child’s current body mass index and height.",
+      "To elucidate the association between breastfeeding and the child’s behavioral outcomes, logistic regression tests were performed using the presence of ADHD and either internalizing, externalizing, or overall behavioral problems as the outcome variable and a history of breastfeeding as the principal predictor, after adjusting for gender, age, residential area, and yearly family income (Model 1). Then, models were adjusted for the child’s IQ (Model 2). Finally, the adjustment for maternal IQ was conducted (Model 3)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "19946010",
+      "25433771"
+    ],
+    "frequency": 2,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline household income",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: socioeconomic variable. Description: Baseline household income is the amount or category of income available to the participant's household or family at study entry. It is a measure of household economic resources and socioeconomic position that can influence living conditions, nutrition, educational opportunity, and health or developmental outcomes.",
+    "source_passages": [
+      "Significant results were also found for schooling quality, household income and ethnicity (specifically, Chinese relative to other ethnicities).",
+      "TABLE 2. Comparison of participant characteristics in the 3 primary breastfeeding groups1\n\n| Household income, % |  |  |  |  |\n| $0–$999 | 4.7 | 3.3 | 0.0 | <0.001 |\n| $1000–$1999 | 16.5 | 9.2 | 1.9 |  |\n| $2000–$3999 | 36.5 | 23.4 | 22.2 |  |\n| $4000–$5999 | 19.4 | 24.5 | 18.5 |  |\n| >$6000 | 12.9 | 32.6 | 50.0 |  |\n| Don’t know/refused to answer/missing data | 10.0 | 7.1 | 7.4 |  |",
+      "Adjusted models controlled for potential confounders selected a priori based on previous literature, including pre-pregnancy BMI, maternal education, household income, gestational age and duration of breastfeeding.",
+      "To elucidate the association between breastfeeding and the child’s behavioral outcomes, logistic regression tests were performed using the presence of ADHD and either internalizing, externalizing, or overall behavioral problems as the outcome variable and a history of breastfeeding as the principal predictor, after adjusting for gender, age, residential area, and yearly family income (Model 1). Then, models were adjusted for the child’s IQ (Model 2). Finally, the adjustment for maternal IQ was conducted (Model 3).",
+      "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence."
+    ],
+    "children": [
+      "baseline household wealth"
+    ],
+    "paper_ids": [
+      "22716898",
+      "25646330",
+      "40986082",
+      "25433771",
+      "31831094"
+    ],
+    "frequency": 5,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "sex",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: organism attribute. Sex refers to the set of biological characteristics related to reproduction, including reproductive anatomy, functions, phenotype, and genotype, that are used to classify organisms, commonly as male or female. In medical contexts, sex is an important patient attribute because it can influence physiology, disease patterns, and clinical care.",
+    "source_passages": [
+      "Descriptive measures for HIV-exposed/uninfected (HEU) and HIV-unexposed/uninfected (HUU) children·HEU children organized by PROMISE 1077-BF ante- and postpartum intervention arm. Characteristic\tTime, months\tTriple ARV+infant NVP, N (%) or Mean (SD)\tTriple ARV+maternal triple ARV, N (%) or Mean (SD)\tZidovudine+infant NVP, N (%) or Mean (SD)\tZidovudine+mat ernal triple ARV, N (%) or Mean (SD)\tHIV-unexposed controls, N (%) or Mean (SD)\tP-value for comparison of all groups\t \tSex\tFemale\t12\t54 (52%)\t43 (46%)\t38 (48%)\t39 (44%)\t185 (49%)\t·81",
+      "The underlying IQ function for the full sample is:\nIQ = a + b*Birth Weight + b*Birth Weight2 + b*Male + b*Chinese + b*Malay + b*Income + b*Father education + b*Mother education + b*Mother age + b*Mother age2 + b*School dummy + u",
+      "TABLE 2. Comparison of participant characteristics in the 3 primary breastfeeding groups1\n\n| Sex of child, % male | 52.4 | 59.8 | 53.7 | 0.483 |",
+      "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+      "Regression co-efficient (β) is the effect size (SD) per category increase in breast feeding (<3, 3-5, 6-8., 9-11, 12-17 and 18+ months), and age at introduction of complementary foods (<4, 4, 5, 6+ months); Model1 adjusted for sex, gestation and child’s age at the time of study; Model 2 adjusted for model 1 parameters + SLI, parent’s education; Model 3 adjusted for model 2 parameters + parity, maternal age at pregnancy, rural/urban residence; Model 4 adjusted for model 3 parameters + child’s birthweight; Model 5 adjusted for model 4 parameters + child’s current body mass index and height.",
+      "To elucidate the association between breastfeeding and the child’s behavioral outcomes, logistic regression tests were performed using the presence of ADHD and either internalizing, externalizing, or overall behavioral problems as the outcome variable and a history of breastfeeding as the principal predictor, after adjusting for gender, age, residential area, and yearly family income (Model 1). Then, models were adjusted for the child’s IQ (Model 2). Finally, the adjustment for maternal IQ was conducted (Model 3).",
+      "In the base model, HAD (in centimeters) was the outcome of interest, and the confounders age, sex, and birthweight were included as fixed effects.\nFemale",
+      "Descriptive data by sex are presented as mean and standard deviation (SD) for continuous variables as well as number of cases (n) and percentage (%) for categorical variables.\nSex, gestational age, PHV, parental educational level and CRF were included as covariates in each of the second-level models.\nAnalyses were adjusted for sex, peak height velocity offset (years), parent education university level (neither/one/both), gestational age (weeks) and cardiorespiratory fitness (mL/kg/min)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "31122797",
+      "22716898",
+      "25646330",
+      "31831094",
+      "19946010",
+      "25433771",
+      "42569504",
+      "36573637"
+    ],
+    "frequency": 8,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline household size",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: demographic variable. Description: Baseline household size is the number of people living in the household at study entry. It reflects household composition and potential resource sharing, caregiving context, and living conditions relevant to child development and health.",
+    "source_passages": [
+      "Number of children# Number of children in household (range: 1–5)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "22716898"
+    ],
+    "frequency": 1,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline social class",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: socioeconomic status variable. Description: Social class is a person's or family's position within the social hierarchy, typically defined using indicators such as occupation, income, education, or related markers of socioeconomic position. In this context, baseline social class captures socioeconomic standing at study entry.",
+    "source_passages": [
+      "In analyses involving %EBM and IQ scores, we covaried level of maternal education and social class."
+    ],
+    "children": [],
+    "paper_ids": [
+      "20035247"
+    ],
+    "frequency": 1,
+    "metadata_match_status": "derivable"
+  },
+  {
+    "variable": "birth order",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: family or demographic characteristic. Birth order refers to the sequence in which a child is born within a family, such as first-born, second-born, or later-born. In research and clinical contexts, it is used as a descriptive factor that may relate to family environment, development, and health outcomes.",
+    "source_passages": [
+      "Birth order# Position of child in birth order (range: 1–5)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "22716898"
+    ],
+    "frequency": 1,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline maternal education",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: socioeconomic variable. Description: Baseline maternal education is the mother's highest attained level of education measured at the start of the study. It is a family socioeconomic indicator that can influence caregiving, health literacy, access to resources, and the child's developmental and cognitive environment.",
+    "source_passages": [
+      "In analyses involving %EBM and IQ scores, we covaried level of maternal education and social class.",
+      "Finally, this study employed multinomial logit analysis to empirically investigate changes in IQ, using mother’s education level as a proxy for the cognition level of the child at birth.",
+      "TABLE 2. Comparison of participant characteristics in the 3 primary breastfeeding groups1\n\n| Maternal education, % |  |  |  |  |\n| Primary | 4.7 | 4.3 | 0.0 | <0.001 |\n| Secondary | 35.9 | 17.4 | 16.7 |  |\n| Diploma/technical education | 42.4 | 35.9 | 20.4 |  |\n| University | 12.4 | 38.6 | 57.4 |  |\n| Postgraduate | 0.6 | 1.1 | 3.7 |  |",
+      "Adjusted models controlled for potential confounders selected a priori based on previous literature, including pre-pregnancy BMI, maternal education, household income, gestational age and duration of breastfeeding.",
+      "Regression co-efficient (β) is the effect size (SD) per category increase in breast feeding (<3, 3-5, 6-8., 9-11, 12-17 and 18+ months), and age at introduction of complementary foods (<4, 4, 5, 6+ months); Model1 adjusted for sex, gestation and child’s age at the time of study; Model 2 adjusted for model 1 parameters + SLI, parent’s education; Model 3 adjusted for model 2 parameters + parity, maternal age at pregnancy, rural/urban residence; Model 4 adjusted for model 3 parameters + child’s birthweight; Model 5 adjusted for model 4 parameters + child’s current body mass index and height.",
+      "TABLE 1\nCharacteristics of study sample\nParental education university level (n, %)\nNone of the parents\nOne of the two parents\nBoth parents\nParents reported their maximum completed level of education and their answers were categorized as: none of the parents had a university degree, one of the parents had a university degree or both parents had a university degree, based on our previous studies.4,39\nSex, gestational age, PHV, parental educational level and CRF were included as covariates in each of the second-level models."
+    ],
+    "children": [
+      "baseline parental educational attainment"
+    ],
+    "paper_ids": [
+      "20035247",
+      "22716898",
+      "25646330",
+      "40986082",
+      "19946010",
+      "36573637"
+    ],
+    "frequency": 6,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "birth weight",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: neonatal clinical measurement. Description: Birth weight is the infant's weight measured at or immediately after birth, usually recorded in grams. It is a core indicator of newborn size and intrauterine growth and is used to assess neonatal health risk.",
+    "source_passages": [
+      "The eligibility criteria were as follows: 6-12 months of age at enrollment (subsequently revised to 6 to 24 months of age) and gender/age (+/− 4 months) matched controls; birth weight ≥ 2000 gm; confirmed child HIV-uninfected and maternal HIV-infected status (exposed group); confirmed maternal HIV-uninfected (control group); no known serious chronic condition; and obtained written informed consent from the mother.",
+      "Means (SD) for perinatal and social factors for the whole group and for males and females separately. Total group(n=50) Males(n=26) Females(n=24) Perinatal data Gestational age (wks) 28.8(1.1) 28.9(0.8) 28.8(1.3) % Small for gestational age 16% 19% 13% Birthweight (g) 1230(244) 1215(201) 1245(287) Apgar score at 5 minutes 7.7(2.2) 7.3(2.2) 8.2(2.2) Expressed breast milk data %EBM 62.2(36.1) 64.2(37.6) 60.0(35.0)",
+      "The last important variable is birth weight.",
+      "For this analysis, we excluded subjects whose mothers had pregnancy complications (e.g., pre-eclampsia, gestational diabetes). Infant exclusion criteria included the following: having a last recorded Apgar score of <9 (either at 5 or 10 min), birth weight <2500 g or >4000 g, gestational age of <37 wk, or being tested outside of the neurocognitive assessment window periods (6-mo visit: 6 mo ± 2 wk; 18-mo visit: 17–19 mo; and 24-mo visit: 23–25 mo).",
+      "Among children who were included in this analysis, the feeding groups were similar with respect to birth weight, gestational age, and language exposure (Table 2).",
+      "Since some studies reported stronger associations of breast-feeding duration with later cognitive performance among SGA children (gestation and sex specific birthweight<10th percentile) or low-birthweight children (full-term birthweight<2500 g), we repeated the above analyses limiting the sample to SGA children (gestation and sex specific birthweight<10th percentile), and (separately) to low-birthweight children (full-term (>37weeks) birthweight<2500 g).",
+      "In the base model, HAD (in centimeters) was the outcome of interest, and the confounders age, sex, and birthweight were included as fixed effects.\nBirthweight (kg)",
+      "TABLE 1\nCharacteristics of study sample\nNeonatal characteristics\nBirth weight (g) [1370–4600]\nBirth length (cm) [40–57]\nGestational age (week) [26–43]"
+    ],
+    "children": [
+      "small for gestational age"
+    ],
+    "paper_ids": [
+      "31122797",
+      "20035247",
+      "22716898",
+      "25646330",
+      "19946010",
+      "42569504",
+      "36573637"
+    ],
+    "frequency": 7,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline employment status",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: socioeconomic variable. Description: A person's work-force status at baseline, such as employed, unemployed, or not in the labor force. It is an indicator of social and economic position that may affect living conditions and developmental outcomes.",
+    "source_passages": [
+      "El cuestionario se estructuró con preguntas que incluían información sobre datos socio-demográficos maternos (nivel educativo, situación laboral…), información sobre salud materna, sobre el embarazo, datos sobre lactancia y alimentación complementaria, información sobre el desarrollo evolutivo del hijo o de la hija, así como información relativa a la alimentación actual del menor y de su historia escolar.",
+      "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence."
+    ],
+    "children": [
+      "baseline maternal employment",
+      "baseline occupation"
+    ],
+    "paper_ids": [
+      "24679027",
+      "31831094"
+    ],
+    "frequency": 2,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline parental age",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: demographic variable. Description: Baseline parental age is the age of a parent at the start of the study or observation period. Depending on study definition, it may refer to maternal age, paternal age, or a parent-specific age measure, and is used as a family and developmental covariate.",
+    "source_passages": [
+      "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence."
+    ],
+    "children": [
+      "baseline maternal age"
+    ],
+    "paper_ids": [
+      "31831094"
+    ],
+    "frequency": 1,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "ethnicity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: population or demographic characteristic. Description: 'Ethnicity' refers to a social group whose members share a common cultural heritage, history, origin, and sense of identity. It is maintained across generations and may be reflected in shared traditions, lifestyle patterns, and social experiences. In clinical and public health contexts, ethnicity is often recorded as a demographic variable because it can be relevant to population differences in health, disease patterns, and access to care.",
+    "source_passages": [
+      "Significant results were also found for schooling quality, household income and ethnicity (specifically, Chinese relative to other ethnicities).",
+      "The underlying IQ function for the full sample is:\nIQ = a + b*Birth Weight + b*Birth Weight2 + b*Male + b*Chinese + b*Malay + b*Income + b*Father education + b*Mother education + b*Mother age + b*Mother age2 + b*School dummy + u",
+      "TABLE 2. Comparison of participant characteristics in the 3 primary breastfeeding groups1\n\n| Ethnicity, % |  |  |  |  |\n| Chinese | 43.4 | 59.6 | 71.7 | <0.001 |\n| Malay | 37.3 | 25.7 | 11.3 |  |\n| Indian | 19.3 | 14.8 | 17.0 |  |",
+      "Descriptive statistics for the clinical cohort are shown in Table 1.\nIndigenous"
+    ],
+    "children": [],
+    "paper_ids": [
+      "22716898",
+      "25646330",
+      "42569504"
+    ],
+    "frequency": 3,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "gestational age at birth",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: perinatal clinical measurement. Description: Gestational age at birth is the duration of pregnancy when the infant is born, usually expressed in completed weeks. It indicates fetal maturity and is used to assess prematurity, timing of birth, and newborn health risk.",
+    "source_passages": [
+      "We did not correct for age at test since IQ scores are already age-corrected, nor for GA since there was no significant relationship between GA and %EBM in this group (p=0.2). In all analyses involving neural measurements from MRI scans, we added age at test/scan and GA as additional covariates since brain development takes place over the age range during which our adolescents were scanned and because ‘baseline’ brain structure at birth is related to GA.",
+      "For this analysis, we excluded subjects whose mothers had pregnancy complications (e.g., pre-eclampsia, gestational diabetes). Infant exclusion criteria included the following: having a last recorded Apgar score of <9 (either at 5 or 10 min), birth weight <2500 g or >4000 g, gestational age of <37 wk, or being tested outside of the neurocognitive assessment window periods (6-mo visit: 6 mo ± 2 wk; 18-mo visit: 17–19 mo; and 24-mo visit: 23–25 mo).",
+      "Among children who were included in this analysis, the feeding groups were similar with respect to birth weight, gestational age, and language exposure (Table 2).",
+      "Adjusted models controlled for potential confounders selected a priori based on previous literature, including pre-pregnancy BMI, maternal education, household income, gestational age and duration of breastfeeding.",
+      "We considered the following as potential covariates and confounders: ‘maternal factors’ (maternal age, parity, BMI and height in pregnancy); ‘infant factors’(gender, gestational age at birth and birthweight); ‘child factors’(current age, BMI and height) and ‘parental factors’(parents’ school attainment, rural/urban residence and current SES, assessed using the Standard of Living Index (SLI) designed by National Family Health Survey-2 which derives a score based on type and size of the house, household sanitary facilities, source of water and power supply, cooking fuel used, ownership of house/property, land, livestock and household assets.",
+      "TABLE 1\nCharacteristics of study sample\nNeonatal characteristics\nBirth weight (g) [1370–4600]\nBirth length (cm) [40–57]\nGestational age (week) [26–43]\nGestational age (weeks) was collected from health records; peak height velocity (PHV) was used as an indicator of pubertal maturity status in childhood and was obtained through the Moore et al. equation42; PHV offset was computed by the difference between PHV and chronological age.\nSex, gestational age, PHV, parental educational level and CRF were included as covariates in each of the second-level models."
+    ],
+    "children": [],
+    "paper_ids": [
+      "20035247",
+      "25646330",
+      "40986082",
+      "19946010",
+      "36573637"
+    ],
+    "frequency": 5,
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline age",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: demographic variable. Description: Participant age at baseline or study entry. In this child-focused PECO, it refers to the child's age and is used for cohort characterization, eligibility, or adjustment for developmental stage.",
+    "source_passages": [
+      "To model potentially non-linear longitudinal patterns, follow-up time point was entered as a categorical variable. Descriptive measures for HIV-exposed/uninfected (HEU) and HIV-unexposed/uninfected (HUU) children·HEU children organized by PROMISE 1077-BF ante- and postpartum intervention arm. Characteristic\tTime, months\tTriple ARV+infant NVP, N (%) or Mean (SD)\tTriple ARV+maternal triple ARV, N (%) or Mean (SD)\tZidovudine+infant NVP, N (%) or Mean (SD)\tZidovudine+mat ernal triple ARV, N (%) or Mean (SD)\tHIV-unexposed controls, N (%) or Mean (SD)\tP-value for comparison of all groups\t \tAge in months\t12\t14·24 (2·60)\t14·21 (2·73)\t14·12 (2·29)\t15·02 (2·88)\t14·33 (2·70)\t·16",
+      "In all analyses involving neural measurements from MRI scans, we added age at test/scan and GA as additional covariates since brain development takes place over the age range during which our adolescents were scanned and because ‘baseline’ brain structure at birth is related to GA.",
+      "All children aged 7 to 9 (in grades 1 to 3) were invited to participate in the study.",
+      "Participants were aged 20–35 years, had a full-term and singleton delivery, and intended to exclusively breastfeed for at least 2 months.",
+      "Regression co-efficient (β) is the effect size (SD) per category increase in breast feeding (<3, 3-5, 6-8., 9-11, 12-17 and 18+ months), and age at introduction of complementary foods (<4, 4, 5, 6+ months); Model1 adjusted for sex, gestation and child’s age at the time of study; Model 2 adjusted for model 1 parameters + SLI, parent’s education; Model 3 adjusted for model 2 parameters + parity, maternal age at pregnancy, rural/urban residence; Model 4 adjusted for model 3 parameters + child’s birthweight; Model 5 adjusted for model 4 parameters + child’s current body mass index and height.",
+      "We selected two to three schools from each region that best represented the local demographics, for a total of thirteen schools, and sent letters to the parents of third and fourth grade children (age range 8-11) inviting them to participate in our study.",
+      "To elucidate the association between breastfeeding and the child’s behavioral outcomes, logistic regression tests were performed using the presence of ADHD and either internalizing, externalizing, or overall behavioral problems as the outcome variable and a history of breastfeeding as the principal predictor, after adjusting for gender, age, residential area, and yearly family income (Model 1). Then, models were adjusted for the child’s IQ (Model 2). Finally, the adjustment for maternal IQ was conducted (Model 3).",
+      "Available variables from the clinical workflow of the nutrition program included: age at encounter, language, ethnicity, region, sex, birthweight, height, weight, height-for-age z-score, height-for-age difference (HAD), moderate acute malnutrition (MAM) and severe acute malnutrition (SAM) presence, food insecurity level, number of siblings, and dietary variables, including WHO Infant and Young Child Feeding (IYCF) indicators.\nIn the base model, HAD (in centimeters) was the outcome of interest, and the confounders age, sex, and birthweight were included as fixed effects.\nAge (months)",
+      "We included 96 children with overweight/obesity (categorized based on World Obesity Federation cut-off points, which consist of an extrapolation to younger ages of the established cut-points in adults, BMI 25 and 30)36,37 aged 8–11 years from the ActiveBrains project38 (www.profith.ugr.es/activebrains) with completed and valid measures of early life factors, brain connectivity, and academic performance variables.",
+      "TABLE 1\nCharacteristics of study sample\nPhysical characteristics\nAge (year)\nWeight (kg)\nHeight (cm)\nPeak height velocity offset (year)\nCardiorespiratory fitness (mL/kg/min)a\nBody mass index (kg/m2)\nBody mass index category (n, %)",
+      "Material and methods: 103 children, during the first year of elementary education, 6 years of age (47 boys and 56 girls), were recruited in different schools of the Granada province, including urban, semi-urban and rural areas."
+    ],
+    "children": [],
+    "paper_ids": [
+      "31122797",
+      "20035247",
+      "22716898",
+      "40986082",
+      "19946010",
+      "25433771",
+      "42569504",
+      "36573637",
+      "24679027"
+    ],
+    "frequency": 9,
+    "metadata_match_status": "derivable"
+  }
+]

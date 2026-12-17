@@ -1,0 +1,887 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 10,
+  "reference_total": 13,
+  "method_total": 24,
+  "method_harmonised_total": 24,
+  "recall": 0.769,
+  "precision": 0.417,
+  "matched_reference_variables": [
+    "Age",
+    "Child sex",
+    "Child ethnicity",
+    "Gestational age",
+    "Birth order",
+    "Maternal age",
+    "Maternal education",
+    "Paternal education",
+    "Household income",
+    "Residence"
+  ],
+  "reference_only": [
+    "Birth year",
+    "Paternal age",
+    "Cooking fuel"
+  ],
+  "method_only": [
+    "birth weight",
+    "baseline BMI",
+    "parity",
+    "baseline height",
+    "baseline education",
+    "diagnosis of ADHD",
+    "baseline employment status",
+    "baseline weight-for-age z-score",
+    "baseline height-for-age difference",
+    "baseline weight",
+    "baseline social class",
+    "baseline household size",
+    "baseline school characteristic",
+    "baseline school history"
+  ],
+  "rows_for_review": 5,
+  "pair_votes": [
+    {
+      "method_variable": "baseline age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "exact": 2
+      }
+    },
+    {
+      "method_variable": "baseline father education",
+      "reference_variable": "Paternal education",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "exact": 2
+      }
+    },
+    {
+      "method_variable": "baseline household income",
+      "reference_variable": "Household income",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "exact": 2
+      }
+    },
+    {
+      "method_variable": "baseline maternal education",
+      "reference_variable": "Maternal education",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "exact": 2
+      }
+    },
+    {
+      "method_variable": "baseline parental age",
+      "reference_variable": "Maternal age",
+      "votes": 4,
+      "rules": {
+        "parent": 4
+      }
+    },
+    {
+      "method_variable": "baseline residence",
+      "reference_variable": "Residence",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "exact": 2
+      }
+    },
+    {
+      "method_variable": "birth order",
+      "reference_variable": "Birth order",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "ethnicity",
+      "reference_variable": "Child ethnicity",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "gestational age at birth",
+      "reference_variable": "Gestational age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "sex",
+      "reference_variable": "Child sex",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "baseline parental age",
+      "reference_variable": "Maternal age",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline parental age",
+      "reference_variable": "Paternal age",
+      "runs": 5
+    },
+    {
+      "method_variable": "ethnicity",
+      "reference_variable": "Child ethnicity",
+      "runs": 2
+    },
+    {
+      "method_variable": "parity",
+      "reference_variable": "Birth order",
+      "runs": 2
+    },
+    {
+      "method_variable": "sex",
+      "reference_variable": "Child sex",
+      "runs": 2
+    }
+  ],
+  "judgements": [
+    {
+      "baseline household income": {
+        "matches": {
+          "Household income": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline household income is the same household economic resource construct as household income, differing only by timing and possible coding."
+      },
+      "baseline age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline age is the youth's age at study entry and matches the same age construct as age at assessment despite a different measurement time label."
+      },
+      "gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "Gestational age at birth is the same variable as gestational age after normalization."
+      },
+      "ethnicity": {
+        "matches": {},
+        "unclear": [
+          "Child ethnicity"
+        ],
+        "reason": "The candidate names the ethnicity construct but does not specify whose ethnicity is recorded, so matching to the youth's ethnicity is uncertain."
+      },
+      "baseline school characteristic": {
+        "matches": {},
+        "unclear": [],
+        "reason": "School characteristics do not match any reference variable under the exact, synonym, child, or parent rules."
+      },
+      "baseline school history": {
+        "matches": {},
+        "unclear": [],
+        "reason": "School history does not match any reference variable under the exact, synonym, child, or parent rules."
+      },
+      "baseline maternal education": {
+        "matches": {
+          "Maternal education": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline maternal education is the same mother's educational attainment construct as maternal education, differing only by timing wording."
+      },
+      "baseline social class": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Social class is related to socioeconomic position but is not the same construct as any listed reference variable."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Body weight does not match any reference variable under the allowed rules."
+      },
+      "baseline education": {
+        "matches": {},
+        "unclear": [],
+        "reason": "The candidate is the child's own education, which is not the same construct as either maternal or paternal education."
+      },
+      "diagnosis of ADHD": {
+        "matches": {},
+        "unclear": [],
+        "reason": "ADHD diagnosis does not match any reference variable under the allowed rules."
+      },
+      "baseline household size": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Household size does not match any reference variable under the allowed rules."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI does not match any reference variable under the allowed rules."
+      },
+      "birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight does not match any reference variable under the allowed rules."
+      },
+      "baseline height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Height does not match any reference variable under the allowed rules."
+      },
+      "parity": {
+        "matches": {},
+        "unclear": [
+          "Birth order"
+        ],
+        "reason": "Parity is maternal reproductive history and may relate to but is not clearly the same as the youth's birth order from the information given."
+      },
+      "baseline residence": {
+        "matches": {
+          "Residence": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline residence captures the participant's residential location or urban/rural setting and matches the same residence construct."
+      },
+      "baseline parental age": {
+        "matches": {
+          "Maternal age": "parent"
+        },
+        "unclear": [
+          "Paternal age"
+        ],
+        "reason": "Baseline parental age is a composite parent-age construct that explicitly includes baseline maternal age, while whether it also specifically includes paternal age is not stated clearly."
+      },
+      "baseline father education": {
+        "matches": {
+          "Paternal education": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline father education is the same father's educational attainment construct as paternal education."
+      },
+      "birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "Birth order is the same variable as the reference birth order."
+      },
+      "baseline weight-for-age z-score": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Weight-for-age z-score does not match any reference variable under the allowed rules."
+      },
+      "baseline employment status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Employment status and occupation are not the same construct as any listed reference variable."
+      },
+      "sex": {
+        "matches": {},
+        "unclear": [
+          "Child sex"
+        ],
+        "reason": "The candidate gives the sex construct without explicitly stating it is the youth's sex, so matching to child sex is uncertain."
+      },
+      "baseline height-for-age difference": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Height-for-age difference does not match any reference variable under the allowed rules."
+      }
+    },
+    {
+      "baseline maternal education": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "'Baseline maternal education' is the same construct as maternal educational attainment, with baseline timing not changing the variable identity."
+      },
+      "gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "'Gestational age at birth' is the same variable as gestational age after normalisation."
+      },
+      "baseline school history": {
+        "matches": {},
+        "unclear": [],
+        "reason": "School history is not the same construct as any listed reference variable and does not explicitly contain any of them."
+      },
+      "baseline height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Height is not the same construct as any reference variable and does not explicitly specify any reference constituent."
+      },
+      "baseline education": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is the child's own education, which is distinct from maternal or paternal education and from all other reference variables."
+      },
+      "birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight is not the same construct as any reference variable and its child variable does not explicitly specify one."
+      },
+      "baseline household income": {
+        "matches": {
+          "Household income": "exact"
+        },
+        "unclear": [],
+        "reason": "'Baseline household income' is the same construct as household income, differing only by measurement time wording."
+      },
+      "baseline height-for-age difference": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Height-for-age difference is a growth measure not matching any reference variable by identity or explicit composition."
+      },
+      "ethnicity": {
+        "matches": {
+          "Child ethnicity": "synonym"
+        },
+        "unclear": [],
+        "reason": "In this youth-focused setting, ethnicity refers to the youth's ethnicity, which is the same construct as child ethnicity."
+      },
+      "birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference have the same name and definition."
+      },
+      "parity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parity is maternal reproductive history and is not the same construct as the child's birth order under the provided definitions."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI is not the same construct as any reference variable and does not explicitly include one as a constituent."
+      },
+      "baseline age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline age is the child's age at study assessment/start, which matches the reference age construct."
+      },
+      "sex": {
+        "matches": {
+          "Child sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "In this child-focused study, sex refers to the youth's sex, the same construct as child sex."
+      },
+      "baseline household size": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Household size is a distinct household composition measure not matching any reference variable."
+      },
+      "baseline residence": {
+        "matches": {
+          "Residence": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline residence is the same residence construct, with baseline indicating measurement time only."
+      },
+      "baseline father education": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline father education is the same construct as paternal education after normalisation of wording."
+      },
+      "baseline parental age": {
+        "matches": {
+          "Maternal age": "parent"
+        },
+        "unclear": [
+          "Paternal age"
+        ],
+        "reason": "The composite parental age explicitly includes baseline maternal age as a child variable, but paternal age is only mentioned as a possible interpretation rather than explicitly specified."
+      },
+      "baseline social class": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Social class may relate to education or income but is not the same construct as any reference variable and does not explicitly contain them."
+      },
+      "diagnosis of ADHD": {
+        "matches": {},
+        "unclear": [],
+        "reason": "ADHD diagnosis is not the same construct as any listed reference variable."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Weight is not the same construct as any reference variable and does not explicitly specify one."
+      },
+      "baseline employment status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Employment status is distinct from the listed education, income, residence, and demographic reference variables."
+      },
+      "baseline school characteristic": {
+        "matches": {},
+        "unclear": [],
+        "reason": "School characteristics are contextual education measures not matching any listed reference variable."
+      },
+      "baseline weight-for-age z-score": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Weight-for-age z-score is an anthropometric growth indicator not matching any reference variable by identity or explicit composition."
+      }
+    },
+    {
+      "baseline parental age": {
+        "matches": {},
+        "unclear": [
+          "Maternal age",
+          "Paternal age"
+        ],
+        "reason": "Baseline parental age is a parent age measure that may refer to maternal age, paternal age, or an unspecified parent, so its relationship to the separate maternal and paternal age references cannot be determined confidently."
+      },
+      "diagnosis of ADHD": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Diagnosis of ADHD is a neurodevelopmental disorder variable and does not match any reference demographic, socioeconomic, perinatal, or household variable."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline BMI is an anthropometric body size measure and does not match any reference variable."
+      },
+      "baseline father education": {
+        "matches": {
+          "Paternal education": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline father education and paternal education are the same construct for the father's educational attainment despite different wording and timing labels."
+      },
+      "baseline height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline height is an anthropometric measurement and does not match any reference variable."
+      },
+      "baseline household size": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline household size describes number of household members and does not match any reference variable."
+      },
+      "baseline weight-for-age z-score": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline weight-for-age z-score is a child growth measure and does not match any reference variable."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline weight is an anthropometric measurement and does not match any reference variable."
+      },
+      "birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight is a neonatal size measure and does not match any reference variable."
+      },
+      "sex": {
+        "matches": {
+          "Child sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "In this youth-focused PECO, sex refers to the participant's sex, which is the same construct as child sex."
+      },
+      "baseline school history": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline school history concerns prior educational experiences and does not match any reference variable."
+      },
+      "baseline residence": {
+        "matches": {
+          "Residence": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline residence and residence both refer to the participant household's residential location, including urban or rural setting."
+      },
+      "gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "Gestational age at birth is the same variable as gestational age after normalization of wording."
+      },
+      "baseline education": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline education is the youth's own educational attainment, which is different from maternal or paternal education and does not match other references."
+      },
+      "baseline maternal education": {
+        "matches": {
+          "Maternal education": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline maternal education and maternal education are the same construct of the mother's educational attainment."
+      },
+      "baseline household income": {
+        "matches": {
+          "Household income": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline household income and household income are the same construct of household economic resources despite possible differences in coding or timing."
+      },
+      "baseline employment status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline employment status is a labor-force variable and does not match any reference variable."
+      },
+      "baseline school characteristic": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline school characteristic describes school-level context and does not match any reference variable."
+      },
+      "birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "Birth order is the same variable name and construct as the reference birth order."
+      },
+      "baseline age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline age is the youth's age at study entry, which is the same construct as age at assessment for adjustment purposes."
+      },
+      "baseline height-for-age difference": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline height-for-age difference is a growth deviation measure and does not match any reference variable."
+      },
+      "ethnicity": {
+        "matches": {
+          "Child ethnicity": "synonym"
+        },
+        "unclear": [],
+        "reason": "In this child-focused PECO, ethnicity refers to the youth's ethnicity, which is the same construct as child ethnicity."
+      },
+      "parity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parity is maternal reproductive history counting births or viable pregnancies and is related to but not the same construct as the child's birth order."
+      },
+      "baseline social class": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline social class is a broad socioeconomic position measure and does not exactly match any specific reference variable."
+      }
+    },
+    {
+      "baseline height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline height is an anthropometric measure and does not match any reference demographic, socioeconomic, or perinatal variable."
+      },
+      "baseline age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline age is the youth's age at study entry/assessment, which is the same construct as age at cognitive assessment despite timing wording differences."
+      },
+      "baseline father education": {
+        "matches": {
+          "Paternal education": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline father education and paternal education are the same construct of the father's educational attainment."
+      },
+      "baseline weight-for-age z-score": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Weight-for-age z-score is a child growth indicator and does not match any listed reference variable."
+      },
+      "ethnicity": {
+        "matches": {},
+        "unclear": [
+          "Child ethnicity"
+        ],
+        "reason": "The candidate names the construct ethnicity but its definition is generic and does not specify whether it is the youth's ethnicity rather than another person's or group-level ethnicity."
+      },
+      "baseline school characteristic": {
+        "matches": {},
+        "unclear": [],
+        "reason": "School characteristics are educational context variables and do not match any reference variable."
+      },
+      "baseline height-for-age difference": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Height-for-age difference is a growth measure and does not match any listed reference variable."
+      },
+      "baseline employment status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Employment status is a socioeconomic construct distinct from the reference variables provided."
+      },
+      "gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "Gestational age at birth is the same variable as gestational age after normalisation of wording."
+      },
+      "baseline parental age": {
+        "matches": {
+          "Maternal age": "parent"
+        },
+        "unclear": [
+          "Paternal age"
+        ],
+        "reason": "Baseline parental age is a composite parent-level age variable that explicitly includes baseline maternal age, but the definition is too vague to know whether paternal age is explicitly included."
+      },
+      "birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "Birth order is identical to the reference variable after normalisation."
+      },
+      "baseline household income": {
+        "matches": {
+          "Household income": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline household income is the same construct as household income, differing only in timing and possible coding."
+      },
+      "baseline education": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This candidate is the youth's own education, which is different from maternal or paternal education and does not match other reference variables."
+      },
+      "sex": {
+        "matches": {},
+        "unclear": [
+          "Child sex"
+        ],
+        "reason": "The candidate denotes sex generically but the definition does not specify that it is the youth's sex rather than another person's or a general concept."
+      },
+      "baseline school history": {
+        "matches": {},
+        "unclear": [],
+        "reason": "School history is an educational trajectory variable and does not match any listed reference variable."
+      },
+      "baseline household size": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Household size is not the same construct as any reference variable."
+      },
+      "baseline maternal education": {
+        "matches": {
+          "Maternal education": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline maternal education and maternal education are the same construct of the mother's educational attainment."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI is an anthropometric measure and does not match any reference variable."
+      },
+      "baseline residence": {
+        "matches": {
+          "Residence": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline residence is the same construct as residence or place of residence, with only timing/detail differences."
+      },
+      "diagnosis of ADHD": {
+        "matches": {},
+        "unclear": [],
+        "reason": "ADHD diagnosis is a neurodevelopmental disorder variable and does not match any listed reference variable."
+      },
+      "baseline social class": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Social class is a socioeconomic position measure but is not the same construct as household income or parental education."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline weight is an anthropometric measure and does not match any listed reference variable."
+      },
+      "parity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parity counts the mother's births or viable pregnancies and is related to but not the same construct as the child's birth order."
+      },
+      "birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight is a neonatal size measure and does not match any listed reference variable."
+      }
+    },
+    {
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline BMI is an anthropometric measure and does not match any reference demographic, perinatal, socioeconomic, or household variable under the allowed rules."
+      },
+      "baseline residence": {
+        "matches": {
+          "Residence": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline residence matches Residence by exact rule because both denote the participant household's place of residence, including urban/rural setting, measured at the assessment/baseline timepoint."
+      },
+      "birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "Birth order matches Birth order by exact rule because the names and definitions refer to the same construct of the child's order among siblings."
+      },
+      "baseline weight-for-age z-score": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline weight-for-age z-score is a child growth indicator and does not match any listed reference variable under exact, synonym, child, or parent rules."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline weight is a body size measurement and does not match any reference variable in the dictionary."
+      },
+      "diagnosis of ADHD": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Diagnosis of ADHD is a neurodevelopmental disorder variable and does not match any reference variable in the dictionary."
+      },
+      "baseline height": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline height is an anthropometric measurement and does not match any reference variable in the dictionary."
+      },
+      "baseline school characteristic": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline school characteristic concerns school context and has no exact, synonym, child, or parent match to the reference variables."
+      },
+      "baseline education": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline education refers to the child's own educational attainment, which is a different construct from maternal or paternal education and does not match other reference variables."
+      },
+      "birth weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birth weight is a neonatal size measure and does not match any reference variable in the dictionary."
+      },
+      "baseline school history": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline school history is an educational trajectory variable and does not match any reference variable under the specified rules."
+      },
+      "baseline parental age": {
+        "matches": {
+          "Maternal age": "parent"
+        },
+        "unclear": [
+          "Paternal age"
+        ],
+        "reason": "Baseline parental age is a composite parent-age variable that explicitly includes baseline maternal age as a constituent, supporting a parent match to Maternal age, while the definition leaves it unclear whether paternal age is also explicitly included."
+      },
+      "gestational age at birth": {
+        "matches": {
+          "Gestational age": "exact"
+        },
+        "unclear": [],
+        "reason": "Gestational age at birth matches Gestational age by exact rule because both denote gestation length at birth."
+      },
+      "baseline household income": {
+        "matches": {
+          "Household income": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline household income matches Household income by exact rule because both refer to household income measured around the assessment timepoint."
+      },
+      "baseline age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline age matches Age by exact rule because both refer to the youth's age at the study assessment/baseline."
+      },
+      "ethnicity": {
+        "matches": {
+          "Child ethnicity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Ethnicity matches Child ethnicity by synonym rule because in this youth-focused context the variable denotes the youth's ethnicity, the same construct as the reference."
+      },
+      "sex": {
+        "matches": {
+          "Child sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Sex matches Child sex by synonym rule because in this study context it refers to the youth participant's sex, the same construct as the reference variable."
+      },
+      "baseline father education": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline father education matches Paternal education by exact rule because both denote the father's educational attainment."
+      },
+      "baseline household size": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline household size describes household composition and does not match any reference variable in the dictionary."
+      },
+      "baseline maternal education": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline maternal education matches Maternal education by exact rule because both refer to the mother's educational attainment."
+      },
+      "baseline social class": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline social class is a broader socioeconomic position construct and does not equal household income, parental education, or any other reference variable under the allowed rules."
+      },
+      "baseline employment status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline employment status concerns labor-force participation or occupation and does not match any reference variable under exact, synonym, child, or parent rules."
+      },
+      "parity": {
+        "matches": {},
+        "unclear": [
+          "Birth order"
+        ],
+        "reason": "Parity is a maternal reproductive history measure related to but not clearly the same as the child's birth order, so the possible relationship to Birth order is unclear rather than a supported match."
+      },
+      "baseline height-for-age difference": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline height-for-age difference is a child growth measure and does not match any reference variable in the dictionary."
+      }
+    }
+  ]
+}

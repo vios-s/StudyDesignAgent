@@ -1,0 +1,122 @@
+[
+  {
+    "variable": "Youth age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Age of the child or adolescent at the time cognitive performance is assessed in CFPS",
+    "children": []
+  },
+  {
+    "variable": "Country of residence",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Whether the participant resides in China, corresponding to the population named in the research question",
+    "children": []
+  },
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Biological sex of the child whose breastfeeding duration is the exposure, measured at or before birth",
+    "children": []
+  },
+  {
+    "variable": "Birth year",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Calendar year in which the child was born, measured at birth",
+    "children": []
+  },
+  {
+    "variable": "Birth order",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "The child's order among siblings, determined at birth",
+    "children": []
+  },
+  {
+    "variable": "Maternal age at child's birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Age of the child's mother at the time of the child's birth",
+    "children": []
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Highest educational attainment of the child's mother, measured before the child's birth",
+    "children": []
+  },
+  {
+    "variable": "Paternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Highest educational attainment of the child's father, measured before the child's birth",
+    "children": []
+  },
+  {
+    "variable": "Household socioeconomic status at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Material and social resources of the child's household around the time of birth, before breastfeeding duration is determined",
+    "children": []
+  },
+  {
+    "variable": "Urban or rural residence at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the child's household resided in an urban or rural area at the time of birth",
+    "children": []
+  },
+  {
+    "variable": "Region or province of residence at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Geographic region or province where the child lived at birth",
+    "children": []
+  },
+  {
+    "variable": "Maternal cognitive ability",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "The mother's underlying cognitive ability prior to the child's birth",
+    "children": []
+  },
+  {
+    "variable": "Paternal cognitive ability",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "The father's underlying cognitive ability prior to the child's birth",
+    "children": []
+  },
+  {
+    "variable": "Maternal smoking during pregnancy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the child's mother smoked while pregnant with the child, before breastfeeding duration begins",
+    "children": []
+  },
+  {
+    "variable": "Pregnancy or birth complications",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Complications during pregnancy, labor, or delivery that occurred before breastfeeding duration is determined",
+    "children": []
+  }
+]

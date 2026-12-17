@@ -1,0 +1,547 @@
+[
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "To assess the incremental cost and cost-effectiveness of a restrictive versus a liberal red blood cell transfusion threshold after cardiac surgery.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "However, analyses of a secondary outcome, mortality at 90 days, found a borderline significant difference between the groups (4.2% of patients in the restrictive group died vs 2.6% of patients in the liberal group, p=0.045) creating uncertainty about recommending restrictive transfusion after cardiac surgery.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline non-emergency cardiac surgery",
+    "role": "selection_variable",
+    "source": "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16 years having non-emergency cardiac surgery, whose Hb dropped to <9 g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5 g/dL) or a liberal threshold (transfuse if Hb<9 g/dL).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline postoperative haemoglobin",
+    "role": "selection_variable",
+    "source": "2003 patients aged >16 years undergoing non-emergency cardiac surgery with a postoperative haemoglobin of <9 g/dL.",
+    "source_2": "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16 years having non-emergency cardiac surgery, whose Hb dropped to <9 g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5 g/dL) or a liberal threshold (transfuse if Hb<9 g/dL).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline haemoglobin",
+    "role": "treatment_definition",
+    "source": "Restrictive (transfuse if haemoglobin <7.5 g/dL) or liberal (transfuse if haemoglobin <9 g/dL) threshold during hospitalisation after surgery.",
+    "source_2": "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16 years having non-emergency cardiac surgery, whose Hb dropped to <9 g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5 g/dL) or a liberal threshold (transfuse if Hb<9 g/dL).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline EQ-5D result",
+    "role": "covariate",
+    "source": "The analysis of QALYs required baseline utility to be modelled as a covariate; the correlation between baseline and 3-month EQ-5D-3L utilities was assumed to be ≥0.3.",
+    "source_2": "QALYs were therefore adjusted for baseline EQ-5D.",
+    "source_3": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline cardiac operation type",
+    "role": "covariate",
+    "source": "Subgroup analyses were conducted to investigate whether cost-effectiveness results varied between the prespecified participant subgroups used for the effectiveness analyses:",
+    "source_2": "Operation type (isolated coronary artery bypass grafting (CABG) vs other operation types);",
+    "source_3": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "Age at operation (<75 vs ≥75 years);",
+    "source_2": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "source_3": "The trial randomised a total of 2007 participants; four withdrew, leaving an analysis population consisting of 2003 participants, 1000 in the restrictive group and 1003 in the liberal group. Participants had a mean age of 69 years, and 69% were men.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "diagnosis of diabetes",
+    "role": "covariate",
+    "source": "Preoperative diagnosis of diabetes (none vs diet, oral medication or insulin controlled);",
+    "source_2": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "diagnosis of lung disease",
+    "role": "covariate",
+    "source": "Preoperative diagnosis of lung disease (none vs chronic pulmonary disease or asthma);",
+    "source_2": "There was evidence of only one subgroup effect: participants in the restrictive group with chronic pulmonary disease or asthma had slightly less QALYs compared to other participants (p=0.003).",
+    "source_3": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "renal impairment",
+    "role": "covariate",
+    "source": "Preoperative renal impairment (estimated glomerular filtration rate ≤60 mL/min vs estimated glomerular filtration rate >60 mL/min);",
+    "source_2": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Sex (males vs females);",
+    "source_2": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "source_3": "Participants had a mean age of 69 years, and 69% were men.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline ventricular function",
+    "role": "covariate",
+    "source": "Preoperative ventricular function (good vs moderate or poor).",
+    "source_2": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "red blood cell exposure",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Red blood cells—number of units/participant",
+    "source_3": "There was little difference in resource use between the groups (table 1). Red blood cells were the only resource item for which there was a clear difference, an expected finding given that the liberal group by definition had more red blood cells transfused (mean difference 1.00 (SE 0.14) unit per participant).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "cardiac procedure type",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Type of cardiac procedure—number (%) of participants",
+    "source_3": "Most participants underwent coronary artery bypass grafting (40.7%) or valve surgery (30.5%).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "blood product exposure",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Blood products—number of units/participant",
+    "source_3": "During the index hospital admission, data collection was integrated into the trial case report forms; data were collected on blood products transfused, inpatient days by ward type, type of cardiac surgery and reoperations, medications and complications.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "inpatient complication",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Inpatient complications",
+    "source_3": "During the index hospital admission, data collection was integrated into the trial case report forms; data were collected on blood products transfused, inpatient days by ward type, type of cardiac surgery and reoperations, medications and complications.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "serious infectious or ischaemic event",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Primary outcome—number (%) of participants",
+    "source_3": "The primary clinical outcome for TITRe2 was a composite of a serious infectious or ischaemic event within 3 months of randomisation.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "other complication",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Other complications—number of events/participant",
+    "source_3": "During the index hospital admission, data collection was integrated into the trial case report forms; data were collected on blood products transfused, inpatient days by ward type, type of cardiac surgery and reoperations, medications and complications.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "inpatient length of stay",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Inpatient length of stay—days/participant",
+    "source_3": "Key drivers of total costs were surgery, complications and length of stay (LOS).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "blood saving technique",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Blood saving techniques—number (%) of participants",
+    "source_3": "During the index hospital admission, data collection was integrated into the trial case report forms; data were collected on blood products transfused, inpatient days by ward type, type of cardiac surgery and reoperations, medications and complications.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "fluid exposure",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Fluids in theatre/CICU/HDU—number (%) of participants",
+    "source_3": "During the index hospital admission, data collection was integrated into the trial case report forms; data were collected on blood products transfused, inpatient days by ward type, type of cardiac surgery and reoperations, medications and complications.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "hospitalisation",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Readmissions to hospital",
+    "source_3": "At 3 months postoperatively, a bespoke resource use questionnaire was used to obtain estimates of healthcare resources used since hospital discharge, for example, readmissions to hospital and further contact with health professionals in primary or secondary care.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "emergency department attendance",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Accident and Emergency (A&E) attendances",
+    "source_3": "At 3 months postoperatively, a bespoke resource use questionnaire was used to obtain estimates of healthcare resources used since hospital discharge, for example, readmissions to hospital and further contact with health professionals in primary or secondary care.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "outpatient appointment",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Outpatient appointments—number/participant",
+    "source_3": "At 3 months postoperatively, a bespoke resource use questionnaire was used to obtain estimates of healthcare resources used since hospital discharge, for example, readmissions to hospital and further contact with health professionals in primary or secondary care.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "other healthcare contact",
+    "role": "covariate",
+    "source": "Resource use per participant to 3 months from surgery",
+    "source_2": "Other healthcare contacts—number/participant",
+    "source_3": "At 3 months postoperatively, a bespoke resource use questionnaire was used to obtain estimates of healthcare resources used since hospital discharge, for example, readmissions to hospital and further contact with health professionals in primary or secondary care.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "To compare the effects of erythropoietin and two transfusion thresholds (7 and 10 g/dl) on neurological recovery after TBI.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "The three primary safety outcomes for the transfusion threshold comparison were mortality, the incidence of Adult Respiratory Distress Syndrome (ARDS), and the incidence of infections (total number of incidences of pneumonia, bacteremia, urinary tract infection, and ventriculitis).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline diagnosis of closed head injury",
+    "role": "selection_variable",
+    "source": "The study population included patients admitted to the two level 1 trauma centers in Houston with a closed head injury who were not able to follow commands after resuscitation and could be enrolled within 6 hours of injury.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline inability to follow commands",
+    "role": "selection_variable",
+    "source": "The study population included patients admitted to the two level 1 trauma centers in Houston with a closed head injury who were not able to follow commands after resuscitation and could be enrolled within 6 hours of injury.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score with fixed dilated pupil",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline penetrating trauma",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline pregnancy",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline systemic injury severity",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "pre-existing disease",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline hemodynamic instability",
+    "role": "treatment_definition",
+    "source": "During the acute post-injury recovery period (until intracranial pressure monitoring and ventilatory support were no longer required), the assigned hemoglobin threshold was maintained with transfusion of leukoreduced PRBCs. In patients who were actively bleeding, as may occur in the early post-injury period and during surgical procedures for intracranial injuries, hemodynamic instability was also used as an indication for transfusion in both transfusion threshold arms.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "Baseline information on age, gender, and type and severity of injury were obtained on admission.\nDemographic and Injury Characteristics of Patients\nAge, median (25th-75th)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Baseline information on age, gender, and type and severity of injury were obtained on admission.\nDemographic and Injury Characteristics of Patients\nGender, n (%)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "ethnicity",
+    "role": "covariate",
+    "source": "Race/ethnicity was also collected as a baseline factor that might affect access to rehabilitation and other resources that could contribute to improved outcome.\nDemographic and Injury Characteristics of Patients\nRace/Ethnicity, n (%)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline injury mechanism",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients\nMechanism of Injury, n (%)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline motor Glasgow Coma Scale score",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients\nEnrollment motor GCSb, n (%)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline pupil reactivity",
+    "role": "covariate",
+    "source": "The GCS and pupillary reactivity obtained in the emergency center after resuscitation was used for the baseline neurological assessment.\nDemographic and Injury Characteristics of Patients\nED pupil reactivity, n (%)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients\nEnrollment sum GCSc, n (%)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline head computed tomography Marshall score",
+    "role": "covariate",
+    "source": "The initial CT scan was classified by the Marshall scoring system, and additional factors of basal cistern compression, midline shift, the presence of subarachnoid hemorrhage and epidural hematoma were noted.\nDemographic and Injury Characteristics of Patients\nED Marshall CT scan category, n(%)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline head computed tomography subarachnoid hemorrhage",
+    "role": "covariate",
+    "source": "The initial CT scan was classified by the Marshall scoring system, and additional factors of basal cistern compression, midline shift, the presence of subarachnoid hemorrhage and epidural hematoma were noted.\nDemographic and Injury Characteristics of Patients\nED CT scan, subarachnoid hemorrhage present, n (%)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline head computed tomography epidural hematoma",
+    "role": "covariate",
+    "source": "The initial CT scan was classified by the Marshall scoring system, and additional factors of basal cistern compression, midline shift, the presence of subarachnoid hemorrhage and epidural hematoma were noted.\nDemographic and Injury Characteristics of Patients\nED CT scan, epidural hematoma present, n (%)\nIn the absence of evidence to the contrary, multiple imputation for missing 6-month GOS data was performed assuming data were missing at random using chained equations (mice package in R). The imputation was based on a logistic regression model with baseline covariates transfusion threshold group, ISS, the IMPACT lab model score, presence of hypoxia, the treatment group (Epo versus placebo), and presence of epidural hematoma.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline surgery",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients\nSurgery on admission, n (%)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline prehospital hypotension",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients\nPrehospital hypotension, n (%)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline prehospital hypoxia",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients\nPrehospital hypoxia, n (%)\nIn the absence of evidence to the contrary, multiple imputation for missing 6-month GOS data was performed assuming data were missing at random using chained equations (mice package in R). The imputation was based on a logistic regression model with baseline covariates transfusion threshold group, ISS, the IMPACT lab model score, presence of hypoxia, the treatment group (Epo versus placebo), and presence of epidural hematoma.\nTable 4 details the results of the logistic regression analyses where the GOS was adjusted for pre-specified covariates and for the presence of prehospital hypoxia, which was more common in the placebo treated patients.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline injury severity score",
+    "role": "covariate",
+    "source": "The Injury Severity Score (ISS) was calculated prior to randomization by the research team.\nAs a secondary analysis of GOS, study drug group and transfusion threshold group were separately compared using logistic regression, adjusted for pre-specified covariates of injury severity: the ISS and the IMPACT probability lab model predictions of unfavorable outcome described by Steyerberg et al.\nDemographic and Injury Characteristics of Patients\nInjury Severity Score, median (25th-75th)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline IMPACT probability of poor outcome",
+    "role": "covariate",
+    "source": "As a secondary analysis of GOS, study drug group and transfusion threshold group were separately compared using logistic regression, adjusted for pre-specified covariates of injury severity: the ISS and the IMPACT probability lab model predictions of unfavorable outcome described by Steyerberg et al.\nDemographic and Injury Characteristics of Patients\nIMPACT probability of poor outcome, mean (sd)\nPre-specified covariates were injury severity score and IMPACT probability of poor outcome.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients\nED Hemoglobin (g/dl), median (25th-75th)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline glucose",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients\nED Glucose (mmol/L), median (25th-75th)",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "liberal red blood cell transfusion strategy",
+    "role": "treatment",
+    "source": "Eligible patients were randomly assigned in a 1:1 ratio to 1 of 2 transfusion strategies: a restrictive group (transfusion triggered at hemoglobin <7 g/dL) or a liberal group (transfusion triggered at hemoglobin <9 g/dL).",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "The secondary outcomes mirrored those of the main study and included: 28-day mortality; distribution of GOS-E in the restrictive and in the liberal group; ICU and hospital length of stay; incidence of organ failure, evaluated through daily assessment of Sequential Organ Failure Assessment score and composite outcome, defined as the 28-day occurrence of death and/or organ failure.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline diagnosis of spontaneous intracerebral hemorrhage",
+    "role": "selection_variable",
+    "source": "For this secondary analysis, only patients with spontaneous ICH from the initial cohort were included.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "age",
+    "role": "selection_variable",
+    "source": "The TRAIN study enrolled adult patients (aged ≥18 years) admitted to the ICU with traumatic brain injury, subarachnoid hemorrhage, or ICH within the first 10 days following injury.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score",
+    "role": "selection_variable",
+    "source": "Patients were eligible for inclusion if they had a Glasgow Coma Scale (GCS) score of ≤13, an anticipated ICU stay of at least 3 days, and a hemoglobin level ≤9 g/dL (measured by a validated point-of-care test) within 10 days after the initial injury.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "selection_variable",
+    "source": "Patients were eligible for inclusion if they had a Glasgow Coma Scale (GCS) score of ≤13, an anticipated ICU stay of at least 3 days, and a hemoglobin level ≤9 g/dL (measured by a validated point-of-care test) within 10 days after the initial injury.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline liberal red blood cell transfusion strategy",
+    "role": "treatment_definition",
+    "source": "Eligible patients were randomly assigned in a 1:1 ratio to 1 of 2 transfusion strategies: a restrictive group (transfusion triggered at hemoglobin <7 g/dL) or a liberal group (transfusion triggered at hemoglobin <9 g/dL).",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "preexisting disease",
+    "role": "covariate",
+    "source": "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline anticoagulant and antiplatelet agent exposure",
+    "role": "covariate",
+    "source": "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline Acute Physiology and Chronic Health Evaluation score",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "Sequential Organ Failure Assessment score",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline pupillary light reflex",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline hydrocephalus",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline sodium",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline glucose",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline admission source",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "mechanical ventilation",
+    "role": "covariate",
+    "source": "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "renal replacement therapy",
+    "role": "covariate",
+    "source": "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "intracranial pressure monitoring",
+    "role": "covariate",
+    "source": "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "intracranial hypertension-related second-tier therapy",
+    "role": "covariate",
+    "source": "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "intracranial hypertension-related salvage therapy",
+    "role": "covariate",
+    "source": "Subgroup exploratory analyses according to age, GCS at randomization, Sequential Organ Failure Assessment score, ICH volume, presence of intraventricular hemorrhage, presence of hydrocephalus, intracranial pressure monitoring within 48 hours from admission, intracranial hypertension salvage therapies, and sepsis were also performed for the primary outcome.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "antiepileptic medication exposure",
+    "role": "covariate",
+    "source": "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline hematoma volume",
+    "role": "covariate",
+    "source": "We also collected data on hematoma volume (eg, ≤30 or >30 mL), the presence of intraventricular hemorrhage, and location of the ICH.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline hematoma volume",
+    "role": "covariate",
+    "source": "In a multivariate analysis, adjusted for hematoma volume >30 mL, presence of hydrocephalus on admission, and GCS on admission, being randomized to a liberal transfusion strategy (odds ratio, 2.31 [95% CI, 0.89–5.99]; P=0.082) was not significantly associated with the primary outcome (Table S2).",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline intraventricular hemorrhage",
+    "role": "covariate",
+    "source": "We also collected data on hematoma volume (eg, ≤30 or >30 mL), the presence of intraventricular hemorrhage, and location of the ICH.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline intracerebral hemorrhage location",
+    "role": "covariate",
+    "source": "We also collected data on hematoma volume (eg, ≤30 or >30 mL), the presence of intraventricular hemorrhage, and location of the ICH.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "sepsis",
+    "role": "covariate",
+    "source": "Subgroup exploratory analyses according to age, GCS at randomization, Sequential Organ Failure Assessment score, ICH volume, presence of intraventricular hemorrhage, presence of hydrocephalus, intracranial pressure monitoring within 48 hours from admission, intracranial hypertension salvage therapies, and sepsis were also performed for the primary outcome.",
+    "paper_id": "40525290"
+  }
+]

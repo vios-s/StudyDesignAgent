@@ -1,0 +1,479 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 7,
+  "reference_total": 13,
+  "method_total": 11,
+  "method_harmonised_total": 11,
+  "recall": 0.538,
+  "precision": 0.636,
+  "matched_reference_variables": [
+    "Age",
+    "Child sex",
+    "Birth order",
+    "Birth year",
+    "Maternal age",
+    "Maternal education",
+    "Paternal education"
+  ],
+  "reference_only": [
+    "Child ethnicity",
+    "Gestational age",
+    "Paternal age",
+    "Household income",
+    "Residence",
+    "Cooking fuel"
+  ],
+  "method_only": [
+    "Household socioeconomic status at birth",
+    "Birthweight",
+    "Region of residence at birth",
+    "Country of residence"
+  ],
+  "rows_for_review": 4,
+  "pair_votes": [
+    {
+      "method_variable": "Birth order",
+      "reference_variable": "Birth order",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Birth year",
+      "reference_variable": "Birth year",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Child sex",
+      "reference_variable": "Child sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Maternal age at birth",
+      "reference_variable": "Maternal age",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "exact": 2
+      }
+    },
+    {
+      "method_variable": "Maternal education",
+      "reference_variable": "Maternal education",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Paternal education",
+      "reference_variable": "Paternal education",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Youth age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "exact": 2
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "Household socioeconomic status at birth",
+      "reference_variable": "Household income",
+      "runs": 4
+    },
+    {
+      "method_variable": "Region of residence at birth",
+      "reference_variable": "Residence",
+      "runs": 2
+    }
+  ],
+  "judgements": [
+    {
+      "Birth year": {
+        "matches": {
+          "Birth year": "exact"
+        },
+        "unclear": [],
+        "reason": "'Birth year' is the same variable as the reference Birth year after normalisation."
+      },
+      "Paternal education": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "'Paternal education' is the same variable as the reference Paternal education after normalisation."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence does not match any reference variable because none refer to country and it is not a synonym, child, or parent of Residence as defined there."
+      },
+      "Birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "'Birth order' is the same variable as the reference Birth order after normalisation."
+      },
+      "Maternal age at birth": {
+        "matches": {
+          "Maternal age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Maternal age at birth has the same definition as the reference Maternal age, namely the mother's age at the youth's birth."
+      },
+      "Youth age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Youth age is the same construct as the reference Age, namely the youth's age at cognitive assessment."
+      },
+      "Maternal education": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "'Maternal education' is the same variable as the reference Maternal education after normalisation."
+      },
+      "Region of residence at birth": {
+        "matches": {},
+        "unclear": [
+          "Residence"
+        ],
+        "reason": "This is a residence-related variable, but its definition gives geographic region at birth rather than clearly urban/rural residence, so its match to the reference Residence is uncertain."
+      },
+      "Household socioeconomic status at birth": {
+        "matches": {},
+        "unclear": [
+          "Household income"
+        ],
+        "reason": "This composite may include household income as a constituent, but the candidate definition and child variables do not explicitly identify the reference variable Household income clearly enough to decide a parent match."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "'Child sex' is the same variable as the reference Child sex after normalisation."
+      },
+      "Birthweight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birthweight does not match any reference variable under the exact, synonym, child, or parent rules."
+      }
+    },
+    {
+      "Birth year": {
+        "matches": {
+          "Birth year": "exact"
+        },
+        "unclear": [],
+        "reason": "'Birth year' is the same construct as the reference variable 'Birth year' after normalisation."
+      },
+      "Birthweight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birthweight does not match any reference variable by exact name, synonymy, child, or parent relation."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "'Child sex' is the same construct as the reference variable 'Child sex' after normalisation."
+      },
+      "Birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "'Birth order' is the same construct as the reference variable 'Birth order' after normalisation."
+      },
+      "Youth age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "'Youth age' and reference 'Age' both denote the youth's age at cognitive assessment."
+      },
+      "Maternal age at birth": {
+        "matches": {
+          "Maternal age": "synonym"
+        },
+        "unclear": [],
+        "reason": "'Maternal age at birth' and reference 'Maternal age' both denote the mother's age at the youth's birth."
+      },
+      "Maternal education": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "'Maternal education' is the same construct as the reference variable 'Maternal education' after normalisation."
+      },
+      "Paternal education": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "'Paternal education' is the same construct as the reference variable 'Paternal education' after normalisation."
+      },
+      "Region of residence at birth": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Region of residence at birth does not match the reference residence variable because it concerns geographic region and timing at birth rather than urban or rural residence at cognitive assessment, and it matches no other reference variable."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence does not match any reference variable by exact name, synonymy, child, or parent relation."
+      },
+      "Household socioeconomic status at birth": {
+        "matches": {},
+        "unclear": [
+          "Household income"
+        ],
+        "reason": "This composite may include household income as a constituent, but the definition and child variables are too vague to determine whether it explicitly specifies the reference variable 'Household income' rather than a different income construct."
+      }
+    },
+    {
+      "Birth year": {
+        "matches": {
+          "Birth year": "exact"
+        },
+        "unclear": [],
+        "reason": "Candidate and reference are the same birth cohort variable for the youth."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Candidate and reference have the same name and definition: sex of the youth."
+      },
+      "Birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "Candidate and reference are the same variable describing the youth's order among the mother's children."
+      },
+      "Paternal education": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Candidate and reference are the same construct: father's educational attainment."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence in China is not the same construct as the reference residence variable, which is urban versus rural residence."
+      },
+      "Household socioeconomic status at birth": {
+        "matches": {},
+        "unclear": [
+          "Household income"
+        ],
+        "reason": "This composite includes multiple household resources and does not explicitly specify the reference income variable, while its broad definition makes overlap with household income plausible but not certain."
+      },
+      "Maternal education": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Candidate and reference are the same construct: mother's educational attainment."
+      },
+      "Birthweight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birthweight does not match any reference variable by name, definition, or explicit constituent structure."
+      },
+      "Youth age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Youth age is a different term for the same construct, the youth's age at cognitive assessment."
+      },
+      "Maternal age at birth": {
+        "matches": {
+          "Maternal age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Maternal age at birth is the same construct as mother's age at the youth's birth."
+      },
+      "Region of residence at birth": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Geographic region at birth is not the same construct as the reference urban/rural residence measured at cognitive assessment."
+      }
+    },
+    {
+      "Birthweight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birthweight is not the same construct as any reference variable and is neither a constituent nor a composite of any of them."
+      },
+      "Youth age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Youth age is the same variable as Age after normalisation of wording, with both defined as the youth's age at cognitive assessment."
+      },
+      "Maternal education": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Maternal education has the same name and definition as the reference variable aside from timing detail."
+      },
+      "Household socioeconomic status at birth": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This composite does not explicitly specify any reference variable as a constituent, because household income is only implicit in 'Household income around birth' and the other components do not match reference variables."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence in China is a different construct from the reference Residence variable, which is urban versus rural household residence."
+      },
+      "Birth year": {
+        "matches": {
+          "Birth year": "exact"
+        },
+        "unclear": [],
+        "reason": "Birth year exactly matches the reference Birth year in name and construct."
+      },
+      "Birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "Birth order exactly matches the reference Birth order in name and construct."
+      },
+      "Paternal education": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "Paternal education has the same name and construct as the reference variable."
+      },
+      "Region of residence at birth": {
+        "matches": {},
+        "unclear": [
+          "Residence"
+        ],
+        "reason": "Region of residence at birth is a residence-related location variable, but the definition does not say whether it corresponds to the reference's urban-rural residence classification."
+      },
+      "Maternal age at birth": {
+        "matches": {
+          "Maternal age": "exact"
+        },
+        "unclear": [],
+        "reason": "Maternal age at birth is the same construct as Maternal age, which is defined as mother's age at the youth's birth."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Child sex exactly matches the reference Child sex in name and definition."
+      }
+    },
+    {
+      "Region of residence at birth": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This describes geographic region at birth and does not match the reference variable Residence, which is specifically urban or rural residence measured at cognitive assessment, nor any other reference variable."
+      },
+      "Birth order": {
+        "matches": {
+          "Birth order": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same construct after normalisation."
+      },
+      "Youth age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Youth age is the same construct as age of the youth at cognitive assessment."
+      },
+      "Paternal education": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable name and construct."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable name and construct."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Residence in China does not match the reference Residence variable, which is urban or rural household residence at assessment, nor any other reference variable."
+      },
+      "Maternal education": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable name and construct."
+      },
+      "Birth year": {
+        "matches": {
+          "Birth year": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable name and construct."
+      },
+      "Household socioeconomic status at birth": {
+        "matches": {},
+        "unclear": [
+          "Household income"
+        ],
+        "reason": "This is a composite household SES measure that may include income, but the definition and child variables do not specify whether annual household income per capita is explicitly included, so only Household income is unclear."
+      },
+      "Maternal age at birth": {
+        "matches": {
+          "Maternal age": "exact"
+        },
+        "unclear": [],
+        "reason": "Maternal age at birth is the same construct as mother's age at the youth's birth."
+      },
+      "Birthweight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Birthweight does not match any reference variable by exact name, synonym, child, or parent relation."
+      }
+    }
+  ]
+}

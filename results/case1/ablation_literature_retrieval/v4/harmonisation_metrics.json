@@ -1,0 +1,582 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 8,
+  "reference_total": 14,
+  "method_total": 13,
+  "method_harmonised_total": 10,
+  "recall": 0.571,
+  "precision": 0.8,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Diagnosis of rUTIs",
+    "Urinary tract catheterisation",
+    "Immunosuppression",
+    "Co-morbidities",
+    "UTI antibiotic exposure / UTIs (at baseline)",
+    "Evidence of urine antibiotic resistance at study entry"
+  ],
+  "reference_only": [
+    "Ethnic group",
+    "Frailty",
+    "General Practice antibiotic prescribing rate",
+    "Social deprivation",
+    "UTI-related hospitalisation (at baseline)",
+    "Urine growth at study entry"
+  ],
+  "method_only": [
+    "lower urinary tract dysfunction",
+    "recent non-prophylactic antibiotic use"
+  ],
+  "rows_for_review": 1,
+  "pair_votes": [
+    {
+      "method_variable": "age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline urine culture resistance to the prophylactic antibiotic",
+      "reference_variable": "Evidence of urine antibiotic resistance at study entry",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "catheter use",
+      "reference_variable": "Urinary tract catheterisation",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "chronic kidney disease",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "diabetes mellitus",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "history of recurrent urinary tract infection frequency",
+      "reference_variable": "Diagnosis of rUTIs",
+      "votes": 1,
+      "rules": {
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "history of recurrent urinary tract infection frequency",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "immunosuppression",
+      "reference_variable": "Immunosuppression",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "menopausal status proxy",
+      "reference_variable": "Age",
+      "votes": 4,
+      "rules": {
+        "parent": 4
+      }
+    },
+    {
+      "method_variable": "recurrent urinary tract infection status",
+      "reference_variable": "Diagnosis of rUTIs",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "urinary tract structural abnormality",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    }
+  ],
+  "unclear_pairs": [],
+  "judgements": [
+    {
+      "immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same construct as the reference, differing only in capitalisation and measured before cohort entry/index date."
+      },
+      "history of recurrent urinary tract infection frequency": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of acute UTI episodes in the prior 12 months is the same baseline UTI history construct as the reference, despite different coding and window details."
+      },
+      "menopausal status proxy": {
+        "matches": {
+          "Age": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite proxy explicitly includes age as a child variable, so it is a parent of the reference variable Age."
+      },
+      "diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is listed explicitly as a constituent of the composite reference variable Co-morbidities."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "urinary tract structural abnormality": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract structural abnormality is explicitly listed as a constituent of Co-morbidities."
+      },
+      "recurrent urinary tract infection status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "Meeting the recurrent UTI definition before cohort entry is the same construct as diagnosis of rUTIs, with only coding/phrasing differences."
+      },
+      "catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Recorded catheter use before initiation is the same construct as evidence of urinary catheter use before study entry."
+      },
+      "baseline urine culture resistance to the prophylactic antibiotic": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Resistance of the most recent pre-initiation urinary isolate to the prophylactic antibiotic is a specific measurement of baseline urine antibiotic resistance."
+      },
+      "chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "recent non-prophylactic antibiotic use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is recent systemic antibiotic use generally, which does not match any reference variable that is defined specifically as baseline UTI history, GP prescribing rate, or another listed construct."
+      },
+      "lower urinary tract dysfunction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Lower urinary tract dysfunction is not the same as any listed reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-entry construct after normalisation, despite minor wording differences about cohort entry/initiation."
+      }
+    },
+    {
+      "history of recurrent urinary tract infection frequency": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of acute UTI episodes in the prior 12 months is the same underlying construct as UTIs before the index date, differing only in measurement/coding."
+      },
+      "chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference name the same variable after normalisation."
+      },
+      "recent non-prophylactic antibiotic use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is prior systemic antibiotic use in general, which does not match any reference variable limited to UTIs, practice-level prescribing, or baseline resistance."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference name the same age-at-entry construct after normalisation."
+      },
+      "recurrent urinary tract infection status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "An indicator that the recurrent UTI definition was met before cohort entry is the same construct as diagnosis of recurrent UTIs, differing only in coding."
+      },
+      "menopausal status proxy": {
+        "matches": {
+          "Age": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite proxy explicitly includes age as a child variable, so it is a parent of the reference variable Age."
+      },
+      "catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Recorded catheter use before exposure is the same construct as evidence of urinary catheter use before study entry."
+      },
+      "urinary tract structural abnormality": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract structural abnormality is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus matches the listed constituent Diabetes within the composite reference variable Co-morbidities."
+      },
+      "baseline urine culture resistance to the prophylactic antibiotic": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Resistance of the most recent pre-entry urinary isolate to a specific antibiotic is the same baseline urine antibiotic resistance construct, with a narrower coding choice."
+      },
+      "immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference use the same variable name for the same baseline construct."
+      },
+      "lower urinary tract dysfunction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Lower urinary tract dysfunction is not the same as any listed reference variable and is not an explicit constituent of a listed composite."
+      }
+    },
+    {
+      "lower urinary tract dysfunction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is a distinct condition and does not exactly match, synonymously match, or explicitly stand in a parent-child relation to any reference variable."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same baseline age construct as the reference variable despite minor wording differences."
+      },
+      "recurrent urinary tract infection status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as diagnosis of recurrent UTIs, expressed as an indicator of meeting the recurrent UTI definition before cohort entry."
+      },
+      "menopausal status proxy": {
+        "matches": {
+          "Age": "parent"
+        },
+        "unclear": [],
+        "reason": "This candidate is a composite/proxy explicitly built from age, which is listed as its child variable."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same sex variable as the reference after normalisation of capitalisation."
+      },
+      "urinary tract structural abnormality": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract structural abnormality is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "baseline urine culture resistance to the prophylactic antibiotic": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same baseline urine antibiotic resistance construct, differing only by restricting the resistance measure to the prophylactic antibiotic used."
+      },
+      "immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable by name and construct."
+      },
+      "chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus corresponds to the Diabetes constituent explicitly included within the composite reference variable Co-morbidities."
+      },
+      "catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Catheter use is the same construct as urinary tract catheterisation, with the candidate definition covering forms of urinary catheter use before study entry."
+      },
+      "recent non-prophylactic antibiotic use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior systemic antibiotic use is related to but not the same as baseline UTI antibiotic exposure or any other reference variable, and no explicit parent-child relation is given."
+      },
+      "history of recurrent urinary tract infection frequency": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym",
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of prior UTI episodes is the same underlying baseline UTI history construct as the first reference and also another coding of recurrent UTI status for the same person."
+      }
+    },
+    {
+      "history of recurrent urinary tract infection frequency": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is a count of UTI episodes before exposure, which is the same underlying construct as baseline UTIs despite different coding and timeframe details."
+      },
+      "chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same construct after normalisation of wording."
+      },
+      "lower urinary tract dysfunction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This does not match any reference variable by exact name, synonym, child, or parent relation."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Catheter use before study entry is the same construct as evidence of urinary catheter use before study entry."
+      },
+      "recent non-prophylactic antibiotic use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "General recent antibiotic use is not the same as baseline UTIs, urine resistance, or GP prescribing rate, and no composite relation is specified."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "recurrent urinary tract infection status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "An indicator that the woman met the recurrent UTI definition is the same construct as diagnosis of rUTIs, with different coding only."
+      },
+      "menopausal status proxy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Although it uses age as a child variable, it represents a different construct and does not explicitly specify any reference variable as a constituent match under the rules."
+      },
+      "urinary tract structural abnormality": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract structural abnormality is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "baseline urine culture resistance to the prophylactic antibiotic": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Resistance of the most recent pre-index urinary isolate to the prophylactic antibiotic is a measure of baseline urine antibiotic resistance, differing only in coding/scope."
+      },
+      "diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      }
+    },
+    {
+      "recurrent urinary tract infection status": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as diagnosis of recurrent urinary tract infections, expressed as an indicator of having met the rUTI definition before cohort entry."
+      },
+      "immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation, with compatible definitions of evidence of immunosuppression before study entry."
+      },
+      "menopausal status proxy": {
+        "matches": {
+          "Age": "parent"
+        },
+        "unclear": [],
+        "reason": "This candidate is a composite/proxy explicitly built from age as its child variable, so it is a parent of the reference variable Age."
+      },
+      "baseline urine culture resistance to the prophylactic antibiotic": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both denote baseline urine-culture evidence of antibiotic resistance in the urinary isolate, with the candidate using a narrower coding tied to the prophylactic antibiotic."
+      },
+      "chronic kidney disease": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "urinary tract structural abnormality": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Urinary tract structural abnormality is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation, both referring to age at study entry/exposure baseline."
+      },
+      "recent non-prophylactic antibiotic use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is prior systemic antibiotic use, which is not the same as any listed reference variable and is not an explicit child or parent of one."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation, both referring to recorded sex."
+      },
+      "diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "lower urinary tract dysfunction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This condition is not the same as any reference variable and is not listed as a constituent of any composite reference variable."
+      },
+      "history of recurrent urinary tract infection frequency": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of UTI episodes in the prior 12 months is a measure of the same baseline construct of urinary tract infections before the index date."
+      },
+      "catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Catheter use is the same construct as urinary tract catheterisation, with the candidate specifying intermittent self-catheterisation or indwelling catheter use before baseline."
+      }
+    }
+  ]
+}

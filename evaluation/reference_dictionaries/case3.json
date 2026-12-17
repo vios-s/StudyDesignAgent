@@ -1,0 +1,148 @@
+{
+  "case": "III",
+  "research_question": "Estimate the causal effect of a liberal versus restrictive red blood cell transfusion strategy during early intensive care on mortality among ICU patients with cardiovascular disease.",
+  "reference_study": "Expert-defined reference set (not published). Drafted by two critical care consultants and a PhD student in health data science, then refined in consultation with 11 clinicians and 6 health data science researchers (SDA paper, Methods).",
+  "variables": [
+    {
+      "name": "Age",
+      "aliases": ["baseline age", "age at icu admission"],
+      "role": "confounder",
+      "definition": "Age at ICU admission.",
+      "measurement": "Years.",
+      "constituents": [],
+      "source": "Expert DAG ('Y')"
+    },
+    {
+      "name": "Sex",
+      "aliases": ["biological sex"],
+      "role": "confounder",
+      "definition": "Sex recorded in the health record.",
+      "measurement": "Female or male.",
+      "constituents": [],
+      "source": "Expert DAG ('Y')"
+    },
+    {
+      "name": "Ethnicity",
+      "aliases": ["ethnic group", "race and ethnicity"],
+      "role": "confounder",
+      "definition": "Ethnic group of the patient, as recorded in the health record.",
+      "measurement": "",
+      "constituents": [],
+      "source": "Expert DAG ('Y')"
+    },
+    {
+      "name": "Deprivation",
+      "aliases": ["social deprivation", "socioeconomic deprivation", "deprivation index"],
+      "role": "confounder",
+      "definition": "Socioeconomic status, measured as the area-level deprivation of the patient's area of residence.",
+      "measurement": "Scottish Index of Multiple Deprivation (SIMD).",
+      "constituents": [],
+      "source": "Added to the DAG by the expert"
+    },
+    {
+      "name": "Frailty",
+      "aliases": ["frailty status", "baseline frailty"],
+      "role": "confounder",
+      "definition": "Underlying frailty before the acute illness that led to the ICU admission.",
+      "measurement": "Clinical Frailty Scale (1-9) or electronic frailty index.",
+      "constituents": [],
+      "source": "Added to the DAG by the expert"
+    },
+    {
+      "name": "Comorbidity",
+      "aliases": ["comorbidities", "co-morbidities", "comorbidity burden"],
+      "role": "confounder",
+      "definition": "Non-cardiovascular comorbidities: chronic conditions present before the ICU admission other than cardiovascular disease, which defines the study population.",
+      "measurement": "Individual conditions or a summary comorbidity burden.",
+      "constituents": [],
+      "source": "Expert DAG ('Y')"
+    },
+    {
+      "name": "Prior hospital admission",
+      "aliases": ["prior hospital contact", "number of prior admissions", "previous hospital admission"],
+      "role": "confounder",
+      "definition": "Prior hospital contact: hospital admissions before the current hospital admission.",
+      "measurement": "Number of prior admissions.",
+      "constituents": [],
+      "source": "Added to the DAG by the expert"
+    },
+    {
+      "name": "Diagnosis of cardiovascular disease",
+      "aliases": ["cardiovascular disease diagnosis", "type of cardiovascular disease"],
+      "role": "eligibility; confounder (type of cardiovascular disease)",
+      "definition": "Diagnosis of cardiovascular disease before or at ICU admission, on which the study population is selected, and the type of that cardiovascular disease; cardiac drug exposure is part of the definition.",
+      "measurement": "Inclusion criterion; type of cardiovascular disease as a categorical variable.",
+      "constituents": [],
+      "source": "Expert DAG ('Y')"
+    },
+    {
+      "name": "Severity of cardiovascular disease",
+      "aliases": ["cardiovascular disease severity", "severity of cvd"],
+      "role": "confounder",
+      "definition": "Severity of the patient's cardiovascular disease at ICU admission, such as the severity of heart failure, left ventricular function and the extent of coronary artery disease.",
+      "measurement": "",
+      "constituents": [
+        {"name": "Heart failure severity", "source": "Expert review sheet node ('N', effect modifier); counted as a constituent by the research team"},
+        {"name": "Left ventricular function (ejection fraction)", "source": "Expert review sheet node ('N', effect modifier); counted as a constituent by the research team"},
+        {"name": "Number of obstructed coronary vessels", "source": "Expert review sheet node ('N', effect modifier); counted as a constituent by the research team"}
+      ],
+      "source": "Expert reference set"
+    },
+    {
+      "name": "ICU admission diagnosis",
+      "aliases": ["intensive care admission diagnosis", "reason for icu admission"],
+      "role": "confounder",
+      "definition": "Primary diagnosis or reason for the current ICU admission.",
+      "measurement": "Diagnostic category.",
+      "constituents": [
+        {"name": "Sepsis", "source": "Expert notes: covered by the ICU admission diagnosis"},
+        {"name": "Septic shock", "source": "Expert notes: covered by the ICU admission diagnosis"},
+        {"name": "Traumatic injury", "source": "Expert notes: covered by the ICU admission diagnosis"}
+      ],
+      "source": "Expert DAG ('Y')"
+    },
+    {
+      "name": "Operation urgency",
+      "aliases": ["surgical urgency", "urgency of operation"],
+      "role": "confounder",
+      "definition": "Urgency of the surgery that preceded the ICU admission, for patients admitted after surgery.",
+      "measurement": "Emergency, urgent, scheduled or elective; not applicable for patients admitted without surgery.",
+      "constituents": [],
+      "source": "Expert DAG ('Y')"
+    },
+    {
+      "name": "SOFA score",
+      "aliases": ["sequential organ failure assessment", "baseline sofa score", "illness severity score", "apache ii score"],
+      "role": "confounder",
+      "definition": "Illness severity score at ICU admission (first 24 hours). The expert uses the Sequential Organ Failure Assessment score; another ICU illness severity score, such as APACHE II, counts as the same variable. Organ support and the physiological measures the score covers are not adjusted for separately.",
+      "measurement": "SOFA score from 0 to 24, the sum of six organ-system scores, each 0-4; or another ICU illness severity score.",
+      "constituents": [
+        {"name": "Respiratory function (PaO2/FiO2 ratio, mechanical ventilation)", "source": "SOFA definition"},
+        {"name": "Coagulation (platelet count)", "source": "SOFA definition"},
+        {"name": "Liver function (bilirubin)", "source": "SOFA definition"},
+        {"name": "Cardiovascular function (mean arterial pressure, vasoactive drugs)", "source": "SOFA definition"},
+        {"name": "Central nervous system (Glasgow Coma Scale)", "source": "SOFA definition"},
+        {"name": "Renal function (creatinine, urine output, dialysis)", "source": "SOFA definition"}
+      ],
+      "source": "Expert DAG ('Y' for illness severity score)"
+    },
+    {
+      "name": "Baseline haemoglobin concentration",
+      "aliases": ["baseline hemoglobin concentration", "pre-transfusion haemoglobin", "pretransfusion hemoglobin"],
+      "role": "eligibility (cohort entry)",
+      "definition": "Haemoglobin concentration before the first red blood cell transfusion in the ICU, used to define cohort entry.",
+      "measurement": "Cohort entry criterion; not adjusted for as a baseline covariate.",
+      "constituents": [],
+      "source": "Expert DAG ('Y')"
+    },
+    {
+      "name": "Year of treatment",
+      "aliases": ["treatment year", "calendar year of treatment"],
+      "role": "confounder",
+      "definition": "Treatment context: calendar year of the ICU admission in which the transfusion strategy was given.",
+      "measurement": "Calendar year.",
+      "constituents": [],
+      "source": "Added to the DAG by the expert"
+    }
+  ]
+}

@@ -1,0 +1,770 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 7,
+  "reference_total": 14,
+  "method_total": 17,
+  "method_harmonised_total": 13,
+  "recall": 0.5,
+  "precision": 0.538,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Comorbidity",
+    "Diagnosis of cardiovascular disease",
+    "Severity of cardiovascular disease",
+    "SOFA score",
+    "Baseline haemoglobin concentration"
+  ],
+  "reference_only": [
+    "Ethnicity",
+    "Deprivation",
+    "Frailty",
+    "Prior hospital admission",
+    "ICU admission diagnosis",
+    "Operation urgency",
+    "Year of treatment"
+  ],
+  "method_only": [
+    "Hypertension",
+    "Prior percutaneous coronary intervention",
+    "Prior coronary artery bypass graft surgery",
+    "Active bleeding at ICU admission",
+    "RBC transfusion before ICU admission",
+    "Treatment in Scotland"
+  ],
+  "rows_for_review": 6,
+  "pair_votes": [
+    {
+      "method_variable": "Age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Cardiovascular ICU admission diagnosis category",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Cardiovascular ICU admission diagnosis category",
+      "reference_variable": "ICU admission diagnosis",
+      "votes": 2,
+      "rules": {
+        "synonym": 1,
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "Chronic kidney disease history",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "child": 2,
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "Diabetes mellitus",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "child": 2,
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "Estimated glomerular filtration rate at ICU admission",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "Hemoglobin at ICU admission",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "History of heart failure",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 4,
+      "rules": {
+        "child": 1,
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "History of heart failure",
+      "reference_variable": "Severity of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "History of myocardial infarction",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 1,
+        "synonym": 4
+      }
+    },
+    {
+      "method_variable": "Hypertension",
+      "reference_variable": "Comorbidity",
+      "votes": 2,
+      "rules": {
+        "child": 1,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "Hypertension",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 2,
+      "rules": {
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "ICU admission SOFA score",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Invasive mechanical ventilation at ICU admission",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "Prior coronary artery bypass graft surgery",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 2,
+      "rules": {
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "Prior percutaneous coronary intervention",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 2,
+      "rules": {
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "Sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "Cardiovascular ICU admission diagnosis category",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 2
+    },
+    {
+      "method_variable": "Hemoglobin at ICU admission",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "runs": 2
+    }
+  ],
+  "judgements": [
+    {
+      "Hypertension": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hypertension is a specific cardiovascular condition and does not exactly match, synonymise, or explicitly stand in a child/parent relation to any reference variable as defined."
+      },
+      "Chronic kidney disease history": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a non-cardiovascular chronic condition present before ICU admission, so it is a constituent of the composite comorbidity variable."
+      },
+      "RBC transfusion before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior transfusion exposure is not any listed reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "Active bleeding at ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding at admission is not represented by any reference variable and is not an explicit child or parent of one."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Severity of cardiovascular disease": "child",
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure is explicitly included within cardiovascular disease severity and also is a type of cardiovascular disease diagnosis."
+      },
+      "Prior percutaneous coronary intervention": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior PCI is related to cardiovascular disease history but is not itself a listed reference variable nor an explicit constituent in any reference definition."
+      },
+      "Hemoglobin at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same pre-exposure haemoglobin construct measured before post-admission transfusion, differing only in timing label from the baseline/pre-transfusion haemoglobin reference."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "ICU admission SOFA score": {
+        "matches": {
+          "SOFA score": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same ICU admission illness severity score named in the reference, with matching timing and construct."
+      },
+      "Cardiovascular ICU admission diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "It clearly captures the type of cardiovascular disease at admission, but it is unclear whether it should also count as the broader ICU admission diagnosis because it is restricted to cardiovascular categories only."
+      },
+      "Estimated glomerular filtration rate at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Kidney function from creatinine corresponds to the renal-function constituent covered within the SOFA score composite."
+      },
+      "Treatment in Scotland": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hospital location in Scotland does not match any reference variable such as treatment year or deprivation."
+      },
+      "Invasive mechanical ventilation at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly part of the respiratory-function constituent of the SOFA score composite."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is a non-cardiovascular chronic condition present before ICU admission, making it a constituent of comorbidity."
+      },
+      "History of myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Myocardial infarction is a specific type of cardiovascular disease diagnosis included within the broader diagnosis construct."
+      },
+      "Prior coronary artery bypass graft surgery": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior CABG indicates past treatment history but is not itself any listed reference variable or explicit constituent of one."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-ICU-admission variable after normalisation."
+      }
+    },
+    {
+      "Treatment in Scotland": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This indicates treatment location in Scotland, which does not match any reference variable for deprivation, year, diagnosis, or other listed constructs."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus is a non-cardiovascular chronic condition present before ICU admission, so it matches the comorbidity construct as one instance/measuring of it."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "ICU admission SOFA score": {
+        "matches": {
+          "SOFA score": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same ICU-admission illness severity score as the reference SOFA score despite minor wording differences."
+      },
+      "Hemoglobin at ICU admission": {
+        "matches": {},
+        "unclear": [
+          "Baseline haemoglobin concentration"
+        ],
+        "reason": "This is close to baseline haemoglobin but may be before first ICU transfusion or simply at ICU admission, so the available wording is too ambiguous to confirm the same construct."
+      },
+      "History of myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Prior myocardial infarction is a cardiovascular disease diagnosis before ICU admission and therefore falls under the study-population cardiovascular disease diagnosis construct."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-ICU-admission variable after normalisation."
+      },
+      "Cardiovascular ICU admission diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is a categorisation of the patient's cardiovascular disease diagnosis at ICU admission, which is the same construct as the reference diagnosis/type of cardiovascular disease."
+      },
+      "Hypertension": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hypertension is a cardiovascular disease diagnosis present before ICU admission, so it matches the cardiovascular disease diagnosis construct."
+      },
+      "Estimated glomerular filtration rate at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Kidney function at ICU admission is a constituent of the SOFA illness severity construct through its renal-function component."
+      },
+      "RBC transfusion before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior transfusion exposure is not any listed reference variable."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure history is a cardiovascular disease diagnosis and also names one constituent domain of cardiovascular disease severity."
+      },
+      "Chronic kidney disease history": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a non-cardiovascular chronic condition before ICU admission, so it matches comorbidity."
+      },
+      "Prior percutaneous coronary intervention": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior PCI is a cardiovascular procedure history, which is related to but not the same as any listed diagnosis, severity, or admission variable."
+      },
+      "Invasive mechanical ventilation at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation at ICU admission is part of the respiratory-function component of the SOFA score."
+      },
+      "Prior coronary artery bypass graft surgery": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior CABG is a cardiovascular procedure history, which does not match any reference variable by definition."
+      },
+      "Active bleeding at ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding at ICU admission is not represented by any reference variable listed."
+      }
+    },
+    {
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same construct as the reference, namely recorded patient sex."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "A history of heart failure is a constituent aspect of cardiovascular disease severity through the reference constituent heart failure severity."
+      },
+      "Prior percutaneous coronary intervention": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior PCI is not the same as, a synonym for, or an explicitly listed constituent of any reference variable."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference both denote age at ICU admission."
+      },
+      "Prior coronary artery bypass graft surgery": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior CABG is not the same as, a synonym for, or an explicitly listed constituent of any reference variable."
+      },
+      "Cardiovascular ICU admission diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "It clearly captures the type of cardiovascular disease at ICU admission, but it is unclear whether this cardiovascular-only admission diagnosis should also be treated as the broader ICU admission diagnosis variable."
+      },
+      "Hypertension": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Hypertension is a non-cardiovascular chronic condition present before ICU admission and so is a constituent of the composite comorbidity variable."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is a non-cardiovascular chronic condition present before ICU admission and so is a constituent of the composite comorbidity variable."
+      },
+      "ICU admission SOFA score": {
+        "matches": {
+          "SOFA score": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same illness severity score at ICU admission as the reference SOFA score."
+      },
+      "Hemoglobin at ICU admission": {
+        "matches": {},
+        "unclear": [
+          "Baseline haemoglobin concentration"
+        ],
+        "reason": "Both concern pre-transfusion hemoglobin near ICU admission, but the candidate is not explicit that it is measured before the first ICU transfusion used for cohort entry."
+      },
+      "Treatment in Scotland": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Place of treatment in Scotland does not match any reference variable by exactness, synonymy, child, or parent relation."
+      },
+      "Estimated glomerular filtration rate at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Renal function is an explicit constituent of the composite SOFA score, and eGFR is a renal function measure."
+      },
+      "RBC transfusion before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior RBC transfusion is not the same as, a synonym for, or an explicitly listed constituent of any reference variable."
+      },
+      "Active bleeding at ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding at ICU admission does not meet any of the matching rules for the reference variables provided."
+      },
+      "Chronic kidney disease history": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a non-cardiovascular chronic condition before ICU admission and therefore a constituent of comorbidity."
+      },
+      "Invasive mechanical ventilation at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly included in the respiratory function constituent of the SOFA score."
+      },
+      "History of myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Prior myocardial infarction is a cardiovascular disease diagnosis and thus the same construct as diagnosis/type of cardiovascular disease."
+      }
+    },
+    {
+      "Chronic kidney disease history": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a non-cardiovascular chronic condition present before ICU admission, so it is one instance of the comorbidity construct."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Severity of cardiovascular disease": "child",
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "A history of heart failure gives the cardiovascular disease diagnosis directly and also names a constituent condition within cardiovascular disease severity."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Diabetes is a non-cardiovascular chronic condition present before ICU admission and therefore falls under comorbidity."
+      },
+      "Estimated glomerular filtration rate at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Estimated glomerular filtration rate is a renal function measure, which is a constituent domain of the SOFA score."
+      },
+      "Invasive mechanical ventilation at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly part of the respiratory function component of the SOFA score."
+      },
+      "Active bleeding at ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding does not match any reference variable by exact name, synonym, or as an explicit child or parent constituent."
+      },
+      "History of myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Myocardial infarction is a specific type of cardiovascular disease diagnosis before or at ICU admission."
+      },
+      "Hypertension": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hypertension is a cardiovascular disease diagnosis and therefore falls under type of cardiovascular disease."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same age-at-ICU-admission construct as the reference variable."
+      },
+      "ICU admission SOFA score": {
+        "matches": {
+          "SOFA score": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same ICU-admission illness severity score construct as the reference SOFA score."
+      },
+      "RBC transfusion before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior red blood cell transfusion is not any listed reference variable and is not an explicit child or parent of one."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same recorded sex construct as the reference variable."
+      },
+      "Hemoglobin at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both variables are haemoglobin concentration measured before post-admission transfusion to characterize baseline status, differing only in timing details."
+      },
+      "Prior coronary artery bypass graft surgery": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Prior CABG indicates underlying cardiovascular disease type/history, which is part of the diagnosis of cardiovascular disease construct."
+      },
+      "Cardiovascular ICU admission diagnosis category": {
+        "matches": {
+          "ICU admission diagnosis": "synonym",
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "It states the primary ICU admission diagnosis, restricted to cardiovascular causes, and simultaneously specifies the type of cardiovascular disease."
+      },
+      "Prior percutaneous coronary intervention": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Prior PCI indicates underlying cardiovascular disease type/history and thus falls under diagnosis of cardiovascular disease."
+      },
+      "Treatment in Scotland": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Location of treatment in Scotland is not any listed reference variable and does not explicitly map as a child or parent constituent."
+      }
+    },
+    {
+      "Cardiovascular ICU admission diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "ICU admission diagnosis": "child"
+        },
+        "unclear": [],
+        "reason": "This candidate is the type of cardiovascular disease present at ICU admission, matching the cardiovascular disease diagnosis construct, and it is also a cardiovascular-specific subset of the broader ICU admission diagnosis variable."
+      },
+      "Treatment in Scotland": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Treatment location in Scotland is not the same construct as any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "Prior percutaneous coronary intervention": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Prior PCI is part of the patient's cardiovascular disease history and therefore falls within the reference definition of cardiovascular disease diagnosis/type."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "A history of heart failure is a cardiovascular disease diagnosis and heart failure is also an explicit constituent domain of the composite cardiovascular disease severity variable."
+      },
+      "Active bleeding at ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding is not the same construct as any listed reference variable and is not an explicit constituent of a composite reference variable."
+      },
+      "Prior coronary artery bypass graft surgery": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Prior CABG is part of the patient's cardiovascular disease history and so fits the reference construct of cardiovascular disease diagnosis/type."
+      },
+      "Hemoglobin at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the pre-transfusion haemoglobin measured before exposure, which is the same patient construct as baseline haemoglobin concentration despite a slightly different timing description."
+      },
+      "RBC transfusion before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior red blood cell transfusion is not the same construct as any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "Hypertension": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hypertension diagnosed before ICU admission is a non-cardiovascular chronic condition in this setting and thus matches the comorbidity construct."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-ICU-admission construct after normalisation."
+      },
+      "ICU admission SOFA score": {
+        "matches": {
+          "SOFA score": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same ICU-admission SOFA illness severity score as the reference variable."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Diabetes before ICU admission is a non-cardiovascular chronic condition and therefore matches the comorbidity construct."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same recorded sex construct."
+      },
+      "Chronic kidney disease history": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease present before ICU admission is a non-cardiovascular chronic condition and therefore matches the comorbidity construct."
+      },
+      "History of myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Prior myocardial infarction is a cardiovascular disease diagnosis and thus matches the cardiovascular disease diagnosis/type construct."
+      },
+      "Estimated glomerular filtration rate at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Kidney function measured by eGFR is within the renal function domain explicitly included in the composite SOFA score definition."
+      },
+      "Invasive mechanical ventilation at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly listed within the respiratory function constituent of the composite SOFA score."
+      }
+    }
+  ]
+}

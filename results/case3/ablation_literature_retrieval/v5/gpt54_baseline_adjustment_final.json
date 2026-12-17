@@ -1,0 +1,245 @@
+[
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at the start of early ICU care, before the liberal versus restrictive RBC transfusion strategy is implemented",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Age affects transfusion decisions, anemia tolerance, illness severity, and mortality risk; routinely recorded in DataLoch-linked hospital data.",
+    "supporting_papers": [
+      "35957550",
+      "27481621",
+      "33497698",
+      "34782683",
+      "23708168",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient sex recorded before the start of early ICU care",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Sex is routinely recorded and is associated with transfusion likelihood and mortality risk in cardiovascular critical illness.",
+    "supporting_papers": [
+      "27481621",
+      "33497698",
+      "34782683",
+      "23708168",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Hemoglobin concentration at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "First hemoglobin concentration measured at or immediately before ICU admission, prior to early ICU transfusion decisions",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Baseline hemoglobin concentration"
+    ],
+    "rationale": "Direct pre-exposure measure of anemia severity that strongly drives transfusion strategy and predicts mortality; laboratory results are typically available in DataLoch feeds.",
+    "supporting_papers": [
+      "35957550",
+      "33497698",
+      "23708168",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Primary cardiovascular admission diagnosis",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Primary acute cardiovascular diagnosis at ICU admission, such as acute coronary syndrome, heart failure, cardiogenic shock, cardiac arrest, or other cardiovascular disease",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Acute cardiovascular diagnosis at ICU admission"
+    ],
+    "rationale": "Defines the cardiovascular disease population and blocks confounding because diagnosis influences both transfusion practice and mortality. Derivable from admission diagnoses and coding.",
+    "supporting_papers": [
+      "33497698",
+      "23708168",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "ICU admission severity score",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Severity of acute illness at ICU admission summarized as a single score before early transfusion decisions",
+    "children": [
+      "physiologic derangement",
+      "organ support at admission",
+      "neurologic status",
+      "renal function",
+      "respiratory status",
+      "cardiovascular instability"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Severity of acute illness"
+    ],
+    "rationale": "A summary severity score best captures baseline acuity affecting both treatment intensity and mortality. In DataLoch this may be derivable from critical care data or constituent observations/labs if a standard score is not directly stored.",
+    "supporting_papers": [
+      "35957550",
+      "33497698",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Use of invasive mechanical circulatory or respiratory support at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of invasive mechanical support already in use at or before the start of early ICU care, such as mechanical ventilation, intra-aortic balloon pump, extracorporeal support, or similar devices",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Severity of acute illness"
+    ],
+    "rationale": "If a full severity score is incomplete, baseline organ support intensity is an available proxy for acute severity and hemodynamic instability that influences transfusion and mortality.",
+    "supporting_papers": [
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Active bleeding complication at or before ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Documented active bleeding or hemorrhagic complication present before or at the start of the early ICU transfusion decision window",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Active bleeding severity"
+    ],
+    "rationale": "Bleeding is a major determinant of transfusion strategy and mortality. It may be derivable from diagnosis/procedure codes, transfusion indications, operative records, or early critical care documentation.",
+    "supporting_papers": [
+      "34782683",
+      "23708168",
+      "37800309",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Chronic kidney disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing chronic kidney disease or chronic renal impairment recorded before ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "CKD influences anemia, transfusion need, and mortality and is usually derivable from prior diagnoses/problem lists or historical records in linked EHR data.",
+    "supporting_papers": [
+      "27481621",
+      "34782683",
+      "23708168",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "History of heart failure",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing diagnosis of heart failure recorded before ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Heart failure"
+    ],
+    "rationale": "Baseline heart failure affects both tolerance of anemia/transfusion decisions and mortality risk; derivable from prior coded diagnoses.",
+    "supporting_papers": [
+      "27481621",
+      "34782683",
+      "23708168"
+    ]
+  },
+  {
+    "variable": "History of ischemic heart disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing ischemic heart disease recorded before ICU admission, including coronary artery disease or prior myocardial infarction",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Coronary artery disease burden"
+    ],
+    "rationale": "Underlying ischemic disease affects clinicians' transfusion thresholds and prognosis; derivable from prior diagnoses and procedure history.",
+    "supporting_papers": [
+      "35957550",
+      "34782683",
+      "23708168"
+    ]
+  },
+  {
+    "variable": "Hypertension",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-existing diagnosis of hypertension recorded before ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Common cardiovascular comorbidity associated with case mix and prognosis; derivable from prior coded diagnoses and medication history if needed.",
+    "supporting_papers": [
+      "35957550",
+      "34782683",
+      "23708168"
+    ]
+  },
+  {
+    "variable": "Residence in Scotland",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the patient is a Scotland resident at the time of the ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Operationalizes membership in the Scottish population when residence data are available in linked administrative records.",
+    "supporting_papers": []
+  },
+  {
+    "variable": "Treatment in a Scottish hospital",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the ICU care occurred in a hospital in Scotland",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Scotland residence or treatment in Scotland"
+    ],
+    "rationale": "If residence is incomplete, treatment location in DataLoch identifies inclusion in the Scottish healthcare setting under study.",
+    "supporting_papers": []
+  }
+]

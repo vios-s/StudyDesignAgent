@@ -1,0 +1,281 @@
+[
+  {
+    "variable": "age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Woman's age at initiation of prophylactic antibiotic use, measured before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "WDSD week of birth",
+        "check": "not_found"
+      },
+      {
+        "field": "cohort entry date",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Age affects likelihood of receiving prophylaxis and is associated with antimicrobial resistance patterns and host factors for recurrent UTI.",
+    "supporting_papers": [
+      "35264408",
+      "22782199",
+      "19042940",
+      "38950943",
+      "23166796",
+      "32803912"
+    ]
+  },
+  {
+    "variable": "menopausal status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the woman is pre-menopausal or post-menopausal before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Menopausal status influences recurrent UTI risk and management, but is not directly recorded reliably in SAIL for all women; it can be approximated from age and menopause-related codes if used analytically.",
+    "supporting_papers": [
+      "35264408",
+      "22782199",
+      "34115162"
+    ]
+  },
+  {
+    "variable": "diabetes mellitus",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of diabetes mellitus in the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Diabetes increases UTI risk and may influence prescribing decisions and resistance risk through healthcare exposure and prior antibiotic use.",
+    "supporting_papers": [
+      "30776166",
+      "22782199",
+      "32803912",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "chronic kidney disease stage",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Baseline chronic kidney disease stage in the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Renal impairment affects antibiotic choice and dosing and may correlate with healthcare exposure and resistant organisms.",
+    "supporting_papers": [
+      "30776166",
+      "19042940",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "urinary tract structural abnormality",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of a structural urinary tract abnormality in the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Anatomical abnormalities raise recurrence risk and can influence both decision to use prophylaxis and resistance through repeated treatment.",
+    "supporting_papers": [
+      "30776166",
+      "35264408",
+      "22782199",
+      "19042940",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "neurogenic bladder",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of neurogenic bladder or lower urinary tract neurologic dysfunction in the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Bladder dysfunction is a strong determinant of recurrent infection burden and management intensity, including prophylaxis and resistant infections.",
+    "supporting_papers": [
+      "30776166",
+      "35264408",
+      "38950943",
+      "32803912"
+    ]
+  },
+  {
+    "variable": "intermittent self-catheterisation",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the woman performs intermittent self-catheterisation before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Catheterisation changes organism spectrum and resistance and strongly affects prophylaxis decisions.",
+    "supporting_papers": [
+      "22782199",
+      "32803912"
+    ]
+  },
+  {
+    "variable": "immunosuppressive medication use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of systemic immunosuppressive medication by the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Immunosuppression increases infection susceptibility and may alter clinician threshold for prophylaxis and risk of resistant organisms.",
+    "supporting_papers": [
+      "30776166",
+      "22782199",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "recurrent UTI frequency in prior 12 months",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of symptomatic urinary tract infection episodes in the 12 months before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Prior recurrence burden is a major determinant of starting prophylaxis and is associated with cumulative antibiotic exposure and resistance.",
+    "supporting_papers": [
+      "35264408",
+      "22782199",
+      "30776166",
+      "19042940",
+      "38950943",
+      "23166796",
+      "34115162"
+    ]
+  },
+  {
+    "variable": "baseline urine culture resistance to the prophylactic antibiotic",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Resistance status of the most recent pre-exposure urinary isolate to the antibiotic selected for prophylaxis, measured before initiation",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Pre-existing resistance strongly predicts subsequent resistance and may influence whether clinicians choose or avoid a given prophylactic antibiotic.",
+    "supporting_papers": [
+      "38950943",
+      "23166796",
+      "20139213",
+      "32803912"
+    ]
+  },
+  {
+    "variable": "antibiotic use in prior 3 months",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any systemic antibiotic use by the woman in the 3 months before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Recent antibiotic exposure is a direct predictor of resistance and also influences the decision to start prophylaxis.",
+    "supporting_papers": [
+      "22782199",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "female sex",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Recorded sex of the person, defining women in the source population",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "WDSD sex",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Defines the target population of women named in the research question.",
+    "supporting_papers": [
+      "35264408",
+      "22782199",
+      "19042940",
+      "38950943",
+      "34115162",
+      "32803912"
+    ]
+  },
+  {
+    "variable": "adult age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Age of the person being 18 years or older at cohort entry, defining adults in the source population",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "WDSD week of birth",
+        "check": "not_found"
+      },
+      {
+        "field": "cohort entry date",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Defines the adult population named in the research question and commonly used in the relevant studies and SAIL cohort definitions.",
+    "supporting_papers": [
+      "30776166",
+      "35264408",
+      "38950943",
+      "34115162"
+    ]
+  },
+  {
+    "variable": "history of recurrent UTI",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Whether the woman meets the recurrent urinary tract infection definition before cohort entry",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Defines the target population of women with recurrent UTIs; SAIL has published derivations of recurrent UTI from GP, hospital and urine data.",
+    "supporting_papers": [
+      "30776166",
+      "35264408",
+      "22782199",
+      "19042940",
+      "38950943",
+      "34115162",
+      "32803912"
+    ]
+  }
+]

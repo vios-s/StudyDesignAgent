@@ -1,0 +1,398 @@
+{
+  "ablation": "no_dag",
+  "metadata_db": "metadata_database/sail_db/sail_metadata.db",
+  "candidates": [
+    "baseline UTI frequency",
+    "baseline urine culture result",
+    "baseline menopausal status",
+    "baseline antibiotic exposure",
+    "baseline sexual activity",
+    "baseline smoking",
+    "ethnicity",
+    "baseline immunosuppressive medication exposure",
+    "baseline estrogen exposure",
+    "diagnosis of complicated UTI",
+    "baseline antibiotic resistance",
+    "diagnosis of bacteriuria",
+    "baseline BMI",
+    "baseline urinary catheter",
+    "baseline age leaving full-time education",
+    "baseline pyelonephritis in the previous year",
+    "baseline recurrent UTI duration",
+    "baseline UTI prevention strategy",
+    "baseline parity",
+    "baseline alcohol use",
+    "diagnosis of voiding dysfunction",
+    "baseline weight",
+    "baseline incontinence product use",
+    "baseline social deprivation",
+    "frailty",
+    "kidney dysfunction",
+    "diagnosis of diabetes mellitus",
+    "baseline immunosuppression"
+  ],
+  "adjustment_set": [
+    "baseline UTI frequency",
+    "baseline urine culture result",
+    "baseline menopausal status",
+    "baseline antibiotic exposure",
+    "baseline smoking",
+    "ethnicity",
+    "baseline immunosuppressive medication exposure",
+    "baseline estrogen exposure",
+    "diagnosis of complicated UTI",
+    "baseline antibiotic resistance",
+    "diagnosis of bacteriuria",
+    "baseline BMI",
+    "baseline urinary catheter",
+    "baseline age leaving full-time education",
+    "baseline pyelonephritis in the previous year",
+    "baseline recurrent UTI duration",
+    "baseline UTI prevention strategy",
+    "baseline parity",
+    "baseline alcohol use",
+    "diagnosis of voiding dysfunction",
+    "baseline weight",
+    "baseline incontinence product use",
+    "baseline social deprivation",
+    "frailty",
+    "kidney dysfunction",
+    "diagnosis of diabetes mellitus",
+    "baseline immunosuppression"
+  ],
+  "eligibility_variables": [
+    "baseline age",
+    "diagnosis of recurrent UTI",
+    "sex",
+    "diagnosis of urinary tract abnormality"
+  ],
+  "not_found": [
+    "baseline sexual activity"
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "baseline age": "derivable",
+    "diagnosis of recurrent UTI": "direct_match",
+    "sex": "direct_match",
+    "diagnosis of urinary tract abnormality": "direct_match",
+    "baseline antibiotic exposure": "derivable",
+    "ethnicity": "direct_match",
+    "baseline immunosuppressive medication exposure": "direct_match",
+    "baseline antibiotic resistance": "direct_match",
+    "baseline urinary catheter": "direct_match",
+    "baseline age leaving full-time education": "direct_match",
+    "baseline pyelonephritis in the previous year": "direct_match",
+    "diagnosis of voiding dysfunction": "direct_match",
+    "baseline social deprivation": "direct_match",
+    "frailty": "direct_match",
+    "kidney dysfunction": "direct_match",
+    "diagnosis of diabetes mellitus": "direct_match",
+    "baseline immunosuppression": "direct_match",
+    "baseline UTI frequency": "derivable",
+    "baseline urine culture result": "direct_match",
+    "baseline menopausal status": "direct_match",
+    "baseline sexual activity": "not_found",
+    "baseline smoking": "direct_match",
+    "baseline estrogen exposure": "direct_match",
+    "diagnosis of complicated UTI": "direct_match",
+    "diagnosis of bacteriuria": "direct_match",
+    "baseline BMI": "direct_match",
+    "baseline recurrent UTI duration": "derivable",
+    "baseline UTI prevention strategy": "direct_match",
+    "baseline parity": "direct_match",
+    "baseline alcohol use": "direct_match",
+    "baseline weight": "direct_match",
+    "baseline incontinence product use": "direct_match"
+  },
+  "metadata_columns": {
+    "baseline UTI frequency": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_YR",
+        "column_description": "Year of the event / incident / acute medical episode."
+      }
+    ],
+    "baseline urine culture result": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "CD",
+        "column_description": "Code for the type of test or specimen"
+      }
+    ],
+    "baseline menopausal status": [
+      {
+        "dataset_name": "COVID-19 Symptom Tracker Dataset (CVST)",
+        "table_name": "DF_PATIENTS",
+        "column_name": "PERIOD_STATUS",
+        "column_description": "Indicates the individual&#039;s period status."
+      }
+    ],
+    "baseline antibiotic exposure": [
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "PRODUCT_PRESCRIBED",
+        "column_description": "Full name description and type of the product prescribed, e.g. Fluoxetine 20mg capsules."
+      },
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline smoking": [
+      {
+        "dataset_name": "Welsh Health Survey Dataset (WHSD) - Static",
+        "table_name": "WHS_CLINICAL_2013",
+        "column_name": "SMOK",
+        "column_description": "Smoking status"
+      }
+    ],
+    "ethnicity": [
+      {
+        "dataset_name": "ONS 2011 Census Wales (CENW)",
+        "table_name": "CENSUS_PER_HH_FAM_WALES_2011",
+        "column_name": "AETHPUK11",
+        "column_description": "Alternative Ethnicity Ethnic group (Alternative)"
+      }
+    ],
+    "baseline immunosuppressive medication exposure": [
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "DMDCODE_PRESCRIBED",
+        "column_description": "Lists the NHS Dictionary of Medicines and Devices Code for the prescribed product."
+      }
+    ],
+    "baseline estrogen exposure": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "diagnosis of complicated UTI": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      },
+      {
+        "dataset_name": "Patient Episode Dataset for Wales (PEDW)",
+        "table_name": "DIAG",
+        "column_name": "DIAG_CD",
+        "column_description": "The full Diagnostic code available (ICD 10)"
+      }
+    ],
+    "baseline antibiotic resistance": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "SENSITIVITY_STS_CD",
+        "column_description": "Sensitivity status code"
+      }
+    ],
+    "diagnosis of bacteriuria": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "READ_CD",
+        "column_description": "The Read Code for the type of test or specimen"
+      }
+    ],
+    "baseline BMI": [
+      {
+        "dataset_name": "Welsh Health Survey Dataset (WHSD) - Static",
+        "table_name": "WHS_CLINICAL_2014",
+        "column_name": "BMI2",
+        "column_description": "Body Mass Index (excl pregnant women) (Derived Variable)"
+      }
+    ],
+    "baseline urinary catheter": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline age leaving full-time education": [
+      {
+        "dataset_name": "Annual Population Survey - Welsh Records (APSW)",
+        "table_name": "APSH_JD20_CLIENT_PHHWTA22_1_20230802",
+        "column_name": "EDAGE",
+        "column_description": "Age when completed full time education"
+      }
+    ],
+    "baseline pyelonephritis in the previous year": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline recurrent UTI duration": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline UTI prevention strategy": [
+      {
+        "dataset_name": "NOVELTY Study (NOCD)",
+        "table_name": "DEID_ADCM",
+        "column_name": "CMTRT",
+        "column_description": "Reported Name of Drug, Med, or Therapy"
+      }
+    ],
+    "baseline parity": [
+      {
+        "dataset_name": "Maternity Indicators Dataset (MIDS)",
+        "table_name": "INITIAL_ASSESSMENT",
+        "column_name": "SERVICE_USER_PARITY_CD",
+        "column_description": "Code indicating the parity group of the mother. Parity is the number of times a woman has given birth to a live neonate (any gestation) or at 24 weeks or more, regardless of whether the child was viable or non-viable (i.e. stillbirths)."
+      }
+    ],
+    "baseline alcohol use": [
+      {
+        "dataset_name": "National Survey for Wales Dataset (NSWD)",
+        "table_name": "NSW_2018_19_PT03",
+        "column_name": "DVDNFREQ0",
+        "column_description": "Derived variable - Drinking frequency (incl. non-drinkers) [SamplePopHlthWeight]"
+      }
+    ],
+    "diagnosis of voiding dysfunction": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline weight": [
+      {
+        "dataset_name": "Welsh Health Survey Dataset (WHSD) - Static",
+        "table_name": "WHS_CLINICAL_2014",
+        "column_name": "WTKG",
+        "column_description": "Weight : in kg - computed from Stones/pounds if necessary (Derived Variable)"
+      }
+    ],
+    "baseline incontinence product use": [
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "DMDCODE_PRESCRIBED",
+        "column_description": "Lists the NHS Dictionary of Medicines and Devices Code for the prescribed product."
+      }
+    ],
+    "baseline social deprivation": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_GEO_CHAR_LSOA2001",
+        "column_name": "WIMD_2011_DECILE",
+        "column_description": "Welsh Index of Multiple Deprivation 2011 overall index decile. 1=most deprived."
+      }
+    ],
+    "frailty": [
+      {
+        "dataset_name": "Intensive Care National Audit and Research Centre (ICNC)",
+        "table_name": "ICNARC_LINKAGE",
+        "column_name": "CFS",
+        "column_description": "Clinical frailty scale"
+      }
+    ],
+    "kidney dysfunction": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "diagnosis of diabetes mellitus": [
+      {
+        "dataset_name": "Welsh Health Survey Dataset (WHSD) - Static",
+        "table_name": "WHS_CLINICAL_2013",
+        "column_name": "DIABBI",
+        "column_description": "Currently treated for diabetes - binary (Derived Variable)"
+      }
+    ],
+    "baseline immunosuppression": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline age": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_AR_PERS",
+        "column_name": "WOB",
+        "column_description": "The date of the Monday that occurs prior, or on, the actual date of birth. Access to this data item is limited, however, as it can be used to calculate age at specific events. Possible errors in extract may include patients with events and event dates before WOB."
+      }
+    ],
+    "diagnosis of recurrent UTI": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "sex": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_AR_PERS",
+        "column_name": "GNDR_CD",
+        "column_description": "This is the sex (gender) of person, employee or patient. Can potentially assist in correct identification of gender-specific primary cancer sites. Can potentially be different from gender identity as stated/assigned at birth. 5 possible status-levels"
+      }
+    ],
+    "diagnosis of urinary tract abnormality": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  },
+  "timing_from_full_run": {
+    "baseline UTI frequency": "pre",
+    "baseline urine culture result": "pre",
+    "baseline menopausal status": "concurrent",
+    "baseline antibiotic exposure": "pre",
+    "baseline smoking": "concurrent",
+    "ethnicity": "pre",
+    "baseline immunosuppressive medication exposure": "concurrent",
+    "baseline estrogen exposure": "concurrent",
+    "diagnosis of complicated UTI": "pre",
+    "baseline antibiotic resistance": "pre",
+    "diagnosis of bacteriuria": "unclear",
+    "baseline BMI": "concurrent",
+    "baseline urinary catheter": "concurrent",
+    "baseline age leaving full-time education": "pre",
+    "baseline pyelonephritis in the previous year": "pre",
+    "baseline recurrent UTI duration": "pre",
+    "baseline UTI prevention strategy": "pre",
+    "baseline parity": "pre",
+    "baseline alcohol use": "concurrent",
+    "diagnosis of voiding dysfunction": "pre",
+    "baseline weight": "concurrent",
+    "baseline incontinence product use": "concurrent",
+    "baseline social deprivation": "pre",
+    "frailty": "concurrent",
+    "kidney dysfunction": "pre",
+    "diagnosis of diabetes mellitus": "pre",
+    "baseline immunosuppression": "pre"
+  }
+}

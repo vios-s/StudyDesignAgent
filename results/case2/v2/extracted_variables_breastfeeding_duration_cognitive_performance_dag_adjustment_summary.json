@@ -1,0 +1,120 @@
+{
+  "adjustment_set": [
+    "baseline household head occupation",
+    "ethnicity",
+    "baseline household income",
+    "baseline parental age",
+    "baseline maternal BMI",
+    "sex",
+    "baseline parental education",
+    "baseline parental marital status",
+    "baseline maternal height",
+    "birth order",
+    "baseline parental occupation",
+    "birth weight",
+    "baseline residence location"
+  ],
+  "eligibility_variables": [
+    "ethnicity",
+    "birth weight",
+    "baseline age"
+  ],
+  "hidden_variables": [
+    "baseline maternal smoking during pregnancy"
+  ],
+  "assumptions": [
+    {
+      "variable": "baseline maternal reading",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline maternal reading' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline maternal reading' is negligible."
+    },
+    {
+      "variable": "baseline number of pregnancy complication",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline number of pregnancy complication' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline number of pregnancy complication' is negligible."
+    },
+    {
+      "variable": "baseline social deprivation",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline social deprivation' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline social deprivation' is negligible."
+    },
+    {
+      "variable": "baseline maternal gestational weight gain",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline maternal gestational weight gain' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline maternal gestational weight gain' is negligible."
+    },
+    {
+      "variable": "baseline environmental hygiene score",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline environmental hygiene score' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline environmental hygiene score' is negligible."
+    }
+  ],
+  "refinement_log": [
+    {
+      "variable": "baseline maternal reading",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline number of pregnancy complication",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline social deprivation",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline maternal gestational weight gain",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline environmental hygiene score",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline maternal smoking during pregnancy",
+      "action": "hidden",
+      "new_adjustment_set": [
+        "baseline household head occupation",
+        "ethnicity",
+        "baseline household income",
+        "baseline parental age",
+        "baseline maternal BMI",
+        "sex",
+        "baseline parental education",
+        "baseline parental marital status",
+        "baseline maternal height",
+        "birth order",
+        "baseline parental occupation",
+        "birth weight",
+        "baseline maternal socioeconomic status",
+        "baseline residence location"
+      ]
+    }
+  ],
+  "column_duplicates": {
+    "baseline maternal socioeconomic status": "baseline parental education"
+  },
+  "match_status": {
+    "baseline maternal reading": "not_found",
+    "baseline household head occupation": "derivable",
+    "ethnicity": "direct_match",
+    "baseline number of pregnancy complication": "not_found",
+    "baseline household income": "direct_match",
+    "baseline parental age": "derivable",
+    "baseline maternal BMI": "derivable",
+    "sex": "direct_match",
+    "baseline parental education": "direct_match",
+    "baseline parental marital status": "derivable",
+    "baseline social deprivation": "not_found",
+    "baseline maternal gestational weight gain": "not_found",
+    "birth order": "derivable",
+    "baseline environmental hygiene score": "not_found",
+    "baseline parental occupation": "direct_match",
+    "birth weight": "direct_match",
+    "baseline maternal smoking during pregnancy": "not_found",
+    "baseline maternal socioeconomic status": "direct_match",
+    "baseline residence location": "direct_match",
+    "baseline age": "direct_match",
+    "baseline maternal height": "derivable"
+  }
+}

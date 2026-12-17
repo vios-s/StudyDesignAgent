@@ -1,0 +1,704 @@
+[
+  {
+    "variable": "baseline urine culture result",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: laboratory test result. Description: The baseline result of urine culture, indicating whether bacterial growth/bacteriuria is present in the urine at the start of study follow-up or treatment evaluation. This represents the test output itself and may be expressed as urine culture result, positive urine culture, urine bacterial growth, or bacteriuria.",
+    "source_passages": [
+      "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nResults of central laboratory urine culture at baseline",
+      "The patients must have had symptoms, in addition to a documented positive urine culture, with any UTI episodes, including acute dysuria, suprapubic pain, fever, worsening urinary urgency, frequency, and urinary incontinence.",
+      "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tResults of central laboratory culture of urine at baseline \t\tNegative\t93 (46%)\t84 (42%) \t\tPositive\t76 (37%)\t77 (38%) \t\tMissing data\t34 (17%)\t40 (20%)",
+      "UTIs with the corresponding positive urocultures and bacteria responsible in the 3 months previous to the initiation of the prophyactic treatment.\n\nA (n = 360)\t%\tB (n = 339)\t%\tP \t \tPositive urocultures*\t515\t100\t503\t100",
+      "Cases with negative urine culture or catheter-related infections were excluded.",
+      "There were no significant differences between the groups at baseline (Table 1).\nVariables Cranberry (n = 69) Trimethoprim (n = 68)  Bacteriuria at baseline 5/69 (7.2%) 7/68 (10.3%)  E. coli 2 6  K. pneumoniae 1 0  Streptococcus B 1 1  E. faecalis 1 0"
+    ],
+    "children": [
+      "baseline asymptomatic bacteriuria"
+    ],
+    "paper_ids": [
+      "35264408",
+      "34115162",
+      "30037647",
+      "26090341",
+      "37432136",
+      "19042940",
+      "28081719",
+      "21788542",
+      "22782199"
+    ],
+    "frequency": 9,
+    "construct": "baseline urine culture result",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "CD",
+        "column_description": "Code for the type of test or specimen"
+      }
+    ]
+  },
+  {
+    "variable": "baseline social deprivation",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: social determinant/baseline demographic or socioeconomic characteristic. Description: This term refers to the level of social deprivation present at baseline, meaning at the start of a clinical assessment or study. Social deprivation describes disadvantage related to social and socioeconomic conditions, such as limited resources, poorer living circumstances, or reduced access to support and services, which may influence health outcomes.",
+    "source_passages": [
+      "The two cohorts were similar in terms of ethnic group and deprivation (Table 1).\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "38950943"
+    ],
+    "frequency": 1,
+    "construct": "socioeconomic composite",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "ONS 2021 Census (CENS)",
+        "table_name": "HOUSEHOLD_20230330",
+        "column_name": "HH_DEPRIVATION",
+        "column_description": "Classification of household deprivation"
+      }
+    ]
+  },
+  {
+    "variable": "frailty",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical finding/syndrome. Description: Frailty is a clinically recognizable state of increased vulnerability caused by reduced physiologic reserve and function across multiple body systems. It limits a person's ability to cope with everyday or acute stressors and is commonly characterized by muscle weakness, fatigue, slowed movement, low physical activity, and unintentional weight loss. It is most often discussed in older adults and is important because it is associated with poorer health outcomes.",
+    "source_passages": [
+      "Most women with rUTIs were fit or had mild frailty according to the electronic frailty index, whereas for prophylactic antibiotic users all levels of frailty were higher (Table 1).\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)\t \t \t\tSmoking status, n (%)\t \t\t \tNever smoked\t37 786 (41.0)\t10 905 (40.6)\t \tEx-smoker\t34 042 (36.9)\t10 992 (40.9)\t \tCurrent smoker\t14 882 (16.1)\t3423 (12.7)\t \tMissing\t5503 (6.0)\t1542 (5.7)\t \t \t\tAlcohol status, n (%)\t \t\t \tNon-drinker\t32 996 (35.8)\t11 485 (42.8)\t \tCurrent drinker\t43 611 (47.3)\t12 118 (45.1)\t \tExcess drinker\t2419 (2.6)\t604 (2.2)\t \tMissing\t13 187 (14.3)\t2655 (9.9)\t \t \t\tDiagnosis location of UTIs contributing to recurrent UTI diagnosis, n (%)\t \t\t \tGeneral practice\t76 233 (82.7)\tN/A\t \tHospital\t5490 (6.0)\tN/A\t \tBoth\t10 490 (11.4)\tN/A\t \t \t\tFrailty score via electronic frailty index, n (%)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "38950943"
+    ],
+    "frequency": 1,
+    "construct": "frailty",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Intensive Care National Audit and Research Centre (ICNC)",
+        "table_name": "ICNARC_LINKAGE",
+        "column_name": "CFS",
+        "column_description": "Clinical frailty scale"
+      }
+    ]
+  },
+  {
+    "variable": "diagnosis of UTI",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: disease. Description: Urinary tract infection (UTI) is an infection involving part of the urinary system, such as the bladder, urethra, ureters, or kidneys. This variable captures the presence of a diagnosed UTI at baseline or before follow-up/intervention.",
+    "source_passages": [
+      "The present analysis represents a secondary analysis of bacterial resistance patterns observed in incubated cultures of urine samples of children with spina bifida and SBU or UTI and the influence of AP.",
+      "In addition we explored the effect of country (the Netherlands vs. Belgium), SBU or UTI and gender as potential confounders by adding these variables to the model with AP.",
+      "As a control group, 100 cases of KTRs hospitalized for UTI were included as described in the primary study. In the total of 139 US cases, only patients with primary US episodes were included. Therefore only 101 cases of urosepsis were analyzed, which comprise the US group. Of the 715 UTI cases, 100 patients were randomly chosen as a control group (UTI - group)."
+    ],
+    "children": [
+      "diagnosis of complicated UTI"
+    ],
+    "paper_ids": [
+      "28081719",
+      "40489015",
+      "22782199",
+      "21788542"
+    ],
+    "frequency": 4,
+    "construct": "uti",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  },
+  {
+    "variable": "history of urologic surgery",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: surgical history. Description: A documented prior history of urologic surgery, meaning the patient previously underwent an operation involving the urinary tract. In this PECO, baseline history of urologic surgery, history of urologic surgery, and previous urological surgery all refer to the same pre-existing surgical history construct.",
+    "source_passages": [
+      "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)",
+      "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)History of urologic surgery55 (43.3)42 (33.6)1.5 (0.9 to 2.5)",
+      "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate."
+    ],
+    "children": [],
+    "paper_ids": [
+      "21788542",
+      "22782199",
+      "19042940"
+    ],
+    "frequency": 3,
+    "construct": "history of urologic surgery",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Patient Episode Dataset for Wales (PEDW)",
+        "table_name": "OPER",
+        "column_name": "OPER_CD",
+        "column_description": "The full Procedure code available (OPCS4)"
+      }
+    ]
+  },
+  {
+    "variable": "baseline age",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: demographic variable. Description: Age of the participant at study entry or start of observation. In this dataset, age and baseline age refer to the same baseline demographic measurement used for eligibility or covariate adjustment.",
+    "source_passages": [
+      "The presence of resistance was not associated with age or gender.",
+      "Adult women aged 18 years and over with recurrent UTI who had decided, in conjunction with their responsible clinician, that prophylaxis was appropriate, were eligible for inclusion.",
+      "Premenopausal women, 18 years of age or older, with a medical history of at least 3 symptomatic UTIs in the year preceding enrollment were eligible.",
+      "Between January 2002 and February 2005, 117 general practitioners and nurses in 67 practices in the south of England recruited non-pregnant women (aged 18-75) presenting with a suspected uncomplicated urinary tract infection.",
+      "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+      "Inclusion criteria\tSufficient data linkage quality (Supplementary Box S1)Sex recorded as female using the WDSDAged ≥18 years and alive during the study period (1 January 2010 to 31 December 2020)Registered with a SAIL-providing general practice during the study periodRegistered for ≥12 months before cohort entry for women with rUTIs or registered for ≥18 months before cohort entry for women taking prophylactic antibiotics (to capture comorbidity and urine microbiology data)Met the definition of an rUTI or prophylactic antibiotic use",
+      "Rates were calculated according to 10-year age bands using all women in SAIL aged ≥18 years and their person-time over the study period (2010–2020) as the denominator.\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)",
+      "Additional modelling of the primary analysis adjusted the IRR for the effects of covariates, including stratification factors and other possible risk factors for UTIs (age, functional cause of poor bladder emptying, type of catheter, daily frequency of CISC use, use of prophylaxis in previous 12 months, kidney dysfunction, and presence of asymptomatic bacteriuria at baseline), in a manner analogous to the primary analysis.\nProphylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tAge, years\t59Â·1 (17Â·0)\t60Â·1 (15Â·6)",
+      "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Age, mean (SD), y65.4 (8.3)63.2 (8.6)2.1 (0.1 to 4.2)",
+      "This retrospective study enrolled all adult women >18 years of age who were followed-up over the period September 1998 to September 2000 for lower UTIs at the outpatient clinic of Infectious Diseases of the 4th Department of Internal Medicine.",
+      "Eligible for inclusion were non-hospitalized (both primary care and out-patient clinic) women over 18 years who had experienced three or more symptomatic UTIs in the year preceding enrolment.",
+      "Inclusions: community dwelling women aged ≥45 years with at least two antibiotic-treated UTIs or episodes of cystitis in the previous 12 months confirmed by their general practitioner (GP) but not necessarily confirmed by microbiological culture.",
+      "There were no significant differences between the groups at baseline (Table 1).\nVariables Cranberry (n = 69) Trimethoprim (n = 68)  Age (years)  mean (SD) 62.6 (10.8) 63.3 (10.1)  range 45–93 46–88",
+      "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nMean (standard deviation) age (years)\t50.3 (18.1)\t49.9 (19.1)\t\t51.1 (17.7)\t51.1 (18.9)",
+      "Eligibility criteria included English-speaking women aged 18 to 99 with a diagnosis of recurrent UTI, having had at least two UTIs in the past 6 months or 3 in the past year that were proven culture-positive of a minimum of 10,000 colony-forming units per milliliter (CFU/ml) [14, 15].",
+      "There was no significant difference between groups with regard to age, BMI, parity, reportedly being sexually active, vaginal estrogen use, post-menopausal status, the number of UTIs prior to enrollment, or smoking status.",
+      "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)",
+      "Variables: Age, pre-treatment UTI, disease-free time (DFT), microbial species, sensitivity and resistance.",
+      "From these women, 129 were under continuous prophylaxis and 52 were under postcoital prophylaxis, with mean (± standard deviation) ages of 49.82±17.64 and 31.58±11.48 years, respectively ( P <0.0001).",
+      "A baseline questionnaire was completed by all subjects (n = 434), including information on the following potential determinants of antimicrobial resistance: the number of UTI episodes in the previous 12 months, antibiotic use in the previous three months (yes/no and if yes subdivided into 4 groups: trimethoprim or SXT; amoxicillin or amoxicillin-clavulanic acid; nitrofurantoin; quinolones), age (in years), and the presence or absence of complicating host factors. Age was considered as a continuous variable. Age was predictive for faecal E. coli resistance to amoxicillin (OR 1.02, 1.00–1.03), norfloxacin and ciprofloxacin (both OR 1.03, 1.01–1.06).",
+      "Demographic data of the patients.\n\nA (n = 360)\tB = 339\tP \t \tAge#\t60 (44–70)\t59 (49–69)\t0.3384 \t \tAge range\t17–85\t19–91",
+      "Patients from the SC group were younger (mean age of 54.3 versus 58.6 years for RC group, P = 0.048) and had a lower prevalence (29.5% versus 65.3%, P < 0.001) of complicated cystitis (cystitis associated with urological abnormality, chronic renal failure, or immunodeficiency according to current French guidelines) (see Table S1 in the supplemental material)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "28081719",
+      "35264408",
+      "21788542",
+      "20139213",
+      "38950943",
+      "30037647",
+      "22782199",
+      "17459663",
+      "23166796",
+      "19042940",
+      "34115162",
+      "32595091",
+      "26090341",
+      "37432136"
+    ],
+    "frequency": 14,
+    "construct": "baseline age",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "derivable",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_AR_PERS",
+        "column_name": "WOB",
+        "column_description": "The date of the Monday that occurs prior, or on, the actual date of birth. Access to this data item is limited, however, as it can be used to calculate age at specific events. Possible errors in extract may include patients with events and event dates before WOB."
+      }
+    ]
+  },
+  {
+    "variable": "kidney dysfunction",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: pathologic function. Description: Kidney dysfunction refers to impaired renal function, meaning abnormal performance of the kidneys in filtration, fluid balance, and waste removal. It is a functional abnormality and is distinct from a diagnosed chronic kidney disease category.",
+    "source_passages": [
+      "Additional modelling of the primary analysis adjusted the IRR for the effects of covariates, including stratification factors and other possible risk factors for UTIs (age, functional cause of poor bladder emptying, type of catheter, daily frequency of CISC use, use of prophylaxis in previous 12 months, kidney dysfunction, and presence of asymptomatic bacteriuria at baseline), in a manner analogous to the primary analysis."
+    ],
+    "children": [],
+    "paper_ids": [
+      "30037647"
+    ],
+    "frequency": 1,
+    "construct": "kidney dysfunction",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "CD",
+        "column_description": "Code for the type of test or specimen"
+      }
+    ]
+  },
+  {
+    "variable": "baseline country",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: demographic characteristic. Description: The country associated with a participant at study entry or start of observation, reflecting the national setting in which the person resides or receives care. It is used to characterize baseline population context and may capture differences in healthcare systems, prescribing patterns, and epidemiology.",
+    "source_passages": [
+      "In addition we explored the effect of country (the Netherlands vs. Belgium), SBU or UTI and gender as potential confounders by adding these variables to the model with AP."
+    ],
+    "children": [],
+    "paper_ids": [
+      "28081719"
+    ],
+    "frequency": 1,
+    "construct": "place of residence",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Critical Care Dataset (CCDS)",
+        "table_name": "CRITICAL_CARE_EPISODE",
+        "column_name": "PAT_STATS_CURR_CENSUS_COUNTRY_CD",
+        "column_description": "Country code in which the patient is resident, based on the current census."
+      }
+    ]
+  },
+  {
+    "variable": "ethnicity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: population group/demographic term. Description: Ethnicity refers to a group of people who share a common cultural heritage, background, or identity that distinguishes them from other groups. In clinical and research settings, it is used as a demographic characteristic that may be relevant to health patterns, social determinants, and population-based analysis.",
+    "source_passages": [
+      "The two cohorts were similar in terms of ethnic group and deprivation (Table 1).\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "38950943"
+    ],
+    "frequency": 1,
+    "construct": "ethnicity",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "ONS 2011 Census Wales (CENW)",
+        "table_name": "CENSUS_PER_HH_FAM_WALES_2011",
+        "column_name": "AETHPUK11",
+        "column_description": "Alternative Ethnicity Ethnic group (Alternative)"
+      }
+    ]
+  },
+  {
+    "variable": "baseline antibiotic exposure",
+    "roles": [
+      "covariate",
+      "outcome_definition",
+      "selection_variable",
+      "treatment_definition"
+    ],
+    "knowledge_card": "Type: drug exposure. Description: Prior or current exposure to any antibiotic documented at baseline, before follow-up. This is a broader construct than prophylactic antibiotic exposure and includes antibiotic use history regardless of specific indication; long-term baseline antibiotic use is a wording variant that still denotes baseline antibiotic exposure.",
+    "source_passages": [
+      "The primary outcome in this analysis was bacterial resistance of uropathogens in children with spina bifida on clean intermittent catheterization to commonly used antibiotics.",
+      "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)",
+      "The practitioner recorded baseline symptoms, clinical information, and age, sex, and postcode, and noted whether antibiotics were prescribed.",
+      "Exclusion criteria were UTI symptoms at inclusion, antibiotic use in the previous 2 weeks, relevant interactions of trimethoprim-sulfamethoxazole with concurrent medication or contraindications for trimethoprim-sulfamethoxazole (eg, allergy), renal failure, and renal transplant.",
+      "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Use of antibiotic 3 mo before inclusion  Any antibiotic101 (79.5)100 (80.0)1.0 (0.5 to 1.8)  Trimethoprim9 (7.1)15 (12.0)0.6 (0.2 to 1.3)  TMP-SMX9 (7.1)14 (11.2)0.6 (0.3 to 1.5)  Nitrofurantoin42 (33.1)47 (37.6)0.8 (0.5 to 1.4)  Fluoroquinolone29 (22.8)24 (19.2)1.2 (0.7 to 2.3)  Amoxicillin/clavulanic acid12 (9.4)12 (9.6)1.0 (0.4 to 2.3)  Other22 (17.3)19 (15.2)1.2 (0.6 to 2.3)",
+      "Patients were excluded when symptoms of UTI were noted at baseline and when any antibiotic had been taken in the previous two weeks.",
+      "A baseline questionnaire was completed by all subjects (n = 434), including information on the following potential determinants of antimicrobial resistance: the number of UTI episodes in the previous 12 months, antibiotic use in the previous three months (yes/no and if yes subdivided into 4 groups: trimethoprim or SXT; amoxicillin or amoxicillin-clavulanic acid; nitrofurantoin; quinolones), age (in years), and the presence or absence of complicating host factors. For the calculation of the adjusted ORs, all determinants were included in a logistic regression model. Adjusted for age, UTI history, antibiotic use in the previous three months and presence or absence of complicating host factors.",
+      "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate."
+    ],
+    "children": [
+      "baseline nitrofurantoin exposure",
+      "baseline trimethoprim-sulfamethoxazole exposure",
+      "baseline low-dose antibiotic exposure",
+      "baseline trimethoprim exposure",
+      "baseline cefalexin exposure",
+      "baseline norfloxacin exposure",
+      "baseline amoxicillin or amoxicillin-clavulanic acid exposure",
+      "baseline quinolone exposure"
+    ],
+    "paper_ids": [
+      "28081719",
+      "21788542",
+      "20139213",
+      "22782199",
+      "23166796",
+      "19042940",
+      "38950943",
+      "17459663",
+      "35535708"
+    ],
+    "frequency": 9,
+    "construct": "baseline antibiotic exposure",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "DMDCODE_PRESCRIBED",
+        "column_description": "Lists the NHS Dictionary of Medicines and Devices Code for the prescribed product."
+      }
+    ]
+  },
+  {
+    "variable": "baseline urinary catheter use",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: medical device use. Description: Presence or use of a urinary catheter at baseline, recorded at the start of the study or clinical assessment. This captures whether the patient had catheter exposure or catheter-use status before follow-up or outcome assessment.",
+    "source_passages": [
+      "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)\n\nAt the protocol phase, we decided to include women with a urinary catheter in this study because rUTIs are a prevalent problem in this patient group.\n\nTo avoid confounding and generalization of our findings to patients with a urinary catheter, we decided to exclude this small group of patients from the analyses of CRs, MRs, and asymptomatic bacteriuria.",
+      "Exclusion criteria\tCatheter use was recorded at any point before cohort entryPregnancy was recorded in the 40 weeks before the cohort entry date to ensure women were not pregnant at cohort entry.",
+      "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Catheter12 (9.4)5 (4.0)2.5 (0.9 to 7.3)",
+      "These factors were defined as having a history of functional or structural abnormalities of the urinary tract (yes/no); diabetes mellitus (yes/no); the use of a urinary catheter (yes/no); or of immunosuppressive medication (yes/no).",
+      "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate."
+    ],
+    "children": [],
+    "paper_ids": [
+      "21788542",
+      "38950943",
+      "22782199",
+      "23166796",
+      "19042940"
+    ],
+    "frequency": 5,
+    "construct": "baseline urinary catheter use",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      },
+      {
+        "dataset_name": "Welsh Cancer Intelligence and Surveillance Unit (WCSU)",
+        "table_name": "treatment",
+        "column_name": "OPCS4_CODE",
+        "column_description": "Operations, procedures and interventions as coded in OPCS-4, or more formally OPCS Classification of Interventions and Procedures version 4"
+      },
+      {
+        "dataset_name": "Cancer Network Information System (CNIS / CANISC)",
+        "table_name": "WCISU_SURGERY",
+        "column_name": "SURGREAD_CD",
+        "column_description": "READ code for surgical procedure"
+      },
+      {
+        "dataset_name": "Patient Episode Dataset for Wales (PEDW)",
+        "table_name": "OPER",
+        "column_name": "OPER_CD",
+        "column_description": "The full Procedure code available (OPCS4)"
+      },
+      {
+        "dataset_name": "Outpatient Database for Wales (OPDW)",
+        "table_name": "outpatients",
+        "column_name": "oper_cd_123",
+        "column_description": "The first 3 digits of the Procedure code available (OPCS4)"
+      }
+    ]
+  },
+  {
+    "variable": "baseline antibiotic resistance",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: microbiology finding. Description: Baseline antibiotic resistance refers to the initial antimicrobial susceptibility or resistance status of the infecting organism before the exposure or follow-up period. It captures the organism's starting pattern of susceptibility, intermediate response, or resistance to one or more antibiotics and is used as a pre-treatment covariate.",
+    "source_passages": [
+      "Variables: Age, pre-treatment UTI, disease-free time (DFT), microbial species, sensitivity and resistance.",
+      "Number of bacteria producing infections and number of bacteria resistant to different antibiotics, before and after the prohylactic treatment.\n\nGroup A\tGroup B\tP* \t \t\tIsolated bacteria\tResistant\tIsolated bacteria\tResistant \t \tBefore prophylaxis\t515\t199 (39%)\t503\t219 (44%)\t0.1262",
+      "ASP were determined using the Vitek 2 automated system (AST-N372 card).\nAs shown in Table 4, ASP matched CH typing for 104 (71.7%) of the 145 UPEC pairs."
+    ],
+    "children": [
+      "baseline urine culture isolate antibiotic resistance"
+    ],
+    "paper_ids": [
+      "32595091",
+      "26090341",
+      "37432136",
+      "35264408"
+    ],
+    "frequency": 4,
+    "construct": "baseline antibiotic resistance",
+    "person": "other",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "SENSITIVITY_STS_CD",
+        "column_description": "Sensitivity status code"
+      }
+    ]
+  },
+  {
+    "variable": "diagnosis of recurrent UTI",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: disease. Description: Recurrent urinary tract infection (recurrent UTI) is a pattern of repeated UTIs over time, commonly defined as at least 2 infections within 6 months or at least 3 within 1 year. Here it is used as an outcome diagnosis occurring during follow-up.",
+    "source_passages": [
+      "The primary outcome of this study was culture-proven UTI recurrence by 12 months after initiating prophylaxis."
+    ],
+    "children": [],
+    "paper_ids": [
+      "34115162"
+    ],
+    "frequency": 1,
+    "construct": "recurrent uti",
+    "person": "subject",
+    "design_roles": [
+      "selection"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  },
+  {
+    "variable": "sex",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: organism attribute/demographic characteristic. Description: In medicine and biology, sex refers to the set of biological characteristics that distinguish male and female organisms, including reproductive structures, functions, phenotype, and genotype. It is used as a basic patient or study characteristic and should be distinguished from sexual behavior or gender-related concepts.",
+    "source_passages": [
+      "In addition we explored the effect of country (the Netherlands vs. Belgium), SBU or UTI and gender as potential confounders by adding these variables to the model with AP.",
+      "Women over 18 who had at least two culture-positive UTI in the prior 6 months or three in the prior year were included.",
+      "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+      "Inclusion criteria\tSufficient data linkage quality (Supplementary Box S1)Sex recorded as female using the WDSDAged ≥18 years and alive during the study period (1 January 2010 to 31 December 2020)Registered with a SAIL-providing general practice during the study periodRegistered for ≥12 months before cohort entry for women with rUTIs or registered for ≥18 months before cohort entry for women taking prophylactic antibiotics (to capture comorbidity and urine microbiology data)Met the definition of an rUTI or prophylactic antibiotic use",
+      "Retrospective multicenter study of 855 women with RUTI receiving suppressive antibiotic treatment or bacterial vaccine between 2009 and 2013.",
+      "Randomisation was done centrally by an internet-based system that used permuted random blocks of variable length (two, four, and six). A statistician that was not otherwise involved with the study produced the final allocation schedule, including stratification by three variables: previous frequency of UTIs (less than four episodes per year vs at least four episodes per year), a diagnosis of neurological dysfunction of the lower urinary tract, and sex.\nProphylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tAge, years\t59Â·1 (17Â·0)\t60Â·1 (15Â·6)\t \tWeight, kg\t78Â·9 (17Â·4)\t81Â·3 (16Â·2)\t \tSex \t\tMale\t115 (57%)\t114 (57%) \t\tFemale\t88 (43%)\t87 (43%)",
+      "Finally, we reviewed the data from the medical records that had enough information regarding the description of the infection, the result of the uroculture, data of antibiogram and antibiotic resistance, etc. The medical records were of 360 women who were treated with Uromune® for a period of 3 months (group A) and the data of 339 who were treated with SMX/TMP (n = 271), or Nitrofurantoin (n = 68) for a period of 6 months (Group B) (Figure 1)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "28081719",
+      "34115162",
+      "20139213",
+      "38950943",
+      "32595091",
+      "30037647",
+      "26090341"
+    ],
+    "frequency": 7,
+    "construct": "sex",
+    "person": "subject",
+    "design_roles": [
+      "selection"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_AR_PERS",
+        "column_name": "GNDR_CD",
+        "column_description": "This is the sex (gender) of person, employee or patient. Can potentially assist in correct identification of gender-specific primary cancer sites. Can potentially be different from gender identity as stated/assigned at birth. 5 possible status-levels"
+      }
+    ]
+  },
+  {
+    "variable": "baseline urinary tract abnormality",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: clinical abnormality category. Description: Presence or history at baseline of a structural or functional urinary tract abnormality affecting the kidneys, ureters, bladder, or urethra. This includes broader urinary tract abnormality and structural urinary tract abnormality framings.",
+    "source_passages": [
+      "We excluded women with correctable urinary tract abnormalities contributory to recurrent UTI (eg, urinary tract calculi) and those with neurogenic dysfunction of the lower urinary tract.",
+      "Patients were excluded if pregnant or if they had any urinary tract abnormalities, acute pyelonephritis, or renal insufficiency or failure.",
+      "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)",
+      "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Urinary tract anatomic/functional abnormalities27 (21.3)22 (17.6)1.3 (0.7 to 2.4)",
+      "These factors were defined as having a history of functional or structural abnormalities of the urinary tract (yes/no); diabetes mellitus (yes/no); the use of a urinary catheter (yes/no); or of immunosuppressive medication (yes/no).",
+      "Relevant comorbidities that either increase the risk of UTIs or potentially influence antibiotic prescribing were identified using Read codes and/or ICD-10 codes in the WLGP and PEDW data sources, respectively.\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)\t \t \t\tSmoking status, n (%)\t \t\t \tNever smoked\t37 786 (41.0)\t10 905 (40.6)\t \tEx-smoker\t34 042 (36.9)\t10 992 (40.9)\t \tCurrent smoker\t14 882 (16.1)\t3423 (12.7)\t \tMissing\t5503 (6.0)\t1542 (5.7)\t \t \t\tAlcohol status, n (%)\t \t\t \tNon-drinker\t32 996 (35.8)\t11 485 (42.8)\t \tCurrent drinker\t43 611 (47.3)\t12 118 (45.1)\t \tExcess drinker\t2419 (2.6)\t604 (2.2)\t \tMissing\t13 187 (14.3)\t2655 (9.9)\t \t \t\tDiagnosis location of UTIs contributing to recurrent UTI diagnosis, n (%)\t \t\t \tGeneral practice\t76 233 (82.7)\tN/A\t \tHospital\t5490 (6.0)\tN/A\t \tBoth\t10 490 (11.4)\tN/A\t \t \t\tFrailty score via electronic frailty index, n (%)\t \t\t \tFit\t40 300 (43.7)\t7070 (26.3)\t \tMild frailty\t30 793 (33.4)\t10 372 (38.6)\t \tModerate frailty\t14 742 (16.0)\t6495 (24.2)\t \tSevere frailty\t6378 (6.9)\t2925 (10.9)\t \t \t\tDiabetes, n (%)\t20 410 (22.1)\t7676 (28.6)\t \t \t\tChronic kidney disease stage 3–5, n (%)\t12 827 (13.9)\t5348 (19.9)\t \t \t\tImmunosuppression, n (%)\t4991 (5.4)\t2060 (7.7)\t \t \t\tUrinary tract stones, n (%)\t412 (0.4)\t258 (1.0)\t \t \t\tUrinary tract structural abnormality, n (%)",
+      "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate."
+    ],
+    "children": [
+      "diagnosis of neurogenic dysfunction of the lower urinary tract"
+    ],
+    "paper_ids": [
+      "35264408",
+      "34115162",
+      "21788542",
+      "22782199",
+      "23166796",
+      "38950943",
+      "19042940",
+      "30037647"
+    ],
+    "frequency": 8,
+    "construct": "baseline urinary tract abnormality",
+    "person": "subject",
+    "design_roles": [
+      "selection"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Patient Episode Dataset for Wales (PEDW)",
+        "table_name": "PEDW_ADMISSIONS",
+        "column_name": "FIRST_PRIMARY_DIAGNOSIS",
+        "column_description": "The first 4 digits of the Diagnostic code available (ICD 10). Based on first episode"
+      }
+    ]
+  },
+  {
+    "variable": "baseline pregnancy",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: clinical status. Description: Pregnancy status at baseline indicates whether a woman is pregnant at the start of the study or clinical assessment. This baseline reproductive-status construct is commonly used for eligibility or safety assessment; non-pregnant status is a specific value of the same underlying pregnancy-status variable.",
+    "source_passages": [
+      "Patients were excluded if pregnant or if they had any urinary tract abnormalities, acute pyelonephritis, or renal insufficiency or failure.",
+      "Exclusion criteria were symptoms of a UTI at inclusion, use of antibiotics or cranberries in the previous 2 weeks, relevant interactions with existing medication or contraindications for TMP-SMX (eg, known allergy) or cranberries (oral anticoagulants[10] or renal stones[11]), pregnancy (or desire for pregnancy), breastfeeding, and a history of renal transplantation.",
+      "Between January 2002 and February 2005, 117 general practitioners and nurses in 67 practices in the south of England recruited non-pregnant women (aged 18-75) presenting with a suspected uncomplicated urinary tract infection.",
+      "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+      "Exclusion criteria\tCatheter use was recorded at any point before cohort entryPregnancy was recorded in the 40 weeks before the cohort entry date to ensure women were not pregnant at cohort entry.",
+      "Participants were excluded if they were unable to tolerate all three of the agents used for UTI prophylaxis in the trial and, if they were women, if they were intending to become pregnant or were pregnant or breastfeeding."
+    ],
+    "children": [],
+    "paper_ids": [
+      "34115162",
+      "21788542",
+      "20139213",
+      "38950943",
+      "30037647"
+    ],
+    "frequency": 5,
+    "construct": "baseline pregnancy",
+    "person": "subject",
+    "design_roles": [
+      "selection"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  },
+  {
+    "variable": "diagnosis of pyelonephritis",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: disease. Description: Pyelonephritis is an infection of the kidney, usually caused by bacteria ascending from the lower urinary tract. This variable captures a baseline or prior diagnosis/history of pyelonephritis before follow-up or intervention.",
+    "source_passages": [
+      "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+      "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Women with pyelonephritis in the past year10 (7.9)17 (13.6)1.8 (0.8 to 4.2)",
+      "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate."
+    ],
+    "children": [],
+    "paper_ids": [
+      "20139213",
+      "22782199",
+      "19042940"
+    ],
+    "frequency": 3,
+    "construct": "pyelonephritis",
+    "person": "subject",
+    "design_roles": [
+      "selection"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  },
+  {
+    "variable": "renal disease",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: renal disease construct. Description: Pre-existing kidney disease or impaired renal function present at baseline, including chronic kidney disease and renal failure, relevant to antibiotic selection, dosing, infection risk, and resistance-related outcomes.",
+    "source_passages": [
+      "Patients were excluded if pregnant or if they had any urinary tract abnormalities, acute pyelonephritis, or renal insufficiency or failure.",
+      "Exclusion criteria were UTI symptoms at inclusion, antibiotic use in the previous 2 weeks, relevant interactions of trimethoprim-sulfamethoxazole with concurrent medication or contraindications for trimethoprim-sulfamethoxazole (eg, allergy), renal failure, and renal transplant.",
+      "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+      "Relevant comorbidities that either increase the risk of UTIs or potentially influence antibiotic prescribing were identified using Read codes and/or ICD-10 codes in the WLGP and PEDW data sources, respectively.\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)\t \t \t\tSmoking status, n (%)\t \t\t \tNever smoked\t37 786 (41.0)\t10 905 (40.6)\t \tEx-smoker\t34 042 (36.9)\t10 992 (40.9)\t \tCurrent smoker\t14 882 (16.1)\t3423 (12.7)\t \tMissing\t5503 (6.0)\t1542 (5.7)\t \t \t\tAlcohol status, n (%)\t \t\t \tNon-drinker\t32 996 (35.8)\t11 485 (42.8)\t \tCurrent drinker\t43 611 (47.3)\t12 118 (45.1)\t \tExcess drinker\t2419 (2.6)\t604 (2.2)\t \tMissing\t13 187 (14.3)\t2655 (9.9)\t \t \t\tDiagnosis location of UTIs contributing to recurrent UTI diagnosis, n (%)\t \t\t \tGeneral practice\t76 233 (82.7)\tN/A\t \tHospital\t5490 (6.0)\tN/A\t \tBoth\t10 490 (11.4)\tN/A\t \t \t\tFrailty score via electronic frailty index, n (%)\t \t\t \tFit\t40 300 (43.7)\t7070 (26.3)\t \tMild frailty\t30 793 (33.4)\t10 372 (38.6)\t \tModerate frailty\t14 742 (16.0)\t6495 (24.2)\t \tSevere frailty\t6378 (6.9)\t2925 (10.9)\t \t \t\tDiabetes, n (%)\t20 410 (22.1)\t7676 (28.6)\t \t \t\tChronic kidney disease stage 3–5, n (%)",
+      "Patients with chronic kidney insufficiency and/or under treatment with immunosuppressors were not included."
+    ],
+    "children": [
+      "diagnosis of renal failure",
+      "diagnosis of chronic kidney disease"
+    ],
+    "paper_ids": [
+      "34115162",
+      "22782199",
+      "19042940",
+      "38950943",
+      "26090341"
+    ],
+    "frequency": 5,
+    "design_roles": [
+      "selection"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  }
+]

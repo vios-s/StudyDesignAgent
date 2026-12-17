@@ -1,0 +1,181 @@
+[
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Biological sex of the child whose breastfeeding duration is the exposure, measured at or before birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Sex can influence infant feeding practices and later cognitive test performance distributions."
+  },
+  {
+    "variable": "Birth year",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Calendar year in which the child was born, measured at birth and therefore pre-exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Birth cohort captures secular changes in breastfeeding norms, education, and cognitive testing context."
+  },
+  {
+    "variable": "Birth order",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "The child's order among the mother's live births, determined at the child's birth",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Parity-related family structure can affect breastfeeding duration and child cognitive development resources."
+  },
+  {
+    "variable": "Maternal age at child's birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Age of the child's mother at the time the child was born, measured before breastfeeding duration accrues",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Maternal age is related to breastfeeding behavior and offspring cognitive environment."
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Highest educational attainment of the child's mother, measured before or at the child's birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Maternal education is a major common cause of breastfeeding practices and child cognitive performance."
+  },
+  {
+    "variable": "Paternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Highest educational attainment of the child's father, measured before or at the child's birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Paternal education contributes to family socioeconomic and cognitive environment affecting both exposure and outcome."
+  },
+  {
+    "variable": "Household socioeconomic status at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Material and social resources of the child's household at the time of birth, before breastfeeding duration accrues",
+    "children": [
+      "Household income around birth",
+      "Parental occupation around birth"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "CFPS may not directly record SES at birth as a single field, but family economic position near birth can be approximated from recorded household economic and parental occupational information; this blocks confounding by family resources."
+  },
+  {
+    "variable": "Urban or rural residence at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the child's household resided in an urban or rural area when the child was born, measured before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Urban-rural context affects breastfeeding norms, healthcare access, and educational opportunities."
+  },
+  {
+    "variable": "Province",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Province of the child's household at birth or earliest observed childhood residence, measured before or effectively fixed relative to exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Region or province at birth"
+    ],
+    "rationale": "Province is the available geographic measure in CFPS and captures regional differences relevant to both breastfeeding and cognition."
+  },
+  {
+    "variable": "Parental cognitive stimulation in childhood home",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Indicators of cognitively enriching home environment provided by parents during the child's early life, measured before the cognitive outcome and used as a proxy for parental cognitive ability",
+    "children": [
+      "Number of books in household",
+      "Frequency of parent-child reading or educational interaction"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Maternal cognitive ability",
+      "Paternal cognitive ability"
+    ],
+    "rationale": "Direct parental cognitive test scores are generally not available for all relevant parents in CFPS; early home cognitive stimulation is an available proxy that captures part of the same backdoor path through inherited and environmental parental cognitive endowment."
+  },
+  {
+    "variable": "Gestational age at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Duration of gestation for the child, determined at birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Prematurity can affect breastfeeding duration and later cognition."
+  },
+  {
+    "variable": "Birthweight",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Weight of the child at birth, measured at birth before breastfeeding duration accrues",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Birthweight captures fetal growth and neonatal health related to both breastfeeding and cognitive development."
+  },
+  {
+    "variable": "Youth age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Age of the child or adolescent at the time cognitive performance is assessed, to identify youths in the target population",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Needed to restrict the analytic sample to youths."
+  },
+  {
+    "variable": "Country of residence",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Country in which the child or adolescent resides, to identify youths in China",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "CFPS is a China survey, so residence in China is implicit from the sample design and can be treated as derivable for defining the target population."
+  }
+]

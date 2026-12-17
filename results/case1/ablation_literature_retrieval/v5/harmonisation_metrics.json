@@ -1,0 +1,661 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 9,
+  "reference_total": 14,
+  "method_total": 14,
+  "method_harmonised_total": 12,
+  "recall": 0.643,
+  "precision": 0.75,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Diagnosis of rUTIs",
+    "Urinary tract catheterisation",
+    "Immunosuppression",
+    "Co-morbidities",
+    "UTI antibiotic exposure / UTIs (at baseline)",
+    "Urine growth at study entry",
+    "Evidence of urine antibiotic resistance at study entry"
+  ],
+  "reference_only": [
+    "Ethnic group",
+    "Frailty",
+    "General Practice antibiotic prescribing rate",
+    "Social deprivation",
+    "UTI-related hospitalisation (at baseline)"
+  ],
+  "method_only": [
+    "Menopausal status",
+    "Complicating urinary tract abnormality",
+    "Antibiotic use in the previous 3 months"
+  ],
+  "rows_for_review": 5,
+  "pair_votes": [
+    {
+      "method_variable": "Adult age",
+      "reference_variable": "Age",
+      "votes": 4,
+      "rules": {
+        "synonym": 4
+      }
+    },
+    {
+      "method_variable": "Age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Cefalexin susceptibility of most recent pre-exposure urine isolate",
+      "reference_variable": "Evidence of urine antibiotic resistance at study entry",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "child": 2
+      }
+    },
+    {
+      "method_variable": "Cefalexin susceptibility of most recent pre-exposure urine isolate",
+      "reference_variable": "Urine growth at study entry",
+      "votes": 3,
+      "rules": {
+        "child": 2,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "Complicating urinary tract abnormality",
+      "reference_variable": "Co-morbidities",
+      "votes": 2,
+      "rules": {
+        "child": 2
+      }
+    },
+    {
+      "method_variable": "Diabetes mellitus",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "Female sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Immunosuppression",
+      "reference_variable": "Immunosuppression",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Nitrofurantoin susceptibility of most recent pre-exposure urine isolate",
+      "reference_variable": "Evidence of urine antibiotic resistance at study entry",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "child": 2
+      }
+    },
+    {
+      "method_variable": "Nitrofurantoin susceptibility of most recent pre-exposure urine isolate",
+      "reference_variable": "Urine growth at study entry",
+      "votes": 3,
+      "rules": {
+        "child": 2,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "Number of urinary tract infections in the previous 12 months",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Recurrent urinary tract infection",
+      "reference_variable": "Diagnosis of rUTIs",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Trimethoprim susceptibility of most recent pre-exposure urine isolate",
+      "reference_variable": "Evidence of urine antibiotic resistance at study entry",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "child": 2
+      }
+    },
+    {
+      "method_variable": "Trimethoprim susceptibility of most recent pre-exposure urine isolate",
+      "reference_variable": "Urine growth at study entry",
+      "votes": 3,
+      "rules": {
+        "child": 2,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "Urinary catheter use",
+      "reference_variable": "Urinary tract catheterisation",
+      "votes": 5,
+      "rules": {
+        "exact": 2,
+        "synonym": 3
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "Complicating urinary tract abnormality",
+      "reference_variable": "Co-morbidities",
+      "runs": 2
+    }
+  ],
+  "judgements": [
+    {
+      "Number of urinary tract infections in the previous 12 months": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A 12-month count of prior acute UTI episodes is the same baseline construct of prior UTIs, differing only in coding and look-back window."
+      },
+      "Complicating urinary tract abnormality": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Structural or functional urinary tract abnormality is a constituent-type condition included within the composite comorbidity construct via urinary tract structural abnormality."
+      },
+      "Female sex": {
+        "matches": {
+          "Sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Female sex is the same construct as sex for the person, just recorded as a category-specific indicator."
+      },
+      "Cefalexin susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Antibiotic susceptibility/resistance on the most recent pre-exposure urine isolate is the same baseline construct of urine antibiotic resistance, measured for a specific antibiotic."
+      },
+      "Trimethoprim susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Antibiotic susceptibility/resistance on the most recent pre-exposure urine isolate is the same baseline construct of urine antibiotic resistance, measured for a specific antibiotic."
+      },
+      "Menopausal status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Menopausal status does not match any reference variable under the exact, synonym, child, or parent rules."
+      },
+      "Urinary catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "exact"
+        },
+        "unclear": [],
+        "reason": "Urinary catheter use is the same variable as urinary tract catheterisation after normalisation of wording."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus is explicitly one constituent of the composite reference variable Co-morbidities."
+      },
+      "Antibiotic use in the previous 3 months": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is general recent antibiotic exposure and does not specifically match the reference variable for prior UTIs or UTI antibiotic exposure as defined."
+      },
+      "Recurrent urinary tract infection": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as diagnosis of recurrent urinary tract infections, expressed as an indicator of meeting the rUTI definition."
+      },
+      "Nitrofurantoin susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Antibiotic susceptibility/resistance on the most recent pre-exposure urine isolate is the same baseline construct of urine antibiotic resistance, measured for a specific antibiotic."
+      },
+      "Adult age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Adult age is the same person-level age construct at cohort entry, coded as an indicator rather than a continuous value."
+      },
+      "Immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable name and baseline construct."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference have the same variable name and baseline age definition."
+      }
+    },
+    {
+      "Complicating urinary tract abnormality": {
+        "matches": {},
+        "unclear": [
+          "Co-morbidities"
+        ],
+        "reason": "This appears related to urinary tract structural abnormality, which is a constituent of the composite reference Co-morbidities, but the candidate also includes functional abnormalities so it is too vague to determine an exact child match."
+      },
+      "Nitrofurantoin susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "child",
+          "Urine growth at study entry": "child"
+        },
+        "unclear": [],
+        "reason": "Nitrofurantoin susceptibility on the most recent pre-exposure urine isolate is a specific component of baseline urine culture findings and of baseline urine antibiotic resistance evidence."
+      },
+      "Menopausal status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Menopausal status does not match any reference variable by exact name, synonym, child, or parent relation."
+      },
+      "Female sex": {
+        "matches": {
+          "Sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Female sex is the same construct as sex for the person, just coded as a specific category rather than the general variable."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Candidate and reference are the same age construct at study entry after normalisation."
+      },
+      "Number of urinary tract infections in the previous 12 months": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of UTIs in the prior 12 months is the same baseline UTI history construct as the reference, differing only in coding and look-back window."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus is explicitly one of the constituent conditions of the composite reference Co-morbidities."
+      },
+      "Antibiotic use in the previous 3 months": {
+        "matches": {},
+        "unclear": [],
+        "reason": "General recent antibiotic use is not the same construct as GP prescribing rate or baseline UTI-specific antibiotic exposure in the reference list."
+      },
+      "Adult age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Adult age is the same person-level age construct as the reference, measured as an indicator rather than a continuous value."
+      },
+      "Urinary catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Urinary catheter use and urinary tract catheterisation are the same baseline construct with different wording."
+      },
+      "Trimethoprim susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "child",
+          "Urine growth at study entry": "child"
+        },
+        "unclear": [],
+        "reason": "Trimethoprim susceptibility on the most recent pre-exposure urine isolate is a specific component of baseline urine culture findings and of baseline urine antibiotic resistance evidence."
+      },
+      "Recurrent urinary tract infection": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "Recurrent urinary tract infection as an indicator that the woman met the definition is the same construct as diagnosis of rUTIs, differing only in coding."
+      },
+      "Cefalexin susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "child",
+          "Urine growth at study entry": "child"
+        },
+        "unclear": [],
+        "reason": "Cefalexin susceptibility on the most recent pre-exposure urine isolate is a specific component of baseline urine culture findings and of baseline urine antibiotic resistance evidence."
+      },
+      "Immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "Candidate and reference are the same immunosuppression construct at baseline after normalisation."
+      }
+    },
+    {
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as the reference Age, with only a different time label around cohort/index entry."
+      },
+      "Recurrent urinary tract infection": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "This indicates meeting the recurrent UTI definition before cohort entry, which is the same construct as diagnosis of rUTIs."
+      },
+      "Number of urinary tract infections in the previous 12 months": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of UTIs in the prior 12 months is the same baseline UTI history construct despite a narrower coding window."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Nitrofurantoin susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Drug-specific susceptibility on the most recent pre-exposure urine isolate is a measurement of baseline urine antibiotic resistance."
+      },
+      "Menopausal status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Menopausal status does not correspond to any reference variable under the allowed matching rules."
+      },
+      "Urinary catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Urinary catheter use before prophylactic initiation is the same construct as evidence of urinary tract catheterisation before study entry."
+      },
+      "Immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference name and definition describe the same baseline immunosuppression construct."
+      },
+      "Adult age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Being aged 18 years or older is a categorized coding of the same age construct."
+      },
+      "Cefalexin susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Drug-specific susceptibility on the most recent pre-exposure urine isolate is a measurement of baseline urine antibiotic resistance."
+      },
+      "Trimethoprim susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Drug-specific susceptibility on the most recent pre-exposure urine isolate is a measurement of baseline urine antibiotic resistance."
+      },
+      "Antibiotic use in the previous 3 months": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Recent general antibiotic use is not the same construct as baseline UTI antibiotic exposure/UTIs or any other reference variable under the stated rules."
+      },
+      "Female sex": {
+        "matches": {
+          "Sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Female sex is a category-coded version of the same sex construct."
+      },
+      "Complicating urinary tract abnormality": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Structural urinary tract abnormalities are explicitly included as a constituent within the composite reference Co-morbidities."
+      }
+    },
+    {
+      "Immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same construct as the reference, differing only by timing wording around study entry/prophylactic initiation."
+      },
+      "Complicating urinary tract abnormality": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This refers to urinary tract abnormalities, but no reference variable names that construct directly and it does not explicitly specify any listed comorbidity constituent."
+      },
+      "Female sex": {
+        "matches": {
+          "Sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Female sex is a coding/category-specific form of the same construct as sex."
+      },
+      "Antibiotic use in the previous 3 months": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is general systemic antibiotic use and does not match the reference variables for UTI count, UTI-related antibiotic exposure/UTIs, GP prescribing rate, or baseline resistance."
+      },
+      "Nitrofurantoin susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "child",
+          "Urine growth at study entry": "child"
+        },
+        "unclear": [],
+        "reason": "Drug-specific susceptibility on the most recent pre-exposure urine isolate is a constituent measure of both baseline urine antibiotic resistance evidence and the most recent urine culture growth result."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same age-at-baseline construct as the reference."
+      },
+      "Adult age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Adult age is the same underlying construct as age, just dichotomised to 18 years or older."
+      },
+      "Cefalexin susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "child",
+          "Urine growth at study entry": "child"
+        },
+        "unclear": [],
+        "reason": "Drug-specific susceptibility on the most recent pre-exposure urine isolate is a constituent measure of both baseline urine antibiotic resistance evidence and the most recent urine culture growth result."
+      },
+      "Menopausal status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Menopausal status is not the same construct as any reference variable and is not an explicit component of any composite reference variable listed."
+      },
+      "Number of urinary tract infections in the previous 12 months": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of UTIs in the year before baseline is the same underlying baseline UTI history construct as the reference, measured with a specific look-back window and coding."
+      },
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is explicitly listed as a constituent of the composite reference variable Co-morbidities."
+      },
+      "Urinary catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Urinary catheter use is the same construct as urinary tract catheterisation, differing only in wording and spelling."
+      },
+      "Recurrent urinary tract infection": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "An indicator that the recurrent UTI definition was met is the same construct as diagnosis of recurrent urinary tract infections."
+      },
+      "Trimethoprim susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "child",
+          "Urine growth at study entry": "child"
+        },
+        "unclear": [],
+        "reason": "Drug-specific susceptibility on the most recent pre-exposure urine isolate is a constituent measure of both baseline urine antibiotic resistance evidence and the most recent urine culture growth result."
+      }
+    },
+    {
+      "Diabetes mellitus": {
+        "matches": {
+          "Co-morbidities": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus is explicitly one constituent of the composite reference variable Co-morbidities."
+      },
+      "Female sex": {
+        "matches": {
+          "Sex": "synonym"
+        },
+        "unclear": [],
+        "reason": "Female sex is the same construct as Sex for the same person, differing only by coding it as the female category."
+      },
+      "Recurrent urinary tract infection": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "This denotes the same construct as diagnosis of recurrent urinary tract infections, namely meeting the recurrent UTI definition before entry."
+      },
+      "Number of urinary tract infections in the previous 12 months": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of UTIs in the prior 12 months is the same underlying baseline UTI-history construct as the reference, just measured with a specific look-back window and coding."
+      },
+      "Cefalexin susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym",
+          "Urine growth at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Antibiotic susceptibility on the most recent baseline urine isolate implies baseline urine culture growth and is a measurement of baseline urine antibiotic resistance for a specific drug."
+      },
+      "Nitrofurantoin susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym",
+          "Urine growth at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Antibiotic susceptibility on the most recent baseline urine isolate implies baseline urine culture growth and is a measurement of baseline urine antibiotic resistance for a specific drug."
+      },
+      "Urinary catheter use": {
+        "matches": {
+          "Urinary tract catheterisation": "exact"
+        },
+        "unclear": [],
+        "reason": "Urinary catheter use matches Urinary tract catheterisation after normalising wording differences between use and catheterisation."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-study-entry variable."
+      },
+      "Adult age": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Being aged 18 years or older is not the same variable as age itself and does not satisfy any listed match rule with the reference set."
+      },
+      "Menopausal status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Menopausal status does not match any reference variable under the exact, synonym, child, or parent rules."
+      },
+      "Trimethoprim susceptibility of most recent pre-exposure urine isolate": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym",
+          "Urine growth at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Antibiotic susceptibility on the most recent baseline urine isolate implies baseline urine culture growth and is a measurement of baseline urine antibiotic resistance for a specific drug."
+      },
+      "Immunosuppression": {
+        "matches": {
+          "Immunosuppression": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same immunosuppression variable at baseline."
+      },
+      "Complicating urinary tract abnormality": {
+        "matches": {},
+        "unclear": [
+          "Co-morbidities"
+        ],
+        "reason": "This may overlap with urinary tract structural abnormality within Co-morbidities, but the candidate definition is too broad and vague to determine an explicit listed constituent match."
+      },
+      "Antibiotic use in the previous 3 months": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Recent systemic antibiotic use is not the same as the reference variables for baseline UTIs or other listed constructs under the allowed match rules."
+      }
+    }
+  ]
+}

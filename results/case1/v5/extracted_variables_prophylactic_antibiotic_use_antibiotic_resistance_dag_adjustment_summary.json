@@ -1,0 +1,315 @@
+{
+  "adjustment_set": [
+    "baseline previous hospitalisation",
+    "ethnicity",
+    "baseline renal function",
+    "baseline history of UTI",
+    "baseline antibiotic resistance and sensitivity",
+    "baseline immunosuppressive medication exposure",
+    "baseline antibiotic susceptibility",
+    "baseline living circumstance",
+    "baseline social deprivation",
+    "baseline urinary catheter",
+    "baseline menopausal status",
+    "baseline antimicrobial susceptibility",
+    "sex",
+    "age",
+    "baseline urinary tract abnormality",
+    "baseline bacteriuria",
+    "baseline comorbidity",
+    "baseline pregnancy",
+    "baseline UTI",
+    "baseline diagnosis of complicated UTI",
+    "baseline pyelonephritis",
+    "baseline antibiotic exposure",
+    "frailty"
+  ],
+  "eligibility_variables": [
+    "sex",
+    "baseline diagnosis of recurrent UTI"
+  ],
+  "hidden_variables": [],
+  "assumptions": [
+    {
+      "variable": "baseline bacterial species",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline bacterial species' is needed to block confounding between 'prophylactic antibiotic use' and 'antibiotic resistance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline bacterial species' is negligible."
+    },
+    {
+      "variable": "baseline urine culture susceptibility",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline urine culture susceptibility' is needed to block confounding between 'prophylactic antibiotic use' and 'antibiotic resistance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline urine culture susceptibility' is negligible."
+    }
+  ],
+  "refinement_log": [
+    {
+      "variable": "baseline bacterial species",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline urine culture susceptibility",
+      "action": "assumed_not_found"
+    }
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "baseline previous hospitalisation": "direct_match",
+    "ethnicity": "direct_match",
+    "baseline renal function": "derivable",
+    "baseline history of UTI": "derivable",
+    "baseline antibiotic resistance and sensitivity": "direct_match",
+    "baseline immunosuppressive medication exposure": "derivable",
+    "baseline antibiotic susceptibility": "direct_match",
+    "baseline living circumstance": "direct_match",
+    "baseline social deprivation": "direct_match",
+    "baseline urinary catheter": "derivable",
+    "baseline menopausal status": "direct_match",
+    "baseline antimicrobial susceptibility": "direct_match",
+    "sex": "direct_match",
+    "age": "derivable",
+    "baseline bacterial species": "not_found",
+    "baseline urinary tract abnormality": "direct_match",
+    "baseline bacteriuria": "direct_match",
+    "baseline urine culture susceptibility": "not_found",
+    "baseline comorbidity": "direct_match",
+    "baseline pregnancy": "direct_match",
+    "baseline UTI": "direct_match",
+    "baseline diagnosis of complicated UTI": "direct_match",
+    "baseline pyelonephritis": "direct_match",
+    "baseline antibiotic exposure": "derivable",
+    "frailty": "direct_match",
+    "baseline diagnosis of recurrent UTI": "direct_match"
+  },
+  "metadata_columns": {
+    "baseline previous hospitalisation": [
+      {
+        "dataset_name": "Intensive Care National Audit and Research Centre (ICNC)",
+        "table_name": "ICNARC_LINKAGE",
+        "column_name": "DOAH",
+        "column_description": "Date of original admission to/attendance at acute hospital"
+      }
+    ],
+    "ethnicity": [
+      {
+        "dataset_name": "ONS 2011 Census Wales (CENW)",
+        "table_name": "CENSUS_PER_HH_FAM_WALES_2011",
+        "column_name": "AETHPUK11",
+        "column_description": "Alternative Ethnicity Ethnic group (Alternative)"
+      }
+    ],
+    "baseline renal function": [
+      {
+        "dataset_name": "Pathology Data from WRRS (PATH) - Legacy",
+        "table_name": "WRRS_PATH",
+        "column_name": "TESTSETNAME",
+        "column_description": "Test set name. e.g. Full blood count, Liver function test, etc.. TESTSETNAME entries aren&amp;acirc;&amp;euro;&amp;trade;t standardised. Clinician input is helpful with regards to identifying required tests from the TESTSETNAME &amp;acirc;&amp;euro;&amp;ldquo; for example, Creatinine is the second most common test. There are many different ways it is included (U&amp;amp;E, Urea and electrolytes, eGFR and electrolytes, &amp;acirc;&amp;euro;&amp;tilde;U&amp;amp;E, Creat&amp;acirc;&amp;euro;&amp;trade;, Renal Chemistry, etc....)."
+      }
+    ],
+    "baseline history of UTI": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      },
+      {
+        "dataset_name": "Emergency Department Dataset (EDDS)",
+        "table_name": "EDDS",
+        "column_name": "DIAG_CD_1",
+        "column_description": "First diagnosis type code, which may have beeen identified during an Accident and Emergency Department Attendance.\n\nNotes:\n- At least one Diagnosis Type must be reported\n- Up to 6 diagnosis types can be reported in this section of the Data Set\n- Where a physical injury has taken place; &amp;amp;amp;#039;Diagnosis Type&amp;amp;amp;#039; and &amp;amp;amp;#039;Anatomical Area&amp;amp;amp;#039; should have a 1-1 relationship e.g. Abrasion &amp;amp;amp;acirc;&amp;amp;amp;euro;&amp;amp;amp;ldquo; Hand.\n- For medical conditions where anatomical area is not relevant only a diagnosis type should be recorded.\n- When analysing diagnosis types ALL entries should be considered"
+      },
+      {
+        "dataset_name": "Patient Episode Dataset for Wales (PEDW)",
+        "table_name": "PEDW_ADMISSIONS",
+        "column_name": "FIRST_PRIMARY_DIAGNOSIS",
+        "column_description": "The first 4 digits of the Diagnostic code available (ICD 10). Based on first episode"
+      }
+    ],
+    "baseline antibiotic resistance and sensitivity": [
+      {
+        "dataset_name": "Pathology Data from WRRS (PATH) - Legacy",
+        "table_name": "WRRS_PATH",
+        "column_name": "VALUE",
+        "column_description": "Test result value"
+      }
+    ],
+    "baseline immunosuppressive medication exposure": [
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "DMDCODE_PRESCRIBED",
+        "column_description": "Lists the NHS Dictionary of Medicines and Devices Code for the prescribed product."
+      },
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline antibiotic susceptibility": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "SENSITIVITY_STS_CD",
+        "column_description": "Sensitivity status code"
+      }
+    ],
+    "baseline living circumstance": [
+      {
+        "dataset_name": "ONS 2021 Census (CENS)",
+        "table_name": "RESIDENT_20230330",
+        "column_name": "LIVING_ARRANGEMENTS",
+        "column_description": "Living arrangements"
+      }
+    ],
+    "baseline social deprivation": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_GEO_CHAR_LSOA2001",
+        "column_name": "WIMD_2011_DECILE",
+        "column_description": "Welsh Index of Multiple Deprivation 2011 overall index decile. 1=most deprived."
+      }
+    ],
+    "baseline urinary catheter": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      },
+      {
+        "dataset_name": "Patient Episode Dataset for Wales (PEDW)",
+        "table_name": "OPER",
+        "column_name": "OPER_CD",
+        "column_description": "The full Procedure code available (OPCS4)"
+      }
+    ],
+    "baseline menopausal status": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline antimicrobial susceptibility": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "SENSITIVITY_STS_CD",
+        "column_description": "Sensitivity status code"
+      }
+    ],
+    "sex": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_AR_PERS",
+        "column_name": "GNDR_CD",
+        "column_description": "This is the sex (gender) of person, employee or patient. Can potentially assist in correct identification of gender-specific primary cancer sites. Can potentially be different from gender identity as stated/assigned at birth. 5 possible status-levels"
+      }
+    ],
+    "age": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_AR_PERS",
+        "column_name": "WOB",
+        "column_description": "The date of the Monday that occurs prior, or on, the actual date of birth. Access to this data item is limited, however, as it can be used to calculate age at specific events. Possible errors in extract may include patients with events and event dates before WOB."
+      }
+    ],
+    "baseline bacterial species": [],
+    "baseline urinary tract abnormality": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      },
+      {
+        "dataset_name": "Patient Episode Dataset for Wales (PEDW)",
+        "table_name": "DIAG",
+        "column_name": "DIAG_CD",
+        "column_description": "The full Diagnostic code available (ICD 10)"
+      }
+    ],
+    "baseline bacteriuria": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "READ_CD",
+        "column_description": "The Read Code for the type of test or specimen"
+      }
+    ],
+    "baseline urine culture susceptibility": [],
+    "baseline comorbidity": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline pregnancy": [
+      {
+        "dataset_name": "National Survey for Wales Dataset (NSWD)",
+        "table_name": "NSW_2018_19_PT01",
+        "column_name": "PREGNANT",
+        "column_description": "Health - BMI - Currently pregnant [SamplePopHlthWeight]"
+      }
+    ],
+    "baseline UTI": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline diagnosis of complicated UTI": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline pyelonephritis": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline antibiotic exposure": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      },
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "DMDCODE_PRESCRIBED",
+        "column_description": "Lists the NHS Dictionary of Medicines and Devices Code for the prescribed product."
+      }
+    ],
+    "frailty": [
+      {
+        "dataset_name": "Intensive Care National Audit and Research Centre (ICNC)",
+        "table_name": "ICNARC_LINKAGE",
+        "column_name": "CFS",
+        "column_description": "Clinical frailty scale"
+      }
+    ],
+    "baseline diagnosis of recurrent UTI": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  }
+}

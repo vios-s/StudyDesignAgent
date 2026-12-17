@@ -1,0 +1,218 @@
+[
+  {
+    "variable": "sex",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Recorded sex of the person, to identify women in the source population",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "sex",
+        "check": "exists"
+      }
+    ],
+    "replaces": [],
+    "rationale": "SAIL demographic data record sex and this directly defines the female population in the question.",
+    "supporting_papers": []
+  },
+  {
+    "variable": "age",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Woman's age at or before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Age is part of the target population definition (adult women) and is also a confounder because it affects likelihood of prophylaxis and resistance risk through cumulative exposure, frailty, and comorbidity. In SAIL it is derivable from date of birth and cohort entry date.",
+    "supporting_papers": [
+      "23166796",
+      "22329638",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "recurrent urinary tract infection status",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Whether the woman meets the recurrent UTI definition before cohort entry, based on at least 2 acute UTIs in 6 months or at least 3 in 12 months",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "This defines the population named in the question. In SAIL it can be derived from primary care, hospital, prescribing, and urine culture records using the same style of algorithm used in the published SAIL rUTI study.",
+    "supporting_papers": [
+      "38950943"
+    ]
+  },
+  {
+    "variable": "number of urinary tract infections in the previous 12 months",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of symptomatic UTI episodes experienced by the woman during the 12 months before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Prior UTI burden strongly drives the decision to start prophylaxis and also predicts resistance through prior treatment exposure. SAIL can derive this from coded UTI encounters, admissions, and linked antibiotic-treated UTI episodes before exposure start.",
+    "supporting_papers": [
+      "23166796",
+      "22329638",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "diabetes mellitus",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of diabetes mellitus in the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Diabetes is a pre-exposure host factor associated with complicated/recurrent infection and with prescribing decisions, and may also affect resistance risk through infection severity and healthcare contact. SAIL records diabetes in primary care and hospital data.",
+    "supporting_papers": [
+      "23166796",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "immunosuppression",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of immunosuppression in the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Impaired host response influences both prophylaxis indication and resistance risk. In SAIL this can be derived from diagnosis codes and immunosuppressive medication prescribing.",
+    "supporting_papers": [
+      "23166796",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "urinary tract structural abnormality",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of a structural abnormality of the urinary tract in the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Structural abnormalities are classic complicating host factors that affect recurrence severity, prophylaxis use, and resistance risk. SAIL has relevant coded diagnoses in primary and secondary care.",
+    "supporting_papers": [
+      "23166796",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "neurogenic bladder",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of neurogenic bladder or other functional lower urinary tract dysfunction in the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "urinary tract functional abnormality"
+    ],
+    "rationale": "Functional urinary tract abnormality is not a single directly recorded field, but an important available proxy in SAIL is neurogenic bladder/lower urinary tract dysfunction coding, which captures a major pathway linking complicated rUTI to prophylaxis and resistance.",
+    "supporting_papers": [
+      "23166796",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "clean intermittent catheterization",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of clean intermittent catheterization by the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "urinary tract functional abnormality"
+    ],
+    "rationale": "Catheter-related bladder dysfunction is a measurable manifestation of functional abnormality and strongly predicts both prophylaxis use and resistant infection. It helps block the same backdoor path as broader functional abnormality.",
+    "supporting_papers": [
+      "23166796",
+      "37034119",
+      "29382457"
+    ]
+  },
+  {
+    "variable": "chronic kidney disease stage 3 to 5",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of chronic kidney disease stage 3 to 5 in the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Kidney disease influences antibiotic choice and eligibility for prophylaxis and is associated with complicated infection and healthcare exposure. SAIL records CKD in primary care and hospital data.",
+    "supporting_papers": [
+      "38950943"
+    ]
+  },
+  {
+    "variable": "urinary tract stone disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "History of urinary tract stones in the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Stone disease is a correctable but important pre-exposure cause of recurrent/complicated UTI that can influence both prophylaxis use and resistance risk. SAIL includes coded stone diagnoses.",
+    "supporting_papers": [
+      "38950943"
+    ]
+  },
+  {
+    "variable": "smoking status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Smoking status of the woman before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Smoking may influence host susceptibility and bacterial resistance patterns and can also correlate with prescribing and healthcare use. SAIL primary care data commonly record smoking status.",
+    "supporting_papers": [
+      "32595091",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "recent non-prophylactic antibiotic use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of systemic antibiotics for any indication during the 3 months before initiation of prophylactic antibiotic use, excluding the prophylactic regimen under study",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Recent antibiotic exposure is a direct determinant of resistance and also predicts initiation of prophylaxis because it reflects recent treated infections. In SAIL this can be derived from prescribing records before exposure start.",
+    "supporting_papers": [
+      "23166796",
+      "21788542",
+      "22782199"
+    ]
+  }
+]

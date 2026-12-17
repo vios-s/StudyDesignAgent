@@ -1,0 +1,954 @@
+[
+  {
+    "term": "baseline postcoital prophylaxis",
+    "knowledge card": "Type: clinical management/prophylactic treatment strategy. Description: Postcoital prophylaxis refers to preventive treatment given after sexual intercourse to reduce the risk of a condition occurring, most commonly recurrent urinary tract infections. The available reference specifically describes postcoital prophylaxis as an effective preventive approach for recurrent urinary tract infections and notes that it may achieve similar benefit to daily prophylaxis while using fewer antibacterial tablets. No clear UMLS definition was returned for the full phrase 'baseline postcoital prophylaxis,' so the clinically supported meaning here is prophylaxis administered after intercourse as a prevention strategy."
+  },
+  {
+    "term": "baseline phylogroup assignment",
+    "knowledge card": "Type: microbiology/genomic classification term. Description: Phylogroup assignment is the process of classifying an organism or strain into a phylogenetic group based on shared evolutionary ancestry, commonly using molecular or genomic markers. In this phrase, baseline indicates the initial assignment made at the start of a study or clinical/microbiologic evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is an initial phylogenetic classification of a microbial isolate, such as assigning an E. coli strain to a specific phylogroup."
+  },
+  {
+    "term": "baseline incontinence material use",
+    "knowledge card": "Type: clinical assessment/outcome measure. Description: Incontinence material use refers to the use of absorbent products or related supplies, such as pads or protective garments, for managing urinary or fecal incontinence. In this phrase, baseline means the amount or pattern of such use measured at the start of a study or clinical evaluation, before treatment or follow-up. No direct UMLS definition was returned for the full term, so the most supported meaning is an initial measure of incontinence supply use as part of patient assessment."
+  },
+  {
+    "term": "baseline urine culture result",
+    "knowledge card": "Type: laboratory test result/clinical assessment term. Description: A urine culture result is the finding from a laboratory test that checks a urine sample for the presence of bacteria or other microorganisms and may help identify infection. In this phrase, baseline refers to the initial urine culture finding recorded at the start of a study, treatment course, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the starting laboratory culture status of a patient before intervention or follow-up."
+  },
+  {
+    "term": "baseline clean intermittent catheterization",
+    "knowledge card": "Type: clinical management/urinary care status. Description: Clean intermittent catheterization is a bladder management technique in which a catheter is inserted at regular intervals to empty the bladder and then removed, using clean rather than sterile technique. In this phrase, baseline refers to whether the patient was using this method, or their status related to it, at the start of a study or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial documented use of clean intermittent catheterization before treatment or follow-up."
+  },
+  {
+    "term": "baseline medication allergy",
+    "knowledge card": "Type: clinical history/patient safety term. Description: A medication allergy is an adverse immune-mediated reaction to a drug. In this phrase, baseline refers to the allergy status documented at the start of a study, treatment plan, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the patient’s initial recorded history of drug allergy before intervention or follow-up."
+  },
+  {
+    "term": "cephalosporin-resistant Escherichia coli",
+    "knowledge card": "Type: antimicrobial-resistant bacterial organism. Description: Cephalosporin-resistant Escherichia coli refers to strains of E. coli that are not susceptible to cephalosporin antibiotics. This term is used in microbiology and infectious disease practice to describe a resistant organism that may limit standard treatment options and can be clinically important in infections such as urinary tract infections or bloodstream infections. No direct UMLS definition was returned for the full phrase, so the most supported meaning is an E. coli isolate with resistance to cephalosporin-class antibiotics."
+  },
+  {
+    "term": "baseline diagnosis of urosepsis",
+    "knowledge card": "{\n  \"variable\": \"baseline diagnosis of urosepsis\",\n  \"knowledge card\": \"Type\": \"clinical diagnosis/history term\",\n  \"knowledge card\": \"Description: Urosepsis is sepsis that arises from a urinary tract infection. In this phrase, baseline diagnosis of urosepsis refers to whether this condition was present and documented at the start of a study, hospital encounter, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded diagnosis status of sepsis originating from the urinary tract before treatment or follow-up.\"\n}"
+  },
+  {
+    "term": "baseline clean intermittent catheterisation type",
+    "knowledge card": "Type: clinical management/device-use classification term. Description: Clean intermittent catheterisation is a bladder-emptying method in which a catheter is inserted periodically and then removed using a clean technique. In this phrase, type refers to the category or method of catheterisation being used, such as the specific catheter or technique, and baseline indicates the initial documented type at the start of a study or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the starting classification of a patient’s clean intermittent catheterisation method."
+  },
+  {
+    "term": "baseline perceived personal relationship",
+    "knowledge card": "Type: psychosocial assessment term. Description: Perceived personal relationship refers to an individual’s own view or rating of the quality, closeness, or nature of a personal relationship. In this phrase, baseline indicates that this perception is measured at the start of a study, intervention, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial self-reported assessment of a personal relationship before follow-up or treatment."
+  },
+  {
+    "term": "baseline antibiotic type",
+    "knowledge card": "Type: medication classification/clinical baseline variable. Description: Antibiotic type refers to the class or specific kind of antibacterial drug being used, such as a penicillin, cephalosporin, or fluoroquinolone. In this phrase, baseline indicates the antibiotic category documented at the start of a study, treatment period, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded type of antibiotic before intervention or follow-up."
+  },
+  {
+    "term": "baseline diagnosis of lower UTI",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: Lower UTI refers to a urinary tract infection involving the lower urinary tract, typically the bladder and/or urethra. In this phrase, baseline diagnosis of lower UTI means whether this condition was present and documented at the start of a study, treatment course, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded diagnosis status of a lower urinary tract infection before intervention or follow-up."
+  },
+  {
+    "term": "baseline recurrent cystitis",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: Recurrent cystitis refers to repeated episodes of bladder infection, typically multiple infections over time. In this phrase, baseline indicates that the presence or history of recurrent cystitis is recorded at the start of a study, treatment plan, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial documented status or history of repeated bladder infections before intervention or follow-up."
+  },
+  {
+    "term": "smoking",
+    "knowledge card": "Type: individual behavior. Description: Smoking is the act of inhaling and exhaling smoke from burning tobacco or other substances. In medical use, the term usually refers to tobacco smoking. It is a major health risk associated with nicotine addiction and increased risk of cancer, lung disease, cardiovascular disease, and harm from secondhand smoke."
+  },
+  {
+    "term": "baseline nitrofurantoin exposure",
+    "knowledge card": "Type: medication exposure/history term. Description: Nitrofurantoin is an antibacterial drug commonly used to treat lower urinary tract infections. In this phrase, baseline nitrofurantoin exposure refers to whether a patient had used or been exposed to nitrofurantoin before the start of a study, treatment period, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial documented history of nitrofurantoin use prior to follow-up or intervention."
+  },
+  {
+    "term": "baseline diagnosis of UTI",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: UTI stands for urinary tract infection, an infection involving part of the urinary system such as the bladder, urethra, or kidneys. In this phrase, baseline diagnosis of UTI refers to whether a urinary tract infection was present and documented at the start of a study, treatment course, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded diagnosis status of UTI before intervention or follow-up."
+  },
+  {
+    "term": "baseline diagnosis of complicated UTI",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: A complicated UTI is a urinary tract infection associated with factors that increase the risk of treatment failure or serious outcomes, such as structural or functional urinary tract abnormalities, catheter use, or significant comorbidity. In this phrase, baseline diagnosis of complicated UTI refers to whether this condition was present and documented at the start of a study, treatment course, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded diagnosis status of complicated urinary tract infection before intervention or follow-up."
+  },
+  {
+    "term": "baseline smoking",
+    "knowledge card": "Type: behavioral history/clinical baseline variable. Description: Smoking is the act of inhaling and exhaling smoke, usually from tobacco products. In this phrase, baseline smoking refers to a person’s smoking status or smoking behavior as documented at the start of a study, treatment period, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded smoking history before intervention or follow-up."
+  },
+  {
+    "term": "diagnosis of urosepsis",
+    "knowledge card": "Type: clinical diagnosis term. Description: Urosepsis is a disease condition in which sepsis arises from a urinary tract infection. A diagnosis of urosepsis means the patient is identified as having systemic infection and organ-threatening illness originating from the urinary tract. The UMLS classifies urosepsis as a disease or syndrome, and the web reference supports its use as a clinical diagnosis requiring urgent recognition and treatment."
+  },
+  {
+    "term": "baseline child status",
+    "knowledge card": "Type: demographic or clinical baseline assessment term. Description: Child status generally refers to whether a person is a child, or to a child-related status recorded in a study or clinical dataset. In this phrase, baseline indicates that the status is documented at the start of a study, treatment period, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded child-related status before follow-up or intervention."
+  },
+  {
+    "term": "baseline childbearing potential",
+    "knowledge card": "Type: reproductive status/clinical baseline variable. Description: Childbearing potential refers to the capacity to become pregnant. In this phrase, baseline indicates that this reproductive status is documented at the start of a study, treatment plan, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded pregnancy-capable status of a patient before intervention or follow-up."
+  },
+  {
+    "term": "multidrug-resistant Escherichia coli in perineal swab",
+    "knowledge card": "Type: microbiology laboratory finding. Description: This term refers to the detection of Escherichia coli from a perineal swab specimen where the organism is resistant to multiple antimicrobial drugs. It indicates colonization or presence of a multidrug-resistant bacterial strain in the perineal area, which may be relevant for infection risk, transmission, and antibiotic selection. No direct UMLS definition was returned for the full phrase, so the most supported meaning is a lab finding of multidrug-resistant E. coli identified from a perineal swab sample."
+  },
+  {
+    "term": "ethnicity",
+    "knowledge card": "Type: population group/demographic term. Description: Ethnicity refers to a group of people who share a common cultural heritage, background, or identity that distinguishes them from other groups. In clinical and research settings, it is used as a demographic characteristic that may be relevant to health patterns, social determinants, and population-based analysis."
+  },
+  {
+    "term": "baseline adult woman",
+    "knowledge card": "Type: demographic baseline variable. Description: Adult woman refers to a female person who has reached adulthood. In this phrase, baseline indicates that this demographic status is recorded at the start of a study, treatment period, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial documented status of a participant as an adult woman."
+  },
+  {
+    "term": "baseline urine organism cultured",
+    "knowledge card": "Type: microbiology laboratory finding/baseline variable. Description: This term refers to the microorganism identified by urine culture at the start of a study or clinical evaluation. A urine culture is a laboratory test used to detect bacteria or other organisms in urine. In this phrase, baseline indicates the initial cultured organism recorded before treatment, intervention, or follow-up."
+  },
+  {
+    "term": "baseline urinary catheter",
+    "knowledge card": "Type: medical device use/clinical baseline variable. Description: A urinary catheter is a tube placed to drain and collect urine from the bladder. In this phrase, baseline urinary catheter refers to whether a patient had a urinary catheter in place, or their catheter-use status, at the start of a study, treatment period, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial documented urinary catheter status before intervention or follow-up."
+  },
+  {
+    "term": "baseline self-reported urinary tract infection frequency",
+    "knowledge card": "Type: patient-reported outcome/clinical baseline variable. Description: This term refers to how often a person reports having urinary tract infections at the start of a study or clinical assessment. A urinary tract infection is an infection involving part of the urinary system. In this phrase, self-reported means the information comes from the patient rather than a laboratory or clinician record, and baseline indicates the initial measurement before treatment or follow-up."
+  },
+  {
+    "term": "baseline alcohol use",
+    "knowledge card": "Type: behavioral history/clinical baseline variable. Description: Alcohol use refers to the consumption of alcoholic beverages. In this phrase, baseline indicates the person’s alcohol use status, pattern, or level as documented at the start of a study, treatment period, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded alcohol use before intervention or follow-up."
+  },
+  {
+    "term": "baseline trimethoprim exposure",
+    "knowledge card": "Type: medication exposure/history term. Description: Trimethoprim is an antibacterial drug used to treat certain bacterial infections, including urinary tract infections. In this phrase, baseline trimethoprim exposure refers to whether a patient had used or been exposed to trimethoprim before the start of a study, treatment period, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial documented history of trimethoprim use prior to intervention or follow-up."
+  },
+  {
+    "term": "baseline urinary tract abnormality",
+    "knowledge card": "Type: clinical history/anatomic abnormality term. Description: A urinary tract abnormality is a structural or functional problem affecting the urinary system, such as the kidneys, ureters, bladder, or urethra. In this phrase, baseline indicates that the abnormality is documented at the start of a study, treatment period, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded presence or status of a urinary tract abnormality before intervention or follow-up."
+  },
+  {
+    "term": "baseline recurrent UTI diagnosis location",
+    "knowledge card": "Type: clinical baseline variable/location-of-diagnosis term. Description: Recurrent UTI refers to repeated urinary tract infections over time. In this phrase, diagnosis location means the care setting or anatomical site associated with the diagnosis, and baseline indicates that this information is recorded at the start of a study or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial documented location related to a recurrent UTI diagnosis, such as where it was diagnosed or the urinary tract region involved."
+  },
+  {
+    "term": "baseline post-coital recurrent UTI-related prophylaxis exposure",
+    "knowledge card": "Type: medication/prophylaxis exposure history term. Description: Post-coital recurrent UTI-related prophylaxis refers to preventive treatment taken after sexual intercourse to reduce the risk of recurrent urinary tract infections. In this phrase, baseline exposure means whether the patient had already been using or had previously received this preventive strategy at the start of a study or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial documented history of post-coital prophylactic treatment for recurrent UTI before intervention or follow-up."
+  },
+  {
+    "term": "baseline history of urologic surgery",
+    "knowledge card": "Type: surgical history/clinical baseline variable. Description: Urologic surgery refers to an operation involving the urinary tract or male reproductive system. In this phrase, baseline history of urologic surgery means whether a patient had undergone such surgery before the start of a study, treatment period, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial documented past history of urologic surgery prior to intervention or follow-up."
+  },
+  {
+    "term": "baseline antibiotic exposure",
+    "knowledge card": "Type: medication exposure/history term. Description: Antibiotic exposure refers to prior use or receipt of antibacterial drugs. In this phrase, baseline indicates that the exposure is assessed at the start of a study, treatment period, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial documented history of antibiotic use before intervention or follow-up."
+  },
+  {
+    "term": "baseline diagnosis of community-acquired cystitis",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: Community-acquired cystitis is a bladder infection that develops outside a hospital or other healthcare setting. In this phrase, baseline diagnosis of community-acquired cystitis refers to whether this condition was present and documented at the start of a study, treatment course, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded diagnosis status of community-acquired bladder infection before intervention or follow-up."
+  },
+  {
+    "term": "baseline diagnosis of uncomplicated urinary tract infection",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: An uncomplicated urinary tract infection is a UTI without complicating structural, functional, or major systemic risk factors, typically involving the lower urinary tract. In this phrase, baseline diagnosis refers to whether this condition was present and documented at the start of a study, treatment course, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded diagnosis status of uncomplicated UTI before intervention or follow-up."
+  },
+  {
+    "term": "antibiotic resistance",
+    "knowledge card": "Type: organism attribute/microbiologic phenomenon. Description: Antibiotic resistance is the ability of bacteria or other microorganisms to resist the effects of antibiotic medicines. The organisms are not killed or inhibited as expected and can continue to grow, making infections harder to treat and sometimes more dangerous. It refers to resistance in the microorganism, not in the patient’s body."
+  },
+  {
+    "term": "baseline clean intermittent self-catheterisation use",
+    "knowledge card": "Type: clinical management/medical device use term. Description: Clean intermittent self-catheterisation is a bladder-emptying method in which a person periodically inserts and removes a catheter using a clean technique. In this phrase, baseline use refers to whether the patient was using this method at the start of a study, treatment period, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial documented use of clean intermittent self-catheterisation before intervention or follow-up."
+  },
+  {
+    "term": "baseline urinary tract anatomic or functional abnormality",
+    "knowledge card": "Type: clinical history/anatomic or functional disorder term. Description: This term refers to a structural or functional problem of the urinary tract, such as abnormal shape, obstruction, impaired emptying, or dysfunctional voiding. In this phrase, baseline indicates that the abnormality is documented at the start of a study, treatment period, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded presence or status of a urinary tract anatomic or functional abnormality before intervention or follow-up."
+  },
+  {
+    "term": "baseline diagnosis of diabetes mellitus",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: Diabetes mellitus is a metabolic disease characterized by abnormal blood glucose regulation. In this phrase, baseline diagnosis of diabetes mellitus refers to whether the condition was present and documented at the start of a study, treatment period, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded diagnosis status of diabetes before intervention or follow-up."
+  },
+  {
+    "term": "fecal Escherichia coli isolate",
+    "knowledge card": "Type: microbiology specimen isolate. Description: A fecal Escherichia coli isolate is a strain of E. coli that has been recovered and identified from a stool or fecal sample. In clinical and microbiology use, the term isolate refers to a specific organism obtained from a specimen for identification, characterization, or susceptibility testing."
+  },
+  {
+    "term": "baseline bladder dysfunction cause",
+    "knowledge card": "Type: clinical history/etiology term. Description: Bladder dysfunction cause refers to the underlying reason for impaired bladder function, such as neurologic disease, obstruction, or other functional disorders. In this phrase, baseline indicates that the cause is documented at the start of a study, treatment period, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded etiology of bladder dysfunction before intervention or follow-up."
+  },
+  {
+    "term": "baseline norfloxacin exposure",
+    "knowledge card": "Type: medication exposure/history term. Description: Norfloxacin is a fluoroquinolone antibiotic used to treat certain bacterial infections, including urinary tract infections. In this phrase, baseline norfloxacin exposure refers to whether a patient had used or been exposed to norfloxacin before the start of a study, treatment period, or clinical assessment. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial documented history of norfloxacin use prior to intervention or follow-up."
+  },
+  {
+    "term": "diagnosis of diabetes mellitus",
+    "knowledge card": "Type: clinical diagnosis term. Description: Diabetes mellitus is a disease or syndrome characterized by abnormal glucose regulation and high blood sugar due to problems with insulin production, insulin action, or both. A diagnosis of diabetes mellitus means the patient has been identified as having this metabolic disorder. The UMLS classifies it as a disease or syndrome, and supporting references describe it as a condition diagnosed using blood glucose testing."
+  },
+  {
+    "term": "baseline immunocompromised state",
+    "knowledge card": "Type: clinical history/immune status term. Description: An immunocompromised state is a condition in which the immune system’s ability to fight infection is reduced or impaired. In this phrase, baseline indicates that this immune status is documented at the start of a study, treatment period, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded presence or status of immunocompromise before intervention or follow-up."
+  },
+  {
+    "term": "baseline diagnosis of urinary tract infection",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: A urinary tract infection is an infection affecting part of the urinary system, such as the bladder, urethra, ureters, or kidneys. In this phrase, baseline diagnosis of urinary tract infection refers to whether the condition was present and documented at the start of a study, treatment period, or clinical evaluation. No direct UMLS definition was returned for the full term, so the most supported meaning is the initial recorded diagnosis status of urinary tract infection before intervention or follow-up."
+  },
+  {
+    "term": "previous urological surgery",
+    "knowledge card": "Type: surgical history term. Description: Previous urological surgery refers to a past operation involving the urinary tract or the male reproductive system. In clinical use, it is part of a patient’s medical and surgical history and may be relevant to current urinary symptoms, anatomy, infection risk, or treatment planning. No direct UMLS definition was returned for the full term, so the most supported meaning is a documented history of prior urologic surgery."
+  },
+  {
+    "term": "baseline bacteriuria",
+    "knowledge card": "Type: clinical finding. Baseline bacteriuria refers to the presence of bacteria in the urine at the starting point of a clinical evaluation or before an intervention. Based on the available reference for bacteriuria, bacteriuria means bacteria are present in urine; when symptoms are present it may indicate a urinary tract infection, and when symptoms are absent it may represent asymptomatic bacteriuria. In this context, the word baseline indicates the patient’s initial or pre-treatment status."
+  },
+  {
+    "term": "methenamine hippurate exposure",
+    "knowledge card": "Type: drug exposure. Methenamine hippurate exposure refers to a patient having taken or been treated with methenamine hippurate, a urinary tract antiseptic/antibacterial medication used to help prevent recurrent urinary tract infections. In this term, exposure indicates use or contact with the drug, typically as part of medication history or clinical assessment."
+  },
+  {
+    "term": "baseline systemic symptom severity",
+    "knowledge card": "Type: clinical assessment measure. Baseline systemic symptom severity refers to the degree or intensity of body-wide symptoms present at the start of a clinical evaluation or before treatment. Systemic symptoms can include findings such as fever and other general manifestations affecting the whole body. In this context, baseline indicates the initial status used for comparison over time."
+  },
+  {
+    "term": "diagnosis of diabetes",
+    "knowledge card": "Type: disease diagnosis. Diagnosis of diabetes refers to the clinical identification of diabetes mellitus, a disease or syndrome characterized by abnormal glucose regulation and hyperglycemia due to defects in insulin secretion, insulin action, or both. Diabetes is a heterogeneous group of disorders that share glucose intolerance in common, and it is typically diagnosed using blood glucose testing, including tests such as the A1C."
+  },
+  {
+    "term": "baseline appropriateness for prophylaxis",
+    "knowledge card": "Type: clinical assessment measure. Baseline appropriateness for prophylaxis refers to an evaluation, at the start of care or before an intervention, of whether preventive treatment is indicated and suitable for a patient. Prophylaxis means treatment given to prevent disease or complications, and appropriateness reflects whether its use matches clinical guidance, risk factors, and the patient’s condition at baseline."
+  },
+  {
+    "term": "baseline cognitive impairment",
+    "knowledge card": "Type: clinical finding. Baseline cognitive impairment refers to reduced cognitive function present at the start of a clinical evaluation or before treatment. It may involve problems with memory, thinking, or other mental abilities. In this context, baseline indicates the patient’s initial level of impairment, which is used as a reference for later comparison."
+  },
+  {
+    "term": "baseline disease-free duration",
+    "knowledge card": "Type: clinical time-based measure. Baseline disease-free duration refers to the length of time, measured at the start of a study or clinical evaluation, during which a patient has remained free of the disease being monitored. Baseline indicates this value is recorded at the beginning and used as a reference for later outcomes or comparisons."
+  },
+  {
+    "term": "baseline renal insufficiency",
+    "knowledge card": "Type: clinical finding. Baseline renal insufficiency refers to impaired kidney function present at the start of a clinical evaluation, study, or before treatment. UMLS classifies it as a finding. In this context, baseline indicates the patient’s initial kidney status, which is used for risk assessment and comparison with later renal function."
+  },
+  {
+    "term": "baseline prophylactic antibiotic exposure",
+    "knowledge card": "Type: medication exposure/history. Baseline prophylactic antibiotic exposure refers to a patient’s use of antibiotics for infection prevention that is present or documented at the start of a clinical evaluation or study. Prophylactic antibiotics are given to prevent bacterial infections, and baseline indicates this exposure is part of the patient’s initial status before later follow-up or intervention."
+  },
+  {
+    "term": "symptomatic urine Escherichia coli antibiotic resistance",
+    "knowledge card": "Type: microbiology/antimicrobial susceptibility finding. Symptomatic urine Escherichia coli antibiotic resistance refers to resistance of Escherichia coli isolated from the urine of a patient with urinary symptoms to one or more antibiotics. It indicates that the bacteria causing a symptomatic urinary tract infection may not respond to certain antimicrobial treatments, which is important for selecting effective therapy."
+  },
+  {
+    "term": "baseline weight",
+    "knowledge card": "Type: organism attribute / clinical measurement. Baseline weight refers to a person’s body weight measured at the start of a clinical evaluation, study, or before treatment. UMLS classifies it as an organism attribute. It serves as the initial reference point for monitoring later weight change over time."
+  },
+  {
+    "term": "baseline urinary tract structural abnormality",
+    "knowledge card": "Type: clinical finding / anatomic abnormality. Baseline urinary tract structural abnormality refers to an abnormality in the anatomy of the urinary tract that is present at the start of a clinical evaluation or study. This may involve malformations or other structural changes affecting the kidneys or lower urinary tract. Baseline indicates the abnormality is part of the patient’s initial status before treatment or follow-up."
+  },
+  {
+    "term": "baseline self-reported UTI count",
+    "knowledge card": "Type: patient-reported clinical measure. Baseline self-reported UTI count refers to the number of urinary tract infections a patient reports having had at the start of a clinical evaluation or study. A UTI is an infection affecting part of the urinary tract, such as the bladder, urethra, or kidney. Baseline indicates this count is the initial reference value for later comparison."
+  },
+  {
+    "term": "baseline history of symptomatic UTI recurrence",
+    "knowledge card": "Type: clinical history finding. Baseline history of symptomatic UTI recurrence refers to a patient’s prior record, documented at the start of a clinical evaluation or study, of repeated urinary tract infections that caused symptoms. A UTI is an infection of the urinary tract, and recurrence indicates that these symptomatic infections have happened more than once. Baseline means this history is part of the patient’s initial status."
+  },
+  {
+    "term": "antimicrobial resistance",
+    "knowledge card": "Type: clinical attribute / microbiologic phenomenon. Antimicrobial resistance refers to the ability of microbes such as bacteria, fungi, viruses, or parasites to survive or continue growing despite treatment with antimicrobial medications that would normally work against them. UMLS classifies it as a clinical attribute. This resistance can make infections harder to treat and can limit effective therapy options."
+  },
+  {
+    "term": "baseline positive urine culture report count",
+    "knowledge card": "{\n  \"variable\": \"baseline positive urine culture report count\",\n  \"knowledge card\": \"{\n  \\\"variable\\\": \\\"baseline positive urine culture report count\\\",\n  \\\"knowledge card\\\": \\\"Type: laboratory/clinical count measure. Baseline positive urine culture report count refers to the number of urine culture reports that were positive at the start of a clinical evaluation or study. A positive urine culture indicates bacterial growth in the urine, and baseline means this count is recorded as the patient’s initial reference value for later comparison.\\\"\n}\"\n}"
+  },
+  {
+    "term": "baseline continuous prophylaxis",
+    "knowledge card": "Type: preventive treatment status. Baseline continuous prophylaxis refers to ongoing preventive treatment that a patient is receiving at the start of a clinical evaluation or study. Prophylaxis means treatment used to prevent disease or complications, and continuous indicates it is being given on a regular, ongoing basis rather than intermittently. Baseline means this status is recorded as the initial condition before follow-up or intervention."
+  },
+  {
+    "term": "baseline urinary outflow obstruction",
+    "knowledge card": "Type: clinical finding / urinary tract disorder. Baseline urinary outflow obstruction refers to blockage or impaired flow of urine that is present at the start of a clinical evaluation or study. Urinary outflow obstruction can be partial or complete and may lead to backup of urine and enlargement of urinary structures such as the kidney. Baseline indicates this condition is part of the patient’s initial status before treatment or follow-up."
+  },
+  {
+    "term": "baseline coliform",
+    "knowledge card": "Type: microbiologic finding. Baseline coliform refers to the presence or identification of coliform bacteria at the start of a clinical evaluation or study. Coliform bacteria are Gram-negative, non-spore-forming bacilli defined by characteristic lactose fermentation properties. In this context, baseline indicates that the microbiologic finding reflects the patient’s initial status before treatment or follow-up."
+  },
+  {
+    "term": "baseline functional cause of poor bladder emptying",
+    "knowledge card": "Type: clinical finding / functional urinary disorder factor. Baseline functional cause of poor bladder emptying refers to a non-structural functional reason for incomplete bladder emptying that is present at the start of a clinical evaluation or study. Poor bladder emptying means the bladder does not fully empty during urination, which can contribute to urinary problems such as infection risk. Baseline indicates this factor is part of the patient’s initial status."
+  },
+  {
+    "term": "baseline fumC fimH typing result",
+    "knowledge card": "Type: microbiologic/genotyping result. Baseline fumC fimH typing result refers to the initial laboratory result from a two-locus sequence-based typing method that analyzes the fumC and fimH gene fragments, commonly used for Escherichia coli strain characterization. Baseline indicates this genotyping result is recorded at the start of a clinical evaluation or study and can be used for comparison with later isolates."
+  },
+  {
+    "term": "history of urinary tract structural or functional abnormality",
+    "knowledge card": "Type: clinical history finding. History of urinary tract structural or functional abnormality refers to a documented past or ongoing record of abnormal anatomy or impaired function affecting the urinary tract. Structural abnormalities involve changes in urinary tract anatomy, while functional abnormalities involve problems with how the urinary tract works, such as urine storage or emptying. This history is clinically important because such abnormalities can increase the risk of urinary complications, including infection."
+  },
+  {
+    "term": "baseline UTI-related hospitalisation",
+    "knowledge card": "Type: clinical history/event measure. Baseline UTI-related hospitalisation refers to a hospital admission for a urinary tract infection that is documented at the start of a clinical evaluation or study. A UTI is an infection involving the urinary tract, and baseline indicates this hospitalization history is part of the patient’s initial status before follow-up or treatment."
+  },
+  {
+    "term": "baseline urinary frequency symptom severity",
+    "knowledge card": "Type: symptom severity measure. Baseline urinary frequency symptom severity refers to how severe or bothersome frequent urination is at the start of a clinical evaluation or study. Frequent urination means needing to pass urine many times during the day, night, or both. Baseline indicates this symptom level is the initial reference point for later comparison."
+  },
+  {
+    "term": "baseline trimethoprim-sulfamethoxazole-related drug interaction",
+    "knowledge card": "Type: medication safety/interaction finding. Baseline trimethoprim-sulfamethoxazole-related drug interaction refers to a potential or documented interaction involving trimethoprim-sulfamethoxazole and another medication that is present at the start of a clinical evaluation or study. Trimethoprim-sulfamethoxazole is a combination antibacterial drug, and baseline indicates the interaction risk or status is part of the patient’s initial medication profile."
+  },
+  {
+    "term": "baseline probiotic exposure",
+    "knowledge card": "Type: exposure/medication or supplement history. Baseline probiotic exposure refers to documented use, prescription, recommendation, or intake of probiotic products at the start of a clinical evaluation or study. Probiotics are products containing live microorganisms such as Bifidobacterium or Lactobacillus. Baseline indicates this exposure is part of the patient’s initial status before follow-up or intervention."
+  },
+  {
+    "term": "kidney dysfunction",
+    "knowledge card": "Type: pathologic function. Kidney dysfunction refers to abnormal functioning of the kidneys. UMLS classifies it as a pathologic function and defines it as an abnormal functionality of the kidney. Clinically, it indicates impaired kidney performance, which can affect filtration, fluid balance, and waste removal."
+  },
+  {
+    "term": "baseline marital status",
+    "knowledge card": "Type: demographic characteristic. Baseline marital status refers to a person’s marital state, such as single, married, divorced, or widowed, recorded at the start of a clinical evaluation or study. Baseline indicates this demographic information is the initial reference point for later analysis or comparison."
+  },
+  {
+    "term": "baseline catheter exposure",
+    "knowledge card": "Type: device exposure/history. Baseline catheter exposure refers to a patient’s use of or contact with a catheter that is present or documented at the start of a clinical evaluation or study. Baseline indicates this device exposure is part of the patient’s initial status before treatment, follow-up, or outcome assessment."
+  },
+  {
+    "term": "baseline planned duration of need for clean intermittent catheterisation",
+    "knowledge card": "Type: treatment planning measure. Baseline planned duration of need for clean intermittent catheterisation refers to the expected length of time, recorded at the start of care or a study, that a patient is anticipated to require clean intermittent catheterisation. Clean intermittent catheterisation is a technique used to empty the bladder by periodically inserting a catheter. Baseline indicates this planned duration is part of the patient’s initial management plan."
+  },
+  {
+    "term": "baseline hydrophilic-coated catheter use",
+    "knowledge card": "Type: device use/history. Baseline hydrophilic-coated catheter use refers to the use of a hydrophilic-coated catheter that is present or documented at the start of a clinical evaluation or study. A hydrophilic-coated catheter has a surface designed to become lubricated when wet, which may help reduce friction during catheterization. Baseline indicates this device use is part of the patient’s initial status."
+  },
+  {
+    "term": "baseline antibiotic dose consistency",
+    "knowledge card": "Type: medication use measure. Baseline antibiotic dose consistency refers to how regularly and uniformly an antibiotic dose is being given or taken at the start of a clinical evaluation or study. It reflects whether dosing is stable and aligned with the intended regimen. Baseline indicates this medication-use pattern is recorded as the initial reference point."
+  },
+  {
+    "term": "baseline urine culture isolate antibiotic resistance",
+    "knowledge card": "Type: microbiology/antimicrobial susceptibility finding. Baseline urine culture isolate antibiotic resistance refers to the antibiotic resistance pattern of a microorganism isolated from a urine culture at the start of a clinical evaluation or study. Because urine culture is the gold standard for diagnosing urinary tract infection, this finding helps show which antibiotics the baseline isolate may or may not respond to."
+  },
+  {
+    "term": "baseline previous UTI frequency",
+    "knowledge card": "Type: clinical history measure. Baseline previous UTI frequency refers to how often a patient had urinary tract infections before the start of a clinical evaluation or study. It summarizes the patient’s prior burden of UTIs and serves as an initial reference point for assessing recurrence or treatment outcomes over time."
+  },
+  {
+    "term": "baseline adult woman age",
+    "knowledge card": "Type: demographic characteristic. Baseline adult woman age refers to the age of an adult female participant recorded at the start of a clinical evaluation or study. Baseline indicates this value is the initial reference point used for description, comparison, or analysis."
+  },
+  {
+    "term": "baseline diagnosis of recurrent cystitis",
+    "knowledge card": "{\n  \"variable\": \"baseline diagnosis of recurrent cystitis\",\n  \"knowledge card\": \"{\n  \\\"variable\\\": \\\"baseline diagnosis of recurrent cystitis\\\",\n  \\\"knowledge card\\\": \\\"Type: disease diagnosis. Baseline diagnosis of recurrent cystitis refers to a documented diagnosis, present at the start of a clinical evaluation or study, of repeated episodes of cystitis. Cystitis is inflammation of the bladder, usually due to infection, and recurrent indicates that it has occurred multiple times. Baseline means this diagnosis is part of the patient’s initial clinical status.\\\"\n}\"\n}"
+  },
+  {
+    "term": "baseline positive urine culture",
+    "knowledge card": "Type: laboratory finding. Baseline positive urine culture refers to a urine culture result showing bacterial growth at the start of a clinical evaluation or study. A positive urine culture indicates the presence of a urinary tract organism in the urine, and baseline means this result is recorded as the patient’s initial laboratory status before follow-up or treatment."
+  },
+  {
+    "term": "baseline amoxicillin or amoxicillin-clavulanic acid exposure",
+    "knowledge card": "Type: drug exposure/history. Baseline amoxicillin or amoxicillin-clavulanic acid exposure refers to documented use of amoxicillin or the combination antibiotic amoxicillin-clavulanic acid at the start of a clinical evaluation or study. These are antibacterial medications, and baseline indicates this exposure is part of the patient’s initial medication history before follow-up or intervention."
+  },
+  {
+    "term": "baseline living circumstance",
+    "knowledge card": "Type: social/demographic characteristic. Baseline living circumstance refers to a person’s living situation recorded at the start of a clinical evaluation or study, such as living alone, with family, or in a care setting. Baseline indicates this information represents the individual’s initial social context and may be used in later analysis or comparison."
+  },
+  {
+    "term": "baseline washout period",
+    "knowledge card": "Type: clinical trial/study design element. Baseline washout period refers to a planned interval before baseline assessment or study treatment during which a participant stops receiving a prior medical intervention. A washout period helps reduce carryover effects from earlier treatments so that baseline measurements better reflect the participant’s untreated or reset status."
+  },
+  {
+    "term": "baseline doctor interest in effect on life",
+    "knowledge card": "Type: patient-reported care experience measure. Baseline doctor interest in effect on life refers to a patient’s assessment, recorded at the start of a clinical evaluation or study, of how much their doctor shows interest in how a health condition affects daily life. Baseline indicates this measure reflects the initial patient experience and can be used for later comparison."
+  },
+  {
+    "term": "baseline antibiotic sensitivity",
+    "knowledge card": "Type: microbiology/antimicrobial susceptibility finding. Baseline antibiotic sensitivity refers to the susceptibility of bacteria to antibiotics as measured at the start of a clinical evaluation or study. Antibiotic sensitivity testing shows which antibiotics are likely to be effective against the organism, and baseline indicates this result is the initial reference point before treatment or follow-up."
+  },
+  {
+    "term": "baseline microbial species",
+    "knowledge card": "Type: microbiologic finding. Baseline microbial species refers to the microorganism species identified at the start of a clinical evaluation or study. It describes the initial microbial profile present in a specimen or patient and serves as a reference for later comparison, such as changes in colonization, infection, or treatment response."
+  },
+  {
+    "term": "baseline demographic characteristic",
+    "knowledge card": "Type: demographic variable. Baseline demographic characteristic refers to a personal or population attribute recorded at the start of a clinical evaluation or study, such as age, sex, race, marital status, or living situation. Baseline indicates the characteristic is measured initially and used for description, comparison, or adjustment in analysis."
+  },
+  {
+    "term": "baseline recurrent urinary tract infection frequency",
+    "knowledge card": "Type: clinical history measure. Baseline recurrent urinary tract infection frequency refers to how often a patient has had recurrent UTIs before the start of a clinical evaluation or study. Recurrent UTI is commonly defined as at least 3 episodes in 12 months or at least 2 episodes in 6 months. Baseline indicates this frequency is the initial reference point for later comparison or outcome assessment."
+  },
+  {
+    "term": "baseline UTI history duration",
+    "knowledge card": "Type: clinical history measure. Baseline UTI history duration refers to the length of time a patient has had a history of urinary tract infections up to the start of a clinical evaluation or study. It summarizes how long UTIs have been part of the patient’s medical history, and baseline indicates this duration is recorded as the initial reference point."
+  },
+  {
+    "term": "baseline bacterial species",
+    "knowledge card": "Type: microbiologic finding. Baseline bacterial species refers to the bacterial species identified at the start of a clinical evaluation or study, usually from a clinical specimen such as urine. It describes the initial bacterial organism present and serves as a reference for later comparison, including persistence, recurrence, or response to treatment."
+  },
+  {
+    "term": "baseline clean intermittent catheterisation route",
+    "knowledge card": "Type: clinical procedure/administration route. Description: This term refers to the use of clean intermittent catheterisation as the baseline route for bladder drainage or urinary management. Clean intermittent catheterisation is a technique in which a catheter is inserted into the bladder at intervals to empty urine and then removed, rather than left in place continuously. In clinical use, it may be performed by a healthcare professional or by the patient as clean intermittent self-catheterisation. The available reference supports that it is an intermittent, non-indwelling catheterisation method used in urinary retention and bladder management."
+  },
+  {
+    "term": "uropathogen",
+    "knowledge card": "Type: microorganism/pathogen. Description: A uropathogen is a pathogen that infects the urinary tract and can cause urinary tract infection (UTI). UMLS specifically identifies uropathogenic strains of Escherichia coli as bacteria that preferentially grow and persist in the urinary tract and possess virulence factors that enable infection. More broadly in clinical usage, the term refers to any organism capable of causing infection in the urinary system."
+  },
+  {
+    "term": "baseline non-pregnant status",
+    "knowledge card": "Type: clinical status/demographic characteristic. Description: This term refers to a person's pregnancy status at baseline, indicating that the individual is not pregnant at the start of a clinical assessment, study, or treatment period. It is used as a baseline characteristic to document reproductive status before follow-up or intervention."
+  },
+  {
+    "term": "baseline primary urosepsis episode",
+    "knowledge card": "Type: clinical event/diagnostic history. Description: This term refers to an episode of primary urosepsis that is present or documented at baseline, meaning at the start of clinical evaluation, study enrollment, or treatment observation. Urosepsis is sepsis arising from a urinary tract infection; “primary” indicates the urinary tract is the main source of infection. The term is used to record whether such an episode exists in the patient’s baseline clinical history or status."
+  },
+  {
+    "term": "diagnosis of vesicoureteral reflux",
+    "knowledge card": "Type: diagnosis/disease. Description: Vesicoureteral reflux is a disorder in which urine flows backward from the urinary bladder into the ureter, and sometimes up to the renal pelvis. It is usually caused by incompetence of the vesicoureteral valve. Clinically, it is an important urologic condition, especially in children, because it can lead to recurrent urinary tract infections and kidney damage if persistent."
+  },
+  {
+    "term": "sex",
+    "knowledge card": "Type: organism attribute/demographic characteristic. Description: In medicine and biology, sex refers to the set of biological characteristics that distinguish male and female organisms, including reproductive structures, functions, phenotype, and genotype. It is used as a basic patient or study characteristic and should be distinguished from sexual behavior or gender-related concepts."
+  },
+  {
+    "term": "baseline Escherichia coli",
+    "knowledge card": "Type: microorganism/baseline microbiology finding. Description: Escherichia coli is a gram-negative, facultatively anaerobic, rod-shaped bacterium commonly found in the lower intestine of warm-blooded organisms. In the phrase “baseline Escherichia coli,” the term usually refers to the presence, identification, or status of E. coli at baseline, meaning at the start of a clinical assessment, study, or treatment period."
+  },
+  {
+    "term": "previous methenamine hippurate exposure",
+    "knowledge card": "Type: medication exposure/history variable. Description: This term refers to a history of prior use or prior treatment with methenamine hippurate before the current clinical assessment, study baseline, or treatment period. Methenamine hippurate is a urinary antiseptic/antibacterial medication used to help prevent recurrent urinary tract infections. The term is used to document whether a patient has been exposed to this medication in the past."
+  },
+  {
+    "term": "baseline nausea",
+    "knowledge card": "Type: clinical attribute/symptom status. Description: This term refers to the reference or starting level of nausea documented at baseline, before treatment, follow-up, or another clinical intervention. It is used as a clinical attribute to measure and compare changes in nausea over time."
+  },
+  {
+    "term": "baseline medical problem count",
+    "knowledge card": "Type: clinical measurement/health status variable. Description: This term refers to the number of medical problems or diagnosed conditions a patient has at baseline, meaning at the start of a clinical assessment, study, or treatment period. It is used as a summary measure of baseline health status, comorbidity burden, or overall clinical complexity."
+  },
+  {
+    "term": "baseline clinical variable",
+    "knowledge card": "{\n  \"variable\": \"baseline clinical variable\",\n  \"knowledge card\": \"Type\": \"clinical variable/measurement term\",\n  \"knowledge card\": \"Description: A baseline clinical variable is any patient characteristic, symptom, sign, laboratory value, diagnosis, or other clinical measure recorded at the start of a study, assessment, or treatment period. It serves as the reference point for later comparison to evaluate change over time or response to an intervention.\"\n}"
+  },
+  {
+    "term": "baseline urinary stone",
+    "knowledge card": "Type: diagnosis/baseline clinical condition. Description: A urinary stone is a calculus formed within the urinary tract, such as in the kidney, ureter, or bladder. In the phrase “baseline urinary stone,” the term refers to the presence or history of a urinary stone at baseline, meaning at the start of a clinical assessment, study, or treatment period."
+  },
+  {
+    "term": "urine bacterial isolate",
+    "knowledge card": "Type: laboratory procedure/microbiology finding. Description: This term refers to a bacterium isolated from a urine specimen during microbiological testing. In clinical practice, a urine bacterial isolate is used to identify the organism present in the urinary tract and may support the diagnosis and management of urinary tract infection."
+  },
+  {
+    "term": "trimethoprim-sulfamethoxazole resistance",
+    "knowledge card": "Type: antimicrobial resistance finding. Description: This term refers to the ability of a microorganism, usually a bacterium, to survive or grow despite treatment with trimethoprim-sulfamethoxazole. In clinical microbiology, it indicates that the organism is not susceptible to this antibiotic combination and that the drug may be ineffective for treatment."
+  },
+  {
+    "term": "baseline recurrent UTI-related prophylaxis exposure",
+    "knowledge card": "Type: medication exposure/history variable. Description: This term refers to prior or current exposure at baseline to preventive treatment used for recurrent urinary tract infections. It is recorded at the start of a clinical assessment, study, or treatment period to indicate whether the patient has received prophylactic therapy intended to reduce repeated UTI episodes."
+  },
+  {
+    "term": "baseline diagnosis of acute pyelonephritis",
+    "knowledge card": "Type: diagnosis/baseline clinical condition. Description: Acute pyelonephritis is an acute bacterial infection of the kidney, typically presenting with fever, chills, flank or back pain, nausea, vomiting, and urinary findings. In the phrase “baseline diagnosis of acute pyelonephritis,” the term refers to this diagnosis being present or documented at baseline, meaning at the start of a clinical assessment, study, or treatment period."
+  },
+  {
+    "term": "baseline diagnosis of neurogenic dysfunction of the lower urinary tract",
+    "knowledge card": "Type: diagnosis/baseline clinical condition. Description: Neurogenic dysfunction of the lower urinary tract is a disorder of bladder and lower urinary tract function caused by disease or injury of the nervous system. It can affect urine storage, bladder emptying, or both. In the phrase “baseline diagnosis of neurogenic dysfunction of the lower urinary tract,” the term indicates that this condition is present or documented at the start of a clinical assessment, study, or treatment period."
+  },
+  {
+    "term": "diagnosis of urethral syndrome",
+    "knowledge card": "Type: diagnosis/disease or syndrome. Description: Urethral syndrome is a clinical syndrome characterized by symptoms of lower urinary tract irritation, such as dysuria, urinary frequency, and urgency, without clear evidence of a typical bacterial urinary tract infection. The term “diagnosis of urethral syndrome” refers to the clinical identification or documentation of this condition."
+  },
+  {
+    "term": "baseline SMX/TMP-resistant infective bacteria",
+    "knowledge card": "Type: microbiology finding/baseline antimicrobial resistance status. Description: This term refers to infecting bacteria identified at baseline that are resistant to SMX/TMP (sulfamethoxazole/trimethoprim, also called trimethoprim-sulfamethoxazole). It indicates that, at the start of a clinical assessment, study, or treatment period, the causative bacteria are not susceptible to this antibiotic combination, which may limit its treatment usefulness."
+  },
+  {
+    "term": "antibiotic exposure",
+    "knowledge card": "Type: medication exposure/history variable. Description: Antibiotic exposure refers to a person having received or been treated with one or more antibiotic drugs. In clinical and research settings, it is used to document current or prior antibiotic use because this can affect infection risk, microbiology results, antimicrobial resistance, and treatment response."
+  },
+  {
+    "term": "baseline UTI count",
+    "knowledge card": "Type: clinical measurement/history variable. Description: This term refers to the number of urinary tract infection (UTI) episodes recorded at baseline, meaning before the start of a study, treatment, or follow-up period. It is used to summarize prior infection burden and to provide a reference point for comparing future UTI occurrence."
+  },
+  {
+    "term": "history of renal transplantation",
+    "knowledge card": "Type: medical history finding. Description: This term indicates that a person has previously undergone renal transplantation, also called kidney transplantation, in which a donor kidney is transplanted into a patient with severe kidney failure or end-stage kidney disease. It is recorded as part of the patient’s past medical and surgical history."
+  },
+  {
+    "term": "baseline diagnosis of pyelonephritis",
+    "knowledge card": "Type: diagnosis/baseline clinical condition. Description: Pyelonephritis is an infection of the kidney, usually caused by bacteria ascending from the lower urinary tract. It commonly presents with fever, chills, flank or back pain, nausea, vomiting, and urinary findings. In the phrase “baseline diagnosis of pyelonephritis,” the term indicates that this diagnosis is present or documented at the start of a clinical assessment, study, or treatment period."
+  },
+  {
+    "term": "baseline complicated UTI",
+    "knowledge card": "Type: diagnosis/baseline clinical condition. Description: A complicated urinary tract infection (UTI) is a UTI that occurs in the presence of factors that increase the risk of treatment failure, recurrence, or serious outcomes, such as structural or functional urinary tract abnormalities, catheter use, obstruction, or significant comorbidity. In the phrase “baseline complicated UTI,” the term indicates that this condition is present or documented at the start of a clinical assessment, study, or treatment period."
+  },
+  {
+    "term": "baseline history of pyelonephritis",
+    "knowledge card": "Type: medical history/baseline clinical history variable. Description: This term refers to a documented past history of pyelonephritis at baseline, meaning before the start of a study, treatment, or follow-up period. Pyelonephritis is an infection of the kidney, usually bacterial, and this variable is used to record prior kidney infection as part of the patient’s baseline clinical history."
+  },
+  {
+    "term": "baseline complicating host factor",
+    "knowledge card": "Type: clinical risk factor/baseline patient characteristic. Description: This term refers to a patient-related factor present at baseline that may complicate the course, management, or outcome of a disease or infection. Examples can include underlying comorbidities, immune compromise, anatomical abnormalities, or other host characteristics that increase clinical complexity. It is used as a baseline variable to describe risk at the start of assessment or treatment."
+  },
+  {
+    "term": "antibiotic susceptibility test result",
+    "knowledge card": "Type: laboratory test result/microbiology finding. Description: This term refers to the outcome of testing that measures how susceptible a bacterium is to one or more antibiotics. The result is used to determine whether the organism is susceptible, intermediate, or resistant, and it helps guide appropriate antimicrobial treatment."
+  },
+  {
+    "term": "baseline UTI detail",
+    "knowledge card": "Type: clinical history/detail variable. Description: This term refers to specific information recorded at baseline about a urinary tract infection (UTI), such as its presence, type, severity, timing, symptoms, or related findings. It is used to capture detailed UTI-related status at the start of a clinical assessment, study, or treatment period."
+  },
+  {
+    "term": "baseline social deprivation",
+    "knowledge card": "Type: social determinant/baseline demographic or socioeconomic characteristic. Description: This term refers to the level of social deprivation present at baseline, meaning at the start of a clinical assessment or study. Social deprivation describes disadvantage related to social and socioeconomic conditions, such as limited resources, poorer living circumstances, or reduced access to support and services, which may influence health outcomes."
+  },
+  {
+    "term": "baseline urinary catheter use",
+    "knowledge card": "Type: clinical device use/baseline treatment characteristic. Description: This term refers to whether a urinary catheter is being used at baseline, meaning at the start of a clinical assessment, study, or treatment period. Urinary catheter use involves placement of a catheter to drain urine from the bladder and is an important baseline factor because it can affect urinary symptoms, infection risk, and management."
+  },
+  {
+    "term": "baseline diagnosis of acute UTI",
+    "knowledge card": "Type: diagnosis/baseline clinical condition. Description: Acute UTI refers to an active urinary tract infection affecting part of the urinary system, such as the bladder, urethra, or kidney. In the phrase “baseline diagnosis of acute UTI,” the term indicates that this diagnosis is present or documented at the start of a clinical assessment, study, or treatment period."
+  },
+  {
+    "term": "baseline vaginal estrogen exposure",
+    "knowledge card": "Type: medication exposure/history variable. Description: This term refers to prior or current use of vaginal estrogen at baseline, meaning at the start of a clinical assessment, study, or treatment period. Vaginal estrogen is a locally administered estrogen therapy, and documenting exposure helps describe baseline treatment status and factors that may influence genitourinary symptoms or urinary tract infection risk."
+  },
+  {
+    "term": "age",
+    "knowledge card": "Type: organism attribute/demographic characteristic. Description: Age is the amount of time a person has lived since birth. In medicine and research, it is a basic demographic and clinical characteristic used to describe patients and assess differences in disease risk, treatment response, and outcomes."
+  },
+  {
+    "term": "baseline low-dose antibiotic exposure",
+    "knowledge card": "Type: medication exposure/history variable. Description: This term refers to prior or current exposure at baseline to antibiotics given at a low dose, usually before the start of a study, treatment, or follow-up period. It is used to document baseline antimicrobial use, which may influence infection risk, bacterial resistance, and later treatment response."
+  },
+  {
+    "term": "baseline vital status",
+    "knowledge card": "Type: clinical status/baseline patient status variable. Description: This term refers to a patient’s vital status at baseline, meaning their basic life status at the start of a clinical assessment or study, typically whether the person is alive. In some contexts, it may also be used more broadly to describe initial status information recorded as a reference point for later follow-up."
+  },
+  {
+    "term": "antibiotic susceptibility",
+    "knowledge card": "Type: microbiology finding. Description: Antibiotic susceptibility refers to how responsive a microorganism, usually a bacterium, is to treatment with an antibiotic. It indicates whether the organism is likely to be inhibited or killed by the drug and is commonly reported to guide antimicrobial therapy."
+  },
+  {
+    "term": "baseline diagnosis of urinary tract stone",
+    "knowledge card": "Type: diagnosis/baseline clinical condition. Description: A urinary tract stone is a solid mineral deposit, or calculus, formed within the urinary tract, such as the kidney, ureter, bladder, or urethra. In the phrase “baseline diagnosis of urinary tract stone,” the term indicates that this condition is present or documented at the start of a clinical assessment, study, or treatment period."
+  },
+  {
+    "term": "baseline Nugent score",
+    "knowledge card": "Type: laboratory/clinical measurement. Description: The Nugent score is a microscopic scoring system used to assess vaginal flora and support the diagnosis of bacterial vaginosis based on Gram-stained vaginal smear findings. In the phrase “baseline Nugent score,” it refers to the score recorded at the start of a clinical assessment, study, or treatment period, serving as a reference for later comparison."
+  },
+  {
+    "term": "trimethoprim-sulfamethoxazole-resistant Escherichia coli isolate",
+    "knowledge card": "Type: microbiology finding/bacterial isolate. Description: This term refers to an Escherichia coli isolate recovered in microbiological testing that is resistant to trimethoprim-sulfamethoxazole. It indicates that this E. coli strain is not susceptible to that antibiotic combination, which may limit its usefulness for treatment."
+  },
+  {
+    "term": "baseline creatinine clearance",
+    "knowledge card": "Type: laboratory/renal function measurement. Description: Creatinine clearance is a measure used to estimate kidney function by assessing how effectively creatinine is cleared from the blood, and it correlates approximately with glomerular filtration rate (GFR). In the phrase “baseline creatinine clearance,” it refers to the value measured at the start of a clinical assessment, study, or treatment period, serving as a reference for later comparison."
+  },
+  {
+    "term": "baseline trimethoprim-sulfamethoxazole exposure",
+    "knowledge card": "Type: medication exposure/history variable. Description: This term refers to prior or current exposure at baseline to the antibiotic combination trimethoprim-sulfamethoxazole, meaning use before or at the start of a clinical assessment, study, or treatment period. It is recorded because prior antibiotic use can influence infection patterns, bacterial resistance, and treatment response."
+  },
+  {
+    "term": "diagnosis of complicated cystitis",
+    "knowledge card": "Type: diagnosis/disease. Description: Complicated cystitis is a bladder infection that occurs in the presence of factors that increase the risk of treatment failure, recurrence, or more severe outcomes, such as urinary tract abnormalities, catheter use, obstruction, or important comorbid conditions. The term “diagnosis of complicated cystitis” refers to the clinical identification or documentation of this condition."
+  },
+  {
+    "term": "baseline recurrent UTI duration",
+    "knowledge card": "Type: clinical history measurement. Description: This term refers to the length of time, recorded at baseline, over which a patient has experienced recurrent urinary tract infections. Recurrent UTI generally means repeated infections over time, and this variable is used to describe the chronicity of the condition at the start of a clinical assessment, study, or treatment period."
+  },
+  {
+    "term": "baseline cranberry contraindication",
+    "knowledge card": "Type: contraindication/baseline treatment eligibility factor. Description: This term refers to a contraindication to cranberry use that is present at baseline, meaning at the start of a clinical assessment, study, or treatment period. A contraindication is a condition or circumstance in which a treatment should be avoided because it may be harmful. In this context, it indicates that cranberry products may not be appropriate for the patient at baseline."
+  },
+  {
+    "term": "baseline sexual activity",
+    "knowledge card": "Type: behavioral/clinical history variable. Description: This term refers to a person’s sexual activity status or level at baseline, meaning at the start of a clinical assessment, study, or treatment period. It is used as a baseline characteristic to document sexual behavior patterns that may be relevant to symptoms, risk factors, or clinical outcomes."
+  },
+  {
+    "term": "history of cystitis",
+    "knowledge card": "Type: medical history finding. Description: This term indicates that a person has had cystitis in the past. Cystitis is inflammation of the bladder, most commonly due to a urinary tract infection. It is recorded as part of the patient’s medical history because prior bladder infection or inflammation may be relevant to current urinary symptoms and future risk."
+  },
+  {
+    "term": "baseline symptomatic UTI count",
+    "knowledge card": "Type: clinical measurement/history variable. Description: This term refers to the number of symptomatic urinary tract infection (UTI) episodes recorded at baseline, meaning before the start of a study, treatment, or follow-up period. It specifically counts UTIs associated with symptoms and is used to summarize prior infection burden for comparison over time."
+  },
+  {
+    "term": "history of urologic surgery",
+    "knowledge card": "Type: medical history/topic. Description: 'History of urologic surgery' refers to the historical development of surgical treatment related to the urinary tract and the male reproductive system, within the broader field of surgery. It is not a disease or drug, but a subject area describing how urologic surgical techniques, instruments, and clinical practices have evolved over time. Based on available references, it belongs to the history of medicine and surgery, specifically focused on urologic procedures and their development."
+  },
+  {
+    "term": "baseline incontinence product use",
+    "knowledge card": "Type: clinical assessment/measurement term. Description: 'Baseline incontinence product use' refers to the amount or frequency of use of protective incontinence products at the starting point of a clinical evaluation, study, or treatment period. Incontinence products include absorbent protective garments or pads intended to protect clothing from urine or fecal leakage. The term is used to document a patient's initial level of product dependence before any intervention or follow-up comparison."
+  },
+  {
+    "term": "baseline uropathogen",
+    "knowledge card": "Type: microbiology/clinical study term. Description: 'Baseline uropathogen' refers to the urinary tract pathogen identified at the initial or pre-treatment time point in a patient evaluation or clinical study. A uropathogen is a microorganism that causes urinary tract infection, commonly bacteria such as uropathogenic Escherichia coli. The term is used to document the organism present at baseline so later microbiologic or treatment outcomes can be compared against it."
+  },
+  {
+    "term": "baseline menopausal status",
+    "knowledge card": "Type: clinical/demographic assessment term. Description: 'Baseline menopausal status' refers to a person's menopause classification at the start of a clinical evaluation or research study. It indicates whether the individual is premenopausal, perimenopausal, or postmenopausal before treatment or follow-up begins. This term is used as a baseline characteristic because menopausal status can influence symptoms, risks, and clinical outcomes."
+  },
+  {
+    "term": "baseline pregnancy",
+    "knowledge card": "{\n  \"variable\": \"baseline pregnancy\",\n  \"knowledge card\": \"Type\": \"clinical assessment term\",\n  \"knowledge card\": \"Description: 'Baseline pregnancy' refers to pregnancy status at the start of a clinical evaluation, study, or treatment period. It indicates whether a person is pregnant at baseline, before any intervention or follow-up occurs. This term is used as an initial patient characteristic because pregnancy can affect eligibility, safety considerations, and interpretation of clinical outcomes.\"\n}"
+  },
+  {
+    "term": "frailty",
+    "knowledge card": "Type: clinical finding/syndrome. Description: Frailty is a clinically recognizable state of increased vulnerability caused by reduced physiologic reserve and function across multiple body systems. It limits a person's ability to cope with everyday or acute stressors and is commonly characterized by muscle weakness, fatigue, slowed movement, low physical activity, and unintentional weight loss. It is most often discussed in older adults and is important because it is associated with poorer health outcomes."
+  },
+  {
+    "term": "history of recurrent urinary tract infection",
+    "knowledge card": "Type: medical history/clinical finding. Description: 'History of recurrent urinary tract infection' means a documented past pattern of repeated urinary tract infections. Recurrent urinary tract infection is commonly defined as two or more infections within 6 months or three or more within 1 year. This term is used as a patient history finding and may be important for risk assessment, treatment planning, and prevention strategies."
+  },
+  {
+    "term": "baseline diagnosis of recurrent UTI",
+    "knowledge card": "Type: clinical diagnosis/baseline assessment term. Description: 'Baseline diagnosis of recurrent UTI' refers to the presence of a diagnosis of recurrent urinary tract infection at the start of a clinical study, evaluation, or treatment period. Recurrent UTI means repeated urinary tract infections over time, and documenting it at baseline establishes the patient's initial clinical status before follow-up or intervention."
+  },
+  {
+    "term": "BMI",
+    "knowledge card": "Type: clinical attribute/measurement. Description: BMI, or body mass index, is a measure based on the relationship between body weight and height, calculated as weight in kilograms divided by height in meters squared (kg/m²). It is used as an indicator related to body fat and to classify weight status in adults, such as underweight, normal weight, overweight, and obesity."
+  },
+  {
+    "term": "baseline prophylaxis duration",
+    "knowledge card": "Type: clinical treatment history/assessment term. Description: 'Baseline prophylaxis duration' refers to the length of time a patient has been receiving preventive treatment at the start of a clinical study, evaluation, or treatment period. Prophylaxis means therapy given to prevent disease or recurrence, and documenting its duration at baseline helps define the patient's initial treatment exposure before further follow-up or intervention."
+  },
+  {
+    "term": "baseline diagnosis of psychotic illness",
+    "knowledge card": "Type: clinical diagnosis/baseline assessment term. Description: 'Baseline diagnosis of psychotic illness' refers to whether a patient has a diagnosed psychotic disorder at the start of a clinical study, evaluation, or treatment period. It is used as an initial clinical characteristic before intervention or follow-up. Psychotic illness generally involves impaired reality testing, such as delusions, hallucinations, or disorganized thinking."
+  },
+  {
+    "term": "resistance to administered agent",
+    "knowledge card": "Type: treatment response/microbiology term. Description: 'Resistance to administered agent' refers to reduced or absent effectiveness of a treatment that has been given, often because a microorganism, tumor, or other target does not respond to the agent. In clinical use, it commonly describes antimicrobial resistance, where the infecting organism is not susceptible to the administered drug. The term is used to indicate failure or decreased likelihood of response to the treatment provided."
+  },
+  {
+    "term": "baseline UTI episode count",
+    "knowledge card": "Type: clinical history/measurement term. Description: 'Baseline UTI episode count' refers to the number of urinary tract infection episodes a patient has had before the start of a clinical study, evaluation, or treatment period. It is used as a baseline measure of prior disease burden and helps characterize whether infections are recurrent and how outcomes should be interpreted over time."
+  },
+  {
+    "term": "diagnosis of spina bifida",
+    "knowledge card": "Type: congenital abnormality/diagnosis. Description: 'Diagnosis of spina bifida' refers to the identification of spina bifida, a congenital neural tube defect in which the spinal column does not close completely and the vertebrae are not fully formed. Severity can range from mild forms to severe defects involving exposure or protrusion of the spinal cord. The condition may be detected before birth through prenatal screening or after birth based on clinical evaluation."
+  },
+  {
+    "term": "diagnosis of recurrent UTI",
+    "knowledge card": "Type: clinical diagnosis. Description: 'Diagnosis of recurrent UTI' refers to the identification of repeated urinary tract infections over time. Recurrent UTI is commonly defined as two or more UTIs within 6 months or three or more within 1 year. This diagnosis is used to recognize a pattern of recurring infection that may require further evaluation, prevention, or long-term management."
+  },
+  {
+    "term": "baseline breastfeeding",
+    "knowledge card": "Type: clinical/demographic assessment term. Description: 'Baseline breastfeeding' refers to breastfeeding status at the start of a clinical study, evaluation, or treatment period. It indicates whether a person is breastfeeding at baseline, before any intervention or follow-up occurs. This term is recorded as an initial patient characteristic because breastfeeding can affect treatment decisions, safety considerations, and interpretation of outcomes."
+  },
+  {
+    "term": "baseline renal transplant",
+    "knowledge card": "Type: clinical history/baseline assessment term. Description: 'Baseline renal transplant' refers to renal transplant status at the start of a clinical study, evaluation, or treatment period. It indicates whether a patient has a history of kidney transplantation at baseline, before intervention or follow-up. This term is used as an initial clinical characteristic because renal transplant status can affect infection risk, treatment choices, and outcome interpretation."
+  },
+  {
+    "term": "baseline vomiting",
+    "knowledge card": "Type: clinical attribute/symptom assessment term. Description: 'Baseline vomiting' refers to the presence, severity, or measured level of vomiting at the start of a clinical study, evaluation, or treatment period. It serves as a reference point for comparing later changes in symptoms. In clinical use, it may be recorded together with nausea as part of baseline symptom assessment."
+  },
+  {
+    "term": "baseline antibiotic dose",
+    "knowledge card": "Type: medication exposure/baseline assessment term. Description: 'Baseline antibiotic dose' refers to the dose of an antibiotic a patient is receiving at the start of a clinical study, evaluation, or treatment period. It documents the initial level of antibiotic exposure before any change in therapy or follow-up. This term is important for interpreting treatment response, safety, and comparisons over time."
+  },
+  {
+    "term": "baseline cranberry exposure",
+    "knowledge card": "Type: exposure history/baseline assessment term. Description: 'Baseline cranberry exposure' refers to a person's use or intake of cranberry products at the start of a clinical study, evaluation, or treatment period. This may include cranberry juice, supplements, or other cranberry-containing products. It is recorded as an initial exposure because cranberry use may be relevant to urinary tract health and could affect interpretation of study outcomes."
+  },
+  {
+    "term": "baseline symptomatic UTI",
+    "knowledge card": "Type: clinical diagnosis/baseline assessment term. Description: 'Baseline symptomatic UTI' refers to the presence of a urinary tract infection with symptoms at the start of a clinical study, evaluation, or treatment period. A symptomatic UTI means the infection is associated with clinical symptoms rather than being only a laboratory finding. Recording this at baseline helps define the patient's initial disease status before intervention or follow-up."
+  },
+  {
+    "term": "baseline asymptomatic bacteriuria",
+    "knowledge card": "Type: clinical/microbiologic baseline assessment term. Description: 'Baseline asymptomatic bacteriuria' refers to the presence of bacteria in the urine at the start of a clinical study or evaluation without symptoms of urinary tract infection. It is recorded as a baseline finding before treatment or follow-up. This term is important because bacteriuria without symptoms is different from symptomatic UTI and may affect clinical interpretation and management."
+  },
+  {
+    "term": "baseline english speaking",
+    "knowledge card": "Type: demographic/communication assessment term. Description: 'Baseline English speaking' refers to whether a person is able to speak English at the start of a clinical study, evaluation, or treatment period. It is recorded as a baseline characteristic because language ability can affect communication, consent, questionnaire completion, and interpretation of study participation or clinical care."
+  },
+  {
+    "term": "baseline long-term antibiotic exposure",
+    "knowledge card": "Type: medication exposure/baseline assessment term. Description: 'Baseline long-term antibiotic exposure' refers to a patient's prior or ongoing extended use of antibiotic medication at the start of a clinical study, evaluation, or treatment period. It is recorded as a baseline exposure because prolonged antibiotic use can influence infection risk, bacterial resistance, and treatment response."
+  },
+  {
+    "term": "urine culture",
+    "knowledge card": "Type: laboratory procedure. Description: A urine culture is a laboratory test in which a urine sample is cultured to detect and identify microorganisms, especially bacteria, that may be causing a urinary tract infection. It is used to confirm infection and can help guide treatment by showing which organism is present."
+  },
+  {
+    "term": "baseline catheter type",
+    "knowledge card": "Type: device/clinical baseline assessment term. Description: 'Baseline catheter type' refers to the kind of catheter a patient is using at the start of a clinical study, evaluation, or treatment period. It records the initial device category, such as the specific type of urinary catheter, before any intervention or follow-up. This term is important because catheter type can influence infection risk, management, and clinical outcomes."
+  },
+  {
+    "term": "baseline trimethoprim-sulfamethoxazole contraindication",
+    "knowledge card": "Type: medication safety/baseline assessment term. Description: 'Baseline trimethoprim-sulfamethoxazole contraindication' refers to the presence, at the start of a clinical study or evaluation, of a reason why trimethoprim-sulfamethoxazole should not be used in a patient. A contraindication is a condition or factor that makes a treatment inappropriate or potentially harmful. Recording this at baseline helps guide safe treatment selection and study eligibility."
+  },
+  {
+    "term": "baseline warfarin exposure",
+    "knowledge card": "Type: medication exposure/baseline assessment term. Description: 'Baseline warfarin exposure' refers to whether a patient is using or has been exposed to warfarin at the start of a clinical study, evaluation, or treatment period. Warfarin is an anticoagulant, so documenting exposure at baseline is important because it can affect bleeding risk, drug interactions, eligibility, and interpretation of outcomes."
+  },
+  {
+    "term": "Escherichia coli antibiotic resistance in perineal swab",
+    "knowledge card": "Type: microbiology/laboratory finding. Description: 'Escherichia coli antibiotic resistance in perineal swab' refers to a laboratory finding showing that E. coli identified from a perineal swab is resistant to one or more antibiotics. E. coli is a common bacterium that can colonize the perineal area and may be relevant to urinary tract infection risk. This term describes antimicrobial susceptibility results from a swab specimen rather than a diagnosis by itself."
+  },
+  {
+    "term": "baseline diagnosis of neurological dysfunction of the lower urinary tract",
+    "knowledge card": "Type: clinical diagnosis/baseline assessment term. Description: 'Baseline diagnosis of neurological dysfunction of the lower urinary tract' refers to the presence of a diagnosed neurogenic lower urinary tract disorder at the start of a clinical study, evaluation, or treatment period. This condition involves abnormal bladder or lower urinary tract function caused by neurologic disease or injury affecting control of storage or emptying of urine. Recording it at baseline helps define the patient's initial clinical status and risk profile."
+  },
+  {
+    "term": "perineal swab Escherichia coli antibiotic resistance",
+    "knowledge card": "Type: microbiology/laboratory finding. Description: 'Perineal swab Escherichia coli antibiotic resistance' refers to antimicrobial susceptibility results showing that Escherichia coli isolated from a perineal swab is resistant to one or more antibiotics. It is a laboratory finding used to assess bacterial resistance patterns in organisms colonizing the perineal area. This information may be relevant to urinary tract infection risk and to understanding the effects of antibiotic exposure."
+  },
+  {
+    "term": "baseline functional reason for clean intermittent catheterisation",
+    "knowledge card": "Type: clinical history/baseline assessment term. Description: 'Baseline functional reason for clean intermittent catheterisation' refers to the underlying bladder or urinary function problem that explains why a patient is using clean intermittent catheterisation at the start of a clinical study or evaluation. Clean intermittent catheterisation is the periodic insertion of a catheter to empty the bladder. Recording the functional reason at baseline helps describe the patient's initial urinary status and clinical context."
+  },
+  {
+    "term": "baseline recurrent UTI frequency",
+    "knowledge card": "Type: clinical history/measurement term. Description: 'Baseline recurrent UTI frequency' refers to how often a patient has experienced recurrent urinary tract infections before the start of a clinical study, evaluation, or treatment period. It is a baseline measure of infection burden, usually based on the number of UTI episodes over a defined time. This term helps characterize disease severity and supports comparison of outcomes over time."
+  },
+  {
+    "term": "baseline country",
+    "knowledge card": "Type: demographic/baseline assessment term. Description: 'Baseline country' refers to the country associated with a participant at the start of a clinical study, evaluation, or treatment period. It is recorded as a baseline demographic characteristic before intervention or follow-up. This term may be relevant for describing study populations and for interpreting differences in healthcare setting, epidemiology, or clinical practice."
+  },
+  {
+    "term": "baseline diagnosis of renal failure",
+    "knowledge card": "Type: clinical diagnosis/baseline assessment term. Description: 'Baseline diagnosis of renal failure' refers to whether a patient has a diagnosis of renal failure at the start of a clinical study, evaluation, or treatment period. Renal failure means impaired kidney function, which may be acute or chronic depending on the clinical context. Recording this diagnosis at baseline is important because kidney dysfunction can affect treatment choice, dosing, risk, and outcome interpretation."
+  },
+  {
+    "term": "perineal swab Escherichia coli multidrug resistance",
+    "knowledge card": "Type: microbiology/laboratory finding. Description: 'Perineal swab Escherichia coli multidrug resistance' refers to a laboratory finding that Escherichia coli isolated from a perineal swab is resistant to multiple antimicrobial drugs. It describes colonization or detection of a resistant bacterial strain in the perineal area rather than a diagnosis by itself. This finding may be relevant to infection risk, antibiotic selection, and surveillance of resistance patterns."
+  },
+  {
+    "term": "baseline antibiotic-treated UTI count",
+    "knowledge card": "Type: clinical history/measurement term. Description: 'Baseline antibiotic-treated UTI count' refers to the number of urinary tract infection episodes that were treated with antibiotics before the start of a clinical study, evaluation, or treatment period. It is used as a baseline measure of prior treated infection burden and helps characterize the patient's initial clinical history for comparison over time."
+  },
+  {
+    "term": "baseline postmenopausal status",
+    "knowledge card": "Type: clinical/demographic baseline assessment term. Description: 'Baseline postmenopausal status' refers to whether a person is postmenopausal at the start of a clinical study, evaluation, or treatment period. Postmenopausal status means the individual has completed the menopausal transition and is no longer having menstrual periods due to menopause. This is recorded as a baseline characteristic because it can influence symptoms, risks, and treatment considerations."
+  },
+  {
+    "term": "baseline antibiotic prophylaxis or methenamine hippurate exposure",
+    "knowledge card": "Type: medication exposure/baseline assessment term. Description: 'Baseline antibiotic prophylaxis or methenamine hippurate exposure' refers to whether a patient is using, or has recently used, preventive antibiotic therapy or methenamine hippurate at the start of a clinical study, evaluation, or treatment period. Methenamine hippurate is a urinary antiseptic used as a non-antibiotic prophylactic option for recurrent urinary tract infection. Recording this exposure at baseline helps define prior preventive treatment and may affect infection risk and outcome interpretation."
+  },
+  {
+    "term": "baseline premenopausal status",
+    "knowledge card": "Type: clinical/demographic baseline assessment term. Description: 'Baseline premenopausal status' refers to whether a person is premenopausal at the start of a clinical study, evaluation, or treatment period. Premenopausal status means the individual has not yet undergone menopause and is still in the reproductive stage before the menopausal transition is complete. This is recorded as a baseline characteristic because it can influence symptoms, risks, and treatment considerations."
+  },
+  {
+    "term": "baseline quinolone exposure",
+    "knowledge card": "Type: medication exposure/baseline assessment term. Description: 'Baseline quinolone exposure' refers to whether a patient has used or is using a quinolone antibiotic at the start of a clinical study, evaluation, or treatment period. Quinolones are antibacterial drugs used to treat infections, including urinary tract infections. Recording this exposure at baseline is important because prior quinolone use can influence resistance patterns, treatment response, and safety assessment."
+  },
+  {
+    "term": "baseline unwell symptom severity",
+    "knowledge card": "Type: symptom assessment/baseline clinical attribute. Description: 'Baseline unwell symptom severity' refers to the degree or intensity of feeling unwell at the start of a clinical study, evaluation, or treatment period. It is recorded as a baseline symptom measure before any intervention or follow-up. This term helps describe the patient's initial symptom burden and provides a reference point for later comparison."
+  },
+  {
+    "term": "baseline blood dyscrasia",
+    "knowledge card": "Type: hematologic condition/baseline assessment term. Description: 'Baseline blood dyscrasia' refers to the presence of an abnormal blood disorder or blood cell abnormality at the start of a clinical study, evaluation, or treatment period. In modern medical use, blood dyscrasia generally means an unspecified or broad disorder affecting blood components. Recording it at baseline is important because it may influence treatment safety, eligibility, and interpretation of outcomes."
+  },
+  {
+    "term": "baseline clean intermittent self-catheterisation frequency",
+    "knowledge card": "Type: clinical behavior/treatment history term. Description: 'Baseline clean intermittent self-catheterisation frequency' refers to how often a patient performs clean intermittent self-catheterisation at the start of a clinical study, evaluation, or treatment period. Clean intermittent self-catheterisation is the regular insertion of a catheter by the patient to empty the bladder. Recording its frequency at baseline helps describe the patient's initial bladder management pattern and clinical status."
+  },
+  {
+    "term": "baseline previous prophylactic antibiotic exposure",
+    "knowledge card": "Type: medication exposure/baseline assessment term. Description: 'Baseline previous prophylactic antibiotic exposure' refers to a patient's prior use of antibiotics for prevention, documented at the start of a clinical study, evaluation, or treatment period. Prophylactic antibiotic exposure means antibiotics were taken to prevent infection rather than to treat an active infection. Recording this at baseline helps define prior treatment history and may influence resistance risk, eligibility, and outcome interpretation."
+  },
+  {
+    "term": "baseline UTI recurrence",
+    "knowledge card": "Type: clinical history/baseline assessment term. Description: 'Baseline UTI recurrence' refers to a patient's history or presence of repeated urinary tract infections at the start of a clinical study, evaluation, or treatment period. Recurrent UTI is commonly defined as two or more infections within 6 months or three or more within 1 year. Recording recurrence at baseline helps describe the patient's initial disease pattern and risk profile."
+  },
+  {
+    "term": "baseline recurrent UTI",
+    "knowledge card": "Type: clinical diagnosis/baseline assessment term. Description: 'Baseline recurrent UTI' refers to the presence of recurrent urinary tract infection at the start of a clinical study, evaluation, or treatment period. It indicates that the patient already has a pattern of repeated UTIs before intervention or follow-up begins. This term is used to define initial disease status and may influence risk assessment, treatment planning, and outcome interpretation."
+  },
+  {
+    "term": "baseline immunosuppressive medication exposure",
+    "knowledge card": "Type: clinical exposure/history term. Description: 'Baseline immunosuppressive medication exposure' refers to a patient’s use of immunosuppressive drugs at the starting point of a study, clinical evaluation, or observation period. It captures whether the patient was already receiving medications that suppress immune function before follow-up begins. This term is commonly used in clinical research and care to describe prior or current exposure to immunosuppressive therapy, which may influence infection risk, treatment response, and other health outcomes."
+  },
+  {
+    "term": "baseline medication count",
+    "knowledge card": "Type: clinical measurement/medication-use variable. Description: 'Baseline medication count' refers to the number of medications a patient is taking at the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial measurement used for later comparison. This term is commonly used to summarize medication burden at study entry or first evaluation and may help assess factors such as polypharmacy, comorbidity, and risk of adverse outcomes."
+  },
+  {
+    "term": "baseline antibiotic susceptibility profile",
+    "knowledge card": "Type: microbiology/laboratory finding. Description: 'Baseline antibiotic susceptibility profile' refers to the initial pattern of a microorganism’s sensitivity or resistance to different antibiotics at the start of clinical evaluation, treatment, or study follow-up. 'Baseline' indicates that this profile is measured before later changes are assessed. It is used to characterize the organism’s starting antimicrobial susceptibility status and to support treatment selection, resistance monitoring, and comparison over time."
+  },
+  {
+    "term": "diagnosis of CKD stage",
+    "knowledge card": "Type: clinical finding/diagnostic classification. Description: 'Diagnosis of CKD stage' refers to determining the stage of chronic kidney disease based on the severity of kidney dysfunction or structural abnormality. CKD is generally defined by abnormalities of kidney function or structure present for more than 3 months, and staging is used to classify disease severity, commonly to guide prognosis, monitoring, and management."
+  },
+  {
+    "term": "baseline parity",
+    "knowledge card": "Type: obstetric history variable. Description: 'Baseline parity' refers to a patient’s parity status at the start of a clinical assessment, study, or observation period. Parity describes the number of pregnancies that have resulted in birth, typically used as part of obstetric history. In this context, 'baseline' means the initial recorded value used for characterization and later comparison."
+  },
+  {
+    "term": "baseline immunosuppression",
+    "knowledge card": "Type: clinical status/history variable. Description: 'Baseline immunosuppression' refers to the presence or degree of reduced immune system function at the start of a clinical assessment, study, or observation period. Immunosuppression means decreased immune activity or effectiveness, whether due to disease, medications, or other causes. This baseline status is recorded to characterize the patient before follow-up and may affect infection risk, treatment response, and outcomes."
+  },
+  {
+    "term": "baseline doctor communication partnership approach",
+    "knowledge card": "Type: patient-reported or clinician-assessed communication variable. Description: 'Baseline doctor communication partnership approach' refers to the initial assessment of how a physician communicates and works in partnership with a patient at the start of a study, survey, or clinical evaluation. It generally reflects the degree to which communication is collaborative, respectful, and supportive of shared understanding and decision-making. 'Baseline' indicates this is the starting measurement used for later comparison."
+  },
+  {
+    "term": "baseline faecal sample availability",
+    "knowledge card": "Type: study specimen/data collection variable. Description: 'Baseline faecal sample availability' refers to whether a stool (faecal) sample is available from a participant at the start of a clinical study, assessment, or observation period. 'Baseline' indicates the initial time point before follow-up. This variable is used to document specimen availability for testing, microbiology, biomarker analysis, or comparison with later samples."
+  },
+  {
+    "term": "diagnosis of chronic kidney insufficiency",
+    "knowledge card": "Type: clinical diagnosis/finding. Description: 'Diagnosis of chronic kidney insufficiency' refers to the identification of long-term reduction in kidney function, generally corresponding to chronic kidney disease. It indicates sustained abnormal kidney function and/or structure present for at least three months. This diagnosis is used to recognize chronic impairment of the kidneys and to guide monitoring, staging, and management."
+  },
+  {
+    "term": "baseline kidney transplant recipient",
+    "knowledge card": "Type: patient history/status variable. Description: 'Baseline kidney transplant recipient' refers to whether a patient is a recipient of a kidney transplant at the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial recorded status before follow-up. This variable is used to characterize patients because prior kidney transplantation can affect kidney function, immunosuppressive treatment, infection risk, and other clinical outcomes."
+  },
+  {
+    "term": "baseline medication interaction",
+    "knowledge card": "Type: medication safety/clinical assessment variable. Description: 'Baseline medication interaction' refers to the presence or assessment of potential interactions among a patient’s medications at the start of a clinical evaluation, study, or observation period. 'Baseline' indicates the initial status before follow-up or intervention. This term is used to identify possible drug-drug interaction risks that may affect safety, treatment response, or clinical outcomes."
+  },
+  {
+    "term": "baseline somatic symptom count",
+    "knowledge card": "Type: clinical or patient-reported symptom measure. Description: 'Baseline somatic symptom count' refers to the number of physical bodily symptoms a patient reports or is assessed as having at the start of a clinical evaluation, study, or observation period. 'Baseline' indicates the initial measurement used for later comparison. This variable is commonly used to quantify symptom burden before treatment or follow-up."
+  },
+  {
+    "term": "baseline diagnosis of catheter-related infection",
+    "knowledge card": "{\n  \"variable\": \"baseline diagnosis of catheter-related infection\",\n  \"knowledge card\": \"Type\": \"clinical diagnosis/history variable\",\n  \"knowledge card\": \"Description: 'Baseline diagnosis of catheter-related infection' refers to whether a patient has a catheter-related infection identified at the start of a clinical assessment, study, or observation period. Catheter-related infection means infection associated with an indwelling vascular or other medical catheter. 'Baseline' indicates this is the initial recorded diagnostic status, used to characterize the patient before follow-up or treatment comparison.\"\n}"
+  },
+  {
+    "term": "baseline positive approach to natural course",
+    "knowledge card": "Type: patient attitude or belief measure. Description: 'Baseline positive approach to natural course' refers to a person’s initial positive attitude toward allowing a condition to follow its expected natural progression at the start of a study, survey, or clinical assessment. 'Baseline' indicates this is the starting measurement before any intervention or follow-up. This term is typically used in research on health beliefs, decision-making, or treatment preferences."
+  },
+  {
+    "term": "diagnosis of symptomatic UTI",
+    "knowledge card": "Type: clinical diagnosis/finding. Description: 'Diagnosis of symptomatic UTI' refers to identifying a urinary tract infection in a patient who has symptoms consistent with infection, such as dysuria, urinary frequency, urgency, suprapubic discomfort, or fever. It indicates that the infection is clinically apparent rather than asymptomatic. This diagnosis is used to guide evaluation and treatment of infection in the urinary tract."
+  },
+  {
+    "term": "baseline urine culture isolate",
+    "knowledge card": "Type: microbiology/laboratory finding. Description: 'Baseline urine culture isolate' refers to the microorganism identified from a urine culture collected at the start of a clinical assessment, treatment course, or study period. 'Baseline' indicates the initial isolate before later cultures or changes are evaluated. This term is used to characterize the causative organism and support diagnosis, antimicrobial susceptibility testing, and comparison over time."
+  },
+  {
+    "term": "baseline immunosuppressor exposure",
+    "knowledge card": "Type: medication exposure/history variable. Description: 'Baseline immunosuppressor exposure' refers to a patient’s exposure to immunosuppressive agents at the start of a clinical assessment, study, or observation period. These agents reduce immune system activity and may be used for conditions such as transplantation or autoimmune disease. This baseline exposure is recorded because it can influence infection risk, treatment response, and other clinical outcomes."
+  },
+  {
+    "term": "baseline multidrug-resistant urinary tract infection",
+    "knowledge card": "Type: clinical diagnosis/history variable. Description: 'Baseline multidrug-resistant urinary tract infection' refers to the presence of a urinary tract infection caused by an organism resistant to multiple antimicrobial drugs at the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial infection status before follow-up. This term is important because multidrug resistance can limit treatment options and affect clinical outcomes."
+  },
+  {
+    "term": "baseline health anxiety",
+    "knowledge card": "Type: psychological symptom or patient-reported measure. Description: 'Baseline health anxiety' refers to the level of anxiety or excessive worry a person has about their health at the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial measurement before treatment or follow-up. This variable is used to characterize a patient’s starting psychological state and may influence symptom reporting, healthcare use, and outcomes."
+  },
+  {
+    "term": "baseline UTI frequency",
+    "knowledge card": "Type: clinical history variable. Description: 'Baseline UTI frequency' refers to how often a patient has experienced urinary tract infections before the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial recorded frequency used for later comparison. This variable helps describe prior infection burden and may be relevant to recurrence risk, treatment planning, and outcome analysis."
+  },
+  {
+    "term": "baseline renal impairment",
+    "knowledge card": "Type: clinical status/history variable. Description: 'Baseline renal impairment' refers to reduced kidney function present at the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial status before follow-up or treatment. This term is used to document pre-existing kidney dysfunction, which may affect medication dosing, treatment decisions, and clinical outcomes."
+  },
+  {
+    "term": "baseline doctor health promotion communication",
+    "knowledge card": "Type: communication or care-process variable. Description: 'Baseline doctor health promotion communication' refers to the initial assessment of how a physician communicates with a patient about promoting health, preventing disease, and supporting healthy behaviors at the start of a study, survey, or clinical evaluation. 'Baseline' indicates the starting measurement before follow-up. This variable is used to characterize the quality or extent of health-promotion communication in clinical care."
+  },
+  {
+    "term": "baseline UTI symptom",
+    "knowledge card": "Type: clinical or patient-reported symptom variable. Description: 'Baseline UTI symptom' refers to a urinary tract infection-related symptom present at the start of a clinical assessment, study, or observation period. Examples may include dysuria, urinary frequency, urgency, suprapubic pain, or fever. 'Baseline' indicates the initial symptom status recorded before treatment or follow-up."
+  },
+  {
+    "term": "urine Escherichia coli isolate",
+    "knowledge card": "Type: microbiology/laboratory finding. Description: 'Urine Escherichia coli isolate' refers to an Escherichia coli organism recovered from a urine culture specimen. It indicates that E. coli was identified in the urine sample, often as a potential cause of urinary tract infection. This term is used in microbiology reporting to describe the cultured organism and to support susceptibility testing and treatment decisions."
+  },
+  {
+    "term": "baseline age leaving full-time education",
+    "knowledge card": "Type: demographic or socioeconomic history variable. Description: 'Baseline age leaving full-time education' refers to the age at which a person stopped full-time education, recorded at the start of a study, survey, or clinical assessment. 'Baseline' indicates this is an initial characteristic measured before follow-up. This variable is commonly used to describe educational attainment and socioeconomic background."
+  },
+  {
+    "term": "baseline estrogen exposure",
+    "knowledge card": "Type: hormone exposure/history variable. Description: 'Baseline estrogen exposure' refers to a person’s estrogen exposure status at the start of a clinical assessment, study, or observation period. This may include endogenous exposure or exposure from estrogen-containing medications or therapies. 'Baseline' indicates the initial recorded exposure used to characterize the participant and compare with later outcomes."
+  },
+  {
+    "term": "baseline institutional care residence",
+    "knowledge card": "Type: living situation or care-setting variable. Description: 'Baseline institutional care residence' refers to whether a person lives in an institutional care setting, such as a nursing home or long-term care facility, at the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial residence status before follow-up. This variable is used to describe care environment, which may influence health status, exposure risks, and outcomes."
+  },
+  {
+    "term": "baseline antibiotic or cranberry exposure",
+    "knowledge card": "Type: exposure/history variable. Description: 'Baseline antibiotic or cranberry exposure' refers to whether a person has been exposed to antibiotics or cranberry products at the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial exposure status before follow-up. This variable is commonly used in studies of urinary tract infection prevention or treatment because prior exposure may influence risk, symptoms, or outcomes."
+  },
+  {
+    "term": "previous symptom duration",
+    "knowledge card": "Type: clinical history variable. Description: 'Previous symptom duration' refers to the length of time a symptom was present before the current assessment, diagnosis, or treatment period. It describes how long the patient had been experiencing the symptom prior to the recorded time point. This variable is used to characterize symptom history and may help inform diagnosis, severity assessment, and treatment planning."
+  },
+  {
+    "term": "baseline age",
+    "knowledge card": "Type: demographic variable. Description: 'Baseline age' refers to a person’s age at the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial measurement used to describe the participant before follow-up or intervention. This variable is commonly used to characterize study populations and assess age-related differences in risk or outcomes."
+  },
+  {
+    "term": "baseline diagnosis of recurrent urinary tract infection",
+    "knowledge card": "Type: clinical diagnosis/history variable. Description: 'Baseline diagnosis of recurrent urinary tract infection' refers to whether a patient has recurrent urinary tract infection at the start of a clinical assessment, study, or observation period. Recurrent UTI means repeated episodes of urinary tract infection over time. 'Baseline' indicates the initial recorded diagnostic status before follow-up, and this variable is used to characterize prior infection burden and recurrence risk."
+  },
+  {
+    "term": "baseline antibiotic resistance",
+    "knowledge card": "Type: microbiology/laboratory or clinical history variable. Description: 'Baseline antibiotic resistance' refers to the presence or pattern of resistance to antibiotic drugs at the start of a clinical assessment, treatment course, or study period. 'Baseline' indicates the initial resistance status before later changes are evaluated. This term is used to characterize how well a microorganism is expected to respond to antibiotics and to guide treatment and resistance monitoring."
+  },
+  {
+    "term": "baseline urinary tract anatomical abnormality",
+    "knowledge card": "Type: clinical history/anatomical finding variable. Description: 'Baseline urinary tract anatomical abnormality' refers to a structural abnormality of the urinary tract that is present at the start of a clinical assessment, study, or observation period. This may involve congenital or acquired changes affecting the kidneys, ureters, bladder, or urethra. 'Baseline' indicates the initial recorded status before follow-up, and this variable is important because anatomical abnormalities can influence urinary tract infection risk and other urinary outcomes."
+  },
+  {
+    "term": "baseline need for preventative treatment",
+    "knowledge card": "Type: clinical assessment or treatment-planning variable. Description: 'Baseline need for preventative treatment' refers to whether a patient is considered to require preventive therapy at the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial judgment before follow-up or intervention. This variable is used to describe the patient’s starting need for measures intended to prevent disease occurrence, recurrence, or complications."
+  },
+  {
+    "term": "previous antibiotic prophylaxis exposure",
+    "knowledge card": "Type: medication exposure/history variable. Description: 'Previous antibiotic prophylaxis exposure' refers to a patient’s prior use of antibiotics given to prevent, rather than treat, infection. It captures whether the person had been exposed to preventive antibiotic therapy before the current assessment, study period, or clinical event. This variable is important because prior prophylactic antibiotic use may influence infection risk, microbial resistance, and later treatment decisions."
+  },
+  {
+    "term": "perianal Escherichia coli isolate",
+    "knowledge card": "Type: microbiology/laboratory finding. Description: 'Perianal Escherichia coli isolate' refers to an Escherichia coli organism recovered from a specimen collected from the perianal area. It indicates that E. coli was identified in a culture from tissue or swab material near the anus. This term is used in microbiology to describe the cultured organism and may support assessment of colonization or infection."
+  },
+  {
+    "term": "baseline patient adherence",
+    "knowledge card": "Type: behavioral or treatment-related variable. Description: 'Baseline patient adherence' refers to the degree to which a patient is following prescribed medical advice or treatment at the start of a clinical assessment, study, or observation period. This may include adherence to medications, self-care instructions, or other recommended interventions. 'Baseline' indicates the initial level of adherence before follow-up or intervention."
+  },
+  {
+    "term": "baseline urine bacterial growth",
+    "knowledge card": "Type: microbiology/laboratory finding. Description: 'Baseline urine bacterial growth' refers to the presence and extent of bacterial growth in a urine specimen collected at the start of a clinical assessment, treatment course, or study period. It is usually determined by urine culture and may help indicate bacteriuria or urinary tract infection, depending on the clinical context. 'Baseline' indicates the initial laboratory finding before later comparison."
+  },
+  {
+    "term": "baseline cefalexin exposure",
+    "knowledge card": "Type: medication exposure/history variable. Description: 'Baseline cefalexin exposure' refers to whether a patient has been taking or has recently been exposed to cefalexin at the start of a clinical assessment, study, or observation period. Cefalexin is an antibiotic. 'Baseline' indicates the initial exposure status before follow-up, and this variable may be relevant to treatment history, infection risk, and antimicrobial resistance assessment."
+  },
+  {
+    "term": "baseline prophylactic antibiotic type",
+    "knowledge card": "Type: medication/treatment variable. Description: 'Baseline prophylactic antibiotic type' refers to the specific antibiotic being used for infection prevention at the start of a clinical assessment, study, or observation period. Prophylactic antibiotics are given to prevent bacterial infection rather than treat an active one. 'Baseline' indicates the initial recorded antibiotic type before follow-up or treatment changes."
+  },
+  {
+    "term": "baseline urinary tract infection frequency",
+    "knowledge card": "Type: clinical history variable. Description: 'Baseline urinary tract infection frequency' refers to how often a patient has had urinary tract infections before the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial recorded frequency used for later comparison. This variable helps describe prior infection burden and may be relevant to recurrence risk, prevention strategies, and outcome analysis."
+  },
+  {
+    "term": "Escherichia coli multidrug resistance",
+    "knowledge card": "Type: microbiology/antimicrobial resistance finding. Description: 'Escherichia coli multidrug resistance' refers to an E. coli organism showing resistance to multiple antimicrobial drugs, typically across three or more antibiotic categories. It describes a resistance pattern that can make infections caused by E. coli harder to treat. This term is important in microbiology and clinical care because it affects antibiotic selection, infection control, and patient outcomes."
+  },
+  {
+    "term": "trimethoprim or co-trimoxazole-resistant Escherichia coli",
+    "knowledge card": "Type: microbiology/antimicrobial resistance finding. Description: 'Trimethoprim or co-trimoxazole-resistant Escherichia coli' refers to an E. coli isolate that is not susceptible to trimethoprim and/or co-trimoxazole (trimethoprim-sulfamethoxazole). This indicates that these antibiotics may be ineffective against the organism. The term is used in microbiology and clinical care to guide antibiotic selection and monitor resistance patterns."
+  },
+  {
+    "term": "baseline urine sample availability",
+    "knowledge card": "Type: study specimen/data collection variable. Description: 'Baseline urine sample availability' refers to whether a urine specimen is available from a participant at the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial time point before follow-up. This variable is used to document specimen availability for laboratory testing, microbiology, biomarker analysis, or later comparison."
+  },
+  {
+    "term": "prophylactic antibiotic exposure",
+    "knowledge card": "Type: medication exposure/history variable. Description: 'Prophylactic antibiotic exposure' refers to the use of antibiotics for the purpose of preventing infection rather than treating an active infection. It captures whether a person has received preventive antibiotic therapy. This term is important in clinical care and research because such exposure may influence infection risk, microbial resistance, and later treatment decisions."
+  },
+  {
+    "term": "baseline daytime urinary frequency",
+    "knowledge card": "Type: clinical or patient-reported symptom variable. Description: 'Baseline daytime urinary frequency' refers to how often a person urinates during the day at the start of a clinical assessment, study, or observation period. 'Baseline' indicates the initial recorded frequency before treatment or follow-up. This variable is used to describe urinary symptoms and may help assess lower urinary tract function or symptom burden."
+  },
+  {
+    "term": "baseline BMI",
+    "knowledge card": "Type: anthropometric measurement. Description: 'Baseline BMI' refers to a person’s body mass index at the start of a clinical assessment, study, or observation period. BMI is a measure based on weight relative to height. 'Baseline' indicates the initial measurement used to characterize the participant and compare with later changes or outcomes."
+  },
+  {
+    "term": "diagnosis of dementia",
+    "knowledge card": "Type: mental or behavioral disorder diagnosis. Description: 'Diagnosis of dementia' refers to the clinical identification of a syndrome involving acquired decline in cognitive abilities severe enough to interfere with normal social or occupational functioning. Dementia can affect memory, thinking, language, judgment, behavior, and other executive functions, and it is usually progressive. This diagnosis is used to recognize significant cognitive impairment and guide evaluation, care, and support."
+  },
+  {
+    "term": "baseline terminal care",
+    "knowledge card": "Type: care status/history variable. Description: 'Baseline terminal care' refers to whether a patient is receiving terminal care at the start of a clinical assessment, study, or observation period. Terminal care involves medical, comfort, and supportive care for a person in the final stage of a life-limiting illness. 'Baseline' indicates the initial recorded care status before follow-up."
+  },
+  {
+    "term": "baseline cystitis episode count",
+    "knowledge card": "Type: clinical history variable. Description: 'Baseline cystitis episode count' refers to the number of cystitis episodes a patient has had before the start of a clinical assessment, study, or observation period. Cystitis is inflammation of the bladder, often due to infection. 'Baseline' indicates the initial recorded count used to describe prior disease burden and compare with later outcomes."
+  }
+]

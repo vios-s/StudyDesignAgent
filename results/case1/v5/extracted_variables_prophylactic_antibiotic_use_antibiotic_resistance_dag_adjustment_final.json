@@ -1,0 +1,831 @@
+[
+  {
+    "variable": "baseline previous hospitalisation",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical history / baseline healthcare utilization variable. Description: This term refers to whether a person had a prior hospitalization before baseline, meaning before the start of a study or clinical assessment. It is a history variable describing previous inpatient hospital care that was already part of the patient’s medical background at the baseline timepoint.",
+    "source_passages": [
+      "The demographics and clinical characteristics of patients whose physicians accepted and did not accept the UTIS recommendation are shown in Table 1.\nDemographics and clinical characteristics of patients\nUTIS recommendation was accepted by the physician (n = 49,945)\tUTIS recommendation was rejected by the physician (n = 25,685)\t \tPrev. Admissionb - No. (%)\t2475 (5.0%)\t1567 (6.1%)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "39870860"
+    ],
+    "frequency": 1,
+    "construct": "baseline previous hospitalisation",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Intensive Care National Audit and Research Centre (ICNC)",
+        "table_name": "ICNARC_LINKAGE",
+        "column_name": "DOAH",
+        "column_description": "Date of original admission to/attendance at acute hospital"
+      }
+    ]
+  },
+  {
+    "variable": "ethnicity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: population group/demographic term. Description: Ethnicity refers to a group of people who share a common cultural heritage that distinguishes them from others in social contexts. In clinical care and research, it is used as a demographic characteristic because it may relate to health disparities, cultural factors, and population-based differences in disease risk or healthcare access.",
+    "source_passages": [
+      "Study Participant Demographics\nRace/ethnicity, n (%)\n Black or African American\t4 (11)\n Hispanic or Latino\t7 (18)\n White or Caucasian\t25 (66)\n Unidentified\t2 (5)",
+      "Table 1. Patient demographics\nRace \nWhite \nAfrican-American\n19 (86.4%)\n3 (13.6%)",
+      "Sociodemographic and clinical characteristics of women with recurrent UTIs and prophylactic antibiotic users\n\nEthnic group, n (%)\nWhite\nAll other ethnic groups combined\nMissing",
+      "The final cohort was balanced for sample size, race, body mass index (BMI), smoking history, EHT use, urine pH, and urinary creatinine concentration."
+    ],
+    "children": [],
+    "paper_ids": [
+      "30776166",
+      "29382457",
+      "38950943",
+      "36182683"
+    ],
+    "frequency": 4,
+    "construct": "ethnicity",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "ONS 2011 Census Wales (CENW)",
+        "table_name": "CENSUS_PER_HH_FAM_WALES_2011",
+        "column_name": "AETHPUK11",
+        "column_description": "Alternative Ethnicity Ethnic group (Alternative)"
+      }
+    ]
+  },
+  {
+    "variable": "baseline renal function",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "{\n  \"variable\": \"baseline renal function\",\n  \"knowledge card\": \"Type\": \"clinical/laboratory variable\",\n  \"knowledge card\": \"Type: clinical/laboratory variable. Description: This term refers to kidney function measured at baseline, meaning at the start of a study, treatment period, or clinical assessment. Renal function describes how well the kidneys filter blood and maintain fluid and waste balance, often assessed using measures such as serum creatinine or estimated glomerular filtration rate (eGFR). The key concept is the patient’s starting level of kidney function at the baseline timepoint.\"\n}",
+    "source_passages": [
+      "The integrated model accounted for personal factors influencing available treatment options: age, sex, pregnancy status, and renal function."
+    ],
+    "children": [
+      "diagnosis of CKD",
+      "baseline GFR"
+    ],
+    "paper_ids": [
+      "39870860",
+      "38950943",
+      "30776166"
+    ],
+    "frequency": 3,
+    "construct": "baseline renal function",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "derivable",
+    "metadata_columns": [
+      {
+        "dataset_name": "Pathology Data from WRRS (PATH) - Legacy",
+        "table_name": "WRRS_PATH",
+        "column_name": "TESTSETNAME",
+        "column_description": "Test set name. e.g. Full blood count, Liver function test, etc.. TESTSETNAME entries aren&amp;acirc;&amp;euro;&amp;trade;t standardised. Clinician input is helpful with regards to identifying required tests from the TESTSETNAME &amp;acirc;&amp;euro;&amp;ldquo; for example, Creatinine is the second most common test. There are many different ways it is included (U&amp;amp;E, Urea and electrolytes, eGFR and electrolytes, &amp;acirc;&amp;euro;&amp;tilde;U&amp;amp;E, Creat&amp;acirc;&amp;euro;&amp;trade;, Renal Chemistry, etc....)."
+      }
+    ]
+  },
+  {
+    "variable": "baseline history of UTI",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical history / baseline disease history variable. Description: This term refers to whether a person had a prior history of urinary tract infection at baseline, meaning before the start of a study or clinical assessment. A UTI is an infection affecting part of the urinary tract, such as the bladder, urethra, or kidneys. The key concept is the patient’s pre-existing UTI history at the baseline timepoint.",
+    "source_passages": [
+      "Patients’ gender, age, voiding dysfunction, UTI history, prophylaxis status, and presence of vesicoureteral reflux (VUR) were noted."
+    ],
+    "children": [
+      "baseline UTI episode count",
+      "baseline antibiotic-treated UTI frequency",
+      "baseline self-reported UTI frequency",
+      "baseline positive urine culture report frequency",
+      "baseline UTI frequency",
+      "baseline recurrent UTI count",
+      "baseline urinary tract infection frequency",
+      "baseline self-reported urinary tract infection frequency"
+    ],
+    "paper_ids": [
+      "32347604",
+      "23166796",
+      "19042940",
+      "35264408",
+      "21788542",
+      "34115162"
+    ],
+    "frequency": 6,
+    "construct": "baseline history of uti",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "derivable",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      },
+      {
+        "dataset_name": "Emergency Department Dataset (EDDS)",
+        "table_name": "EDDS",
+        "column_name": "DIAG_CD_1",
+        "column_description": "First diagnosis type code, which may have beeen identified during an Accident and Emergency Department Attendance.\n\nNotes:\n- At least one Diagnosis Type must be reported\n- Up to 6 diagnosis types can be reported in this section of the Data Set\n- Where a physical injury has taken place; &amp;amp;amp;#039;Diagnosis Type&amp;amp;amp;#039; and &amp;amp;amp;#039;Anatomical Area&amp;amp;amp;#039; should have a 1-1 relationship e.g. Abrasion &amp;amp;amp;acirc;&amp;amp;amp;euro;&amp;amp;amp;ldquo; Hand.\n- For medical conditions where anatomical area is not relevant only a diagnosis type should be recorded.\n- When analysing diagnosis types ALL entries should be considered"
+      },
+      {
+        "dataset_name": "Patient Episode Dataset for Wales (PEDW)",
+        "table_name": "PEDW_ADMISSIONS",
+        "column_name": "FIRST_PRIMARY_DIAGNOSIS",
+        "column_description": "The first 4 digits of the Diagnostic code available (ICD 10). Based on first episode"
+      }
+    ]
+  },
+  {
+    "variable": "baseline antibiotic resistance and sensitivity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: laboratory microbiology term / antimicrobial susceptibility result. Description: \"baseline antibiotic resistance and sensitivity\" refers to the initial assessment of how a microorganism responds to antibiotics at the start of evaluation or treatment. It records whether the organism is resistant or sensitive (susceptible) to specific antimicrobial agents, helping guide antibiotic selection and providing a reference point for later comparison.",
+    "source_passages": [
+      "Each event record held more than 600 features, including gender, pregnancy status, residence in a retirement home, past urine culture results with susceptibility, matrices capturing prior antibiotics issued across 16-time bins relative to the current event, and matrices for previous antibiotic resistance and sensitivity for twelve antibiotics recorded per time bin."
+    ],
+    "children": [],
+    "paper_ids": [
+      "39870860"
+    ],
+    "frequency": 1,
+    "construct": "baseline antimicrobial susceptibility",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Pathology Data from WRRS (PATH) - Legacy",
+        "table_name": "WRRS_PATH",
+        "column_name": "VALUE",
+        "column_description": "Test result value"
+      }
+    ]
+  },
+  {
+    "variable": "baseline immunosuppressive medication exposure",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: medication exposure / baseline treatment variable. Description: This term refers to prior or current exposure, at baseline, to medications that suppress immune system activity. Immunosuppressive medications are used for conditions such as autoimmune disease or to prevent transplant rejection, but they can increase infection risk. The key concept is whether the patient was already receiving immunosuppressive drug therapy at the baseline timepoint.",
+    "source_passages": [
+      "Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Age, mean (SD), y65.4 (8.3)63.2 (8.6)2.1 (0.1 to 4.2)UTIs in preceding year, mean (SD)c7.0 (4.9)6.8 (3.4)0.3 (–0.8 to 1.3)Women with pyelonephritis in the past year10 (7.9)17 (13.6)1.8 (0.8 to 4.2)Women with complicated UTIsd54 (42.5)54 (43.2)1.0 (0.6 to 1.7)Urinary tract anatomic/functional abnormalities27 (21.3)22 (17.6)1.3 (0.7 to 2.4)History of urologic surgery55 (43.3)42 (33.6)1.5 (0.9 to 2.5)Catheter12 (9.4)5 (4.0)2.5 (0.9 to 7.3) Intermittent11 5 2.3 (0.8 to 6.8) Indwelling1 0 1.0 (0.1 to 9.7)Diabetes mellitus12 (9.4)14 (11.2)0.8 (0.4 to 1.9) Type 12 1 2.0 (0.2 to 22.2) Type 210 13 0.7 (0.3 to 1.7)Immunosuppressive medication1 (0.8)3 (2.4)0.3 (0.0 to 3.1)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "22782199"
+    ],
+    "frequency": 1,
+    "construct": "baseline immunosuppressive medication exposure",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "derivable",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "DMDCODE_PRESCRIBED",
+        "column_description": "Lists the NHS Dictionary of Medicines and Devices Code for the prescribed product."
+      },
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  },
+  {
+    "variable": "baseline antibiotic susceptibility",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: laboratory microbiology term. Description: Baseline antibiotic susceptibility refers to the susceptibility or resistance profile of a microorganism to antibiotics at the baseline time point, before follow-up or treatment changes. It captures the organism's initial antimicrobial response pattern used to guide therapy and characterize baseline microbiologic status.",
+    "source_passages": [
+      "Variables: Age, pre-treatment UTI, disease-free time (DFT), microbial species, sensitivity and resistance.",
+      "Sensitivity*\tUnivariate analysis†\t\tMultivariate analysis‡"
+    ],
+    "children": [
+      "baseline antibiotic resistance",
+      "baseline antibiotic sensitivity"
+    ],
+    "paper_ids": [
+      "32595091",
+      "20139213"
+    ],
+    "frequency": 2,
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "SENSITIVITY_STS_CD",
+        "column_description": "Sensitivity status code"
+      }
+    ]
+  },
+  {
+    "variable": "baseline living circumstance",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: social/demographic baseline characteristic. Description: \"Baseline living circumstance\" refers to a person’s living situation at the start of clinical assessment, treatment, or study enrollment. This can include factors such as living alone, with family, in assisted living, or in a nursing facility. It is used to document the patient’s initial social and environmental context, which may influence health status, care needs, and outcomes.",
+    "source_passages": [
+      "Baseline characteristics\nVariables\tCranberry (n = 69)\tTrimethoprim (n = 68)\t \tLiving circumstances\t\t \t living alone\t12\t18\t \t sheltered housing\t1\t7"
+    ],
+    "children": [],
+    "paper_ids": [
+      "19042940"
+    ],
+    "frequency": 1,
+    "construct": "baseline living circumstance",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "ONS 2021 Census (CENS)",
+        "table_name": "RESIDENT_20230330",
+        "column_name": "LIVING_ARRANGEMENTS",
+        "column_description": "Living arrangements"
+      }
+    ]
+  },
+  {
+    "variable": "baseline social deprivation",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: social determinant/research baseline variable. Description: \"Baseline social deprivation\" refers to the level of social disadvantage or limited social resources present at the start of a clinical assessment or study. It is used as a baseline characteristic because factors such as reduced support, poorer living conditions, or socioeconomic disadvantage can influence health risks, access to care, adherence, and outcomes.",
+    "source_passages": [
+      "Sociodemographic and clinical characteristics of women with recurrent UTIs and prophylactic antibiotic users\n\nDeprivation quintile, WIMD, n (%)\n1 (most deprived)\n2\n3\n4\n5 (least deprived)\nMissing",
+      "The demographics and clinical characteristics of patients whose physicians accepted and did not accept the UTIS recommendation are shown in Table 1.\nDemographics and clinical characteristics of patients\nUTIS recommendation was accepted by the physician (n = 49,945)\tUTIS recommendation was rejected by the physician (n = 25,685)\t \tSocioeconomic statusa No.(%)\t3118 (6.3%)\t1618 (6.3%)\t \tLow 1–4\t9404 (19.0%)\t4983 (19.4%)\t \tMedium 5–7\t24,797 (50.1%)\t13,176 (51.3%)\t \tHigh 8–10\t15,294 (30.9%)\t7500 (29.2%)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "38950943",
+      "39870860"
+    ],
+    "frequency": 2,
+    "construct": "socioeconomic composite",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_GEO_CHAR_LSOA2001",
+        "column_name": "WIMD_2011_DECILE",
+        "column_description": "Welsh Index of Multiple Deprivation 2011 overall index decile. 1=most deprived."
+      }
+    ]
+  },
+  {
+    "variable": "baseline urinary catheter",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: device exposure/clinical baseline variable. Description: \"Baseline urinary catheter\" refers to whether a patient has a urinary catheter in place at the start of a clinical assessment or study. A urinary catheter is a tube used to drain urine from the bladder, and its presence at baseline is an important clinical characteristic because it can affect urinary function, infection risk, and interpretation of outcomes.",
+    "source_passages": [
+      "At the protocol phase, we decided to include women with a urinary catheter in this study because rUTIs are a prevalent problem in this patient group. However, the number of women with a urinary catheter was too small to examine a subgroup effect. To avoid confounding and generalization of our findings to patients with a urinary catheter, we decided to exclude this small group of patients from the analyses of CRs, MRs, and asymptomatic bacteriuria."
+    ],
+    "children": [],
+    "paper_ids": [
+      "21788542"
+    ],
+    "frequency": 1,
+    "construct": "baseline urinary catheter",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "derivable",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      },
+      {
+        "dataset_name": "Patient Episode Dataset for Wales (PEDW)",
+        "table_name": "OPER",
+        "column_name": "OPER_CD",
+        "column_description": "The full Procedure code available (OPCS4)"
+      }
+    ]
+  },
+  {
+    "variable": "baseline menopausal status",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: clinical history / reproductive status variable. Description: \"baseline menopausal status\" refers to a person’s menopause status recorded at the baseline time point, such as at initial assessment or study entry. It indicates whether the person is premenopausal, perimenopausal, or postmenopausal, and is used as an important background clinical characteristic.",
+    "source_passages": [
+      "Overall, 86 out of 92 patients (93.4%) were post-menopausal and 43 out of 92 of patients (46.7%) were concurrently treated with estrogen vaginal cream, which preceded enrollment into the study. There was no significant difference between groups with regard to age, BMI, parity, reportedly being sexually active, vaginal estrogen use, post-menopausal status, the number of UTIs prior to enrollment, or smoking status. We used multivariate regression to account for baseline UTI risk factors. Our baseline UTI risk factors included age, the number of UTIs in the prior year, sexual activity, menopausal status, smoking history, duration of treatment prophylaxis, and use of estrogen vaginal cream, which is a known prophylaxis medication used in prevention of recurrent UTI."
+    ],
+    "children": [
+      "postmenopausal status",
+      "baseline premenopausal status",
+      "baseline postmenopausal status"
+    ],
+    "paper_ids": [
+      "34115162",
+      "36182683",
+      "21788542",
+      "23166796"
+    ],
+    "frequency": 4,
+    "construct": "baseline menopausal status",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  },
+  {
+    "variable": "baseline antimicrobial susceptibility",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: microbiology / laboratory variable. Description: This term refers to the susceptibility of a microorganism to antimicrobial agents at baseline, meaning at the start of a study or clinical assessment. Antimicrobial susceptibility describes how likely a bacterium or other pathogen is to be inhibited or killed by specific drugs, usually based on laboratory testing. The key concept is the organism’s drug sensitivity profile at the baseline timepoint.",
+    "source_passages": [
+      "Variables: Age, pre-treatment UTI, disease-free time (DFT), microbial species, sensitivity and resistance."
+    ],
+    "children": [],
+    "paper_ids": [
+      "32595091"
+    ],
+    "frequency": 1,
+    "construct": "baseline antimicrobial susceptibility",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "SENSITIVITY_STS_CD",
+        "column_description": "Sensitivity status code"
+      }
+    ]
+  },
+  {
+    "variable": "sex",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: organism attribute/demographic-biologic characteristic. Description: Sex refers to the biological classification of an organism based on reproductive structures and related characteristics, including reproductive anatomy, function, phenotype, and genotype. In clinical and research settings, sex is commonly recorded as a biologic attribute because it can influence disease risk, presentation, treatment response, and health outcomes.",
+    "source_passages": [
+      "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+      "Randomization was stratified for ages under and over 3 years, presence of vesico-ureteral reflux, gender and participating centre.\nIn addition we explored the effect of country (the Netherlands vs. Belgium), SBU or UTI and gender as potential confounders by adding these variables to the model with AP.\nThe presence of resistance was not associated with age or gender.",
+      "Study Participant Demographics\nFemale sex, n (%)\t32 (84)",
+      "Table 1. Patient demographics\nGender \nMale \nFemale\n13 (59.1%)\n9 (40.9%)",
+      "Patients’ gender, age, voiding dysfunction, UTI history, prophylaxis status, and presence of vesicoureteral reflux (VUR) were noted.",
+      "Inclusion criteria\tSufficient data linkage quality (Supplementary Box S1)Sex recorded as female using the WDSDAged ≥18 years and alive during the study period (1 January 2010 to 31 December 2020)Registered with a SAIL-providing general practice during the study periodRegistered for ≥12 months before cohort entry for women with rUTIs or registered for ≥18 months before cohort entry for women taking prophylactic antibiotics (to capture comorbidity and urine microbiology data)Met the definition of an rUTI or prophylactic antibiotic use",
+      "Retrospective multicenter study of 855 women with RUTI receiving suppressive antibiotic treatment or bacterial vaccine between 2009 and 2013.",
+      "Eligible for inclusion were non-hospitalized (both primary care and out-patient clinic) women over 18 years who had experienced three or more symptomatic UTIs in the year preceding enrolment.",
+      "The demographics and clinical characteristics of patients whose physicians accepted and did not accept the UTIS recommendation are shown in Table 1.\nDemographics and clinical characteristics of patients\nUTIS recommendation was accepted by the physician (n = 49,945)\tUTIS recommendation was rejected by the physician (n = 25,685)\t \tGender, female - No. (%)\t43,379 (87.6%)\t24,108 (93.9%)",
+      "The integrated model accounted for personal factors influencing available treatment options: age, sex, pregnancy status, and renal function.",
+      "Each event record held more than 600 features, including gender, pregnancy status, residence in a retirement home, past urine culture results with susceptibility, matrices capturing prior antibiotics issued across 16-time bins relative to the current event, and matrices for previous antibiotic resistance and sensitivity for twelve antibiotics recorded per time bin."
+    ],
+    "children": [],
+    "paper_ids": [
+      "20139213",
+      "28081719",
+      "30776166",
+      "29382457",
+      "32347604",
+      "38950943",
+      "32595091",
+      "23166796",
+      "39870860"
+    ],
+    "frequency": 9,
+    "construct": "sex",
+    "person": "subject",
+    "design_roles": [
+      "confounder",
+      "selection"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_AR_PERS",
+        "column_name": "GNDR_CD",
+        "column_description": "This is the sex (gender) of person, employee or patient. Can potentially assist in correct identification of gender-specific primary cancer sites. Can potentially be different from gender identity as stated/assigned at birth. 5 possible status-levels"
+      }
+    ]
+  },
+  {
+    "variable": "age",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: organism attribute/demographic characteristic. Description: Age refers to the length of time an organism or person has lived since birth. In clinical and research settings, age is a basic demographic variable that is important because it can influence normal physiology, disease risk, treatment decisions, and health outcomes.",
+    "source_passages": [
+      "The Criteria for initiating UTIS were as follows: patients aged 18 or older, without urine culture results in the past 96 h, and no previous UTIS activation in the past 72 h."
+    ],
+    "children": [
+      "baseline age"
+    ],
+    "paper_ids": [
+      "39870860"
+    ],
+    "frequency": 1,
+    "construct": "age",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "derivable",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_AR_PERS",
+        "column_name": "WOB",
+        "column_description": "The date of the Monday that occurs prior, or on, the actual date of birth. Access to this data item is limited, however, as it can be used to calculate age at specific events. Possible errors in extract may include patients with events and event dates before WOB."
+      }
+    ]
+  },
+  {
+    "variable": "baseline urinary tract abnormality",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "{\n  \"variable\": \"baseline urinary tract abnormality\",\n  \"knowledge card\": \"Type\": \"clinical baseline finding/anatomic abnormality\",\n  \"knowledge card\": \"Baseline urinary tract abnormality refers to a structural or functional problem of the urinary tract that is present at the start of clinical assessment, treatment, or study enrollment. This may involve the kidneys, ureters, bladder, or urethra and can increase the risk of urinary symptoms, infection, obstruction, or other complications. The term is used to document pre-existing urinary tract abnormalities at baseline.\"\n}",
+    "source_passages": [
+      "In conclusion, nitrofurantoin is recommended as the first choice prophylactic treatment of children with recurrent UTI and urinary tract abnormalities."
+    ],
+    "children": [
+      "diagnosis of neurogenic bladder",
+      "baseline nephrolithiasis",
+      "baseline vesicoureteral reflux",
+      "diagnosis of urinary tract stone",
+      "diagnosis of urinary tract structural abnormality",
+      "baseline urinary tract anatomic or functional abnormality",
+      "baseline urinary tract structural or functional abnormality"
+    ],
+    "paper_ids": [
+      "2085111",
+      "30776166",
+      "38950943",
+      "22782199",
+      "21788542"
+    ],
+    "frequency": 5,
+    "construct": "baseline urinary tract abnormality",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      },
+      {
+        "dataset_name": "Patient Episode Dataset for Wales (PEDW)",
+        "table_name": "DIAG",
+        "column_name": "DIAG_CD",
+        "column_description": "The full Diagnostic code available (ICD 10)"
+      }
+    ]
+  },
+  {
+    "variable": "baseline bacteriuria",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical/laboratory finding. Description: \"Baseline bacteriuria\" refers to the presence of bacteria in the urine at the start of clinical assessment, treatment, or study enrollment. It may be detected by urinalysis or urine culture and can occur with or without urinary symptoms. This term is used to document the patient’s initial urinary microbiologic status at baseline.",
+    "source_passages": [
+      "Baseline characteristics\nVariables\tCranberry (n = 69)\tTrimethoprim (n = 68)\t \tBacteriuria at baseline\t5/69 (7.2%)\t7/68 (10.3%)\t \t E. coli\t2\t6\t \t K. pneumoniae\t1\t0\t \t Streptococcus B\t1\t1\t \t E. faecalis\t1\t0"
+    ],
+    "children": [
+      "baseline urine bacterial growth"
+    ],
+    "paper_ids": [
+      "19042940",
+      "36182683"
+    ],
+    "frequency": 2,
+    "construct": "baseline bacteriuria",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "READ_CD",
+        "column_description": "The Read Code for the type of test or specimen"
+      }
+    ]
+  },
+  {
+    "variable": "baseline comorbidity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical assessment variable. Description: \"Baseline comorbidity\" refers to the presence or measure of coexisting diseases or medical conditions at a specific starting point, such as the beginning of a clinical assessment or study. It is used as an initial reference for comparing health status over time and helps describe the patient’s underlying medical burden at baseline.",
+    "source_passages": [
+      "The demographics and clinical characteristics of patients whose physicians accepted and did not accept the UTIS recommendation are shown in Table 1.\nDemographics and clinical characteristics of patients\nUTIS recommendation was accepted by the physician (n = 49,945)\tUTIS recommendation was rejected by the physician (n = 25,685)\t \tComorbiditiesc No. (%)\t \tCardiovascular disease\t3366 (6.8%)\t1849 (7.2%)\t \tDiabetes\t5642 (11.4%)\t3442 (13.4%)\t \tCancer\t4207 (8.5%)\t2517 (9.8%)\t \tOsteoporosis\t5741 (11.6%)\t3827 (14.9%)\t \tCOPD\t1336 (2.7%)\t848 (3.3%)\t \tHypertension\t12,324 (24.9%)\t7860 (30.6%)\t \tCognitive impairment\t1831 (3.7%)\t1233 (4.8%)\t \tImmunosuppression\t3316 (6.7%)\t2183 (8.5%)\t \tChronic kidney disease\t4950 (10.0%)\t3005 (11.7%)\t \tHomebound\t940 (1.9%)\t693 (2.7%)"
+    ],
+    "children": [
+      "comorbidity",
+      "diagnosis of immunosuppression",
+      "diagnosis of diabetes mellitus",
+      "diagnosis of CKD",
+      "diagnosis of diabetes"
+    ],
+    "paper_ids": [
+      "39870860",
+      "29382457",
+      "38950943",
+      "21788542"
+    ],
+    "frequency": 4,
+    "construct": "baseline comorbidity",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  },
+  {
+    "variable": "baseline pregnancy",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical baseline status/demographic-reproductive characteristic. Description: \"Baseline pregnancy\" refers to whether a person is pregnant at the start of clinical assessment, treatment, or study enrollment. It is used to document reproductive status at baseline because pregnancy can affect disease risk, diagnostic interpretation, medication safety, and treatment decisions.",
+    "source_passages": [
+      "Each event record held more than 600 features, including gender, pregnancy status, residence in a retirement home, past urine culture results with susceptibility, matrices capturing prior antibiotics issued across 16-time bins relative to the current event, and matrices for previous antibiotic resistance and sensitivity for twelve antibiotics recorded per time bin."
+    ],
+    "children": [],
+    "paper_ids": [
+      "39870860"
+    ],
+    "frequency": 1,
+    "construct": "baseline pregnancy",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "National Survey for Wales Dataset (NSWD)",
+        "table_name": "NSW_2018_19_PT01",
+        "column_name": "PREGNANT",
+        "column_description": "Health - BMI - Currently pregnant [SamplePopHlthWeight]"
+      }
+    ]
+  },
+  {
+    "variable": "baseline UTI",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: diagnosis / infectious disease term. Description: \"baseline UTI\" refers to the presence of a urinary tract infection at the baseline time point, such as at initial assessment or study entry. A UTI is an infection involving part of the urinary tract, including the bladder, urethra, or kidneys. This term is used to document the patient’s starting infection status before treatment or follow-up.",
+    "source_passages": [
+      "Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Age, mean (SD), y65.4 (8.3)63.2 (8.6)2.1 (0.1 to 4.2)UTIs in preceding year, mean (SD)c7.0 (4.9)6.8 (3.4)0.3 (–0.8 to 1.3)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "22782199"
+    ],
+    "frequency": 1,
+    "construct": "baseline uti",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  },
+  {
+    "variable": "baseline diagnosis of complicated UTI",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical diagnosis/history term. Description: \"Baseline diagnosis of complicated UTI\" refers to whether a patient has a diagnosis of complicated urinary tract infection at the start of clinical assessment, treatment, or study enrollment. A complicated UTI is a urinary tract infection associated with factors that increase the risk of treatment failure or serious outcomes, such as structural or functional urinary tract abnormalities, obstruction, catheters, kidney involvement, or significant comorbid conditions. This term is used to document the patient’s initial infection status at baseline.",
+    "source_passages": [
+      "We performed subgroup analysis of the mean number of CRs at 12 months for women with and without complicated UTIs separately, using Poisson regression models, including main effects and the first-order interaction between the treatment group indicator variable and the indicator variable for complicated UTIs."
+    ],
+    "children": [
+      "baseline complicated UTI"
+    ],
+    "paper_ids": [
+      "22782199",
+      "21788542"
+    ],
+    "frequency": 2,
+    "construct": "baseline complicated uti",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  },
+  {
+    "variable": "baseline pyelonephritis",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical condition/history variable. Description: \"Baseline pyelonephritis\" refers to the presence or history of pyelonephritis at the baseline time point of a clinical assessment or study. Pyelonephritis is a bacterial infection of the kidney, usually considered an upper urinary tract infection. This variable is used to document the patient’s initial infection status or prior kidney infection history.",
+    "source_passages": [
+      "Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Age, mean (SD), y65.4 (8.3)63.2 (8.6)2.1 (0.1 to 4.2)UTIs in preceding year, mean (SD)c7.0 (4.9)6.8 (3.4)0.3 (–0.8 to 1.3)Women with pyelonephritis in the past year10 (7.9)17 (13.6)1.8 (0.8 to 4.2)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "22782199"
+    ],
+    "frequency": 1,
+    "construct": "baseline pyelonephritis",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  },
+  {
+    "variable": "baseline antibiotic exposure",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical history variable. Description: \"Baseline antibiotic exposure\" refers to whether a patient has been exposed to or treated with antibiotics before the baseline time point of a clinical assessment or study. It is used to document prior antimicrobial use as part of the patient’s initial clinical status, since earlier antibiotic exposure may influence infection risk, microbiology results, or treatment response.",
+    "source_passages": [
+      "Each event record held more than 600 features, including gender, pregnancy status, residence in a retirement home, past urine culture results with susceptibility, matrices capturing prior antibiotics issued across 16-time bins relative to the current event, and matrices for previous antibiotic resistance and sensitivity for twelve antibiotics recorded per time bin."
+    ],
+    "children": [],
+    "paper_ids": [
+      "39870860"
+    ],
+    "frequency": 1,
+    "construct": "baseline antibiotic exposure",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "derivable",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      },
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "DMDCODE_PRESCRIBED",
+        "column_description": "Lists the NHS Dictionary of Medicines and Devices Code for the prescribed product."
+      }
+    ]
+  },
+  {
+    "variable": "frailty",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical finding/syndrome. Description: Frailty is a clinically recognizable state of increased vulnerability caused by reduced physiologic reserve and function across multiple body systems. It limits a person’s ability to cope with everyday or acute stressors and is commonly characterized by muscle weakness, fatigue, slowed movement, low physical activity, and unintentional weight loss.",
+    "source_passages": [
+      "Sociodemographic and clinical characteristics of women with recurrent UTIs and prophylactic antibiotic users\n\nFrailty score via electronic frailty index, n (%)\nFit\nMild frailty\nModerate frailty\nSevere frailty"
+    ],
+    "children": [],
+    "paper_ids": [
+      "38950943"
+    ],
+    "frequency": 1,
+    "construct": "frailty",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Intensive Care National Audit and Research Centre (ICNC)",
+        "table_name": "ICNARC_LINKAGE",
+        "column_name": "CFS",
+        "column_description": "Clinical frailty scale"
+      }
+    ]
+  },
+  {
+    "variable": "baseline diagnosis of recurrent UTI",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: clinical diagnosis/history term. Description: \"Baseline diagnosis of recurrent UTI\" refers to whether a patient has a diagnosis of recurrent urinary tract infection at the start of clinical assessment, treatment, or study enrollment. Recurrent UTI generally means repeated, separate episodes of urinary tract infection over time. This term is used to document the patient’s initial infection history and disease burden before any intervention.",
+    "source_passages": [
+      "Two cohorts were created. Cohort 1 included women who met the clinical definition of rUTIs (clinical cohort). Cohort 2 included women prescribed prophylactic antibiotics consistent with rUTI prevention (prophylaxis cohort; for definitions, see below).\n\nInclusion criteria\tSufficient data linkage quality (Supplementary Box S1)Sex recorded as female using the WDSDAged ≥18 years and alive during the study period (1 January 2010 to 31 December 2020)Registered with a SAIL-providing general practice during the study periodRegistered for ≥12 months before cohort entry for women with rUTIs or registered for ≥18 months before cohort entry for women taking prophylactic antibiotics (to capture comorbidity and urine microbiology data)Met the definition of an rUTI or prophylactic antibiotic use"
+    ],
+    "children": [
+      "history of recurrent UTI",
+      "baseline recurrent symptomatic UTI history",
+      "baseline symptomatic UTI history",
+      "baseline recurrent UTI"
+    ],
+    "paper_ids": [
+      "38950943",
+      "30776166",
+      "22782199",
+      "21788542",
+      "23166796"
+    ],
+    "frequency": 5,
+    "construct": "baseline recurrent uti",
+    "person": "subject",
+    "design_roles": [
+      "selection"
+    ],
+    "metadata_match_status": "direct_match",
+    "metadata_columns": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  }
+]

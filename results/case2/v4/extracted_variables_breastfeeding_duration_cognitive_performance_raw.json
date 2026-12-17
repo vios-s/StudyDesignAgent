@@ -1,0 +1,2144 @@
+[
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "Postnatal factors included breastfeeding duration and at 12 months, maternal smoking and child attendance at a nursery.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "Cognitive, motor and language development was assessed using the Bayley Scales of Infant and Toddler Development®, Third Edition (BSID-III), which has been validated in South Africa.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline HIV infection status",
+    "role": "selection_variable",
+    "source": "At the final or near-final study visit, eligible children (11–18 months old, HIV-uninfected, gestational age at birth ≥ 28 weeks, without known congenital abnormalities or severe cerebral palsy) of consenting mothers from both studies received a single developmental assessment.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "gestational age at birth",
+    "role": "selection_variable",
+    "source": "At the final or near-final study visit, eligible children (11–18 months old, HIV-uninfected, gestational age at birth ≥ 28 weeks, without known congenital abnormalities or severe cerebral palsy) of consenting mothers from both studies received a single developmental assessment.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline diagnosis of congenital abnormality",
+    "role": "selection_variable",
+    "source": "At the final or near-final study visit, eligible children (11–18 months old, HIV-uninfected, gestational age at birth ≥ 28 weeks, without known congenital abnormalities or severe cerebral palsy) of consenting mothers from both studies received a single developmental assessment.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline diagnosis of cerebral palsy",
+    "role": "selection_variable",
+    "source": "At the final or near-final study visit, eligible children (11–18 months old, HIV-uninfected, gestational age at birth ≥ 28 weeks, without known congenital abnormalities or severe cerebral palsy) of consenting mothers from both studies received a single developmental assessment.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline breastfeeding",
+    "role": "selection_variable",
+    "source": "Breastfeeding mother-infant pairs were eligible for continued postnatal follow-up, with visits scheduled at 6 weeks; 3, 6, 9 and 12 months.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "cognitive score",
+    "role": "outcome_definition",
+    "source": "Composite cognitive, motor and language scores were generated from cognitive, fine and gross motor, and expressive language subscale scores using BSID-III normative and conversion tables, which account for gestation at delivery.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "cognitive delay",
+    "role": "outcome_definition",
+    "source": "Composite scores were analyzed in continuous and binary form (score <85 indicating “any” delay).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline maternal age",
+    "role": "covariate",
+    "source": "Potential confounders identified a priori for this analysis included maternal age, education, relationship status, pregnancy intentions and socio-economic status (employment and housing).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline education",
+    "role": "covariate",
+    "source": "Potential confounders identified a priori for this analysis included maternal age, education, relationship status, pregnancy intentions and socio-economic status (employment and housing).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline relationship status",
+    "role": "covariate",
+    "source": "Potential confounders identified a priori for this analysis included maternal age, education, relationship status, pregnancy intentions and socio-economic status (employment and housing).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline pregnancy intention",
+    "role": "covariate",
+    "source": "Potential confounders identified a priori for this analysis included maternal age, education, relationship status, pregnancy intentions and socio-economic status (employment and housing).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline employment",
+    "role": "covariate",
+    "source": "Potential confounders identified a priori for this analysis included maternal age, education, relationship status, pregnancy intentions and socio-economic status (employment and housing).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline housing",
+    "role": "covariate",
+    "source": "Potential confounders identified a priori for this analysis included maternal age, education, relationship status, pregnancy intentions and socio-economic status (employment and housing).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline alcohol use",
+    "role": "covariate",
+    "source": "Psychosocial measures included alcohol use (risky drinking at enrolment and/or in late pregnancy, AUDIT-C score ≥ 3), postpartum depression (EPDS score ≥ 13 at enrolment and/or 6 weeks), and IPV (any violence reported at enrolment).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline postpartum depression",
+    "role": "covariate",
+    "source": "Psychosocial measures included alcohol use (risky drinking at enrolment and/or in late pregnancy, AUDIT-C score ≥ 3), postpartum depression (EPDS score ≥ 13 at enrolment and/or 6 weeks), and IPV (any violence reported at enrolment).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline intimate partner violence",
+    "role": "covariate",
+    "source": "Psychosocial measures included alcohol use (risky drinking at enrolment and/or in late pregnancy, AUDIT-C score ≥ 3), postpartum depression (EPDS score ≥ 13 at enrolment and/or 6 weeks), and IPV (any violence reported at enrolment).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "We also assessed infant sex, gestational age and anthropometry at birth, giving special consideration to the role of preterm delivery (PTD, <37 weeks’ gestation) given its potential mediating role in the HIV-exposure-development relationship.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "gestational age",
+    "role": "covariate",
+    "source": "We also assessed infant sex, gestational age and anthropometry at birth, giving special consideration to the role of preterm delivery (PTD, <37 weeks’ gestation) given its potential mediating role in the HIV-exposure-development relationship.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline anthropometry at birth",
+    "role": "covariate",
+    "source": "We also assessed infant sex, gestational age and anthropometry at birth, giving special consideration to the role of preterm delivery (PTD, <37 weeks’ gestation) given its potential mediating role in the HIV-exposure-development relationship.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "preterm delivery",
+    "role": "covariate",
+    "source": "We also assessed infant sex, gestational age and anthropometry at birth, giving special consideration to the role of preterm delivery (PTD, <37 weeks’ gestation) given its potential mediating role in the HIV-exposure-development relationship.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline breastfeeding duration",
+    "role": "covariate",
+    "source": "Postnatal factors included breastfeeding duration and at 12 months, maternal smoking and child attendance at a nursery.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline maternal smoking",
+    "role": "covariate",
+    "source": "Postnatal factors included breastfeeding duration and at 12 months, maternal smoking and child attendance at a nursery.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline child nursery attendance",
+    "role": "covariate",
+    "source": "Postnatal factors included breastfeeding duration and at 12 months, maternal smoking and child attendance at a nursery.",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline maternal education",
+    "role": "covariate",
+    "source": "Multivariable model selection was based on improvements in Akaike’s information criterion (AIC) building on a null model that included variables chosen a priori (maternal education, alcohol use and IPV; infant gestational age at birth, birth-size and duration of breastfeeding; directed acyclic graph, supplemental digital content 1).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline birth size",
+    "role": "covariate",
+    "source": "Multivariable model selection was based on improvements in Akaike’s information criterion (AIC) building on a null model that included variables chosen a priori (maternal education, alcohol use and IPV; infant gestational age at birth, birth-size and duration of breastfeeding; directed acyclic graph, supplemental digital content 1).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline substance use",
+    "role": "covariate",
+    "source": "In sensitivity analyses, we examined the HIV-exposure-development relationship among relatively “healthy” children (term, appropriate-for-gestational age (AGA); no maternal IPV, risky drinking or substance use; breastfed for at least 6 months; HIV-infected maternal pre-ART CD4 ≥ 200 cells/mm3).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "appropriate for gestational age",
+    "role": "covariate",
+    "source": "In sensitivity analyses, we examined the HIV-exposure-development relationship among relatively “healthy” children (term, appropriate-for-gestational age (AGA); no maternal IPV, risky drinking or substance use; breastfed for at least 6 months; HIV-infected maternal pre-ART CD4 ≥ 200 cells/mm3).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline maternal CD4 cell count",
+    "role": "covariate",
+    "source": "In sensitivity analyses, we examined the HIV-exposure-development relationship among relatively “healthy” children (term, appropriate-for-gestational age (AGA); no maternal IPV, risky drinking or substance use; breastfed for at least 6 months; HIV-infected maternal pre-ART CD4 ≥ 200 cells/mm3).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline maternal characteristic",
+    "role": "covariate",
+    "source": "Maternal and infant characteristics of HIV-exposed uninfected (HEU) and HIV-unexposed (HU) children with completed neurodevelopmental assessments",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline birth and infant characteristic",
+    "role": "covariate",
+    "source": "Maternal and infant characteristics of HIV-exposed uninfected (HEU) and HIV-unexposed (HU) children with completed neurodevelopmental assessments",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "baseline informal housing",
+    "role": "covariate",
+    "source": "The latter association was attenuated (aOR 1.59, 95% CI 0.70; 3.64) after adjusting for several other significant predictors of motor development including gestational age, informal housing and IPV (table 3).",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "small for gestational age",
+    "role": "covariate",
+    "source": "(a) Adjusted OR (95% CI) for cognitive delay in term HIV-exposed uninfected children, 2.52 (1.09; 5.83); preterm HIV-unexposed children, 3.30 (0.85; 12.78); and preterm HIV-exposed uninfected children, 8.25 (2.69; 25.28) [Reference group, term HIV-unexposed children; model adjusted for maternal education, intimate partner violence, risky drinking, infant size (small-for-gestational-age) and duration of breastfeeding; p-value for interaction = 0.15]",
+    "paper_id": "29794831"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "SUMMARY\nFew data from randomised prospective studies address whether early diet influences later neurodevelopment in man. As part of a larger multicentre trial, 502 low birthweight infants were assigned randomly, for a median of 30 days, to receive a preterm formula or unfortified donor breast milk as sole diets or as supplements to their mothers' expressed milk.",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "Children were invited for follow up examination nine months after their expected date of delivery.\nKnobloch et al's developmental screening inventory was given to each child to assess five fields of behaviour: adaptive, gross motor, fine motor, language, and personal-social.",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "baseline birth weight less than 1850 g",
+    "role": "selection_variable",
+    "source": "All infants weighing less than 1850 g admitted to the neonatal units in Cambridge, Ipswich, or King's Lynn over the three year period 1982-4 were entered into this study.",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "major congenital abnormality",
+    "role": "selection_variable",
+    "source": "Babies were excluded only if they had a major congenital abnormality known to impair growth or development (for example, trisomy), or if they died before randomisation (within the first 48 hours).",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "baseline death before randomisation",
+    "role": "selection_variable",
+    "source": "Babies were excluded only if they had a major congenital abnormality known to impair growth or development (for example, trisomy), or if they died before randomisation (within the first 48 hours).",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "adaptive development quotient",
+    "role": "outcome_definition",
+    "source": "Knobloch et al's developmental screening inventory was given to each child to assess five fields of behaviour: adaptive, gross motor, fine motor, language, and personal-social.\nFor each field a quotient adjusting for prematurity was calculated as follows: observed maturational age divided by attained age from expected date of delivery multiplied by 100; an overall developmental quotient was calculated as the mean of the five scores for each subject.",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "gross motor development quotient",
+    "role": "outcome_definition",
+    "source": "Knobloch et al's developmental screening inventory was given to each child to assess five fields of behaviour: adaptive, gross motor, fine motor, language, and personal-social.\nFor each field a quotient adjusting for prematurity was calculated as follows: observed maturational age divided by attained age from expected date of delivery multiplied by 100; an overall developmental quotient was calculated as the mean of the five scores for each subject.",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "fine motor development quotient",
+    "role": "outcome_definition",
+    "source": "Knobloch et al's developmental screening inventory was given to each child to assess five fields of behaviour: adaptive, gross motor, fine motor, language, and personal-social.\nFor each field a quotient adjusting for prematurity was calculated as follows: observed maturational age divided by attained age from expected date of delivery multiplied by 100; an overall developmental quotient was calculated as the mean of the five scores for each subject.",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "language development quotient",
+    "role": "outcome_definition",
+    "source": "Knobloch et al's developmental screening inventory was given to each child to assess five fields of behaviour: adaptive, gross motor, fine motor, language, and personal-social.\nFor each field a quotient adjusting for prematurity was calculated as follows: observed maturational age divided by attained age from expected date of delivery multiplied by 100; an overall developmental quotient was calculated as the mean of the five scores for each subject.",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "personal-social development quotient",
+    "role": "outcome_definition",
+    "source": "Knobloch et al's developmental screening inventory was given to each child to assess five fields of behaviour: adaptive, gross motor, fine motor, language, and personal-social.\nFor each field a quotient adjusting for prematurity was calculated as follows: observed maturational age divided by attained age from expected date of delivery multiplied by 100; an overall developmental quotient was calculated as the mean of the five scores for each subject.",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "gestational age",
+    "role": "covariate",
+    "source": "There were no significant differences between feed groups in follow up rate, mean length of gestation, birth weight, size for gestational age, sex distribution, Apgar score at five minutes, the proportion of infants requiring mechanical ventilation for 24 hours or more, social class, mother's education, or the infant's birth rank (data for a selection of these factors are shown in table 1).\nTable 1 shows the mortality before nine months after the expected date of delivery, and the demographic and clinical details of surviving infants in each group who were successfully followed up at this age.",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "birth weight",
+    "role": "covariate",
+    "source": "Randomisation, by permuted blocks of variable length, was stratified by centre and birth weight; infants whose birth weight was below 1200 g were randomised separately.\nThere were no significant differences between feed groups in follow up rate, mean length of gestation, birth weight, size for gestational age, sex distribution, Apgar score at five minutes, the proportion of infants requiring mechanical ventilation for 24 hours or more, social class, mother's education, or the infant's birth rank (data for a selection of these factors are shown in table 1).",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "size for gestational age",
+    "role": "covariate",
+    "source": "There were no significant differences between feed groups in follow up rate, mean length of gestation, birth weight, size for gestational age, sex distribution, Apgar score at five minutes, the proportion of infants requiring mechanical ventilation for 24 hours or more, social class, mother's education, or the infant's birth rank (data for a selection of these factors are shown in table 1).\nTests for interaction were performed to determine whether the dietary effect on development differed significantly between contrasting subgroups (for example, boys compared with girls, or small compared with appropriate size for gestational age).",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "There were no significant differences between feed groups in follow up rate, mean length of gestation, birth weight, size for gestational age, sex distribution, Apgar score at five minutes, the proportion of infants requiring mechanical ventilation for 24 hours or more, social class, mother's education, or the infant's birth rank (data for a selection of these factors are shown in table 1).\nTests for interaction were performed to determine whether the dietary effect on development differed significantly between contrasting subgroups (for example, boys compared with girls, or small compared with appropriate size for gestational age).",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "Apgar score at five minute",
+    "role": "covariate",
+    "source": "There were no significant differences between feed groups in follow up rate, mean length of gestation, birth weight, size for gestational age, sex distribution, Apgar score at five minutes, the proportion of infants requiring mechanical ventilation for 24 hours or more, social class, mother's education, or the infant's birth rank (data for a selection of these factors are shown in table 1).",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "baseline mechanical ventilation duration",
+    "role": "covariate",
+    "source": "There were no significant differences between feed groups in follow up rate, mean length of gestation, birth weight, size for gestational age, sex distribution, Apgar score at five minutes, the proportion of infants requiring mechanical ventilation for 24 hours or more, social class, mother's education, or the infant's birth rank (data for a selection of these factors are shown in table 1).\nSubgroups investigated were: infants whose birth weights were appropriate for gestational age compared with those who were small for gestational age (less than the 10th centile), girls compared with boys, and those ventilated for less than 24 hours compared with those ventilated for 24 hours or longer.",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "baseline social class",
+    "role": "covariate",
+    "source": "The Registrar General's classification was used to code social class; birth rank is the infant's birth order in the living children of the family, infants from multiple births being assigned equal rank.\nThere were no significant differences between feed groups in follow up rate, mean length of gestation, birth weight, size for gestational age, sex distribution, Apgar score at five minutes, the proportion of infants requiring mechanical ventilation for 24 hours or more, social class, mother's education, or the infant's birth rank (data for a selection of these factors are shown in table 1).",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "baseline maternal education",
+    "role": "covariate",
+    "source": "There were no significant differences between feed groups in follow up rate, mean length of gestation, birth weight, size for gestational age, sex distribution, Apgar score at five minutes, the proportion of infants requiring mechanical ventilation for 24 hours or more, social class, mother's education, or the infant's birth rank (data for a selection of these factors are shown in table 1).",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "birth order",
+    "role": "covariate",
+    "source": "The Registrar General's classification was used to code social class; birth rank is the infant's birth order in the living children of the family, infants from multiple births being assigned equal rank.\nThere were no significant differences between feed groups in follow up rate, mean length of gestation, birth weight, size for gestational age, sex distribution, Apgar score at five minutes, the proportion of infants requiring mechanical ventilation for 24 hours or more, social class, mother's education, or the infant's birth rank (data for a selection of these factors are shown in table 1).",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "baseline neurological impairment",
+    "role": "covariate",
+    "source": "Infants were categorised as neurologically normal, equivocal, or impaired.\nDevelopmental scores for neurologically impaired infants can be a poor measure of their intellectual development, as many test items require manipulative skills appropriate for age. Results have therefore been analysed separately for infants diagnosed as being impaired at nine months.",
+    "paper_id": "2690739"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "The findings indicated that breastfeeding may be a protective factor for language development in LMIC.",
+    "paper_id": "32209147"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "Evidence supports this finding as breastfeeding for more than 12 months may be associated with developmentally appropriate language and cognitive skills (Iqbal et al.,).",
+    "paper_id": "32209147"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "The original study made use of convenience sampling to recruit infants aged six to twelve months over a period of four months. All parents/caregivers of infants aged six to twelve months attending the well-baby immunisation clinic were asked to participate in the study.",
+    "paper_id": "32209147"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Description of participants\n\nDescription\tCategory\tn = 144\t%*\t \tGender of infant\tMale\t81\t56.3\t \tFemale\t63\t43.8",
+    "paper_id": "32209147"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "Description of participants\n\nDescription\tCategory\tn = 144\t%*\t \tAge of infant (months)\tMean (standard deviation)\t8.5 (2.2)\t–",
+    "paper_id": "32209147"
+  },
+  {
+    "variable": "baseline primary caregiver",
+    "role": "covariate",
+    "source": "Description of participants\n\nDescription\tCategory\tn = 144\t%*\t \tPrimary caregiver\tMother\t132\t91.7\t \tGrandparents\t7\t4.9\t \tExtended family\t4\t2.8\t \tBoth parents\t1\t0.7",
+    "paper_id": "32209147"
+  },
+  {
+    "variable": "baseline caregiver age",
+    "role": "covariate",
+    "source": "Description of participants\n\nDescription\tCategory\tn = 144\t%*\t \tAge of caregiver (years)\t17–20\t10\t6.9\t \t21–30\t92\t63.9\t \t31–40\t36\t25.0\t \t41–50\t6\t4.2",
+    "paper_id": "32209147"
+  },
+  {
+    "variable": "baseline caregiver education",
+    "role": "covariate",
+    "source": "Description of participants\n\nDescription\tCategory\tn = 144\t%*\t \tEducation of caregiver\tLess than Grade 8\t6\t4.2\t \tGrade 8 to Grade 10\t12\t8.3\t \tGrade 11 to Grade 12\t110\t76.4\t \tDiploma/degree\t16\t11.1",
+    "paper_id": "32209147"
+  },
+  {
+    "variable": "baseline housing status",
+    "role": "covariate",
+    "source": "Description of participants\n\nDescription\tCategory\tn = 144\t%*\t \tHousing status\tInformal dwelling\t104\t72.3\t \tFormal dwelling\t40\t27.7",
+    "paper_id": "32209147"
+  },
+  {
+    "variable": "baseline primary caregiver employment",
+    "role": "covariate",
+    "source": "Description of participants\n\nDescription\tCategory\tn = 144\t%*\t \tEmployment status of primary caregiver\tEmployed\t33\t22.9\t \tUnemployed\t111\t77.1",
+    "paper_id": "32209147"
+  },
+  {
+    "variable": "baseline home language",
+    "role": "covariate",
+    "source": "Description of participants\n\nDescription\tCategory\tn = 144\t%*\t \tHome language\tIsiZulu\t21\t14.6\t \tSepedi\t71\t49.3\t \tSesotho\t11\t7.6\t \tXitsonga\t12\t8.3\t \tOther\t29\t20.1",
+    "paper_id": "32209147"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "Others have examined the effects of specific factors such as maternal smoking,'0-12 method of delivery,\"3 14 asphyxia at birth,\" -17 hyperbilirubinaemia in the neonatal period,'8 and method of infant feeding.\"9 20 Studies have also been made of the postnatal development of preterm and small for dates babies.\" 24\nMost of the women had been delivered before breast feeding returned to favour, and only 21 infants were still being breast fed at 2 months of age.\nNevertheless, when account was taken of all the other variables breast fed children were superior in all six aspects of ability, and the difference was significant for reading and reasoning.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "We have now reanalysed our data to examine all the maternal, pregnancy, perinatal, and postnatal factors which might affect the intellectual state of the children at the age of 7 ,- years.\nTen tests selected from the British ability scales (BAS)31 were used to assess the children's development.\nThe Holborn reading test was also administered and a reading quotient obtained.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "baseline diagnosis of hypertension during pregnancy",
+    "role": "selection_variable",
+    "source": "The intellectual abilities of 242 children born to women who had been hypertensive during pregnancy were assessed at the age of 71 years.\nThe criterion for the majority (79°') who entered the trial before 28 weeks of gestation was a blood pressure of 140/90 mm Hg or more on two occasions separated by at least 24 hours.\nAfter 28 weeks the criterion was raised to 150/95 mm Hg.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "baseline blood pressure",
+    "role": "selection_variable",
+    "source": "The criterion for the majority (79°') who entered the trial before 28 weeks of gestation was a blood pressure of 140/90 mm Hg or more on two occasions separated by at least 24 hours.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "baseline blood pressure",
+    "role": "selection_variable",
+    "source": "After 28 weeks the criterion was raised to 150/95 mm Hg.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "British ability scale result",
+    "role": "outcome_definition",
+    "source": "Ten tests selected from the British ability scales (BAS)31 were used to assess the children's development.\nThey were grouped into pairs representing five different intellectual \"processes\" (reasoning, spatial imagery, perceptual matching, memory, and retrieval and application of knowledge).\nThe ability scores for each test were converted to T scores with a mean value of 50 and a standard deviation of 10.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "reading quotient",
+    "role": "outcome_definition",
+    "source": "The Holborn reading test was also administered and a reading quotient obtained.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "baseline social class",
+    "role": "covariate",
+    "source": "The figure shows those factors for which significant differences were found in one or more aspects of ability.\nSocial class had a highly significant effect on most intellectual processes, and first born children were also superior to later born in four out of six aspects of ability.\nTABLE i-Differences in BAS scores due to associated variables (in each case adjustment has been made for all the other variables)\nSocial classt:\nNon-manual (n= 106)\nManual (n = 129)",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "birth order",
+    "role": "covariate",
+    "source": "The effects of all these factors (including sex) were next considered simultaneously by multiple regression analysis, thus giving an estimate of the \"net\" effect of each variable taking account of all the other factors.\nTABLE i-Differences in BAS scores due to associated variables (in each case adjustment has been made for all the other variables)\nParity:\nFirst born (n= 105)\nLater born (n 137)",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "baseline smoking",
+    "role": "covariate",
+    "source": "The effects of all these factors (including sex) were next considered simultaneously by multiple regression analysis, thus giving an estimate of the \"net\" effect of each variable taking account of all the other factors.\nTABLE i-Differences in BAS scores due to associated variables (in each case adjustment has been made for all the other variables)\nSmoking:\nNone (n= 174)\nSome (n =68)",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "baseline infant feeding",
+    "role": "covariate",
+    "source": "The effects of all these factors (including sex) were next considered simultaneously by multiple regression analysis, thus giving an estimate of the \"net\" effect of each variable taking account of all the other factors.\nTABLE i-Differences in BAS scores due to associated variables (in each case adjustment has been made for all the other variables)\nInfant feeding::\nBreast (n= 21)\nBottle (n = 218)",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "baseline diagnosis of pre-eclampsia",
+    "role": "covariate",
+    "source": "The effects of all these factors (including sex) were next considered simultaneously by multiple regression analysis, thus giving an estimate of the \"net\" effect of each variable taking account of all the other factors.\nTABLE i-Differences in BAS scores due to associated variables (in each case adjustment has been made for all the other variables)\nPre-eclampsia:\nMild or none (n= 176)\nModerate to severe (n = 56)",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "mode of delivery",
+    "role": "covariate",
+    "source": "The effects of all these factors (including sex) were next considered simultaneously by multiple regression analysis, thus giving an estimate of the \"net\" effect of each variable taking account of all the other factors.\nTABLE i-Differences in BAS scores due to associated variables (in each case adjustment has been made for all the other variables)\nDelivery:\nSpontaneous 'n = 132)\nInstrumental (n = 58)\nElective caesarean section (n 24)\nEmergency caesarean section (n =28)",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "baseline fetal distress",
+    "role": "covariate",
+    "source": "The effects of all these factors (including sex) were next considered simultaneously by multiple regression analysis, thus giving an estimate of the \"net\" effect of each variable taking account of all the other factors.\nTABLE i-Differences in BAS scores due to associated variables (in each case adjustment has been made for all the other variables)\nFetal distress:\nNone (n= 144)\nSome (n=98)",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "birth weight for gestational age",
+    "role": "covariate",
+    "source": "The effects of all these factors (including sex) were next considered simultaneously by multiple regression analysis, thus giving an estimate of the \"net\" effect of each variable taking account of all the other factors.\nTABLE i-Differences in BAS scores due to associated variables (in each case adjustment has been made for all the other variables)\nBirth weight for gestation:\n> 10th centile (n=218)\n< 10th centile (n = 24)",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Straight analyses according to sex just failed to achieve significance; however, we had previously found that when adjustment was made for social class girls had higher reading quotients than boys (p < 0 05), and we therefore included this factor in the final analyses.\nThe effects of all these factors (including sex) were next considered simultaneously by multiple regression analysis, thus giving an estimate of the \"net\" effect of each variable taking account of all the other factors.\nTABLE i-Differences in BAS scores due to associated variables (in each case adjustment has been made for all the other variables)\nSex:\nMale (n= 133)\nFemale (n = 109)",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "baseline maternal age",
+    "role": "covariate",
+    "source": "No significant differences were found in the mean reading quotient or for any of the five processes according to maternal age, treatment with methyldopa (or not), preterm delivery (or not), bleeding during pregnancy, asphyxia at birth, or problems in the neonatal period.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "baseline methyldopa exposure",
+    "role": "covariate",
+    "source": "No significant differences were found in the mean reading quotient or for any of the five processes according to maternal age, treatment with methyldopa (or not), preterm delivery (or not), bleeding during pregnancy, asphyxia at birth, or problems in the neonatal period.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "preterm delivery",
+    "role": "covariate",
+    "source": "No significant differences were found in the mean reading quotient or for any of the five processes according to maternal age, treatment with methyldopa (or not), preterm delivery (or not), bleeding during pregnancy, asphyxia at birth, or problems in the neonatal period.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "baseline maternal bleeding during pregnancy",
+    "role": "covariate",
+    "source": "No significant differences were found in the mean reading quotient or for any of the five processes according to maternal age, treatment with methyldopa (or not), preterm delivery (or not), bleeding during pregnancy, asphyxia at birth, or problems in the neonatal period.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "asphyxia at birth",
+    "role": "covariate",
+    "source": "No significant differences were found in the mean reading quotient or for any of the five processes according to maternal age, treatment with methyldopa (or not), preterm delivery (or not), bleeding during pregnancy, asphyxia at birth, or problems in the neonatal period.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "neonatal problem",
+    "role": "covariate",
+    "source": "No significant differences were found in the mean reading quotient or for any of the five processes according to maternal age, treatment with methyldopa (or not), preterm delivery (or not), bleeding during pregnancy, asphyxia at birth, or problems in the neonatal period.",
+    "paper_id": "6423184"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "Because of the potential impact of breastfeeding on neurodevelopmental outcomes in HEU children. Most mothers breastfed their children for longer than 12 months (Table 1), but we only evaluated the importance of breastfeeding through 12 months of age on developmental outcomes of the study children.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "A composite score was derived from standardized t-scores of the four domains (excluding gross motor) providing a measure of g, the general measure of fluid intelligence thought to underlie general cognitive ability. Using the Luria model for neuropsychological assessment within the KABC-II, the primary outcome variables were the global scores for children at 48 and 60 months of age.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "The eligibility criteria were as follows: 6-12 months of age at enrollment (subsequently revised to 6 to 24 months of age) and gender/age (+/− 4 months) matched controls; birth weight ≥ 2000 gm; confirmed child HIV-uninfected and maternal HIV-infected status (exposed group); confirmed maternal HIV-uninfected (control group); no known serious chronic condition; and obtained written informed consent from the mother.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline sex and age matching",
+    "role": "selection_variable",
+    "source": "The eligibility criteria were as follows: 6-12 months of age at enrollment (subsequently revised to 6 to 24 months of age) and gender/age (+/− 4 months) matched controls; birth weight ≥ 2000 gm; confirmed child HIV-uninfected and maternal HIV-infected status (exposed group); confirmed maternal HIV-uninfected (control group); no known serious chronic condition; and obtained written informed consent from the mother.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "birth weight",
+    "role": "selection_variable",
+    "source": "The eligibility criteria were as follows: 6-12 months of age at enrollment (subsequently revised to 6 to 24 months of age) and gender/age (+/− 4 months) matched controls; birth weight ≥ 2000 gm; confirmed child HIV-uninfected and maternal HIV-infected status (exposed group); confirmed maternal HIV-uninfected (control group); no known serious chronic condition; and obtained written informed consent from the mother.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "child HIV result",
+    "role": "selection_variable",
+    "source": "These analyses were restricted to children with a negative HIV result through 60 months of age.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "diagnosis of maternal HIV",
+    "role": "selection_variable",
+    "source": "The eligibility criteria were as follows: 6-12 months of age at enrollment (subsequently revised to 6 to 24 months of age) and gender/age (+/− 4 months) matched controls; birth weight ≥ 2000 gm; confirmed child HIV-uninfected and maternal HIV-infected status (exposed group); confirmed maternal HIV-uninfected (control group); no known serious chronic condition; and obtained written informed consent from the mother.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "maternal HIV result",
+    "role": "selection_variable",
+    "source": "The eligibility criteria were as follows: 6-12 months of age at enrollment (subsequently revised to 6 to 24 months of age) and gender/age (+/− 4 months) matched controls; birth weight ≥ 2000 gm; confirmed child HIV-uninfected and maternal HIV-infected status (exposed group); confirmed maternal HIV-uninfected (control group); no known serious chronic condition; and obtained written informed consent from the mother.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "preexisting serious chronic condition",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were serious preexisting clinical conditions, residence outside the site catchment area, or not willing to be home-visited.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "history of documented brain infection or injury",
+    "role": "selection_variable",
+    "source": "The present findings at each assessment point included only those children without a history of documented brain infection or injury or significant malnutrition, and whose mothers were randomized and maintained within their assigned antepartum and postpartum phases throughout those treatment-arms periods.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline malnutrition",
+    "role": "selection_variable",
+    "source": "The present findings at each assessment point included only those children without a history of documented brain infection or injury or significant malnutrition, and whose mothers were randomized and maintained within their assigned antepartum and postpartum phases throughout those treatment-arms periods.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "Mullen Scales of Early Learning cognitive performance score",
+    "role": "outcome_definition",
+    "source": "A composite score was derived from standardized t-scores of the four domains (excluding gross motor) providing a measure of g, the general measure of fluid intelligence thought to underlie general cognitive ability.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "visual reception",
+    "role": "outcome_definition",
+    "source": "A composite score was derived from standardized t-scores of the four domains (excluding gross motor) providing a measure of g, the general measure of fluid intelligence thought to underlie general cognitive ability.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "fine motor skill",
+    "role": "outcome_definition",
+    "source": "A composite score was derived from standardized t-scores of the four domains (excluding gross motor) providing a measure of g, the general measure of fluid intelligence thought to underlie general cognitive ability.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "receptive language",
+    "role": "outcome_definition",
+    "source": "A composite score was derived from standardized t-scores of the four domains (excluding gross motor) providing a measure of g, the general measure of fluid intelligence thought to underlie general cognitive ability.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "expressive language",
+    "role": "outcome_definition",
+    "source": "A composite score was derived from standardized t-scores of the four domains (excluding gross motor) providing a measure of g, the general measure of fluid intelligence thought to underlie general cognitive ability.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "mental processing index",
+    "role": "outcome_definition",
+    "source": "Kaufman Assessment Batterty for Children (KABC) standardized Mental Processing Index (MPI) scores (using American norms), adjusted for site are plotted for the two assessment time points (48 and 60 months).",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "sequential processing",
+    "role": "outcome_definition",
+    "source": "Using the Luria model for neuropsychological assessment within the KABC-II, the primary outcome variables were the global scores for children at 48 and 60 months of age. These were Sequential Processing (memory), Simultaneous Processing (visual-spatial processing and problem solving), Learning (immediate and delayed memory), Nonverbal Index (NVI) (subtests not dependent on the understanding of instructions in English), and Mental Processing Index (MPI) (a composite of Simultaneous Processing, Sequential Processing, and Learning).",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "simultaneous processing",
+    "role": "outcome_definition",
+    "source": "Using the Luria model for neuropsychological assessment within the KABC-II, the primary outcome variables were the global scores for children at 48 and 60 months of age. These were Sequential Processing (memory), Simultaneous Processing (visual-spatial processing and problem solving), Learning (immediate and delayed memory), Nonverbal Index (NVI) (subtests not dependent on the understanding of instructions in English), and Mental Processing Index (MPI) (a composite of Simultaneous Processing, Sequential Processing, and Learning).",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "learning",
+    "role": "outcome_definition",
+    "source": "Using the Luria model for neuropsychological assessment within the KABC-II, the primary outcome variables were the global scores for children at 48 and 60 months of age. These were Sequential Processing (memory), Simultaneous Processing (visual-spatial processing and problem solving), Learning (immediate and delayed memory), Nonverbal Index (NVI) (subtests not dependent on the understanding of instructions in English), and Mental Processing Index (MPI) (a composite of Simultaneous Processing, Sequential Processing, and Learning).",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Characteristic Time, months Triple ARV+infant NVP, N (%) or Mean (SD) Triple ARV+maternal triple ARV, N (%) or Mean (SD) Zidovudine+infant NVP, N (%) or Mean (SD) Zidovudine+mat ernal triple ARV, N (%) or Mean (SD) HIV-unexposed controls, N (%) or Mean (SD) P-value for comparison of all groups Sex Female 12 54 (52%) 43 (46%) 38 (48%) 39 (44%) 185 (49%) ·81 Male 49 (48%) 50 (54%) 42 ((52%) 49 (56%) 189 (51%).",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline site",
+    "role": "covariate",
+    "source": "These outcomes were evaluated while adjusting for data collection site as a fixed effect.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "To model potentially non-linear longitudinal patterns, follow-up time point was entered as a categorical variable.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline breastfeeding at 12 months",
+    "role": "covariate",
+    "source": "Breastfeeding, maternal viral load (VL), home observational measures of caregiving environment (HOME), and length/height-for-age growth measures were also considered in separate analyses in evaluating the effects of ARV treatment arm on MSEL and KABC outcomes.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline breastfeeding at 24 months",
+    "role": "covariate",
+    "source": "Characteristic Time, months Triple ARV+infant NVP, N (%) or Mean (SD) Triple ARV+maternal triple ARV, N (%) or Mean (SD) Zidovudine+infant NVP, N (%) or Mean (SD) Zidovudine+mat ernal triple ARV, N (%) or Mean (SD) HIV-unexposed controls, N (%) or Mean (SD) P-value for comparison of all groups Breastfeeding at 24 months (yes) 4 (5%) 3 (4%) 6 (9%) 2 (3%) 79 (23%) ·01.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline breastfeeding duration",
+    "role": "covariate",
+    "source": "Characteristic Time, months Triple ARV+infant NVP, N (%) or Mean (SD) Triple ARV+maternal triple ARV, N (%) or Mean (SD) Zidovudine+infant NVP, N (%) or Mean (SD) Zidovudine+mat ernal triple ARV, N (%) or Mean (SD) HIV-unexposed controls, N (%) or Mean (SD) P-value for comparison of all groups Duration of breastfeeding in months if stopped before 24 months 15·28 (3.71) 14·64 (3.67) 14·69 (4.30) 14·60 (4.39) 20·04 (4.97) ·01.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline maternal viral load",
+    "role": "covariate",
+    "source": "However, lower maternal viral load at 12 months was significantly associated with the KABC MPI in Malawi (Table 4).",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline home score",
+    "role": "covariate",
+    "source": "The HOME score was strongly positively associated with the MSEL and KABC outcomes of both HEU and HUU children in Uganda (Table 3), and with the MSEL composite for HUU children in Malawi (Table 4).",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline weight-for-age z score",
+    "role": "covariate",
+    "source": "Characteristic Time, months Triple ARV+infant NVP, N (%) or Mean (SD) Triple ARV+maternal triple ARV, N (%) or Mean (SD) Zidovudine+infant NVP, N (%) or Mean (SD) Zidovudine+mat ernal triple ARV, N (%) or Mean (SD) HIV-unexposed controls, N (%) or Mean (SD) P-value for comparison of all groups WHO WAZ 12 −0·54 (1·00) −0·38 (1·05) −0·54 (1·05) −0·48 (1/06) −0·32 (1·09) ·19 24 −0·59 (0·91) −0·54 (1·06) −0·70 (0·96) −0·53 (1·10) −0·46 (0·99) ·31 48 −0·70 (0·81) −0·53 (0·89) −0·72 (0·76) −0·63 (0·85) −0·54 (0·80) ·27 60 −0·80 (0·83) −0·73 (0·81) −1·05 (0·77_ −0·94 (0·87) −0·80 (0·78) ·24.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline length-for-age z score",
+    "role": "covariate",
+    "source": "Length-for-age was positively associated with the MSEL composite and KABC MPI in both countries, even though statistical significance was not reached for KABC MPI of HUU children in Uganda.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "baseline randomized treatment arm",
+    "role": "covariate",
+    "source": "RCT Arm: Antepartum maternal triple-ARV & postpartum infant NVP 2·98 (2·96) ·32 N/A - −2·10 (2·12) ·51 N/A N/A RCT Arm: Antepartum maternal triple-ARV & postpartum maternal triple-ARV 0·98 (2·02) ·62 N/A - 1·60 (2·12) ·45 N/A N/A RCT Arm: Antepartum maternal Zidovudine & postpartum infant NVP 2·66 (2·89) ·36 N/A N/A 0·03 (2·95) ·99 N/A N/A RCT Arm: Antepartum maternal Zidovudine & postpartum maternal triple-ARV Ref· - N/A N/A Ref. - N/A N/A.",
+    "paper_id": "31122797"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "Detailed information about child feeding was completed by interviewer-administered questionnaires with mothers at 6 and 14 months. Breastfeeding was assessed by interviewer-administered questionnaires to mothers three times at ages 6 months, 14 months, and 2 years.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "Child cognition was assessed at 14 mo and 4 y using the Bayley Scales of Infant Development and the McCarthy Scales of Children's Abilities, respectively. The outcomes of interest, general cognitive index from McCarthy test and the mental development scale score from the Bayley test, were standardized to a mean of 100 corresponding to the mean of the raw scores, and standard deviation of 15.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline breastfeeding exposure",
+    "role": "treatment_definition",
+    "source": "Detailed information about child feeding was completed by interviewer-administered questionnaires with mothers at 6 and 14 months. Breastfeeding was assessed by interviewer-administered questionnaires to mothers three times at ages 6 months, 14 months, and 2 years.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "mental development scale score",
+    "role": "outcome_definition",
+    "source": "For the present study, the main outcome was the score in the mental development scale consisting in 163 items that assess age-appropriate cognitive development in areas such as performance ability, memory, and first verbal learning. The outcomes of interest, general cognitive index from McCarthy test and the mental development scale score from the Bayley test, were standardized to a mean of 100 corresponding to the mean of the raw scores, and standard deviation of 15.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "general cognitive index",
+    "role": "outcome_definition",
+    "source": "Two certified psychologists performed the neuropsychological testing of the children at age 4 years measuring cognitive functioning with the Spanish version of the McCarthy Scales of Children's Abilities (MCSA), consisting of 5 sub-scales assessing several cognitive domains (verbal, perceptual-performance, quantitative, memory, and motor) and a general cognitive index. For the present study score in the general cognitive index was used as the main outcome.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Final multivariate models were adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home. All models are adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "Final multivariate models were adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home. All models are adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline psychologist",
+    "role": "covariate",
+    "source": "Final multivariate models were adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home. All models are adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline neuropsychological test quality",
+    "role": "covariate",
+    "source": "Final multivariate models were adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home. All models are adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline maternal education",
+    "role": "covariate",
+    "source": "Final multivariate models were adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home. All models are adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline breastfeeding exposure",
+    "role": "covariate",
+    "source": "Final multivariate models were adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home. We tested interactions between child's genetic variants and breastfeeding, as well as, between LC-PUFA levels and n-3/n-6 ratios in colostrum.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline household gas stove use",
+    "role": "covariate",
+    "source": "Final multivariate models were adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home. All models are adjusted for sex, child age (days), psychologist, quality of neuropsychological test, maternal education, breastfeeding, and use of gas stove at home.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline maternal age",
+    "role": "covariate",
+    "source": "For associations between LC-PUFA and maternal genotype, unadjusted results are reported since incorporating potential confounders in multivariable linear models including maternal age, body mass index, smoking habits, and maternal diet intake of fish, seafood, meat and egg intakes measured by a 101-item validated food frequency questionnaire during pregnancy did not meet criteria for confounding (change-in-estimate ≥5%), and finally were excluded for parsimony.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline BMI",
+    "role": "covariate",
+    "source": "For associations between LC-PUFA and maternal genotype, unadjusted results are reported since incorporating potential confounders in multivariable linear models including maternal age, body mass index, smoking habits, and maternal diet intake of fish, seafood, meat and egg intakes measured by a 101-item validated food frequency questionnaire during pregnancy did not meet criteria for confounding (change-in-estimate ≥5%), and finally were excluded for parsimony.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline smoking",
+    "role": "covariate",
+    "source": "For associations between LC-PUFA and maternal genotype, unadjusted results are reported since incorporating potential confounders in multivariable linear models including maternal age, body mass index, smoking habits, and maternal diet intake of fish, seafood, meat and egg intakes measured by a 101-item validated food frequency questionnaire during pregnancy did not meet criteria for confounding (change-in-estimate ≥5%), and finally were excluded for parsimony.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline maternal fish intake",
+    "role": "covariate",
+    "source": "For associations between LC-PUFA and maternal genotype, unadjusted results are reported since incorporating potential confounders in multivariable linear models including maternal age, body mass index, smoking habits, and maternal diet intake of fish, seafood, meat and egg intakes measured by a 101-item validated food frequency questionnaire during pregnancy did not meet criteria for confounding (change-in-estimate ≥5%), and finally were excluded for parsimony.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline maternal seafood intake",
+    "role": "covariate",
+    "source": "For associations between LC-PUFA and maternal genotype, unadjusted results are reported since incorporating potential confounders in multivariable linear models including maternal age, body mass index, smoking habits, and maternal diet intake of fish, seafood, meat and egg intakes measured by a 101-item validated food frequency questionnaire during pregnancy did not meet criteria for confounding (change-in-estimate ≥5%), and finally were excluded for parsimony.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline maternal meat intake",
+    "role": "covariate",
+    "source": "For associations between LC-PUFA and maternal genotype, unadjusted results are reported since incorporating potential confounders in multivariable linear models including maternal age, body mass index, smoking habits, and maternal diet intake of fish, seafood, meat and egg intakes measured by a 101-item validated food frequency questionnaire during pregnancy did not meet criteria for confounding (change-in-estimate ≥5%), and finally were excluded for parsimony.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline maternal egg intake",
+    "role": "covariate",
+    "source": "For associations between LC-PUFA and maternal genotype, unadjusted results are reported since incorporating potential confounders in multivariable linear models including maternal age, body mass index, smoking habits, and maternal diet intake of fish, seafood, meat and egg intakes measured by a 101-item validated food frequency questionnaire during pregnancy did not meet criteria for confounding (change-in-estimate ≥5%), and finally were excluded for parsimony.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "child genetic variant",
+    "role": "covariate",
+    "source": "We tested interactions between child's genetic variants and breastfeeding, as well as, between LC-PUFA levels and n-3/n-6 ratios in colostrum. Linear models were also used to assess whether children's genetic variants modified the effects of breastfeeding behaviors on cognitive test scores, adjusting for other covariables.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline long-chain polyunsaturated fatty acid level",
+    "role": "covariate",
+    "source": "We tested interactions between child's genetic variants and breastfeeding, as well as, between LC-PUFA levels and n-3/n-6 ratios in colostrum. Similarly, linear models were used to assess whether children's genetic variants modified the effects of colostrum LC-PUFA profiles on cognitive scores.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline colostrum n-3 to n-6 ratio",
+    "role": "covariate",
+    "source": "We tested interactions between child's genetic variants and breastfeeding, as well as, between LC-PUFA levels and n-3/n-6 ratios in colostrum. For these analyses, selected single LC-PUFA and n-3/n-6 ratios were dichotomized as close as possible to p = 0.50, and analyses were restricted to breastfed children.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline school trimester at testing",
+    "role": "covariate",
+    "source": "Bars represent standard error. 1Adjusted for sex, school trimester at testing, maternal social class, maternal education, maternal smoking and alcohol consumption in pregnancy, indoor nitrogen dioxide (NO2) levels.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline maternal social class",
+    "role": "covariate",
+    "source": "Bars represent standard error. 1Adjusted for sex, school trimester at testing, maternal social class, maternal education, maternal smoking and alcohol consumption in pregnancy, indoor nitrogen dioxide (NO2) levels.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline maternal smoking",
+    "role": "covariate",
+    "source": "Bars represent standard error. 1Adjusted for sex, school trimester at testing, maternal social class, maternal education, maternal smoking and alcohol consumption in pregnancy, indoor nitrogen dioxide (NO2) levels.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline alcohol consumption",
+    "role": "covariate",
+    "source": "Bars represent standard error. 1Adjusted for sex, school trimester at testing, maternal social class, maternal education, maternal smoking and alcohol consumption in pregnancy, indoor nitrogen dioxide (NO2) levels.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "baseline indoor nitrogen dioxide level",
+    "role": "covariate",
+    "source": "Bars represent standard error. 1Adjusted for sex, school trimester at testing, maternal social class, maternal education, maternal smoking and alcohol consumption in pregnancy, indoor nitrogen dioxide (NO2) levels.",
+    "paper_id": "21383846"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "For breastfeeding duration, heterogeneity across the four sites with data was also present (p for interaction <0.001).",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "The overall lack of association between breastfeeding and schooling indicators is in contrast to consistent findings that performance in intelligence tests is positively associated with breastfeeding, both in observational and randomized studies [6] , [8] , [9] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline youth",
+    "role": "selection_variable",
+    "source": "All cohorts were population-based and recruited during gestation or at delivery.",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline breastfeeding duration",
+    "role": "treatment_definition",
+    "source": "Three measures of infant feeding patterns are common across multiple cohorts and are used in the present analysis: (I) whether the subject was ever breastfed; (II) total duration of breastfeeding (not available for India); and (III) age at introduction of complementary foods (not available for Guatemala).",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Table 2  Selected characteristics of participants included in the analyses, by study site * .       Brazil  Guatemala  India  Philippines  South Africa      Gender    Male  52.1%  49.2%  58.0%  53.1%  48.1%",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "Table 2  Selected characteristics of participants included in the analyses, by study site * .       Brazil  Guatemala  India  Philippines  South Africa      Gender    Male  52.1%  49.2%  58.0%  53.1%  48.1%    Age at follow-up, y *  22.7±0.4  30.2±2.4  29.2±1.3  21.2±0.9  17.7±0.3",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "birth weight",
+    "role": "covariate",
+    "source": "Age at follow up, sex, maternal age, smoking during pregnancy, birthweight and socioeconomic position at birth were included as potential confounding variables.",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "small for gestational age",
+    "role": "covariate",
+    "source": "Table 2  Selected characteristics of participants included in the analyses, by study site * .       Brazil  Guatemala  India  Philippines  South Africa      Gender    Male  52.1%  49.2%  58.0%  53.1%  48.1%    Age at follow-up, y *  22.7±0.4  30.2±2.4  29.2±1.3  21.2±0.9  17.7±0.3    Birthweight (g)    <2500  7.2%  8.9%  23.5%  9.8%  11.0%    2500–2999  23.7%  31.6%  45.9%  35.1%  29.4%    3000–3499  37.6%  38.7%  25.5%  41.2%  40.1%    3500–3999  25.7%  17.0%  4.6%  12.7%  17.4%    ≥4000  5.9%  3.8%  0.6%  1.2%  2.2%    Small for gestational age  14.4%  29.1%  42.2%  23.5%  14.7%",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline social deprivation",
+    "role": "covariate",
+    "source": "Table 2  Selected characteristics of participants included in the analyses, by study site * .       Brazil  Guatemala  India  Philippines  South Africa      Gender    Male  52.1%  49.2%  58.0%  53.1%  48.1%    Age at follow-up, y *  22.7±0.4  30.2±2.4  29.2±1.3  21.2±0.9  17.7±0.3    Birthweight (g)    <2500  7.2%  8.9%  23.5%  9.8%  11.0%    2500–2999  23.7%  31.6%  45.9%  35.1%  29.4%    3000–3499  37.6%  38.7%  25.5%  41.2%  40.1%    3500–3999  25.7%  17.0%  4.6%  12.7%  17.4%    ≥4000  5.9%  3.8%  0.6%  1.2%  2.2%    Small for gestational age  14.4%  29.1%  42.2%  23.5%  14.7%    Socioeconomic status categories    1 (poorest)  20.1%  24.0%  2.0%  22.8%  25.9%    2  50.2%  21.8%  10.8%  17.3%  20.1%    3  18.3%  20.8%  22.0%  20.1%  26.2%    4  5.7%  17.8%  49.1%  20.4%  17.9%    5 (least poor)  5.7%  15.6%  16.2%  19.3%  10.0%",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Age at follow up, sex, maternal age, smoking during pregnancy, birthweight and socioeconomic position at birth were included as potential confounding variables.",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline maternal age",
+    "role": "covariate",
+    "source": "Age at follow up, sex, maternal age, smoking during pregnancy, birthweight and socioeconomic position at birth were included as potential confounding variables.",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline smoking during pregnancy",
+    "role": "covariate",
+    "source": "Age at follow up, sex, maternal age, smoking during pregnancy, birthweight and socioeconomic position at birth were included as potential confounding variables.",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline social deprivation",
+    "role": "covariate",
+    "source": "Age at follow up, sex, maternal age, smoking during pregnancy, birthweight and socioeconomic position at birth were included as potential confounding variables.",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline ethnicity",
+    "role": "covariate",
+    "source": "In Brazil and South Africa we also adjusted for self-reported skin color.",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline urbanicity",
+    "role": "covariate",
+    "source": "At cohort recruitment, the India, Brazil and South Africa cohorts were all urban and the Guatemalan cohort was all rural; in the mixed urban/rural Philippines cohort we controlled for urbanicity [21] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline maternal schooling",
+    "role": "covariate",
+    "source": "Table 4  Proportion of children breastfed at 6 months according to confounding variables, by study site.       Brazil  Guatemala  India  Philippines  South Africa      Maternal schooling  <0.001#  0.02 *   <0.001 *  0.30#    None  37.6%  98.8%  N.A.  94.9%  46.2%    1–5 years  25.0%  95.9%   89.2%  68.0%    6–11 years  20.5%  94.1%   77.3%  58.1%    ≥12 years  30.9%    41.2%  58.8%",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline maternal social deprivation",
+    "role": "covariate",
+    "source": "@ Adjusted for maternal socioeconomic status, maternal schooling, skin color (in Brazil and South Africa), age, smoking during pregnancy, birthweight, subject's age, sex, and urbanicity (in the Philippines).",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "@ Adjusted for maternal socioeconomic status, maternal schooling, skin color (in Brazil and South Africa), age, smoking during pregnancy, birthweight, subject's age, sex, and urbanicity (in the Philippines).",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "@ Adjusted for maternal socioeconomic status, maternal schooling, skin color (in Brazil and South Africa), age, smoking during pregnancy, birthweight, subject's age, sex, and urbanicity (in the Philippines).",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline paternal presence in home",
+    "role": "covariate",
+    "source": "To further address the issue of residual confounding we reanalyzed the data from the Philippines, including 11 additional confounders that were not included in the present analyses because they were not available from all sites (paternal presence in home, parity, alcohol during pregnancy, preterm status of child, mother reads, number of baths/week, dietary variety at age 2 years, household income, non-income-producing assets, electricity in home, and environmental hygiene score) [7] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline parity",
+    "role": "covariate",
+    "source": "To further address the issue of residual confounding we reanalyzed the data from the Philippines, including 11 additional confounders that were not included in the present analyses because they were not available from all sites (paternal presence in home, parity, alcohol during pregnancy, preterm status of child, mother reads, number of baths/week, dietary variety at age 2 years, household income, non-income-producing assets, electricity in home, and environmental hygiene score) [7] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline alcohol during pregnancy",
+    "role": "covariate",
+    "source": "To further address the issue of residual confounding we reanalyzed the data from the Philippines, including 11 additional confounders that were not included in the present analyses because they were not available from all sites (paternal presence in home, parity, alcohol during pregnancy, preterm status of child, mother reads, number of baths/week, dietary variety at age 2 years, household income, non-income-producing assets, electricity in home, and environmental hygiene score) [7] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "preterm birth",
+    "role": "covariate",
+    "source": "To further address the issue of residual confounding we reanalyzed the data from the Philippines, including 11 additional confounders that were not included in the present analyses because they were not available from all sites (paternal presence in home, parity, alcohol during pregnancy, preterm status of child, mother reads, number of baths/week, dietary variety at age 2 years, household income, non-income-producing assets, electricity in home, and environmental hygiene score) [7] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline maternal reading",
+    "role": "covariate",
+    "source": "To further address the issue of residual confounding we reanalyzed the data from the Philippines, including 11 additional confounders that were not included in the present analyses because they were not available from all sites (paternal presence in home, parity, alcohol during pregnancy, preterm status of child, mother reads, number of baths/week, dietary variety at age 2 years, household income, non-income-producing assets, electricity in home, and environmental hygiene score) [7] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline bathing frequency",
+    "role": "covariate",
+    "source": "To further address the issue of residual confounding we reanalyzed the data from the Philippines, including 11 additional confounders that were not included in the present analyses because they were not available from all sites (paternal presence in home, parity, alcohol during pregnancy, preterm status of child, mother reads, number of baths/week, dietary variety at age 2 years, household income, non-income-producing assets, electricity in home, and environmental hygiene score) [7] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline dietary variety",
+    "role": "covariate",
+    "source": "To further address the issue of residual confounding we reanalyzed the data from the Philippines, including 11 additional confounders that were not included in the present analyses because they were not available from all sites (paternal presence in home, parity, alcohol during pregnancy, preterm status of child, mother reads, number of baths/week, dietary variety at age 2 years, household income, non-income-producing assets, electricity in home, and environmental hygiene score) [7] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline household income",
+    "role": "covariate",
+    "source": "To further address the issue of residual confounding we reanalyzed the data from the Philippines, including 11 additional confounders that were not included in the present analyses because they were not available from all sites (paternal presence in home, parity, alcohol during pregnancy, preterm status of child, mother reads, number of baths/week, dietary variety at age 2 years, household income, non-income-producing assets, electricity in home, and environmental hygiene score) [7] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline household asset",
+    "role": "covariate",
+    "source": "To further address the issue of residual confounding we reanalyzed the data from the Philippines, including 11 additional confounders that were not included in the present analyses because they were not available from all sites (paternal presence in home, parity, alcohol during pregnancy, preterm status of child, mother reads, number of baths/week, dietary variety at age 2 years, household income, non-income-producing assets, electricity in home, and environmental hygiene score) [7] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline household electricity",
+    "role": "covariate",
+    "source": "To further address the issue of residual confounding we reanalyzed the data from the Philippines, including 11 additional confounders that were not included in the present analyses because they were not available from all sites (paternal presence in home, parity, alcohol during pregnancy, preterm status of child, mother reads, number of baths/week, dietary variety at age 2 years, household income, non-income-producing assets, electricity in home, and environmental hygiene score) [7] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline environmental hygiene score",
+    "role": "covariate",
+    "source": "To further address the issue of residual confounding we reanalyzed the data from the Philippines, including 11 additional confounders that were not included in the present analyses because they were not available from all sites (paternal presence in home, parity, alcohol during pregnancy, preterm status of child, mother reads, number of baths/week, dietary variety at age 2 years, household income, non-income-producing assets, electricity in home, and environmental hygiene score) [7] .",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "baseline maternal employment",
+    "role": "covariate",
+    "source": "It could also be suggested that maternal leave and maternal employment could confound the association between breastfeeding duration and schooling. Because achieved schooling was independent of maternal employment, in the two sites with information on this variable, residual confounding due to maternal employment is unlikely.",
+    "paper_id": "23977075"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "Our current study was prompted by two factors, the now likely causal relationship between breast feeding and cognition and the previous observation that cognitive scores in preterms are related to head circumference and brain size measured by quantitative volumetric analysis of MRI scans.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "Our current study was prompted by two factors, the now likely causal relationship between breast feeding and cognition and the previous observation that cognitive scores in preterms are related to head circumference and brain size measured by quantitative volumetric analysis of MRI scans.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline maternal breast milk percentage of total enteral intake",
+    "role": "treatment_definition",
+    "source": "The volumes of all enteral intakes were recorded daily (parenteral nutrition was not included) and the expressed maternal breast milk component converted to a percentage (%EBM) of the infant’s total intake.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "verbal IQ",
+    "role": "outcome_definition",
+    "source": "Verbal IQ (VIQ), Performance IQ (PIQ) and Full Scale IQ (FSIQ) scores were calculated.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "performance IQ",
+    "role": "outcome_definition",
+    "source": "Verbal IQ (VIQ), Performance IQ (PIQ) and Full Scale IQ (FSIQ) scores were calculated.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "full-scale IQ",
+    "role": "outcome_definition",
+    "source": "Verbal IQ (VIQ), Performance IQ (PIQ) and Full Scale IQ (FSIQ) scores were calculated.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "gestational age at birth",
+    "role": "selection_variable",
+    "source": "In order to make interpretation of the diet-brain relationships as straightforward as possible, we chose to include those who had been born at 30wk GA or less and who had been considered neurologically normal, by history and examination, when seen at 7.5-8 years, making them an atypical group.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline neurological status",
+    "role": "selection_variable",
+    "source": "In order to make interpretation of the diet-brain relationships as straightforward as possible, we chose to include those who had been born at 30wk GA or less and who had been considered neurologically normal, by history and examination, when seen at 7.5-8 years, making them an atypical group.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "gestational age at birth",
+    "role": "covariate",
+    "source": "In all analyses involving neural measurements from MRI scans, we added age at test/scan and GA as additional covariates since brain development takes place over the age range during which our adolescents were scanned and because ‘baseline’ brain structure at birth is related to GA.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "small for gestational age",
+    "role": "covariate",
+    "source": "Total group(n=50)\tMales(n=26)\tFemales(n=24)\t \tPerinatal data\t\t\t\t \tGestational age (wks)\t28.8(1.1)\t28.9(0.8)\t28.8(1.3)\t \t% Small for gestational age\t16%\t19%\t13%\t \tBirthweight (g)\t1230(244)\t1215(201)\t1245(287)\t \tApgar score at 5 minutes\t7.7(2.2)\t7.3(2.2)\t8.2(2.2)\t \tExpressed breast milk data\t\t\t\t \t%EBM\t62.2(36.1)\t64.2(37.6)\t60.0(35.0)",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "birth weight",
+    "role": "covariate",
+    "source": "Total group(n=50)\tMales(n=26)\tFemales(n=24)\t \tPerinatal data\t\t\t\t \tGestational age (wks)\t28.8(1.1)\t28.9(0.8)\t28.8(1.3)\t \t% Small for gestational age\t16%\t19%\t13%\t \tBirthweight (g)\t1230(244)\t1215(201)\t1245(287)\t \tApgar score at 5 minutes\t7.7(2.2)\t7.3(2.2)\t8.2(2.2)\t \tExpressed breast milk data\t\t\t\t \t%EBM\t62.2(36.1)\t64.2(37.6)\t60.0(35.0)",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "Apgar score at 5 minute",
+    "role": "covariate",
+    "source": "Total group(n=50)\tMales(n=26)\tFemales(n=24)\t \tPerinatal data\t\t\t\t \tGestational age (wks)\t28.8(1.1)\t28.9(0.8)\t28.8(1.3)\t \t% Small for gestational age\t16%\t19%\t13%\t \tBirthweight (g)\t1230(244)\t1215(201)\t1245(287)\t \tApgar score at 5 minutes\t7.7(2.2)\t7.3(2.2)\t8.2(2.2)\t \tExpressed breast milk data\t\t\t\t \t%EBM\t62.2(36.1)\t64.2(37.6)\t60.0(35.0)",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline hospitalisation duration",
+    "role": "covariate",
+    "source": "Median(quartiles/frequencies)\tRange\t \tLength of hospitalisation (days)\t39.5\t4 to 92\t \tRespiration\t\t\t \tDays of ventilation (quartiles)\t2 (0,2,5)\t0 to 42\t \tFrequency of pneumonia\t1/50\t\t \tFeeding\t\t\t \tDays to reach 150ml/kg/day for enteralfeeds (quartiles)\t10 (7,10,18)\t5 to 57\t \tDays to regain birthweight (quartiles)\t17 (12,17,23)\t5 to 42\t \tInfection\t\t\t \tFrequency of infections/positive bloodculture\t2/50\t\t \tFrequency of NEC\t0/50\t\t \tNeurological status at 18mths\t\t\t \tNormal\t44\t\t \tEquivocal\t5(1 value missing)",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline respiration",
+    "role": "covariate",
+    "source": "Median(quartiles/frequencies)\tRange\t \tLength of hospitalisation (days)\t39.5\t4 to 92\t \tRespiration\t\t\t \tDays of ventilation (quartiles)\t2 (0,2,5)\t0 to 42\t \tFrequency of pneumonia\t1/50\t\t \tFeeding\t\t\t \tDays to reach 150ml/kg/day for enteralfeeds (quartiles)\t10 (7,10,18)\t5 to 57\t \tDays to regain birthweight (quartiles)\t17 (12,17,23)\t5 to 42\t \tInfection\t\t\t \tFrequency of infections/positive bloodculture\t2/50\t\t \tFrequency of NEC\t0/50\t\t \tNeurological status at 18mths\t\t\t \tNormal\t44\t\t \tEquivocal\t5(1 value missing)",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline feeding",
+    "role": "covariate",
+    "source": "Median(quartiles/frequencies)\tRange\t \tLength of hospitalisation (days)\t39.5\t4 to 92\t \tRespiration\t\t\t \tDays of ventilation (quartiles)\t2 (0,2,5)\t0 to 42\t \tFrequency of pneumonia\t1/50\t\t \tFeeding\t\t\t \tDays to reach 150ml/kg/day for enteralfeeds (quartiles)\t10 (7,10,18)\t5 to 57\t \tDays to regain birthweight (quartiles)\t17 (12,17,23)\t5 to 42\t \tInfection\t\t\t \tFrequency of infections/positive bloodculture\t2/50\t\t \tFrequency of NEC\t0/50\t\t \tNeurological status at 18mths\t\t\t \tNormal\t44\t\t \tEquivocal\t5(1 value missing)",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline infection",
+    "role": "covariate",
+    "source": "Median(quartiles/frequencies)\tRange\t \tLength of hospitalisation (days)\t39.5\t4 to 92\t \tRespiration\t\t\t \tDays of ventilation (quartiles)\t2 (0,2,5)\t0 to 42\t \tFrequency of pneumonia\t1/50\t\t \tFeeding\t\t\t \tDays to reach 150ml/kg/day for enteralfeeds (quartiles)\t10 (7,10,18)\t5 to 57\t \tDays to regain birthweight (quartiles)\t17 (12,17,23)\t5 to 42\t \tInfection\t\t\t \tFrequency of infections/positive bloodculture\t2/50\t\t \tFrequency of NEC\t0/50\t\t \tNeurological status at 18mths\t\t\t \tNormal\t44\t\t \tEquivocal\t5(1 value missing)",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline neurological status at 18 month",
+    "role": "covariate",
+    "source": "Median(quartiles/frequencies)\tRange\t \tLength of hospitalisation (days)\t39.5\t4 to 92\t \tRespiration\t\t\t \tDays of ventilation (quartiles)\t2 (0,2,5)\t0 to 42\t \tFrequency of pneumonia\t1/50\t\t \tFeeding\t\t\t \tDays to reach 150ml/kg/day for enteralfeeds (quartiles)\t10 (7,10,18)\t5 to 57\t \tDays to regain birthweight (quartiles)\t17 (12,17,23)\t5 to 42\t \tInfection\t\t\t \tFrequency of infections/positive bloodculture\t2/50\t\t \tFrequency of NEC\t0/50\t\t \tNeurological status at 18mths\t\t\t \tNormal\t44\t\t \tEquivocal\t5(1 value missing)",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline maternal education",
+    "role": "covariate",
+    "source": "Nevertheless, to reduce any residual impact, both maternal education and social class were covaried in all subsequent analyses.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline social class",
+    "role": "covariate",
+    "source": "Nevertheless, to reduce any residual impact, both maternal education and social class were covaried in all subsequent analyses.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "In all analyses involving neural measurements from MRI scans, we added age at test/scan and GA as additional covariates since brain development takes place over the age range during which our adolescents were scanned and because ‘baseline’ brain structure at birth is related to GA.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline time to achieve enteral feeding volume",
+    "role": "covariate",
+    "source": "We then carried out regression analyses for the three IQ scores with the following predictors: maternal education, social class, %EBM, number of infections, number of days to achieve enteral feeds of 150ml/kg/day, and days of ventilation.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline ventilation duration",
+    "role": "covariate",
+    "source": "We then carried out regression analyses for the three IQ scores with the following predictors: maternal education, social class, %EBM, number of infections, number of days to achieve enteral feeds of 150ml/kg/day, and days of ventilation.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "baseline positive blood culture infection count",
+    "role": "covariate",
+    "source": "We then carried out regression analyses for the three IQ scores with the following predictors: maternal education, social class, %EBM, number of infections, number of days to achieve enteral feeds of 150ml/kg/day, and days of ventilation.",
+    "paper_id": "20035247"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "Breastfeeding was assessed in a questionnaire send to mothers 2 years after the twins were born.",
+    "paper_id": "19653092"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "Cognitive abilities in the twins were assessed with the Dutch CITO-elementary test (Eindtoets Basisonderwijs).",
+    "paper_id": "19653092"
+  },
+  {
+    "variable": "baseline twin zygosity",
+    "role": "selection_variable",
+    "source": "All offspring consisted of 12-year old mono- or dizygotic twins and this made it possible to study the effect of breastfeeding on mean cognition scores as well as the moderating effects of breastfeeding on the heritability of variation in cognition.",
+    "paper_id": "19653092"
+  },
+  {
+    "variable": "baseline breastfeeding status",
+    "role": "treatment_definition",
+    "source": "Breastfeeding was assessed in a questionnaire send to mothers 2 years after the twins were born. Mothers were asked about breastfeeding separately for the oldest and the youngest twin. There were six answer categories; no, less than 2 weeks, 2–6 weeks, 6 weeks to 3 months, 3–6 months, and more then 6 months. A dichotomies variable was created in which ‘no’ and ‘less than 2 weeks’ were categorized as ‘0’ and the remaining categories as ‘1’.",
+    "paper_id": "19653092"
+  },
+  {
+    "variable": "CITO-elementary test result",
+    "role": "outcome_definition",
+    "source": "Cognitive abilities in the twins were assessed with the Dutch CITO-elementary test (Eindtoets Basisonderwijs). The CITO consists of 240 multiple-choice items assessing four different intellectual skills: Language, Mathematics, Information Processing, and World Orientation. Together the performance scales result in a standardized score between 501 and 550.",
+    "paper_id": "19653092"
+  },
+  {
+    "variable": "baseline maternal educational level",
+    "role": "covariate",
+    "source": "Maternal educational level was assessed when the twins were 3, 7, and 10 years. Educational level was measured on a 13-point scale, ranging from primary education to postdoctoral education the original variable was recoded into three levels (low, middle and high).",
+    "paper_id": "19653092"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "A significant effect of sex on mean levels of cognitive abilities was found (P = .03). Boys (mean = 537.94) score on average higher than girls (mean = 536.99). To account for this effect sex was included as a covariate (definition variable coded as 0 for boys and 1 for girls) in the remaining analyses.",
+    "paper_id": "19653092"
+  },
+  {
+    "variable": "birth order",
+    "role": "covariate",
+    "source": "There was no effect of birth order (P = .73) and zygosity (P = .63) on the means, indicating that first and second born twins score on average similar on the CITO and that there was no difference in mean score for MZ versus DZ twins.",
+    "paper_id": "19653092"
+  },
+  {
+    "variable": "zygosity",
+    "role": "covariate",
+    "source": "There was no effect of birth order (P = .73) and zygosity (P = .63) on the means, indicating that first and second born twins score on average similar on the CITO and that there was no difference in mean score for MZ versus DZ twins.",
+    "paper_id": "19653092"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "However, we also performed sensitivity analyses using different cutoffs of exclusive breastfeeding duration.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "In the present study, we examine whether the beneficial effects of breastfeeding we have observed at age 6.5 years persist at age 16 years in both verbal and nonverbal domains of neurocognitive function, using a computerized neurocognition assessment battery to overcome these limitations.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline singleton birth health status",
+    "role": "selection_variable",
+    "source": "A total of 17,046 infants, who were healthy singletons born at ≥37 completed weeks of gestation with birth weight ≥2500 g and 5-minute Apgar score ≥5 and whose mothers expressed an intention to breastfeed on admission to the postpartum ward, were recruited during their postpartum stay between June 1996 and December 1997.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "gestational age",
+    "role": "selection_variable",
+    "source": "A total of 17,046 infants, who were healthy singletons born at ≥37 completed weeks of gestation with birth weight ≥2500 g and 5-minute Apgar score ≥5 and whose mothers expressed an intention to breastfeed on admission to the postpartum ward, were recruited during their postpartum stay between June 1996 and December 1997.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "birth weight",
+    "role": "selection_variable",
+    "source": "A total of 17,046 infants, who were healthy singletons born at ≥37 completed weeks of gestation with birth weight ≥2500 g and 5-minute Apgar score ≥5 and whose mothers expressed an intention to breastfeed on admission to the postpartum ward, were recruited during their postpartum stay between June 1996 and December 1997.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "5-minute Apgar score",
+    "role": "selection_variable",
+    "source": "A total of 17,046 infants, who were healthy singletons born at ≥37 completed weeks of gestation with birth weight ≥2500 g and 5-minute Apgar score ≥5 and whose mothers expressed an intention to breastfeed on admission to the postpartum ward, were recruited during their postpartum stay between June 1996 and December 1997.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline maternal intention for breastfeeding",
+    "role": "selection_variable",
+    "source": "A total of 17,046 infants, who were healthy singletons born at ≥37 completed weeks of gestation with birth weight ≥2500 g and 5-minute Apgar score ≥5 and whose mothers expressed an intention to breastfeed on admission to the postpartum ward, were recruited during their postpartum stay between June 1996 and December 1997.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline exclusive breastfeeding",
+    "role": "treatment_definition",
+    "source": "Both the IV and as-fed analyses were based on exclusive breastfeeding ≥3 versus <3 months because the intervention was to promote both exclusivity and duration of breastfeeding, and we observed the largest contrast in exclusive breastfeeding ≥3 versus <3 months between the two randomized groups.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline any breastfeeding",
+    "role": "treatment_definition",
+    "source": "Consistent results—slightly higher verbal function scores in children breastfed but no statistical support for differences in other domain and global scores—were observed when we analyzed the number of months of exclusive breastfeeding (3.0 [95% CI 0.8–5.2] points higher verbal function) or any breastfeeding for ≥6 months (9.4 [95% CI 2.8–16.0] points higher verbal function than breastfeeding <6 months) as breastfeeding exposure in IV analysis.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "memory",
+    "role": "outcome_definition",
+    "source": "Standardized scores that measure similar cognitive functions were averaged to produce 7 “index scores” of different domains—memory, executive function, visual–spatial perception, verbal function, attention, information processing, and fine motor skills.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "executive function",
+    "role": "outcome_definition",
+    "source": "Standardized scores that measure similar cognitive functions were averaged to produce 7 “index scores” of different domains—memory, executive function, visual–spatial perception, verbal function, attention, information processing, and fine motor skills.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "visual-spatial perception",
+    "role": "outcome_definition",
+    "source": "Standardized scores that measure similar cognitive functions were averaged to produce 7 “index scores” of different domains—memory, executive function, visual–spatial perception, verbal function, attention, information processing, and fine motor skills.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "verbal function",
+    "role": "outcome_definition",
+    "source": "Standardized scores that measure similar cognitive functions were averaged to produce 7 “index scores” of different domains—memory, executive function, visual–spatial perception, verbal function, attention, information processing, and fine motor skills.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "attention",
+    "role": "outcome_definition",
+    "source": "Standardized scores that measure similar cognitive functions were averaged to produce 7 “index scores” of different domains—memory, executive function, visual–spatial perception, verbal function, attention, information processing, and fine motor skills.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "information processing",
+    "role": "outcome_definition",
+    "source": "Standardized scores that measure similar cognitive functions were averaged to produce 7 “index scores” of different domains—memory, executive function, visual–spatial perception, verbal function, attention, information processing, and fine motor skills.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "fine motor skill",
+    "role": "outcome_definition",
+    "source": "Standardized scores that measure similar cognitive functions were averaged to produce 7 “index scores” of different domains—memory, executive function, visual–spatial perception, verbal function, attention, information processing, and fine motor skills.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Those adjusted variables were age at follow-up, sex, sex- and gestational age-standardized birth weight z-score, maternal age, maternal and paternal education and occupation, parental marital status at birth, maternal smoking during pregnancy, and birth order.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline birth weight z-score standardized for sex and gestational age",
+    "role": "covariate",
+    "source": "Those adjusted variables were age at follow-up, sex, sex- and gestational age-standardized birth weight z-score, maternal age, maternal and paternal education and occupation, parental marital status at birth, maternal smoking during pregnancy, and birth order.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline maternal age",
+    "role": "covariate",
+    "source": "Those adjusted variables were age at follow-up, sex, sex- and gestational age-standardized birth weight z-score, maternal age, maternal and paternal education and occupation, parental marital status at birth, maternal smoking during pregnancy, and birth order.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline maternal education",
+    "role": "covariate",
+    "source": "Those adjusted variables were age at follow-up, sex, sex- and gestational age-standardized birth weight z-score, maternal age, maternal and paternal education and occupation, parental marital status at birth, maternal smoking during pregnancy, and birth order.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline paternal education",
+    "role": "covariate",
+    "source": "Those adjusted variables were age at follow-up, sex, sex- and gestational age-standardized birth weight z-score, maternal age, maternal and paternal education and occupation, parental marital status at birth, maternal smoking during pregnancy, and birth order.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline maternal occupation",
+    "role": "covariate",
+    "source": "Those adjusted variables were age at follow-up, sex, sex- and gestational age-standardized birth weight z-score, maternal age, maternal and paternal education and occupation, parental marital status at birth, maternal smoking during pregnancy, and birth order.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline paternal occupation",
+    "role": "covariate",
+    "source": "Those adjusted variables were age at follow-up, sex, sex- and gestational age-standardized birth weight z-score, maternal age, maternal and paternal education and occupation, parental marital status at birth, maternal smoking during pregnancy, and birth order.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "parental marital status",
+    "role": "covariate",
+    "source": "Those adjusted variables were age at follow-up, sex, sex- and gestational age-standardized birth weight z-score, maternal age, maternal and paternal education and occupation, parental marital status at birth, maternal smoking during pregnancy, and birth order.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline maternal smoking",
+    "role": "covariate",
+    "source": "Those adjusted variables were age at follow-up, sex, sex- and gestational age-standardized birth weight z-score, maternal age, maternal and paternal education and occupation, parental marital status at birth, maternal smoking during pregnancy, and birth order.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "birth order",
+    "role": "covariate",
+    "source": "Those adjusted variables were age at follow-up, sex, sex- and gestational age-standardized birth weight z-score, maternal age, maternal and paternal education and occupation, parental marital status at birth, maternal smoking during pregnancy, and birth order.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "Those adjusted variables were age at follow-up, sex, sex- and gestational age-standardized birth weight z-score, maternal age, maternal and paternal education and occupation, parental marital status at birth, maternal smoking during pregnancy, and birth order.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline geographic region",
+    "role": "covariate",
+    "source": "We then further adjusted for stratum-level variables (geographic region and urban versus rural location) and individual-level characteristics that are known predictors of cognitive development to minimize imbalances in potential confounders between the two arms due to the relatively small number of clusters (31) in PROBIT ( S1 Text , p. 14).",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline urban-rural residence",
+    "role": "covariate",
+    "source": "We then further adjusted for stratum-level variables (geographic region and urban versus rural location) and individual-level characteristics that are known predictors of cognitive development to minimize imbalances in potential confounders between the two arms due to the relatively small number of clusters (31) in PROBIT ( S1 Text , p. 14).",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "gestational age",
+    "role": "covariate",
+    "source": "Gestational age, weeks",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "birth weight",
+    "role": "covariate",
+    "source": "Birthweight, mean (SD), g",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline younger sibling count",
+    "role": "covariate",
+    "source": "Younger siblings, measured at age 6.5 years **",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline exclusive breastfeeding duration",
+    "role": "covariate",
+    "source": "Duration of exclusive breastfeeding, months ***",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline any breastfeeding duration",
+    "role": "covariate",
+    "source": "Duration of any breastfeeding, months ****",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline residence location",
+    "role": "covariate",
+    "source": "Location of residence",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "* Baseline factors adjusted for include stratum-level variables, age at neurocognitive test, sex, maternal age, maternal and paternal education and occupation, maternal marital status, birthweight, and number of older siblings.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline maternal marital status",
+    "role": "covariate",
+    "source": "* Baseline factors adjusted for include stratum-level variables, age at neurocognitive test, sex, maternal age, maternal and paternal education and occupation, maternal marital status, birthweight, and number of older siblings.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline older sibling count",
+    "role": "covariate",
+    "source": "* Baseline factors adjusted for include stratum-level variables, age at neurocognitive test, sex, maternal age, maternal and paternal education and occupation, maternal marital status, birthweight, and number of older siblings.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "baseline participant knowledge of trial arm",
+    "role": "covariate",
+    "source": "Second, we estimated the associations stratified by the participants’ knowledge about their trial arm to examine whether their knowledge biased the cognitive performance.",
+    "paper_id": "29677187"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "We examined 514 children from the Mysore Parthenon birth cohort for whom breast-feeding duration (6 categories from <3 to ≥18 months) and age at introduction of complementary foods (4 categories from <4 to ≥6 months) were collected at the 1st, 2nd and 3rd year annual follow-up visits. All the children were initially breast-fed and the main breast-feeding exposure was total duration of breast-feeding in months.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "Several studies have suggested a beneficial effect of infant breast-feeding on childhood cognitive function. Our main objective was to examine whether duration of breast-feeding and age at introduction of complementary foods are related to cognitive performance in 9-10 year old school going children in South-India.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline major congenital anomaly",
+    "role": "selection_variable",
+    "source": "Excluding 7 still born babies, and 4 with major congenital anomalies, newborn anthropometry was performed on 663 babies as reported previously.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline major medical problem",
+    "role": "selection_variable",
+    "source": "Excluding 25 deaths and 8 with major medical problems 630 children were followed-up, with repeat anthropometry, annually till the age of 5 and every 6 months thereafter.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline breastfeeding data completeness",
+    "role": "selection_variable",
+    "source": "At one, two and three years of follow-up, information on infant feeding was obtained by asking mothers the same set of questions: How was the baby fed from birth (breast, bottle, breast+bottle or other)?; If breast-fed, was the baby still being breast-fed?; If no longer breast-fed, what was the age (months) at which breast-feeding stopped? The current analysis is restricted to 514 children (249-boys and 265-girls) with complete breast-feeding data and cognitive outcomes (Figure 1).",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline cognitive outcome completeness",
+    "role": "selection_variable",
+    "source": "At 9-10 years of age (September 2007-May 2008) children were invited for assessment of their cognitive function. The current analysis is restricted to 514 children (249-boys and 265-girls) with complete breast-feeding data and cognitive outcomes (Figure 1).",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "atlantis test result",
+    "role": "outcome_definition",
+    "source": "We examined 514 children from the Mysore Parthenon birth cohort for whom breast-feeding duration (6 categories from <3 to ≥18 months) and age at introduction of complementary foods (4 categories from <4 to ≥6 months) were collected at the 1st, 2nd and 3rd year annual follow-up visits. Their cognitive function was assessed at a mean age of 9.7 years using 3 core tests from the Kaufman Assessment Battery for children and additional tests measuring long-term retrieval/storage, attention and concentration, visuo-spatial and verbal abilities. They included 3 core tests from the Kaufman Assessment Battery for children-second edition, 2004 (KABC-II) and additional tests that underwent an extensive adaptation process to ensure their applicability in the local cultural context.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "word order test result",
+    "role": "outcome_definition",
+    "source": "We examined 514 children from the Mysore Parthenon birth cohort for whom breast-feeding duration (6 categories from <3 to ≥18 months) and age at introduction of complementary foods (4 categories from <4 to ≥6 months) were collected at the 1st, 2nd and 3rd year annual follow-up visits. Their cognitive function was assessed at a mean age of 9.7 years using 3 core tests from the Kaufman Assessment Battery for children and additional tests measuring long-term retrieval/storage, attention and concentration, visuo-spatial and verbal abilities. They included 3 core tests from the Kaufman Assessment Battery for children-second edition, 2004 (KABC-II) and additional tests that underwent an extensive adaptation process to ensure their applicability in the local cultural context.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "pattern reasoning test result",
+    "role": "outcome_definition",
+    "source": "We examined 514 children from the Mysore Parthenon birth cohort for whom breast-feeding duration (6 categories from <3 to ≥18 months) and age at introduction of complementary foods (4 categories from <4 to ≥6 months) were collected at the 1st, 2nd and 3rd year annual follow-up visits. Their cognitive function was assessed at a mean age of 9.7 years using 3 core tests from the Kaufman Assessment Battery for children and additional tests measuring long-term retrieval/storage, attention and concentration, visuo-spatial and verbal abilities. They included 3 core tests from the Kaufman Assessment Battery for children-second edition, 2004 (KABC-II) and additional tests that underwent an extensive adaptation process to ensure their applicability in the local cultural context.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "verbal fluency test result",
+    "role": "outcome_definition",
+    "source": "We examined 514 children from the Mysore Parthenon birth cohort for whom breast-feeding duration (6 categories from <3 to ≥18 months) and age at introduction of complementary foods (4 categories from <4 to ≥6 months) were collected at the 1st, 2nd and 3rd year annual follow-up visits. Their cognitive function was assessed at a mean age of 9.7 years using 3 core tests from the Kaufman Assessment Battery for children and additional tests measuring long-term retrieval/storage, attention and concentration, visuo-spatial and verbal abilities. They included 3 core tests from the Kaufman Assessment Battery for children-second edition, 2004 (KABC-II) and additional tests that underwent an extensive adaptation process to ensure their applicability in the local cultural context.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "kohs block design test result",
+    "role": "outcome_definition",
+    "source": "We examined 514 children from the Mysore Parthenon birth cohort for whom breast-feeding duration (6 categories from <3 to ≥18 months) and age at introduction of complementary foods (4 categories from <4 to ≥6 months) were collected at the 1st, 2nd and 3rd year annual follow-up visits. Their cognitive function was assessed at a mean age of 9.7 years using 3 core tests from the Kaufman Assessment Battery for children and additional tests measuring long-term retrieval/storage, attention and concentration, visuo-spatial and verbal abilities. They included 3 core tests from the Kaufman Assessment Battery for children-second edition, 2004 (KABC-II) and additional tests that underwent an extensive adaptation process to ensure their applicability in the local cultural context.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "coding test result",
+    "role": "outcome_definition",
+    "source": "We examined 514 children from the Mysore Parthenon birth cohort for whom breast-feeding duration (6 categories from <3 to ≥18 months) and age at introduction of complementary foods (4 categories from <4 to ≥6 months) were collected at the 1st, 2nd and 3rd year annual follow-up visits. Their cognitive function was assessed at a mean age of 9.7 years using 3 core tests from the Kaufman Assessment Battery for children and additional tests measuring long-term retrieval/storage, attention and concentration, visuo-spatial and verbal abilities. They included 3 core tests from the Kaufman Assessment Battery for children-second edition, 2004 (KABC-II) and additional tests that underwent an extensive adaptation process to ensure their applicability in the local cultural context.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline maternal characteristic",
+    "role": "covariate",
+    "source": "Characteristics of the study cohort. Maternal characteristics at recruitment in pregnancy: Mean(SD) Age (years) Parity (No (%)) – primipara – multipara Height (cm) BMI (kg/m2)*.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "birth measurement",
+    "role": "covariate",
+    "source": "Characteristics of the study cohort. Birth measurements: Mean(SD) Birthweight (kg) Gestational age (weeks) Preterm (No (%)).",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline measurement at cognitive testing",
+    "role": "covariate",
+    "source": "Characteristics of the study cohort. Measurements at the time of cognitive testing: Mean(SD) Age (years) Height (cm) BMI (kg/m2).",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline parental current socio-economic status",
+    "role": "covariate",
+    "source": "Characteristics of the study cohort. Parent’s current socio-economic status Standard of living index (score): Mean (SD).",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline maternal education",
+    "role": "covariate",
+    "source": "Characteristics of the study cohort. Maternal education (No (%)) a) <10 years of education b) 10 years of education c) >10 years of education. Earlier introduction of complementary foods was associated with higher children’s current BMI, family’s SES and maternal education.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline paternal education",
+    "role": "covariate",
+    "source": "Characteristics of the study cohort. Paternal education (No (%)) a) <10 years of education b) 10 years of education c) >10 years of education.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline residence",
+    "role": "covariate",
+    "source": "Characteristics of the study cohort. Residence (No (%)) a) Rural b) Urban. Approximately 74% of the families were from urban areas and 26% from rural areas.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline maternal age",
+    "role": "covariate",
+    "source": "There were no associations between longer duration of breast-feeding, or age of introduction of complementary foods, and cognitive function at 9-10 years, either unadjusted or after adjustment for age, sex, gestation, birth size, maternal age, parity, socio-economic status, parents’ attained schooling, and rural/urban residence. We considered the following as potential covariates and confounders: ‘maternal factors’ (maternal age, parity, BMI and height in pregnancy).",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline parity",
+    "role": "covariate",
+    "source": "There were no associations between longer duration of breast-feeding, or age of introduction of complementary foods, and cognitive function at 9-10 years, either unadjusted or after adjustment for age, sex, gestation, birth size, maternal age, parity, socio-economic status, parents’ attained schooling, and rural/urban residence. We considered the following as potential covariates and confounders: ‘maternal factors’ (maternal age, parity, BMI and height in pregnancy).",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline BMI",
+    "role": "covariate",
+    "source": "We considered the following as potential covariates and confounders: ‘maternal factors’ (maternal age, parity, BMI and height in pregnancy); ‘infant factors’(gender, gestational age at birth and birthweight); ‘child factors’(current age, BMI and height) and ‘parental factors’(parents’ school attainment, rural/urban residence and current SES, assessed using the Standard of Living Index (SLI) designed by National Family Health Survey-2 which derives a score based on type and size of the house, household sanitary facilities, source of water and power supply, cooking fuel used, ownership of house/property, land, livestock and household assets. Model 5 adjusted for model 4 parameters + child’s current body mass index and height.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline maternal height",
+    "role": "covariate",
+    "source": "We considered the following as potential covariates and confounders: ‘maternal factors’ (maternal age, parity, BMI and height in pregnancy).",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "We considered the following as potential covariates and confounders: ‘maternal factors’ (maternal age, parity, BMI and height in pregnancy); ‘infant factors’(gender, gestational age at birth and birthweight).",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "gestational age at birth",
+    "role": "covariate",
+    "source": "We considered the following as potential covariates and confounders: ‘maternal factors’ (maternal age, parity, BMI and height in pregnancy); ‘infant factors’(gender, gestational age at birth and birthweight).",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "birth weight",
+    "role": "covariate",
+    "source": "We considered the following as potential covariates and confounders: ‘maternal factors’ (maternal age, parity, BMI and height in pregnancy); ‘infant factors’(gender, gestational age at birth and birthweight). Strengths of the study were that in a large sample of children, we had a battery of cognitive function tests specifically adapted for, and validated in, a South Indian population and collected data on a variety of potential confounders including birthweight, gestational age, maternal age, parity, height and BMI at pregnancy, SES, parents’ education and rural/urban residence.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline current age",
+    "role": "covariate",
+    "source": "We considered the following as potential covariates and confounders: ‘child factors’(current age, BMI and height). Model1 adjusted for sex, gestation and child’s age at the time of study.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline height",
+    "role": "covariate",
+    "source": "We considered the following as potential covariates and confounders: ‘child factors’(current age, BMI and height). Model 5 adjusted for model 4 parameters + child’s current body mass index and height.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline parental education",
+    "role": "covariate",
+    "source": "We considered the following as potential covariates and confounders: ‘parental factors’(parents’ school attainment, rural/urban residence and current SES, assessed using the Standard of Living Index (SLI) designed by National Family Health Survey-2 which derives a score based on type and size of the house, household sanitary facilities, source of water and power supply, cooking fuel used, ownership of house/property, land, livestock and household assets. There were no associations between longer duration of breast-feeding, or age of introduction of complementary foods, and cognitive function at 9-10 years, either unadjusted or after adjustment for age, sex, gestation, birth size, maternal age, parity, socio-economic status, parents’ attained schooling, and rural/urban residence.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline residence",
+    "role": "covariate",
+    "source": "We considered the following as potential covariates and confounders: ‘parental factors’(parents’ school attainment, rural/urban residence and current SES, assessed using the Standard of Living Index (SLI) designed by National Family Health Survey-2 which derives a score based on type and size of the house, household sanitary facilities, source of water and power supply, cooking fuel used, ownership of house/property, land, livestock and household assets. There were no associations between longer duration of breast-feeding, or age of introduction of complementary foods, and cognitive function at 9-10 years, either unadjusted or after adjustment for age, sex, gestation, birth size, maternal age, parity, socio-economic status, parents’ attained schooling, and rural/urban residence.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline current socio-economic status",
+    "role": "covariate",
+    "source": "We considered the following as potential covariates and confounders: ‘parental factors’(parents’ school attainment, rural/urban residence and current SES, assessed using the Standard of Living Index (SLI) designed by National Family Health Survey-2 which derives a score based on type and size of the house, household sanitary facilities, source of water and power supply, cooking fuel used, ownership of house/property, land, livestock and household assets.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline standard of living index",
+    "role": "covariate",
+    "source": "We considered the following as potential covariates and confounders: ‘parental factors’(parents’ school attainment, rural/urban residence and current SES, assessed using the Standard of Living Index (SLI) designed by National Family Health Survey-2 which derives a score based on type and size of the house, household sanitary facilities, source of water and power supply, cooking fuel used, ownership of house/property, land, livestock and household assets. Model 2 adjusted for model 1 parameters + SLI, parent’s education.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "There were no associations between longer duration of breast-feeding, or age of introduction of complementary foods, and cognitive function at 9-10 years, either unadjusted or after adjustment for age, sex, gestation, birth size, maternal age, parity, socio-economic status, parents’ attained schooling, and rural/urban residence. Model1 adjusted for sex, gestation and child’s age at the time of study.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "gestational age at birth",
+    "role": "covariate",
+    "source": "There were no associations between longer duration of breast-feeding, or age of introduction of complementary foods, and cognitive function at 9-10 years, either unadjusted or after adjustment for age, sex, gestation, birth size, maternal age, parity, socio-economic status, parents’ attained schooling, and rural/urban residence. Model1 adjusted for sex, gestation and child’s age at the time of study.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "birth size",
+    "role": "covariate",
+    "source": "There were no associations between longer duration of breast-feeding, or age of introduction of complementary foods, and cognitive function at 9-10 years, either unadjusted or after adjustment for age, sex, gestation, birth size, maternal age, parity, socio-economic status, parents’ attained schooling, and rural/urban residence.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "baseline socio-economic status",
+    "role": "covariate",
+    "source": "There were no associations between longer duration of breast-feeding, or age of introduction of complementary foods, and cognitive function at 9-10 years, either unadjusted or after adjustment for age, sex, gestation, birth size, maternal age, parity, socio-economic status, parents’ attained schooling, and rural/urban residence.",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "small for gestational age",
+    "role": "covariate",
+    "source": "Since some studies reported stronger associations of breast-feeding duration with later cognitive performance among SGA children (gestation and sex specific birthweight<10th percentile) or low-birthweight children (full-term birthweight<2500 g), we repeated the above analyses limiting the sample to SGA children (gestation and sex specific birthweight<10th percentile), and (separately) to low-birthweight children (full-term (>37weeks) birthweight<2500 g).",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "low birth weight",
+    "role": "covariate",
+    "source": "Since some studies reported stronger associations of breast-feeding duration with later cognitive performance among SGA children (gestation and sex specific birthweight<10th percentile) or low-birthweight children (full-term birthweight<2500 g), we repeated the above analyses limiting the sample to SGA children (gestation and sex specific birthweight<10th percentile), and (separately) to low-birthweight children (full-term (>37weeks) birthweight<2500 g).",
+    "paper_id": "19946010"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "We examined the associations between the duration of exclusive or any breast-feeding, the consumption of Fe-rich or Fe-fortified foods, and the initial timing of complementary foods, and adolescent cognitive development at age 10–12 years.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "Assessment of cognitive development. The outcome of interest was adolescent cognitive development, assessed by the Wechsler Intelligence Scale for Children, fourth edition (WISC-IV)(34).",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "singleton live birth",
+    "role": "selection_variable",
+    "source": "A total of 4604 singleton live births were obtained from the trial, but only 1400 births after 2004 were registered for further follow-up.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline birth year after 2004",
+    "role": "selection_variable",
+    "source": "A total of 4604 singleton live births were obtained from the trial, but only 1400 births after 2004 were registered for further follow-up.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline diagnosis of congenital disease",
+    "role": "selection_variable",
+    "source": "Among them, twelve infants were excluded due to death (n 3), congenital diseases (n 7), maternal hearing loss (n 1) and paternal amentia (n 1).",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline maternal hearing loss",
+    "role": "selection_variable",
+    "source": "Among them, twelve infants were excluded due to death (n 3), congenital diseases (n 7), maternal hearing loss (n 1) and paternal amentia (n 1).",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline paternal intellectual disability",
+    "role": "selection_variable",
+    "source": "Among them, twelve infants were excluded due to death (n 3), congenital diseases (n 7), maternal hearing loss (n 1) and paternal amentia (n 1).",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline no breast milk exposure",
+    "role": "selection_variable",
+    "source": "Of them, forty-three (5·8 %) were excluded in final analyses for never receiving breast milk (n 33) and for refusing intelligence tests (n 10).",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline any breastfeeding exposure",
+    "role": "treatment_definition",
+    "source": "According to the WHO(33), any breast-feeding (duration in exact months) was defined as receiving any breast milk and exclusive breast-feeding (duration in exact months) referred to infants receiving only breast milk from his/her mother or expressed breast milk and no other liquids or solids, with the exception of drops or syrups consisting of vitamin/mineral supplements.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline exclusive breastfeeding exposure",
+    "role": "treatment_definition",
+    "source": "According to the WHO(33), any breast-feeding (duration in exact months) was defined as receiving any breast milk and exclusive breast-feeding (duration in exact months) referred to infants receiving only breast milk from his/her mother or expressed breast milk and no other liquids or solids, with the exception of drops or syrups consisting of vitamin/mineral supplements.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "full-scale intelligence quotient",
+    "role": "outcome_definition",
+    "source": "Assessment of cognitive development. The outcome of interest was adolescent cognitive development, assessed by the Wechsler Intelligence Scale for Children, fourth edition (WISC-IV)(34). Four composite indexes (Verbal Comprehension, Perceptual Reasoning, Working Memory (WMI) and Processing Speed) and the full-scale intelligence quotient (FSIQ), which represents general cognitive ability, were derived from the ten subtests and four complementary subtests.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline parental age",
+    "role": "covariate",
+    "source": "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline education",
+    "role": "covariate",
+    "source": "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline occupation",
+    "role": "covariate",
+    "source": "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline household wealth",
+    "role": "covariate",
+    "source": "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline maternal mid-upper arm circumference",
+    "role": "covariate",
+    "source": "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline parity",
+    "role": "covariate",
+    "source": "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline micronutrient supplementation exposure",
+    "role": "covariate",
+    "source": "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "small for gestational age",
+    "role": "covariate",
+    "source": "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline BMI-for-age z-score",
+    "role": "covariate",
+    "source": "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline school type",
+    "role": "covariate",
+    "source": "All relevant covariates were grouped into seven domains: (1) socio-demographic characteristics, indicated by parental age, education, occupation and household wealth at enrolment; (2) maternal preconception nutrition, indicated by mid-upper arm circumference; (3) maternal reproductive history, indicated by parity; (4) randomised regimen (folic acid, Fe/folic acid and multiple micronutrients); (5) birth outcomes, indicated by small for gestational age and infant sex; (6) adolescent nutrition status, indicated by BMI-for-age z-score and (7) home environment, indicated by household wealth and type of school (village, town or county level) at adolescence.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "baseline intelligence test assessor",
+    "role": "covariate",
+    "source": "Generalised estimating equation models were used to examine the relationships between infant and young child feeding practices and adolescent cognitive development, with an independent correlation structure and adjusting for assessors of intelligence tests and covariates from the seven domains mentioned above.",
+    "paper_id": "31831094"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "This study considered the breastfeeding duration, which refers to the time in months during which the child was breastfed, regardless of whether it was exclusive.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "intelligence quotient",
+    "role": "outcome",
+    "source": "The dependent variable was QI at 18 and 19 years of age. For the theoretical model tested, the variable was treated as a continuous numeric variable and, for characterization of the sample, as categorical: below average (≤ 89 points); average (90 to 109 points); above average (≥ 110 points) ( .",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "baseline evaluation at birth, 7 to 9 years, and 18 to 19 years",
+    "role": "selection_variable",
+    "source": "The study included subjects evaluated in the three phases (birth, 7 to 9 years, 18 and 19 years) and who presented the necessary data for measuring intrauterine growth and IQ at 18 to 19.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "baseline availability of data for intrauterine growth and intelligence quotient measurement",
+    "role": "selection_variable",
+    "source": "The study included subjects evaluated in the three phases (birth, 7 to 9 years, 18 and 19 years) and who presented the necessary data for measuring intrauterine growth and IQ at 18 to 19.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "multiple birth",
+    "role": "selection_variable",
+    "source": "Multiple births, stillbirths, and twins were excluded.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "stillbirth",
+    "role": "selection_variable",
+    "source": "Multiple births, stillbirths, and twins were excluded.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "twin",
+    "role": "selection_variable",
+    "source": "Multiple births, stillbirths, and twins were excluded.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "baseline maternal age",
+    "role": "covariate",
+    "source": "Study conducted with 313 participants from a birth cohort from São Luís, in the state of Maranhão, assessed at birth and between 18 and 19 years of age. Variables at birth and early years of life (maternal age, maternal education, paternal education, occupation of the head of the household, family income, maternal gestational weight gain, intrauterine growth restriction, low birth weight, and breastfeeding duration), and education at 18 and 19 years were tested as determinants of intelligence quotient at 18 and 19 years using structural equation modeling.\nThe other birth variables analyzed were maternal age, treated as a continuous numeric in the statistical modeling and as categorical (< 20 years; 20 to 34 years; ≥ 35 years) to characterize the sample; gestational weight gain, calculated by the difference between the weight at the end of pregnancy and the weight before pregnancy, and treated as a continuous numerical variable in the statistical modeling and as categorical (< 11 kg; 11 to 16 kg; > 16 kg) for sample characterization; low birth weight: no (≥ 2500 g) or yes (< 2500 g) ( . Breastfeeding duration was treated as a continuous numerical variable in the statistical modeling and as categorical (< 2 months; 2 to 6 months; > 6 months) for sample characterization.\nAccording to the proposed theoretical model, the latent variable SES at birth was constructed based on the correlation between the variables of family income, occupation of the head of the household, and maternal and paternal education observed at the participant’s birth. In the path analysis, the variables SES and maternal age at the participant’s birth occupied the most distal position and determined maternal gestational weight gain, IUGR, low birth weight, and breastfeeding duration, which determined IQ at 18 and 19 years.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "baseline maternal education",
+    "role": "covariate",
+    "source": "Study conducted with 313 participants from a birth cohort from São Luís, in the state of Maranhão, assessed at birth and between 18 and 19 years of age. Variables at birth and early years of life (maternal age, maternal education, paternal education, occupation of the head of the household, family income, maternal gestational weight gain, intrauterine growth restriction, low birth weight, and breastfeeding duration), and education at 18 and 19 years were tested as determinants of intelligence quotient at 18 and 19 years using structural equation modeling.\nThe explanatory variables observed at birth were maternal and paternal education in complete years (0 to 4; 5 to 8; 9 to 11; 12 or more); occupation of the head of the household (unskilled manual and unemployed; skilled and semi-skilled manual; non-manual); family income in minimum wages (SM) (< 1; 1 to 3; > 3), and IUGR: absent (≥ 0.85) or present (< 0.85) ( .\nAccording to the proposed theoretical model, the latent variable SES at birth was constructed based on the correlation between the variables of family income, occupation of the head of the household, and maternal and paternal education observed at the participant’s birth.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "baseline paternal education",
+    "role": "covariate",
+    "source": "Study conducted with 313 participants from a birth cohort from São Luís, in the state of Maranhão, assessed at birth and between 18 and 19 years of age. Variables at birth and early years of life (maternal age, maternal education, paternal education, occupation of the head of the household, family income, maternal gestational weight gain, intrauterine growth restriction, low birth weight, and breastfeeding duration), and education at 18 and 19 years were tested as determinants of intelligence quotient at 18 and 19 years using structural equation modeling.\nThe explanatory variables observed at birth were maternal and paternal education in complete years (0 to 4; 5 to 8; 9 to 11; 12 or more); occupation of the head of the household (unskilled manual and unemployed; skilled and semi-skilled manual; non-manual); family income in minimum wages (SM) (< 1; 1 to 3; > 3), and IUGR: absent (≥ 0.85) or present (< 0.85) ( .\nAccording to the proposed theoretical model, the latent variable SES at birth was constructed based on the correlation between the variables of family income, occupation of the head of the household, and maternal and paternal education observed at the participant’s birth.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "baseline occupation of the head of household",
+    "role": "covariate",
+    "source": "Study conducted with 313 participants from a birth cohort from São Luís, in the state of Maranhão, assessed at birth and between 18 and 19 years of age. Variables at birth and early years of life (maternal age, maternal education, paternal education, occupation of the head of the household, family income, maternal gestational weight gain, intrauterine growth restriction, low birth weight, and breastfeeding duration), and education at 18 and 19 years were tested as determinants of intelligence quotient at 18 and 19 years using structural equation modeling.\nThe explanatory variables observed at birth were maternal and paternal education in complete years (0 to 4; 5 to 8; 9 to 11; 12 or more); occupation of the head of the household (unskilled manual and unemployed; skilled and semi-skilled manual; non-manual); family income in minimum wages (SM) (< 1; 1 to 3; > 3), and IUGR: absent (≥ 0.85) or present (< 0.85) ( .\nAccording to the proposed theoretical model, the latent variable SES at birth was constructed based on the correlation between the variables of family income, occupation of the head of the household, and maternal and paternal education observed at the participant’s birth.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "baseline family income",
+    "role": "covariate",
+    "source": "Study conducted with 313 participants from a birth cohort from São Luís, in the state of Maranhão, assessed at birth and between 18 and 19 years of age. Variables at birth and early years of life (maternal age, maternal education, paternal education, occupation of the head of the household, family income, maternal gestational weight gain, intrauterine growth restriction, low birth weight, and breastfeeding duration), and education at 18 and 19 years were tested as determinants of intelligence quotient at 18 and 19 years using structural equation modeling.\nThe explanatory variables observed at birth were maternal and paternal education in complete years (0 to 4; 5 to 8; 9 to 11; 12 or more); occupation of the head of the household (unskilled manual and unemployed; skilled and semi-skilled manual; non-manual); family income in minimum wages (SM) (< 1; 1 to 3; > 3), and IUGR: absent (≥ 0.85) or present (< 0.85) ( .\nAccording to the proposed theoretical model, the latent variable SES at birth was constructed based on the correlation between the variables of family income, occupation of the head of the household, and maternal and paternal education observed at the participant’s birth.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "maternal gestational weight gain",
+    "role": "covariate",
+    "source": "Study conducted with 313 participants from a birth cohort from São Luís, in the state of Maranhão, assessed at birth and between 18 and 19 years of age. Variables at birth and early years of life (maternal age, maternal education, paternal education, occupation of the head of the household, family income, maternal gestational weight gain, intrauterine growth restriction, low birth weight, and breastfeeding duration), and education at 18 and 19 years were tested as determinants of intelligence quotient at 18 and 19 years using structural equation modeling.\nThus, this study aims to answer the following questions: Do SES at birth and IUGR directly affect IQ at 18 and 19? Is the effect of SES at birth on IQ at 18 and 19 years of age mediated by maternal gestational weight gain, IUGR, breastfeeding duration, and education at 18 and 19? Does low birth weight mediate the association between IUGR and QI at 18 and 19?\nAccording to the proposed theoretical model, the latent variable SES at birth was constructed based on the correlation between the variables of family income, occupation of the head of the household, and maternal and paternal education observed at the participant’s birth. In the path analysis, the variables SES and maternal age at the participant’s birth occupied the most distal position and determined maternal gestational weight gain, IUGR, low birth weight, and breastfeeding duration, which determined IQ at 18 and 19 years.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "intrauterine growth restriction",
+    "role": "covariate",
+    "source": "Study conducted with 313 participants from a birth cohort from São Luís, in the state of Maranhão, assessed at birth and between 18 and 19 years of age. Variables at birth and early years of life (maternal age, maternal education, paternal education, occupation of the head of the household, family income, maternal gestational weight gain, intrauterine growth restriction, low birth weight, and breastfeeding duration), and education at 18 and 19 years were tested as determinants of intelligence quotient at 18 and 19 years using structural equation modeling.\nStructural equation modeling was used to investigate the association of IUGR and SES at birth with the explanatory variables and their effects on IQ at 18 and 19.\nAccording to the proposed theoretical model, the latent variable SES at birth was constructed based on the correlation between the variables of family income, occupation of the head of the household, and maternal and paternal education observed at the participant’s birth. In the path analysis, the variables SES and maternal age at the participant’s birth occupied the most distal position and determined maternal gestational weight gain, IUGR, low birth weight, and breastfeeding duration, which determined IQ at 18 and 19 years.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "low birth weight",
+    "role": "covariate",
+    "source": "Study conducted with 313 participants from a birth cohort from São Luís, in the state of Maranhão, assessed at birth and between 18 and 19 years of age. Variables at birth and early years of life (maternal age, maternal education, paternal education, occupation of the head of the household, family income, maternal gestational weight gain, intrauterine growth restriction, low birth weight, and breastfeeding duration), and education at 18 and 19 years were tested as determinants of intelligence quotient at 18 and 19 years using structural equation modeling.\nThus, this study aims to answer the following questions: Do SES at birth and IUGR directly affect IQ at 18 and 19? Is the effect of SES at birth on IQ at 18 and 19 years of age mediated by maternal gestational weight gain, IUGR, breastfeeding duration, and education at 18 and 19? Does low birth weight mediate the association between IUGR and QI at 18 and 19?\nAccording to the proposed theoretical model, the latent variable SES at birth was constructed based on the correlation between the variables of family income, occupation of the head of the household, and maternal and paternal education observed at the participant’s birth. In the path analysis, the variables SES and maternal age at the participant’s birth occupied the most distal position and determined maternal gestational weight gain, IUGR, low birth weight, and breastfeeding duration, which determined IQ at 18 and 19 years.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "baseline breastfeeding duration",
+    "role": "covariate",
+    "source": "Study conducted with 313 participants from a birth cohort from São Luís, in the state of Maranhão, assessed at birth and between 18 and 19 years of age. Variables at birth and early years of life (maternal age, maternal education, paternal education, occupation of the head of the household, family income, maternal gestational weight gain, intrauterine growth restriction, low birth weight, and breastfeeding duration), and education at 18 and 19 years were tested as determinants of intelligence quotient at 18 and 19 years using structural equation modeling.\nBreastfeeding duration was treated as a continuous numerical variable in the statistical modeling and as categorical (< 2 months; 2 to 6 months; > 6 months) for sample characterization.\nAccording to the proposed theoretical model, the latent variable SES at birth was constructed based on the correlation between the variables of family income, occupation of the head of the household, and maternal and paternal education observed at the participant’s birth. In the path analysis, the variables SES and maternal age at the participant’s birth occupied the most distal position and determined maternal gestational weight gain, IUGR, low birth weight, and breastfeeding duration, which determined IQ at 18 and 19 years.",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "education",
+    "role": "covariate",
+    "source": "Study conducted with 313 participants from a birth cohort from São Luís, in the state of Maranhão, assessed at birth and between 18 and 19 years of age. Variables at birth and early years of life (maternal age, maternal education, paternal education, occupation of the head of the household, family income, maternal gestational weight gain, intrauterine growth restriction, low birth weight, and breastfeeding duration), and education at 18 and 19 years were tested as determinants of intelligence quotient at 18 and 19 years using structural equation modeling.\nThe variable of education at 18 and 19 years of age, in complete years, was treated as categorical (0 to 4; 5 to 8; 9 to 11; 12 or more).\nAccording to the proposed theoretical model, the latent variable SES at birth was constructed based on the correlation between the variables of family income, occupation of the head of the household, and maternal and paternal education observed at the participant’s birth. In the path analysis, the variables SES and maternal age at the participant’s birth occupied the most distal position and determined maternal gestational weight gain, IUGR, low birth weight, and breastfeeding duration, which determined IQ at 18 and 19 years. Education at 18 and 19 years occupied the most proximal position in the model in correlation with IQ (Figure 1).",
+    "paper_id": "40531703"
+  },
+  {
+    "variable": "breastfeeding duration",
+    "role": "treatment",
+    "source": "Assessment of breastfeeding duration\n\nBreastfeeding duration was assessed retrospectively by a single item on our developmental history form, in which the mother was asked “To what extent was this baby breastfed?”",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "cognitive performance",
+    "role": "outcome",
+    "source": "Second, ADHD is associated with higher order cognitive delays, including subtle reduction in IQ. Consistent with the preceding, breastfeeding predicts subsequent cognitive outcomes in children, an effect that tends to be dose-dependent in relation to duration of breastfeeding, as noted in a meta-analysis over a decade ago.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "Participants included 474 children, aged 7–13 years; 291 met DSM-5 (American Psychological Association, 2013) criteria for ADHD (232 combined presentation, 59 inattentive presentation of whom 208 (71.5%) were male), and 183 were non-ADHD, typically developing comparison youth whom 95 (51.9%) were male.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline diagnosis of ADHD",
+    "role": "selection_variable",
+    "source": "Participants included 474 children, aged 7–13 years; 291 met DSM-5 (American Psychological Association, 2013) criteria for ADHD (232 combined presentation, 59 inattentive presentation of whom 208 (71.5%) were male), and 183 were non-ADHD, typically developing comparison youth whom 95 (51.9%) were male.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline inattention and hyperactivity-impulsivity symptom count",
+    "role": "selection_variable",
+    "source": "To meet criteria for the combined presentation, children had six or more symptoms of inattention and hyperactivity/impulsivity, while to meet criteria for the inattentive presentation, children had six or more symptoms of inattention without the requisite number of hyperactivity/impulsivity symptoms, per DSM 5 (American Psychological Association, 2013).",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline inattention symptom count",
+    "role": "selection_variable",
+    "source": "To meet criteria for the combined presentation, children had six or more symptoms of inattention and hyperactivity/impulsivity, while to meet criteria for the inattentive presentation, children had six or more symptoms of inattention without the requisite number of hyperactivity/impulsivity symptoms, per DSM 5 (American Psychological Association, 2013).",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "history of neurological impairment",
+    "role": "selection_variable",
+    "source": "Children were excluded if parents reported a history of neurological impairments, seizures, traumatic brain-injury, other major medical impairments, or long-acting psychoactive medication (not including stimulants); if the clinical diagnostic team identified current mood disorder, lifetime history of any psychosis, or pervasive developmental disorder, or “sub-threshold” ADHD (defined as five symptoms of either inattention or hyperactivity-impulsivity), or if estimated IQ < 75.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline diagnosis of seizure",
+    "role": "selection_variable",
+    "source": "Children were excluded if parents reported a history of neurological impairments, seizures, traumatic brain-injury, other major medical impairments, or long-acting psychoactive medication (not including stimulants); if the clinical diagnostic team identified current mood disorder, lifetime history of any psychosis, or pervasive developmental disorder, or “sub-threshold” ADHD (defined as five symptoms of either inattention or hyperactivity-impulsivity), or if estimated IQ < 75.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline diagnosis of traumatic brain injury",
+    "role": "selection_variable",
+    "source": "Children were excluded if parents reported a history of neurological impairments, seizures, traumatic brain-injury, other major medical impairments, or long-acting psychoactive medication (not including stimulants); if the clinical diagnostic team identified current mood disorder, lifetime history of any psychosis, or pervasive developmental disorder, or “sub-threshold” ADHD (defined as five symptoms of either inattention or hyperactivity-impulsivity), or if estimated IQ < 75.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline major medical impairment",
+    "role": "selection_variable",
+    "source": "Children were excluded if parents reported a history of neurological impairments, seizures, traumatic brain-injury, other major medical impairments, or long-acting psychoactive medication (not including stimulants); if the clinical diagnostic team identified current mood disorder, lifetime history of any psychosis, or pervasive developmental disorder, or “sub-threshold” ADHD (defined as five symptoms of either inattention or hyperactivity-impulsivity), or if estimated IQ < 75.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline long-acting psychoactive medication exposure",
+    "role": "selection_variable",
+    "source": "Children were excluded if parents reported a history of neurological impairments, seizures, traumatic brain-injury, other major medical impairments, or long-acting psychoactive medication (not including stimulants); if the clinical diagnostic team identified current mood disorder, lifetime history of any psychosis, or pervasive developmental disorder, or “sub-threshold” ADHD (defined as five symptoms of either inattention or hyperactivity-impulsivity), or if estimated IQ < 75.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline diagnosis of mood disorder",
+    "role": "selection_variable",
+    "source": "Children were excluded if parents reported a history of neurological impairments, seizures, traumatic brain-injury, other major medical impairments, or long-acting psychoactive medication (not including stimulants); if the clinical diagnostic team identified current mood disorder, lifetime history of any psychosis, or pervasive developmental disorder, or “sub-threshold” ADHD (defined as five symptoms of either inattention or hyperactivity-impulsivity), or if estimated IQ < 75.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "history of psychosis",
+    "role": "selection_variable",
+    "source": "Children were excluded if parents reported a history of neurological impairments, seizures, traumatic brain-injury, other major medical impairments, or long-acting psychoactive medication (not including stimulants); if the clinical diagnostic team identified current mood disorder, lifetime history of any psychosis, or pervasive developmental disorder, or “sub-threshold” ADHD (defined as five symptoms of either inattention or hyperactivity-impulsivity), or if estimated IQ < 75.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline diagnosis of pervasive developmental disorder",
+    "role": "selection_variable",
+    "source": "Children were excluded if parents reported a history of neurological impairments, seizures, traumatic brain-injury, other major medical impairments, or long-acting psychoactive medication (not including stimulants); if the clinical diagnostic team identified current mood disorder, lifetime history of any psychosis, or pervasive developmental disorder, or “sub-threshold” ADHD (defined as five symptoms of either inattention or hyperactivity-impulsivity), or if estimated IQ < 75.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline diagnosis of ADHD",
+    "role": "selection_variable",
+    "source": "Children were excluded if parents reported a history of neurological impairments, seizures, traumatic brain-injury, other major medical impairments, or long-acting psychoactive medication (not including stimulants); if the clinical diagnostic team identified current mood disorder, lifetime history of any psychosis, or pervasive developmental disorder, or “sub-threshold” ADHD (defined as five symptoms of either inattention or hyperactivity-impulsivity), or if estimated IQ < 75.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline IQ",
+    "role": "selection_variable",
+    "source": "Children were excluded if parents reported a history of neurological impairments, seizures, traumatic brain-injury, other major medical impairments, or long-acting psychoactive medication (not including stimulants); if the clinical diagnostic team identified current mood disorder, lifetime history of any psychosis, or pervasive developmental disorder, or “sub-threshold” ADHD (defined as five symptoms of either inattention or hyperactivity-impulsivity), or if estimated IQ < 75.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "prior diagnosis of ADHD",
+    "role": "selection_variable",
+    "source": "In addition, typically developing control children were required to have no prior diagnosis of ADHD, to have four or fewer symptoms of both inattention and hyperactivity-impulsivity, and to not meet criteria for conduct disorder.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline inattention and hyperactivity-impulsivity symptom count",
+    "role": "selection_variable",
+    "source": "In addition, typically developing control children were required to have no prior diagnosis of ADHD, to have four or fewer symptoms of both inattention and hyperactivity-impulsivity, and to not meet criteria for conduct disorder.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline diagnosis of conduct disorder",
+    "role": "selection_variable",
+    "source": "In addition, typically developing control children were required to have no prior diagnosis of ADHD, to have four or fewer symptoms of both inattention and hyperactivity-impulsivity, and to not meet criteria for conduct disorder.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline maternal attention-deficit/hyperactivity disorder rating scale total symptom T-score",
+    "role": "covariate",
+    "source": "With respect to relevant covariates, the following were significantly associated with child ADHD diagnosis: maternal ADHD-Rating Scale total symptom T-scores (p=.02), paternal ADHD-Rating Scale total symptom T-scores (p<.001), maternal lifetime major depressive disorder (p=.01), child sex (p<.001), child IQ (p<.001), child age (p=.01), child anxiety disorder (p<.01), and child ODD/CD (p<.001). All were included as covariates, therefore, in all models described below.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline paternal attention-deficit/hyperactivity disorder rating scale total symptom T-score",
+    "role": "covariate",
+    "source": "With respect to relevant covariates, the following were significantly associated with child ADHD diagnosis: maternal ADHD-Rating Scale total symptom T-scores (p=.02), paternal ADHD-Rating Scale total symptom T-scores (p<.001), maternal lifetime major depressive disorder (p=.01), child sex (p<.001), child IQ (p<.001), child age (p=.01), child anxiety disorder (p<.01), and child ODD/CD (p<.001). All were included as covariates, therefore, in all models described below.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "maternal lifetime diagnosis of major depressive disorder",
+    "role": "covariate",
+    "source": "With respect to relevant covariates, the following were significantly associated with child ADHD diagnosis: maternal ADHD-Rating Scale total symptom T-scores (p=.02), paternal ADHD-Rating Scale total symptom T-scores (p<.001), maternal lifetime major depressive disorder (p=.01), child sex (p<.001), child IQ (p<.001), child age (p=.01), child anxiety disorder (p<.01), and child ODD/CD (p<.001). All were included as covariates, therefore, in all models described below.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "With respect to relevant covariates, the following were significantly associated with child ADHD diagnosis: maternal ADHD-Rating Scale total symptom T-scores (p=.02), paternal ADHD-Rating Scale total symptom T-scores (p<.001), maternal lifetime major depressive disorder (p=.01), child sex (p<.001), child IQ (p<.001), child age (p=.01), child anxiety disorder (p<.01), and child ODD/CD (p<.001). All were included as covariates, therefore, in all models described below.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline IQ",
+    "role": "covariate",
+    "source": "With respect to relevant covariates, the following were significantly associated with child ADHD diagnosis: maternal ADHD-Rating Scale total symptom T-scores (p=.02), paternal ADHD-Rating Scale total symptom T-scores (p<.001), maternal lifetime major depressive disorder (p=.01), child sex (p<.001), child IQ (p<.001), child age (p=.01), child anxiety disorder (p<.01), and child ODD/CD (p<.001). All were included as covariates, therefore, in all models described below.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "With respect to relevant covariates, the following were significantly associated with child ADHD diagnosis: maternal ADHD-Rating Scale total symptom T-scores (p=.02), paternal ADHD-Rating Scale total symptom T-scores (p<.001), maternal lifetime major depressive disorder (p=.01), child sex (p<.001), child IQ (p<.001), child age (p=.01), child anxiety disorder (p<.01), and child ODD/CD (p<.001). All were included as covariates, therefore, in all models described below.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "diagnosis of anxiety disorder",
+    "role": "covariate",
+    "source": "With respect to relevant covariates, the following were significantly associated with child ADHD diagnosis: maternal ADHD-Rating Scale total symptom T-scores (p=.02), paternal ADHD-Rating Scale total symptom T-scores (p<.001), maternal lifetime major depressive disorder (p=.01), child sex (p<.001), child IQ (p<.001), child age (p=.01), child anxiety disorder (p<.01), and child ODD/CD (p<.001). All were included as covariates, therefore, in all models described below.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "diagnosis of oppositional defiant disorder/conduct disorder",
+    "role": "covariate",
+    "source": "With respect to relevant covariates, the following were significantly associated with child ADHD diagnosis: maternal ADHD-Rating Scale total symptom T-scores (p=.02), paternal ADHD-Rating Scale total symptom T-scores (p<.001), maternal lifetime major depressive disorder (p=.01), child sex (p<.001), child IQ (p<.001), child age (p=.01), child anxiety disorder (p<.01), and child ODD/CD (p<.001). All were included as covariates, therefore, in all models described below.",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline family income",
+    "role": "covariate",
+    "source": "Table 1 presents demographic and diagnostic characteristics of the sample by group, as well as group differences in these characteristics. In brief, consistent with population prevalence data (and as expected, therefore, from our community recruitment strategy), children with ADHD were more likely than typically developing children to be male, to have a comorbid diagnosis of ODD/CD or an anxiety disorder, to have a lower IQ, to come from lower income families, and to have more ADHD symptoms in parents.\nControlN=183\tADHDN=291\tF-value or Chi2\t \tChild Age (months)\t103.14 (14.70)\t108.5 (16.46)\t13.00***\t \tEstimated Full Scale IQ\t114.81 (13.20)\t108.67 (14.51)\t21.58***\t \tFamily Income ($1000)\t89.5 (17.97)\t80.75 (19.50)\t4.09*",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "ethnicity",
+    "role": "covariate",
+    "source": "ControlN=183\tADHDN=291\tF-value or Chi2\t \tChild Age (months)\t103.14 (14.70)\t108.5 (16.46)\t13.00***\t \tEstimated Full Scale IQ\t114.81 (13.20)\t108.67 (14.51)\t21.58***\t \tFamily Income ($1000)\t89.5 (17.97)\t80.75 (19.50)\t4.09*\t \tADHD-RS Total T-score\t44.76 (8.59)\t71.72 (12.26)\t599.26***\t \tADHD-RS Inattention T-score\t45.43 (9.26)\t72.23 (11.77)\t589.67***\t \tADHD-RS H/I T-score\t44.86 (7.47)\t68.05 (4.25)\t379.95***\t \tChild Gender (% Male)\t51.9%\t71.5%\t18.65***\t \tChild Race (% White)\t79.2%\t79.00\t0.01",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline two-parent household",
+    "role": "covariate",
+    "source": "ControlN=183\tADHDN=291\tF-value or Chi2\t \tChild Age (months)\t103.14 (14.70)\t108.5 (16.46)\t13.00***\t \tEstimated Full Scale IQ\t114.81 (13.20)\t108.67 (14.51)\t21.58***\t \tFamily Income ($1000)\t89.5 (17.97)\t80.75 (19.50)\t4.09*\t \tADHD-RS Total T-score\t44.76 (8.59)\t71.72 (12.26)\t599.26***\t \tADHD-RS Inattention T-score\t45.43 (9.26)\t72.23 (11.77)\t589.67***\t \tADHD-RS H/I T-score\t44.86 (7.47)\t68.05 (4.25)\t379.95***\t \tChild Gender (% Male)\t51.9%\t71.5%\t18.65***\t \tChild Race (% White)\t79.2%\t79.00\t0.01\t \t% 2 parent homes\t80.2%\t77.6%\t23.75***",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline maternal college education",
+    "role": "covariate",
+    "source": "ControlN=183\tADHDN=291\tF-value or Chi2\t \tChild Age (months)\t103.14 (14.70)\t108.5 (16.46)\t13.00***\t \tEstimated Full Scale IQ\t114.81 (13.20)\t108.67 (14.51)\t21.58***\t \tFamily Income ($1000)\t89.5 (17.97)\t80.75 (19.50)\t4.09*\t \tADHD-RS Total T-score\t44.76 (8.59)\t71.72 (12.26)\t599.26***\t \tADHD-RS Inattention T-score\t45.43 (9.26)\t72.23 (11.77)\t589.67***\t \tADHD-RS H/I T-score\t44.86 (7.47)\t68.05 (4.25)\t379.95***\t \tChild Gender (% Male)\t51.9%\t71.5%\t18.65***\t \tChild Race (% White)\t79.2%\t79.00\t0.01\t \t% 2 parent homes\t80.2%\t77.6%\t23.75***\t \tMaternal % 4-year college +\t69.0%\t54.6%\t15.70*",
+    "paper_id": "25749651"
+  },
+  {
+    "variable": "baseline paternal college education",
+    "role": "covariate",
+    "source": "ControlN=183\tADHDN=291\tF-value or Chi2\t \tChild Age (months)\t103.14 (14.70)\t108.5 (16.46)\t13.00***\t \tEstimated Full Scale IQ\t114.81 (13.20)\t108.67 (14.51)\t21.58***\t \tFamily Income ($1000)\t89.5 (17.97)\t80.75 (19.50)\t4.09*\t \tADHD-RS Total T-score\t44.76 (8.59)\t71.72 (12.26)\t599.26***\t \tADHD-RS Inattention T-score\t45.43 (9.26)\t72.23 (11.77)\t589.67***\t \tADHD-RS H/I T-score\t44.86 (7.47)\t68.05 (4.25)\t379.95***\t \tChild Gender (% Male)\t51.9%\t71.5%\t18.65***\t \tChild Race (% White)\t79.2%\t79.00\t0.01\t \t% 2 parent homes\t80.2%\t77.6%\t23.75***\t \tMaternal % 4-year college +\t69.0%\t54.6%\t15.70*\t \tPaternal % 4-year college +\t63.8%\t47.1%\t19.61**",
+    "paper_id": "25749651"
+  }
+]

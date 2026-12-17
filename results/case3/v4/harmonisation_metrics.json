@@ -1,0 +1,402 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 7,
+  "reference_total": 14,
+  "method_total": 8,
+  "method_harmonised_total": 8,
+  "recall": 0.5,
+  "precision": 0.875,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Ethnicity",
+    "Comorbidity",
+    "Diagnosis of cardiovascular disease",
+    "Severity of cardiovascular disease",
+    "Baseline haemoglobin concentration"
+  ],
+  "reference_only": [
+    "Deprivation",
+    "Frailty",
+    "Prior hospital admission",
+    "ICU admission diagnosis",
+    "Operation urgency",
+    "SOFA score",
+    "Year of treatment"
+  ],
+  "method_only": [
+    "baseline cardiac procedure type"
+  ],
+  "rows_for_review": 3,
+  "pair_votes": [
+    {
+      "method_variable": "age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline haemoglobin",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "baseline ventricular function",
+      "reference_variable": "Severity of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "diagnosis of cardiovascular disease",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "diagnosis of pre-existing disease",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "ethnicity",
+      "reference_variable": "Ethnicity",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "baseline cardiac procedure type",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 2
+    },
+    {
+      "method_variable": "baseline cardiac procedure type",
+      "reference_variable": "Operation urgency",
+      "runs": 1
+    },
+    {
+      "method_variable": "diagnosis of pre-existing disease",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 2
+    }
+  ],
+  "judgements": [
+    {
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same baseline age construct as Age at ICU admission after normalisation of capitalisation and phrasing."
+      },
+      "baseline ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Baseline ventricular function corresponds to left ventricular function, which is a constituent of the composite reference variable Severity of cardiovascular disease."
+      },
+      "diagnosis of pre-existing disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "This candidate denotes pre-existing diagnosed illnesses in general, matching non-cardiovascular comorbidity overall, but it is too vague to determine whether it also includes cardiovascular disease specifically."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and construct as the reference variable Diagnosis of cardiovascular disease."
+      },
+      "baseline cardiac procedure type": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency",
+          "ICU admission diagnosis"
+        ],
+        "reason": "Procedure type is not any reference variable exactly or by synonym, and without clearer context it is uncertain whether it is being used as a proxy for surgery-related urgency or admission reason."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same demographic construct as the reference variable Ethnicity."
+      },
+      "baseline haemoglobin": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same baseline pre-treatment haemoglobin construct as the reference variable, despite less specific wording about the exact pre-transfusion timing."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference Sex after normalisation of capitalisation."
+      }
+    },
+    {
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same construct as the reference variable Sex after normalisation of capitalisation."
+      },
+      "baseline ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Baseline ventricular function corresponds to left ventricular function, which is a listed constituent of the composite reference variable Severity of cardiovascular disease."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and construct as the reference variable after normalisation."
+      },
+      "diagnosis of pre-existing disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "The candidate denotes pre-existing non-index illnesses/comorbid conditions before ICU care, which matches the construct of comorbidity despite different examples and grouping."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference Age after normalisation of capitalisation."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference Ethnicity after normalisation of capitalisation."
+      },
+      "baseline cardiac procedure type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Cardiac procedure type is not the same as operation urgency or any other reference variable and is not stated as a constituent of any composite reference variable."
+      },
+      "baseline haemoglobin": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "The candidate denotes baseline hemoglobin concentration before later changes and in this PECO includes the pre-transfusion/eligibility measurement, matching the same construct as the reference despite different phrasing."
+      }
+    },
+    {
+      "diagnosis of pre-existing disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "This denotes prior diagnosed non-specific chronic disease burden, which matches Comorbidity, but it is unclear whether the candidate includes cardiovascular disease or is restricted away from it."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as Sex after normalisation of capitalisation."
+      },
+      "baseline ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Baseline ventricular function corresponds to left ventricular function, which is a constituent of the composite reference variable Severity of cardiovascular disease."
+      },
+      "baseline haemoglobin": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same haemoglobin construct at baseline/pre-treatment, allowing for differences in timing wording and measurement context."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as Age after normalisation."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and construct as the reference variable."
+      },
+      "baseline cardiac procedure type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Procedure type is not the same as, nor an explicit constituent of, any reference variable."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as Ethnicity after normalisation."
+      }
+    },
+    {
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same construct and name as the reference after normalisation, referring to the patient's cardiovascular disease diagnosis/type."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same demographic construct with the same name after normalisation."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable Age after normalisation and both denote age at baseline/ICU admission."
+      },
+      "baseline haemoglobin": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same baseline pre-treatment haemoglobin construct as the reference, differing only by omission of 'concentration' and broader wording of timing/setting."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable Sex after normalisation and both refer to biological sex."
+      },
+      "baseline ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Baseline ventricular function corresponds to left ventricular function, which is explicitly a constituent of the composite reference variable Severity of cardiovascular disease."
+      },
+      "diagnosis of pre-existing disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "The candidate describes prior non-index diseases/comorbidity status present before ICU admission, which is the same construct as comorbidity despite different examples and coding."
+      },
+      "baseline cardiac procedure type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Cardiac procedure type is not the same as any reference variable and is not explicitly a child or parent of any listed composite reference variable."
+      }
+    },
+    {
+      "baseline cardiac procedure type": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Cardiac procedure type does not match any listed reference variable directly, but it is unclear whether it is being used as the reason for ICU admission or surgical context rather than merely the type of procedure."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same baseline age construct as age at ICU admission after normalisation of capitalisation."
+      },
+      "diagnosis of pre-existing disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "A category of diseases present before the ICU episode other than the index cardiovascular disease is the same construct as baseline comorbidity burden despite different constituent diseases or coding."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as recorded biological sex after normalisation of capitalisation."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same ethnic group construct after normalisation of capitalisation."
+      },
+      "baseline ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Baseline ventricular function corresponds to left ventricular function, which is a constituent of the composite reference variable Severity of cardiovascular disease."
+      },
+      "baseline haemoglobin": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same baseline haemoglobin construct, allowing for different timing details or coding around the pre-transfusion baseline measure."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same cardiovascular disease diagnosis construct after normalisation of capitalisation."
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "adjustment_set": [
+    "baseline operative urgency",
+    "baseline ICU admission diagnosis",
+    "ethnicity",
+    "baseline hemoglobin concentration",
+    "coagulation measurement",
+    "baseline left ventricular function",
+    "illness severity score",
+    "baseline hematocrit",
+    "baseline renal function",
+    "sex",
+    "age"
+  ],
+  "eligibility_variables": [
+    "diagnosis of cardiovascular disease"
+  ],
+  "hidden_variables": [],
+  "assumptions": [
+    {
+      "variable": "organ dysfunction score",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'organ dysfunction score' is needed to block confounding between 'liberal red blood cell transfusion strategy exposure' and 'ICU mortality' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'organ dysfunction score' is negligible."
+    }
+  ],
+  "refinement_log": [
+    {
+      "variable": "organ dysfunction score",
+      "action": "assumed_not_found"
+    }
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "baseline operative urgency": "direct_match",
+    "baseline ICU admission diagnosis": "direct_match",
+    "ethnicity": "direct_match",
+    "baseline hemoglobin concentration": "derivable",
+    "coagulation measurement": "direct_match",
+    "baseline left ventricular function": "direct_match",
+    "organ dysfunction score": "not_found",
+    "illness severity score": "direct_match",
+    "baseline hematocrit": "direct_match",
+    "baseline renal function": "direct_match",
+    "sex": "direct_match",
+    "age": "derivable",
+    "diagnosis of cardiovascular disease": "direct_match"
+  }
+}

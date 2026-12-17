@@ -1,0 +1,834 @@
+[
+  {
+    "variable": "age",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: demographic variable. Description: The patient's chronological age. In this ICU research context it is measured at study entry, admission, or treatment baseline and is used for population description, eligibility, and risk adjustment.",
+    "source_passages": [
+      "The study included patients aged 1 month to 18 years undergoing CHD operations, excluding those younger than 1 month old and those with single ventricle physiology.",
+      "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16¦years having non-emergency cardiac surgery, whose Hb dropped to <9¦g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5¦g/dL) or a liberal threshold (transfuse if Hb<9¦g/dL).",
+      "Age at operation (<75 vs ¥75¦years);",
+      "We retrospectively reviewed hospital records and enrolled consecutive patients aged ≥ 18 years who were emergently admitted to the CICU of Nippon Medical School Hospital for suspected acute CV disease between January 2018 and December 2018.",
+      "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+      "Patients were eligible if they were aged 18 years or older, had acute myocardial infarction, and had anemia (hemoglobin level between 7 and 10 g/dL) during hospitalization.",
+      "We enrolled patients from 8 US hospitals from March 15, 2010 to May 8, 2012 who were: 1) greater than 18 years of age; 2) had either a) ST segment elevation myocardial infarction, b) Non ST segment elevation myocardial infarction, c) unstable angina, or d) stable coronary artery disease undergoing a cardiac catheterization; and 3) had a hemoglobin concentration less than 10 g/dL at the time of random allocation.",
+      "Clinical characteristics (table 1) were similar between the two transfusion groups with exception of age: 74.3 years in the restrictive group compared to 67.3 years in the liberal group; p=0.004. We performed a post-hoc analysis to adjust for age, the one variable that was significantly different between assigned groups.",
+      "The study population had a mean age of 68±15 years, including 38% females; 1,134 (11.4%) received RBC transfusion.",
+      "We chose age and gender as the other covariates as they are known predictors of worse postoperative outcome.",
+      "Statistical analyses were performed using IBM SPSS Statistics version 25.0 (IBM Corp., Armonk, NY, USA). Dichotomous variables were tested using Fisher’s exact test. Continuous variables are presented as mean ± standard deviation or median (interquartile range [IQR]) and were tested using Student’s t test or the Mann–Whitney U test for non-normally distributed data. Kaplan–Meier method was used to estimate the cumulative incidence of the outcomes, and differences were analyzed using the log-rank test. For multivariate analysis, hazard ratios (HRs) and 95% confidence intervals (CIs) for the risk of each outcome were determined using a Cox proportional hazards model, and covariates, including age, sex, primary disease, chronic kidney disease, APACHE II score (severity score on admission), nadir hemoglobin level, surgery during hospitalization, use of invasive mechanical support devices during CICU stay (ventilator, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella® [Abiomed, MA, USA]), RBC transfusion, and length of CICU stay, were selected by considering their respective effects on the outcomes. After the initial data analysis, a propensity score-matched analysis was performed to minimize potential patient bias. The covariates included in the model were age, sex, primary disease, nadir hemoglobin level, and APACHE II score.",
+      "Participants: Patients aged > 16 years undergoing non-emergency cardiac surgery with post-operative haemoglobin < 9 g/dl."
+    ],
+    "children": [],
+    "paper_ids": [
+      "37800309",
+      "27481621",
+      "40232395",
+      "33560322",
+      "23708168",
+      "33497698",
+      "34782683",
+      "27527344"
+    ],
+    "frequency": 8,
+    "construct": "age",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "derivable"
+  },
+  {
+    "variable": "baseline haemoglobin level",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: laboratory measurement. Description: Baseline haemoglobin level is the measured concentration of haemoglobin in blood at the initial assessment before the transfusion strategy or follow-up period. Haemoglobin is the oxygen-carrying protein in red blood cells, and this baseline measurement reflects the patient's starting oxygen-carrying capacity and blood status, including the presence and severity of anaemia. In this PECO, unqualified haemoglobin or haemoglobin concentration used in treatment definition refers to the baseline haemoglobin threshold or value used to define transfusion strategy.",
+    "source_passages": [
+      "The definition of liberal transfusion is the administration of transfusion when the haemoglobin level is below 9.5 g/dL without considering clinical parameters (such as end-organ function and cardiac contractility), laboratory indicators (like lactate and mixed venous saturation), and haemodynamic factors (including blood pressure and heart rate).",
+      "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+      "Patients were eligible if they were aged 18 years or older, had acute myocardial infarction, and had anemia (hemoglobin level between 7 and 10 g/dL) during hospitalization.",
+      "Patients were randomly assigned to a restrictive transfusion strategy (transfusion triggered by hemoglobin level ≤8 g/dL) or a liberal transfusion strategy (transfusion triggered by hemoglobin level ≤10 g/dL).",
+      "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16¦years having non-emergency cardiac surgery, whose Hb dropped to <9¦g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5¦g/dL) or a liberal threshold (transfuse if Hb<9¦g/dL).",
+      "We enrolled patients from 8 US hospitals from March 15, 2010 to May 8, 2012 who were: 1) greater than 18 years of age; 2) had either a) ST segment elevation myocardial infarction, b) Non ST segment elevation myocardial infarction, c) unstable angina, or d) stable coronary artery disease undergoing a cardiac catheterization; and 3) had a hemoglobin concentration less than 10 g/dL at the time of random allocation.",
+      "Patients randomly allocated to the liberal transfusion strategy received one unit of packed red blood cells following randomization and then received enough blood to raise the hemoglobin concentration to 10 g/dL or above any time the hemoglobin concentration was detected to be below 10g/dL during the hospitalization for up to 30 days. Patients randomized to the restrictive transfusion strategy were permitted to receive a transfusion if they developed symptoms related to anemia. A blood transfusion was also permitted, but not required, in the absence of symptoms if the hemoglobin concentration fell below 8 g/dL.",
+      "There were 12,428 unique CICU patients in the database, and after we excluded a total of 674 patients without available data on nadir Hgb levels, we identified the study population of 11,754 unique patients (Supplementary Figure 1).",
+      "We sought to examine the association between RBC transfusion and mortality stratified by nadir Hgb level and admission diagnosis among cardiac intensive care unit (CICU) patients.",
+      "Statistical analyses were performed using IBM SPSS Statistics version 25.0 (IBM Corp., Armonk, NY, USA). Dichotomous variables were tested using Fisher’s exact test. Continuous variables are presented as mean ± standard deviation or median (interquartile range [IQR]) and were tested using Student’s t test or the Mann–Whitney U test for non-normally distributed data. Kaplan–Meier method was used to estimate the cumulative incidence of the outcomes, and differences were analyzed using the log-rank test. For multivariate analysis, hazard ratios (HRs) and 95% confidence intervals (CIs) for the risk of each outcome were determined using a Cox proportional hazards model, and covariates, including age, sex, primary disease, chronic kidney disease, APACHE II score (severity score on admission), nadir hemoglobin level, surgery during hospitalization, use of invasive mechanical support devices during CICU stay (ventilator, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella® [Abiomed, MA, USA]), RBC transfusion, and length of CICU stay, were selected by considering their respective effects on the outcomes. After the initial data analysis, a propensity score-matched analysis was performed to minimize potential patient bias. The covariates included in the model were age, sex, primary disease, nadir hemoglobin level, and APACHE II score.",
+      "Compared with those in the non-transfusion group, patients in the transfusion group had a lower hemoglobin level on hospital admission (11.2 ± 2.9 g/dL vs. 13.4 ± 2.0 g/dL, p < 0.001) and a lower nadir hemoglobin level during hospitalization (8.9 ± 2.3 g/dL vs. 11.7 ± 1.9 g/dL, p < 0.001)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "37800309",
+      "33560322",
+      "27481621",
+      "23708168",
+      "33497698",
+      "40232395"
+    ],
+    "frequency": 6,
+    "construct": "baseline haemoglobin",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "sex",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: organism attribute / demographic characteristic. Description: In the medical context, sex refers to the biological characteristics that distinguish male and female organisms, including reproductive structures, functions, phenotype, and genotype. It is a patient attribute used in clinical care and research and should not be confused with sexual behavior.",
+    "source_passages": [
+      "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+      "Sex (males vs females);",
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tST Elevation Myocardial Infarction, %\t30.0\t30.9\t29.1\t \tNon ST Elevation Myocardial Infarction, %\t42.7\t38.2\t47.3\t \tUnstable Angina, %\t14.6\t14.6\t14.6\t \tStable Coronary Artery Disease, %\t12.7\t16.4\t9.1\t \tAge, mean (sd)*\t70.8 (12.8)\t67.3 (13.6)\t74.3 (11.1)\t \tFemale, %\t50.0\t49.1\t50.9\t \tWhite, %\t72.7\t70.9\t74.6\t \tBlack, %\t20.0\t18.2\t21.8\t \tOther, %\t7.3\t10.9\t3.6",
+      "The study population had a mean age of 68±15 years, including 38% females; 1,134 (11.4%) received RBC transfusion.",
+      "Patients who received RBC were more often female, older, had history of congestive heart failure, and treatment for type I diabetes, hypothyroidism and hypertension.",
+      "We chose age and gender as the other covariates as they are known predictors of worse postoperative outcome.",
+      "Statistical analyses were performed using IBM SPSS Statistics version 25.0 (IBM Corp., Armonk, NY, USA). Dichotomous variables were tested using Fisher’s exact test. Continuous variables are presented as mean ± standard deviation or median (interquartile range [IQR]) and were tested using Student’s t test or the Mann–Whitney U test for non-normally distributed data. Kaplan–Meier method was used to estimate the cumulative incidence of the outcomes, and differences were analyzed using the log-rank test. For multivariate analysis, hazard ratios (HRs) and 95% confidence intervals (CIs) for the risk of each outcome were determined using a Cox proportional hazards model, and covariates, including age, sex, primary disease, chronic kidney disease, APACHE II score (severity score on admission), nadir hemoglobin level, surgery during hospitalization, use of invasive mechanical support devices during CICU stay (ventilator, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella® [Abiomed, MA, USA]), RBC transfusion, and length of CICU stay, were selected by considering their respective effects on the outcomes. After the initial data analysis, a propensity score-matched analysis was performed to minimize potential patient bias. The covariates included in the model were age, sex, primary disease, nadir hemoglobin level, and APACHE II score."
+    ],
+    "children": [],
+    "paper_ids": [
+      "37800309",
+      "27481621",
+      "23708168",
+      "33497698",
+      "34782683",
+      "40232395"
+    ],
+    "frequency": 6,
+    "construct": "sex",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of renal impairment",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Diagnosis of renal impairment refers to the presence of reduced kidney function before the ICU episode or transfusion decision. It includes clinically recognized kidney dysfunction ranging from chronic kidney disease to renal failure, indicating impaired filtration and fluid, electrolyte, and waste regulation that may affect prognosis and treatment risk.",
+    "source_passages": [
+      "Preoperative renal impairment (estimated glomerular filtration rate ¤60¦mL/min vs estimated glomerular filtration rate >60¦mL/min);",
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tHypertension, %\t83.6\t85.5\t81.8\t \tDiabetes Mellitus (treated with oral meds or insulin), %\t57.3\t61.8\t52.7\t \tPeripheral Arterial Disease, %\t9.1\t10.9\t7.3\t \tAnemia, %\t40.9\t41.8\t40.0\t \tHypercholesterolemia/Hyperlipidemia, %\t67.3\t69.1\t65.5\t \tRenal Failure/Insufficiency, %\t32.7\t34.6\t30.9",
+      "Risk for pneumonia was almost tenfold and only renal impairment in addition to RBC was its predictor.",
+      "The patients in the transfusion group also had a higher prevalence of chronic kidney disease (73.9% vs. 48.2%, p < 0.001), cardiopulmonary arrest on arrival (6.3% vs. 1.4%, p = 0.009), and vital signs of shock on arrival (18.9% vs. 6.3%, p < 0.001) compared to those in the non-transfusion group."
+    ],
+    "children": [
+      "baseline eGFR",
+      "chronic dialysis"
+    ],
+    "paper_ids": [
+      "27481621",
+      "23708168",
+      "34782683",
+      "40232395"
+    ],
+    "frequency": 4,
+    "construct": "renal impairment",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline procedure type",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: procedure category. Description: The category or type of surgical or medical procedure present at baseline, such as the operation or intervention the patient underwent or was admitted for. It describes the patient's initial procedural context and is used to characterize case mix and adjust for differences in clinical severity and treatment setting.",
+    "source_passages": [
+      "Operation type (isolated coronary artery bypass grafting (CABG) vs other operation types);",
+      "Type of procedure AVR biological prosthesis/mechanical prosthesis CABG Isolated CABG MVP MVR Surgery on the ascending aorta David procedure Bentall-DeBono procedure Maze procedure Pericardiectomy LAA closure Other procedures",
+      "Design: Multicentre, parallel randomised controlled trial and within-trial cost–utility analysis from a UK NHS and Personal Social Services perspective. We could not blind health-care staff but tried to blind participants. Random allocations were generated by computer and minimised by centre and operation."
+    ],
+    "children": [
+      "baseline elective surgery",
+      "baseline urgent surgery",
+      "baseline emergency surgery"
+    ],
+    "paper_ids": [
+      "27481621",
+      "34782683",
+      "27527344"
+    ],
+    "frequency": 3,
+    "construct": "baseline procedure type",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline BMI",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical measurement. Description: Baseline BMI (body mass index) is a pre-treatment/body-size measurement calculated as weight in kilograms divided by height in meters squared (kg/m²). It is used to characterize baseline adiposity or weight status at the start of ICU care or study follow-up.",
+    "source_passages": [
+      "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tBMI (kg/m2), mean(sd)\t28.7 (6.7)\t29.1 (7.2)\t28.3 (6.1)\t \tSystolic BP(mmHg) - Most recent prior to randomization, mean (sd)\t126.8 (20.6)\t125.7 (20.2)\t127.8 (21.0)\t \tCongestive Heart Failure at admission, %\t22.7\t21.8\t23.6\t \tCurrent Tobacco Smoking, %\t13.6\t12.7\t14.6",
+      "In multivariate regression analysis RBC transfusion considerably blunted the HIF-1α response when significant baseline characteristics were included in the model (BMI, preoperative paroxysmal atrial fibrillation, previous myocardial infarction, treatment for dyslipidemia, carotid artery disease, hypothyroidism, operation type coronary artery bypass (CABG), operation indication non-ST-elevation myocardial infarction (NSTEMI) for CABG, RBC transfusion)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "37800309",
+      "23708168",
+      "34782683"
+    ],
+    "frequency": 3,
+    "construct": "baseline bmi",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of heart failure",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Clinical diagnosis of heart failure, including congestive heart failure, in which the heart cannot pump sufficient blood to meet the body's needs or can do so only at elevated filling pressures. In this covariate context it represents pre-existing heart failure status at baseline.",
+    "source_passages": [
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPrior Percutaneous Coronary Intervention, %\t41.8\t43.6\t40.0\t \tPrior Coronary Artery Bypass Graft Surgery, %\t30.9\t29.1\t32.7\t \tPrior Myocardial Infarction, %\t27.3\t23.6\t30.9\t \tCerebrovascular Accident, %\t8.2\t7.3\t9.1\t \tBleeding, %\t13.6\t10.9\t16.4\t \tCongestive Heart Failure, %\t30.0\t25.5\t34.6",
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tBMI (kg/m2), mean(sd)\t28.7 (6.7)\t29.1 (7.2)\t28.3 (6.1)\t \tSystolic BP(mmHg) - Most recent prior to randomization, mean (sd)\t126.8 (20.6)\t125.7 (20.2)\t127.8 (21.0)\t \tCongestive Heart Failure at admission, %\t22.7\t21.8\t23.6\t \tCurrent Tobacco Smoking, %\t13.6\t12.7\t14.6",
+      "Admission diagnoses included: acute coronary syndrome, 42%; heart failure, 50%; cardiac arrest, 12%; and cardiogenic shock, 12%.",
+      "Patients who received RBC were more often female, older, had history of congestive heart failure, and treatment for type I diabetes, hypothyroidism and hypertension."
+    ],
+    "children": [
+      "baseline ejection fraction"
+    ],
+    "paper_ids": [
+      "23708168",
+      "33497698",
+      "34782683"
+    ],
+    "frequency": 3,
+    "construct": "heart failure",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of anemia",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: disease. Description: Clinical diagnosis of anemia, a condition in which hemoglobin concentration or red blood cell mass is lower than normal, reducing the blood's oxygen-carrying capacity. In this PECO it denotes anemia present before the ICU care or transfusion decision point.",
+    "source_passages": [
+      "Patients were eligible if they were aged 18 years or older, had acute myocardial infarction, and had anemia (hemoglobin level between 7 and 10 g/dL) during hospitalization.",
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tHypertension, %\t83.6\t85.5\t81.8\t \tDiabetes Mellitus (treated with oral meds or insulin), %\t57.3\t61.8\t52.7\t \tPeripheral Arterial Disease, %\t9.1\t10.9\t7.3\t \tAnemia, %\t40.9\t41.8\t40.0\t \tHypercholesterolemia/Hyperlipidemia, %\t67.3\t69.1\t65.5\t \tRenal Failure/Insufficiency, %\t32.7\t34.6\t30.9"
+    ],
+    "children": [
+      "baseline postoperative haemoglobin",
+      "diagnosis of pre-operative anaemia"
+    ],
+    "paper_ids": [
+      "33560322",
+      "23708168",
+      "27527344",
+      "37800309"
+    ],
+    "frequency": 4,
+    "construct": "anemia",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of diabetes",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Clinical diagnosis of diabetes mellitus, a metabolic disorder characterized by chronic hyperglycemia due to impaired insulin secretion, impaired insulin action, or both. This includes recognized forms such as type 1 and type 2 diabetes and represents pre-existing comorbid diabetes status.",
+    "source_passages": [
+      "Preoperative diagnosis of diabetes (none vs diet, oral medication or insulin controlled);",
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tHypertension, %\t83.6\t85.5\t81.8\t \tDiabetes Mellitus (treated with oral meds or insulin), %\t57.3\t61.8\t52.7\t \tPeripheral Arterial Disease, %\t9.1\t10.9\t7.3\t \tAnemia, %\t40.9\t41.8\t40.0\t \tHypercholesterolemia/Hyperlipidemia, %\t67.3\t69.1\t65.5\t \tRenal Failure/Insufficiency, %\t32.7\t34.6\t30.9"
+    ],
+    "children": [
+      "baseline type 2 diabetes treatment",
+      "baseline type 1 diabetes treatment"
+    ],
+    "paper_ids": [
+      "27481621",
+      "23708168",
+      "34782683"
+    ],
+    "frequency": 3,
+    "construct": "diabetes",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of stroke",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Clinical diagnosis or history of stroke, also called cerebrovascular accident, caused by interrupted cerebral blood flow or intracranial bleeding leading to acute neurologic dysfunction. In this PECO it represents pre-existing or baseline stroke status.",
+    "source_passages": [
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPrior Percutaneous Coronary Intervention, %\t41.8\t43.6\t40.0\t \tPrior Coronary Artery Bypass Graft Surgery, %\t30.9\t29.1\t32.7\t \tPrior Myocardial Infarction, %\t27.3\t23.6\t30.9\t \tCerebrovascular Accident, %\t8.2\t7.3\t9.1\t \tBleeding, %\t13.6\t10.9\t16.4\t \tCongestive Heart Failure, %\t30.0\t25.5\t34.6",
+      "Prior stroke 8 (11.4%) 14 (9.3%) 0.629 3 (7.0%) 1 (2.3%) 0.616"
+    ],
+    "children": [],
+    "paper_ids": [
+      "23708168",
+      "34782683"
+    ],
+    "frequency": 2,
+    "construct": "stroke",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of peripheral arterial disease",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Clinical diagnosis of peripheral arterial disease, an atherosclerotic disorder causing reduced arterial blood flow to the limbs and sometimes visceral arteries, often presenting with intermittent claudication or other ischemic symptoms.",
+    "source_passages": [
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tHypertension, %\t83.6\t85.5\t81.8\t \tDiabetes Mellitus (treated with oral meds or insulin), %\t57.3\t61.8\t52.7\t \tPeripheral Arterial Disease, %\t9.1\t10.9\t7.3\t \tAnemia, %\t40.9\t41.8\t40.0\t \tHypercholesterolemia/Hyperlipidemia, %\t67.3\t69.1\t65.5\t \tRenal Failure/Insufficiency, %\t32.7\t34.6\t30.9",
+      "Peripheral artery disease 4 (5.7%) 3 (2.0%) 0.213 1 (2.3%) 1 (2.3%) 1.000"
+    ],
+    "children": [],
+    "paper_ids": [
+      "23708168",
+      "34782683"
+    ],
+    "frequency": 2,
+    "construct": "peripheral arterial disease",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of myocardial infarction",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Clinical diagnosis or history of myocardial infarction, meaning ischemic injury and necrosis of heart muscle due to impaired coronary blood flow. In this covariate context it represents prior or baseline myocardial infarction status.",
+    "source_passages": [
+      "In multivariate regression analysis RBC transfusion considerably blunted the HIF-1α response when significant baseline characteristics were included in the model (BMI, preoperative paroxysmal atrial fibrillation, previous myocardial infarction, treatment for dyslipidemia, carotid artery disease, hypothyroidism, operation type coronary artery bypass (CABG), operation indication non-ST-elevation myocardial infarction (NSTEMI) for CABG, RBC transfusion).",
+      "Recent myocardial infarction 14 (20.0%) 16 (10.7%) 0.060 5 (11.6%) 9 (20.9%) 0.243",
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPrior Percutaneous Coronary Intervention, %\t41.8\t43.6\t40.0\t \tPrior Coronary Artery Bypass Graft Surgery, %\t30.9\t29.1\t32.7\t \tPrior Myocardial Infarction, %\t27.3\t23.6\t30.9\t \tCerebrovascular Accident, %\t8.2\t7.3\t9.1\t \tBleeding, %\t13.6\t10.9\t16.4\t \tCongestive Heart Failure, %\t30.0\t25.5\t34.6"
+    ],
+    "children": [],
+    "paper_ids": [
+      "34782683",
+      "23708168"
+    ],
+    "frequency": 2,
+    "construct": "myocardial infarction",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of coronary artery disease",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Clinical diagnosis of coronary artery disease, usually due to atherosclerotic narrowing of the coronary arteries supplying the heart, which can lead to angina, myocardial infarction, heart failure, or arrhythmias.",
+    "source_passages": [
+      "Coronary artery disease 49 (70.0%) 90 (60.0%) 0.152 27 (62.8%) 29 (67.4%) 0.651"
+    ],
+    "children": [
+      "baseline number of obstructed coronary vessel"
+    ],
+    "paper_ids": [
+      "34782683",
+      "23708168"
+    ],
+    "frequency": 2,
+    "construct": "coronary artery disease",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of carotid artery disease",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Clinical diagnosis of carotid artery disease, most commonly atherosclerotic narrowing of the carotid arteries, which increases risk of cerebral ischemia and stroke.",
+    "source_passages": [
+      "In multivariate regression analysis RBC transfusion considerably blunted the HIF-1α response when significant baseline characteristics were included in the model (BMI, preoperative paroxysmal atrial fibrillation, previous myocardial infarction, treatment for dyslipidemia, carotid artery disease, hypothyroidism, operation type coronary artery bypass (CABG), operation indication non-ST-elevation myocardial infarction (NSTEMI) for CABG, RBC transfusion)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "34782683"
+    ],
+    "frequency": 1,
+    "construct": "carotid artery disease",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline percutaneous coronary intervention",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: therapeutic cardiovascular procedure history. Description: Prior or baseline percutaneous coronary intervention (PCI) indicates a history of a minimally invasive coronary revascularization procedure, typically balloon angioplasty with or without stent placement, performed to treat narrowed or blocked coronary arteries. As a baseline covariate, it captures pre-existing coronary treatment history at study entry.",
+    "source_passages": [
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPrior Percutaneous Coronary Intervention, %\t41.8\t43.6\t40.0\t \tPrior Coronary Artery Bypass Graft Surgery, %\t30.9\t29.1\t32.7\t \tPrior Myocardial Infarction, %\t27.3\t23.6\t30.9\t \tCerebrovascular Accident, %\t8.2\t7.3\t9.1\t \tBleeding, %\t13.6\t10.9\t16.4\t \tCongestive Heart Failure, %\t30.0\t25.5\t34.6",
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPCI –during hospitalization and prior to randomization, %\t55.5\t63.6\t47.3",
+      "Prior PCI 11 (15.7%) 19 (12.7%) 0.540 8 (18.6%) 8 (18.6%) 1.000"
+    ],
+    "children": [],
+    "paper_ids": [
+      "23708168",
+      "34782683"
+    ],
+    "frequency": 2,
+    "construct": "prior percutaneous coronary intervention",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline smoking",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: baseline behavioral/risk factor variable. Description: Baseline smoking refers to a patient's tobacco smoking status at the start of ICU care, hospital admission, or study follow-up. It captures baseline tobacco exposure categories such as current, former, or never smoking; former smoking is a subtype within this same construct. Smoking status is used as a baseline covariate because tobacco exposure is an important cardiovascular and critical care risk factor associated with comorbidity burden and mortality.",
+    "source_passages": [
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tBMI (kg/m2), mean(sd)\t28.7 (6.7)\t29.1 (7.2)\t28.3 (6.1)\t \tSystolic BP(mmHg) - Most recent prior to randomization, mean (sd)\t126.8 (20.6)\t125.7 (20.2)\t127.8 (21.0)\t \tCongestive Heart Failure at admission, %\t22.7\t21.8\t23.6\t \tCurrent Tobacco Smoking, %\t13.6\t12.7\t14.6",
+      "Active smoking 13 (18.6%) 25 (16.9%) 0.760 6 (14.0%) 3 (7.3%) 0.484",
+      "Ex-smoker 30 (42.9%) 64 (43.2%) 0.957 22 (51.2%) 17 (41.5%) 0.373"
+    ],
+    "children": [],
+    "paper_ids": [
+      "23708168",
+      "34782683"
+    ],
+    "frequency": 2,
+    "construct": "baseline smoking",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline weight",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: measurement. Description: Body weight measured at the start of clinical care or study follow-up. It is a baseline anthropometric measurement used to describe patient size and clinical status and may inform dosing, fluid assessment, and risk adjustment.",
+    "source_passages": [
+      "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "37800309"
+    ],
+    "frequency": 1,
+    "construct": "baseline weight",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of shock",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Presence of shock at baseline, meaning a state of acute circulatory failure with inadequate tissue perfusion and oxygen delivery. In ICU research it is an important marker of illness severity and hemodynamic instability present before or at the start of the exposure period.",
+    "source_passages": [
+      "The patients in the transfusion group also had a higher prevalence of chronic kidney disease (73.9% vs. 48.2%, p < 0.001), cardiopulmonary arrest on arrival (6.3% vs. 1.4%, p = 0.009), and vital signs of shock on arrival (18.9% vs. 6.3%, p < 0.001) compared to those in the non-transfusion group."
+    ],
+    "children": [
+      "diagnosis of cardiogenic shock"
+    ],
+    "paper_ids": [
+      "40232395",
+      "33497698"
+    ],
+    "frequency": 2,
+    "construct": "shock",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline ventricular function",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: cardiac function measurement. Description: Baseline ventricular function is the pre-treatment assessment of how well the heart ventricle or ventricles contract and pump blood. It reflects initial cardiac performance at ICU presentation and is used to characterize baseline cardiac status and severity.",
+    "source_passages": [
+      "Preoperative ventricular function (good vs moderate or poor)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621"
+    ],
+    "frequency": 1,
+    "construct": "baseline ventricular function",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "derivable"
+  },
+  {
+    "variable": "baseline cardiopulmonary arrest",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: critical clinical event / baseline patient history finding. Description: Baseline cardiopulmonary arrest refers to a documented state or history of cardiac and respiratory arrest present at the initial assessment or starting point of care. Cardiopulmonary arrest is the sudden cessation of effective heart activity and breathing. As a baseline finding, it is used to describe the patient’s condition or prior event status for risk assessment and outcome comparison.",
+    "source_passages": [
+      "The patients in the transfusion group also had a higher prevalence of chronic kidney disease (73.9% vs. 48.2%, p < 0.001), cardiopulmonary arrest on arrival (6.3% vs. 1.4%, p = 0.009), and vital signs of shock on arrival (18.9% vs. 6.3%, p < 0.001) compared to those in the non-transfusion group."
+    ],
+    "children": [
+      "diagnosis of cardiac arrest"
+    ],
+    "paper_ids": [
+      "40232395",
+      "33497698"
+    ],
+    "frequency": 2,
+    "construct": "cardiopulmonary arrest",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of acute coronary syndrome",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease category. Description: Acute coronary syndrome is a category of acute ischemic heart conditions caused by reduced coronary blood flow, including unstable angina and myocardial infarction subtypes such as STEMI and NSTEMI. As a baseline diagnosis variable, it indicates that the patient presented with an acute coronary event at the start of the hospitalization or study period.",
+    "source_passages": [
+      "RBC transfusion was associated with lower adjusted hospital mortality in patients with nadir Hgb <8 g/dL after propensity adjustment, including subgroups with acute coronary syndrome, cardiac arrest, or cardiogenic shock (all P <.01)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "33497698"
+    ],
+    "frequency": 1,
+    "construct": "acute coronary syndrome",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of respiratory failure",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Respiratory failure is a serious condition in which the respiratory system cannot adequately oxygenate the blood and/or eliminate carbon dioxide. As a baseline diagnosis variable, it indicates that this condition was present at the initial assessment or admission.",
+    "source_passages": [
+      "The study population had a mean age of 67.7±15.1 years, including 37.5% females. Admission diagnoses included ACS in 42.5%, HF in 49.6%, cardiac arrest (CA) in 12.0%, cardiogenic shock (CS) in 12.3%, sepsis in 6.6% and respiratory failure in 24.7%."
+    ],
+    "children": [],
+    "paper_ids": [
+      "33497698"
+    ],
+    "frequency": 1,
+    "construct": "respiratory failure",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline acute illness severity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: severity measure. Description: Acute illness severity is a measurement of how severe the patient's current acute illness is at the initial assessment or early phase of care. It reflects the intensity of physiologic derangement and clinical instability during the current illness episode and is used for risk stratification and prognosis.",
+    "source_passages": [
+      "In this single-center study of nearly 12,000 consecutive CICU patients, approximately 11% received RBC transfusion, and these patients had more severe acute illness and a higher mortality rate."
+    ],
+    "children": [
+      "APACHE II score",
+      "SOFA score"
+    ],
+    "paper_ids": [
+      "33497698",
+      "40232395"
+    ],
+    "frequency": 2,
+    "construct": "baseline acute illness severity",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of lung disease",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease category. Description: Clinical diagnosis of a lung disease, a category of disorders affecting lung structure or function that existed before the current illness episode. Members may include interstitial lung disease and other respiratory conditions that impair gas exchange or breathing.",
+    "source_passages": [
+      "Preoperative diagnosis of lung disease (none vs chronic pulmonary disease or asthma);"
+    ],
+    "children": [
+      "diagnosis of chronic lung disease",
+      "diagnosis of obstructive sleep apnea"
+    ],
+    "paper_ids": [
+      "27481621",
+      "34782683"
+    ],
+    "frequency": 2,
+    "construct": "lung disease",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of bleeding",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical condition. Description: Clinical diagnosis of bleeding, referring here especially to gastrointestinal bleeding, in which blood loss occurs into the gastrointestinal tract and is identified as a comorbid or presenting condition.",
+    "source_passages": [
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPrior Percutaneous Coronary Intervention, %\t41.8\t43.6\t40.0\t \tPrior Coronary Artery Bypass Graft Surgery, %\t30.9\t29.1\t32.7\t \tPrior Myocardial Infarction, %\t27.3\t23.6\t30.9\t \tCerebrovascular Accident, %\t8.2\t7.3\t9.1\t \tBleeding, %\t13.6\t10.9\t16.4\t \tCongestive Heart Failure, %\t30.0\t25.5\t34.6"
+    ],
+    "children": [],
+    "paper_ids": [
+      "23708168"
+    ],
+    "frequency": 1,
+    "construct": "bleeding",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of hypertension",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Clinical diagnosis of hypertension, a chronic condition of persistently elevated systemic arterial blood pressure, typically established from repeated elevated measurements over time.",
+    "source_passages": [
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tHypertension, %\t83.6\t85.5\t81.8\t \tDiabetes Mellitus (treated with oral meds or insulin), %\t57.3\t61.8\t52.7\t \tPeripheral Arterial Disease, %\t9.1\t10.9\t7.3\t \tAnemia, %\t40.9\t41.8\t40.0\t \tHypercholesterolemia/Hyperlipidemia, %\t67.3\t69.1\t65.5\t \tRenal Failure/Insufficiency, %\t32.7\t34.6\t30.9"
+    ],
+    "children": [
+      "baseline systolic blood pressure",
+      "baseline hypertension treatment"
+    ],
+    "paper_ids": [
+      "23708168",
+      "34782683"
+    ],
+    "frequency": 2,
+    "construct": "hypertension",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of pulmonary hypertension",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Clinical diagnosis of pulmonary hypertension, a disorder characterized by abnormally elevated pressure in the pulmonary circulation, often associated with heart disease, lung disease, thromboembolic disease, or other underlying causes.",
+    "source_passages": [
+      "Pulmonary artery hypertension 26 (37.1%) 41 (27.3%) 0.141 14 (32.6%) 13 (30.2%) 0.816"
+    ],
+    "children": [],
+    "paper_ids": [
+      "34782683"
+    ],
+    "frequency": 1,
+    "construct": "pulmonary hypertension",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of malignancy",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease category. Description: Clinical diagnosis of malignancy, a category of malignant neoplastic diseases present before the current illness episode. Members are cancers characterized by uncontrolled cell growth with potential for local invasion and metastasis.",
+    "source_passages": [
+      "Any malignancy 14 (20.0%) 17 (11.3%) 0.085 8 (18.6%) 6 (14.0%) 0.559"
+    ],
+    "children": [],
+    "paper_ids": [
+      "34782683"
+    ],
+    "frequency": 1,
+    "construct": "malignancy",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of hypothyroidism",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Clinical diagnosis of hypothyroidism, a disorder caused by deficient thyroid hormone production leading to reduced metabolic activity and characteristic systemic symptoms.",
+    "source_passages": [
+      "In multivariate regression analysis RBC transfusion considerably blunted the HIF-1α response when significant baseline characteristics were included in the model (BMI, preoperative paroxysmal atrial fibrillation, previous myocardial infarction, treatment for dyslipidemia, carotid artery disease, hypothyroidism, operation type coronary artery bypass (CABG), operation indication non-ST-elevation myocardial infarction (NSTEMI) for CABG, RBC transfusion)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "34782683"
+    ],
+    "frequency": 1,
+    "construct": "hypothyroidism",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of hyperlipidemia",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Hyperlipidemia is a disorder characterized by abnormally elevated levels of lipids or lipoproteins in the blood, such as cholesterol or triglycerides. Diagnosis of hyperlipidemia indicates that the patient had this pre-existing lipid disorder before the current ICU care episode.",
+    "source_passages": [
+      "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tHypertension, %\t83.6\t85.5\t81.8\t \tDiabetes Mellitus (treated with oral meds or insulin), %\t57.3\t61.8\t52.7\t \tPeripheral Arterial Disease, %\t9.1\t10.9\t7.3\t \tAnemia, %\t40.9\t41.8\t40.0\t \tHypercholesterolemia/Hyperlipidemia, %\t67.3\t69.1\t65.5\t \tRenal Failure/Insufficiency, %\t32.7\t34.6\t30.9"
+    ],
+    "children": [
+      "baseline dyslipidemia treatment"
+    ],
+    "paper_ids": [
+      "23708168",
+      "34782683"
+    ],
+    "frequency": 2,
+    "construct": "hyperlipidemia",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of atrial fibrillation",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease. Description: Atrial fibrillation is a supraventricular arrhythmia characterized by disorganized atrial electrical activity causing an irregular, often rapid heart rhythm. As a baseline covariate, it represents a pre-existing diagnosis of atrial fibrillation before the current ICU treatment period.",
+    "source_passages": [
+      "Preoperative atrial fibrillation 16 (22.9%) 30 (20.0%) 0.627 8 (18.6%) 6 (14.0%) 0.559"
+    ],
+    "children": [
+      "diagnosis of paroxysmal atrial fibrillation"
+    ],
+    "paper_ids": [
+      "34782683"
+    ],
+    "frequency": 1,
+    "construct": "atrial fibrillation",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline primary disease",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: baseline clinical characteristic / disease status variable. Description: Baseline primary disease refers to the main underlying disease or principal diagnosis present at the start of a study, treatment, or clinical assessment. As a baseline variable, it identifies the patient’s primary medical condition at initial evaluation and is used to describe the study population and interpret outcomes.",
+    "source_passages": [
+      "Statistical analyses were performed using IBM SPSS Statistics version 25.0 (IBM Corp., Armonk, NY, USA). Dichotomous variables were tested using Fisher’s exact test. Continuous variables are presented as mean ± standard deviation or median (interquartile range [IQR]) and were tested using Student’s t test or the Mann–Whitney U test for non-normally distributed data. Kaplan–Meier method was used to estimate the cumulative incidence of the outcomes, and differences were analyzed using the log-rank test. For multivariate analysis, hazard ratios (HRs) and 95% confidence intervals (CIs) for the risk of each outcome were determined using a Cox proportional hazards model, and covariates, including age, sex, primary disease, chronic kidney disease, APACHE II score (severity score on admission), nadir hemoglobin level, surgery during hospitalization, use of invasive mechanical support devices during CICU stay (ventilator, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella® [Abiomed, MA, USA]), RBC transfusion, and length of CICU stay, were selected by considering their respective effects on the outcomes. After the initial data analysis, a propensity score-matched analysis was performed to minimize potential patient bias. The covariates included in the model were age, sex, primary disease, nadir hemoglobin level, and APACHE II score."
+    ],
+    "children": [],
+    "paper_ids": [
+      "40232395"
+    ],
+    "frequency": 1,
+    "construct": "baseline primary disease",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "cardiovascular disease",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: disease category. Description: Cardiovascular disease refers to disorders affecting the cardiovascular system, including the heart, blood vessels, and pericardium. It includes a wide range of conditions such as hypertension, endocarditis, and other diseases involving the heart or circulation.",
+    "source_passages": [
+      "In total, 517 consecutive patients who were urgently admitted to the CICU for suspected acute CV disease were initially enrolled. Of these, 38 died and 3 developed CV disease during hospitalization; these patients were excluded."
+    ],
+    "children": [],
+    "paper_ids": [
+      "40232395"
+    ],
+    "frequency": 1,
+    "construct": "cardiovascular disease",
+    "person": "subject",
+    "design_roles": [
+      "selection"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "early ICU care",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Early ICU care indicates that the patient is receiving care in an intensive care unit during the initial phase of the ICU episode or admission.",
+    "children": [],
+    "population_concept": "Intensive Care Units / Critical Care",
+    "design_roles": [
+      "selection"
+    ],
+    "metadata_match_status": "derivable"
+  }
+]

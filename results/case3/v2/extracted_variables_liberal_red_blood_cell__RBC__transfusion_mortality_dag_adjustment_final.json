@@ -1,0 +1,306 @@
+[
+  {
+    "variable": "baseline blood product exposure",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: transfusion history / baseline treatment exposure term. Description: 'Baseline blood product exposure' refers to prior or existing exposure to blood products at the start of a clinical assessment, hospital admission, or study period. Blood products may include red blood cells, plasma, platelets, or cryoprecipitate. This term is used to document transfusion-related treatment history because it can affect bleeding risk, immune reactions, laboratory interpretation, and clinical outcomes.",
+    "source_passages": [
+      " Fresh frozen plasma  Platelets  Cryoprecipitate"
+    ],
+    "children": [],
+    "paper_ids": [
+      "27481621"
+    ],
+    "frequency": 1,
+    "construct": "baseline blood product exposure",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: laboratory measurement / baseline clinical parameter. Description: Baseline hemoglobin refers to the hemoglobin value measured at the initial assessment or starting point of clinical care or a study. Hemoglobin is the protein in red blood cells that carries oxygen, and this baseline value is used to evaluate a patient's starting status before treatment, intervention, or follow-up.",
+    "source_passages": [
+      "Patients were eligible for inclusion if they had a Glasgow Coma Scale (GCS) score of ≤13, an anticipated ICU stay of at least 3 days, and a hemoglobin level ≤9 g/dL (measured by a validated point-of-care test) within 10 days after the initial injury."
+    ],
+    "children": [
+      "baseline hemoglobin concentration"
+    ],
+    "paper_ids": [
+      "40525290",
+      "29130845"
+    ],
+    "frequency": 2,
+    "construct": "baseline hemoglobin",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "derivable"
+  },
+  {
+    "variable": "baseline hospital admission diagnosis",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical/administrative baseline variable. Description: Baseline hospital admission diagnosis refers to the initial diagnosis or primary clinical reason documented when a patient is first admitted to the hospital at the baseline time point. It represents the condition identified at presentation that justifies admission, although it may later be refined as more information becomes available. This variable is used to characterize the patient's starting clinical status in care records and research datasets.",
+    "source_passages": [
+      "We sought to examine the association between RBC transfusion and mortality stratified by nadir Hgb level and admission diagnosis among cardiac intensive care unit (CICU) patients. Admission diagnoses included ACS in 42.5%, HF in 49.6%, cardiac arrest (CA) in 12.0%, cardiogenic shock (CS) in 12.3%, sepsis in 6.6% and respiratory failure in 24.7%."
+    ],
+    "children": [],
+    "paper_ids": [
+      "33497698"
+    ],
+    "frequency": 1,
+    "construct": "baseline hospital admission diagnosis",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of cardiac disease",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical diagnosis / disease finding. Description: Diagnosis of cardiac disease refers to identifying the presence of a disorder affecting the heart. This includes recognizing structural or functional abnormalities of the heart through clinical evaluation and diagnostic testing, and it serves to confirm that a patient has heart disease.",
+    "source_passages": [
+      "A priori subgroup analyses of patients at potential risk for the adverse effects of anemia included patients who were 55 years of age or older, patients with cardiac disease, and patients with APACHE II scores indicating more severe illness. However, 30-day mortality was significantly lower in the restrictive-strategy group than in the liberal-strategy group among the patients with an APACHE II score of 20 or less (8.7 percent vs. 16.1 percent; 95 percent confidence interval for the absolute difference, 1.0 to 13.6 percent; P=0.03) and among the patients who were less than 55 years of age (5.7 percent vs. 13.0 percent; 95 percent confidence interval, 1.1 to 13.5 percent; P=0.02). There were no significant differences in 30-day mortality between treatment groups in the subgroup of patients with a primary or secondary diagnosis of cardiac disease (20.5 percent in the restrictive-strategy group and 22.9 percent in the liberal-strategy group; 95 percent confidence interval for the difference, –6.7 to 11.3 percent; P=0.69)."
+    ],
+    "children": [
+      "diagnosis of chronic cardiovascular disease"
+    ],
+    "paper_ids": [
+      "9971864",
+      "25270275"
+    ],
+    "frequency": 2,
+    "construct": "cardiac disease",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline lactate",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: laboratory measurement / baseline clinical parameter. Description: Baseline lactate refers to the blood lactate level measured at the initial assessment or starting point of care or a study. It serves as a reference value before treatment or follow-up and is commonly used to help assess tissue perfusion, metabolic stress, and severity of illness.",
+    "source_passages": [
+      "Higher SAPS II score, RBC distribution width (RDW) values, and lactate concentrations on admission were associated with higher 90-day mortality in univariate analysis, but these were not significant after multivariable adjustment (Table 2). Variables Unadjusted odds ratio p value Adjusted odds ratio p value Lactate, mmol/L 1.36 [1.04–1.78] 0.02 1.22 [0.95–1.59] 0.12"
+    ],
+    "children": [],
+    "paper_ids": [
+      "32312299"
+    ],
+    "frequency": 1,
+    "construct": "baseline lactate",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "derivable"
+  },
+  {
+    "variable": "diagnosis of pulmonary disease",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: disease diagnosis term. Description: Diagnosis of pulmonary disease refers to the identification or documentation of a disease affecting the lungs or other parts of the respiratory system. Pulmonary diseases include a wide range of conditions, such as asthma, chronic obstructive pulmonary disease, pneumonia, tuberculosis, lung cancer, and other breathing disorders.",
+    "source_passages": [
+      "Adjusted analyses with the use of logistic regression to control for age, sex, status with respect to diabetes, left ventricular function, type of surgery, and statuses with respect to preoperative renal function, anemia, and pulmonary disease were consistent with the primary analyses (Table S3 in the Supplementary Appendix)."
+    ],
+    "children": [
+      "diagnosis of lung disease"
+    ],
+    "paper_ids": [
+      "29130845",
+      "27481621"
+    ],
+    "frequency": 2,
+    "construct": "pulmonary disease",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "age",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: organism attribute. Description: Age is the length of time an organism or person has existed, usually measured as the time elapsed since birth. In clinical and research settings, age is a basic demographic characteristic used to describe patients and assess risk, development, and disease patterns.",
+    "source_passages": [
+      "Patient demographics\nCharacteristics\tTotal (44)\tLiberal (21)\tRestrictive (23)\tp value \t \tAge, years\t35 ± 13\t33 ± 11\t36 ± 15\t0.34",
+      "A second logistic regression was performed in which potential confounders, including age, APACHE II score, coexisting illnesses, diagnostic category, and study center, were forced into the model. A priori subgroup analyses of patients at potential risk for the adverse effects of anemia included patients who were 55 years of age or older, patients with cardiac disease, and patients with APACHE II scores indicating more severe illness. The unadjusted odds ratio for death within 30 days in the restrictive-strategy group as compared with the liberal-strategy group was 0.75 (P=0.09). Adjustment for the influence of age, APACHE II score, diagnosis, and coexisting illnesses with use of logistic-regression analysis did not change the odds ratio significantly (odds ratio, 0.72; 95 percent confidence interval, 0.50 to 1.07; P=0.07).",
+      "For binary outcomes, analyses were adjusted with the use of a logistic-regression model that included age, sex, preoperative renal function, preexisting chronic pulmonary disease (defined as the long-term use of bronchodilators or glucocorticoids for lung disease), preoperative left ventricular function, history of diabetes, type of surgery (coronary-artery bypass grafting [CABG] only, CABG plus another procedure, or other, non-CABG procedure), and preoperative hemoglobin concentration.",
+      "The study population had a mean age of 68±15 years, including 38% females; 1,134 (11.4%) received RBC transfusion.",
+      "Subgroup exploratory analyses according to age, GCS at randomization, Sequential Organ Failure Assessment score, ICH volume, presence of intraventricular hemorrhage, presence of hydrocephalus, intracranial pressure monitoring within 48 hours from admission, intracranial hypertension salvage therapies, and sepsis were also performed for the primary outcome."
+    ],
+    "children": [
+      "baseline age"
+    ],
+    "paper_ids": [
+      "30871608",
+      "9971864",
+      "29130845",
+      "33497698",
+      "40525290"
+    ],
+    "frequency": 5,
+    "construct": "age",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "derivable"
+  },
+  {
+    "variable": "baseline hypoxia",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical condition/baseline finding. Description: 'Baseline hypoxia' refers to low oxygen levels in body tissues or blood that are present at the start of a clinical assessment, hospital admission, or research study. Hypoxia is a state of inadequate oxygen supply to tissues and may occur in many heart, lung, or circulatory disorders. In this context, 'baseline' indicates that hypoxia is documented as an initial patient characteristic before treatment or follow-up.",
+    "source_passages": [
+      "Demographic and Injury Characteristics of Patients. Prehospital hypoxia, n (%). In the absence of evidence to the contrary, multiple imputation for missing 6-month GOS data was performed assuming data were missing at random using chained equations (mice package in R). The imputation was based on a logistic regression model with baseline covariates transfusion threshold group, ISS, the IMPACT lab model score, presence of hypoxia, the treatment group (Epo versus placebo), and presence of epidural hematoma. Table 4 details the results of the logistic regression analyses where the GOS was adjusted for pre-specified covariates and for the presence of prehospital hypoxia, which was more common in the placebo treated patients."
+    ],
+    "children": [],
+    "paper_ids": [
+      "25058216"
+    ],
+    "frequency": 1,
+    "construct": "baseline hypoxia",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "acute physiology and chronic health evaluation II score",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical severity score. Description: The Acute Physiology and Chronic Health Evaluation II (APACHE II) score is an intensive care unit severity-of-disease scoring system used to assess how ill a patient is, typically within the first 24 hours of ICU admission. It combines acute physiologic measurements and chronic health information, and higher scores indicate greater illness severity and a higher risk of poor outcomes, including death.",
+    "source_passages": [
+      "Results.—Primary diagnosis and mean±SD age (58.6±15 vs 59.0±21 years) and Acute Physiology and Chronic Health Evaluation II score (20±6.2 vs 21 ±7.2) were similar in the restrictive and liberal groups, respectively."
+    ],
+    "children": [
+      "baseline Acute Physiology and Chronic Health Evaluation score",
+      "APACHE II score"
+    ],
+    "paper_ids": [
+      "7723158",
+      "40525290",
+      "9971864"
+    ],
+    "frequency": 3,
+    "construct": "baseline apache ii score",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "ethnicity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: population group / demographic term. Description: Ethnicity refers to a group of people who share a common cultural heritage, background, traditions, or social identity. In healthcare and research, it is used as a demographic characteristic to help describe populations and study differences in health patterns, risks, and outcomes.",
+    "source_passages": [
+      "Race/ethnicity was also collected as a baseline factor that might affect access to rehabilitation and other resources that could contribute to improved outcome. Demographic and Injury Characteristics of Patients. Race/Ethnicity, n (%)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "25058216"
+    ],
+    "frequency": 1,
+    "construct": "ethnicity",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "baseline ICU admission diagnosis",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical diagnosis / baseline admission descriptor. Description: 'Baseline ICU admission diagnosis' refers to the main diagnosis or clinical reason documented at the time a patient is first admitted to the intensive care unit. It identifies the condition responsible for ICU-level care, such as sepsis, respiratory failure, trauma, or cardiac disease. This baseline descriptor is important for characterizing illness at presentation, guiding treatment, and interpreting outcomes.",
+    "source_passages": [
+      "The most common reasons for ICU admission were sepsis/septic shock (n = 58 [33%]) and respiratory failure (n = 50 [28%]) (Table 1). Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Reason for admission Sepsis/septic shock, n (%) 58 (33) 30 (31) 28 (35) 0.76 Respiratory failure, n (%) 50 (28) 30 (31) 20 (25) 0.42 Hypovolemic shock, n (%) 28 (16) 15 (16) 13 (16) 0.94 Cardiogenic shock, n (%) 19 (11) 6 (6) 13 (16) 0.06 Trauma, n (%) 8 (4) 4 (4) 4 (5) 0.80 Others 13 (7) 11 (11) 3 (1) 0.10"
+    ],
+    "children": [
+      "baseline primary diagnosis"
+    ],
+    "paper_ids": [
+      "32312299",
+      "7723158"
+    ],
+    "frequency": 2,
+    "construct": "baseline icu admission diagnosis",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "sex",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: organism attribute/demographic variable. Description: Sex refers to the biological classification of an organism based on the totality of reproductive structures, functions, phenotype, and genotype that distinguish male from female. In medical and research settings, sex is used as a core demographic and biological variable because it can influence anatomy, physiology, disease risk, and treatment response. This term refers to biological sex and should not be confused with sexual behavior.",
+    "source_passages": [
+      "Baseline information on age, gender, and type and severity of injury were obtained on admission. Demographic and Injury Characteristics of Patients. Gender, n (%).",
+      "Patient demographics\nCharacteristics\tTotal (44)\tLiberal (21)\tRestrictive (23)\tp value \t \tAge, years\t35 ± 13\t33 ± 11\t36 ± 15\t0.34 \t \tMale\t40 (81)\t20 (95)\t20 (87)\t0.61",
+      "For binary outcomes, analyses were adjusted with the use of a logistic-regression model that included age, sex, preoperative renal function, preexisting chronic pulmonary disease (defined as the long-term use of bronchodilators or glucocorticoids for lung disease), preoperative left ventricular function, history of diabetes, type of surgery (coronary-artery bypass grafting [CABG] only, CABG plus another procedure, or other, non-CABG procedure), and preoperative hemoglobin concentration.",
+      "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+      "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+      "The study population had a mean age of 68±15 years, including 38% females; 1,134 (11.4%) received RBC transfusion.",
+      "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents."
+    ],
+    "children": [],
+    "paper_ids": [
+      "25058216",
+      "30871608",
+      "29130845",
+      "37800309",
+      "27481621",
+      "33497698",
+      "40525290"
+    ],
+    "frequency": 7,
+    "construct": "sex",
+    "person": "subject",
+    "design_roles": [
+      "confounder"
+    ],
+    "metadata_match_status": "direct_match"
+  },
+  {
+    "variable": "diagnosis of cardiovascular disease",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Diagnosis of cardiovascular disease refers to documented presence of a disorder affecting the heart or blood vessels, such as coronary, cerebrovascular, or peripheral vascular disease.",
+    "children": [],
+    "population_concept": "Cardiovascular Diseases",
+    "design_roles": [
+      "selection"
+    ],
+    "metadata_match_status": "direct_match"
+  }
+]

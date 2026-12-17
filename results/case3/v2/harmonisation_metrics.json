@@ -1,0 +1,556 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 8,
+  "reference_total": 14,
+  "method_total": 13,
+  "method_harmonised_total": 12,
+  "recall": 0.571,
+  "precision": 0.667,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Ethnicity",
+    "Comorbidity",
+    "Diagnosis of cardiovascular disease",
+    "ICU admission diagnosis",
+    "SOFA score",
+    "Baseline haemoglobin concentration"
+  ],
+  "reference_only": [
+    "Deprivation",
+    "Frailty",
+    "Prior hospital admission",
+    "Severity of cardiovascular disease",
+    "Operation urgency",
+    "Year of treatment"
+  ],
+  "method_only": [
+    "baseline blood product exposure",
+    "baseline hospital admission diagnosis",
+    "baseline lactate",
+    "baseline hypoxia"
+  ],
+  "rows_for_review": 3,
+  "pair_votes": [
+    {
+      "method_variable": "acute physiology and chronic health evaluation II score",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline ICU admission diagnosis",
+      "reference_variable": "ICU admission diagnosis",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline hemoglobin",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "diagnosis of cardiac disease",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 4,
+      "rules": {
+        "synonym": 4
+      }
+    },
+    {
+      "method_variable": "diagnosis of cardiovascular disease",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "diagnosis of pulmonary disease",
+      "reference_variable": "Comorbidity",
+      "votes": 3,
+      "rules": {
+        "child": 3
+      }
+    },
+    {
+      "method_variable": "ethnicity",
+      "reference_variable": "Ethnicity",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "baseline hospital admission diagnosis",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 4
+    },
+    {
+      "method_variable": "diagnosis of cardiac disease",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 1
+    }
+  ],
+  "judgements": [
+    {
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as ICU admission diagnosis at baseline ICU admission, differing only by wording and ordering."
+      },
+      "diagnosis of cardiac disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Cardiac disease diagnosis is a term for the same underlying construct as diagnosis of cardiovascular disease in this ICU cardiovascular population."
+      },
+      "baseline lactate": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline lactate is not any listed reference variable and is not a constituent or composite explicitly linked to one."
+      },
+      "acute physiology and chronic health evaluation II score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition explicitly states that APACHE II counts as the same ICU illness severity score construct."
+      },
+      "baseline hemoglobin": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline hemoglobin is the same variable as baseline haemoglobin concentration after normalising spelling and wording."
+      },
+      "diagnosis of pulmonary disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Pulmonary disease is a non-cardiovascular chronic condition and therefore a constituent example of the broader comorbidity construct."
+      },
+      "baseline hospital admission diagnosis": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Hospital admission diagnosis may or may not be the same as ICU admission diagnosis, but the definition does not specify the ICU admission context needed to decide."
+      },
+      "baseline hypoxia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline hypoxia is not itself a listed reference variable and does not explicitly map to a reference composite under the allowed rules."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and construct as the reference variable."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same demographic variable."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same biological sex variable."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-baseline construct."
+      },
+      "baseline blood product exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Blood product exposure is not any reference variable and does not explicitly specify one as a constituent."
+      }
+    },
+    {
+      "diagnosis of cardiac disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "This denotes the same construct as diagnosis of cardiovascular disease for the patient at or before ICU admission, with 'cardiac disease' a narrower wording used here as the study population-defining cardiovascular diagnosis."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name is the same variable as the reference after normalisation."
+      },
+      "baseline hemoglobin": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "After normalising spelling and abbreviation differences, this is the same baseline pre-transfusion haemoglobin variable."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference after capitalisation normalisation."
+      },
+      "baseline blood product exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This refers to prior blood product transfusion exposure, which does not match any reference variable by exactness, synonymy, child, or parent rules."
+      },
+      "baseline hospital admission diagnosis": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Hospital admission diagnosis is related to but not clearly the same as ICU admission diagnosis, and the definition does not specify whether they coincide for this dataset."
+      },
+      "baseline lactate": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline lactate is not any listed reference variable and is not an explicit child or parent of one."
+      },
+      "baseline hypoxia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline hypoxia does not match any reference variable by the allowed rules."
+      },
+      "diagnosis of pulmonary disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Pulmonary disease is a non-cardiovascular chronic condition and therefore a constituent example of the broader comorbidity construct."
+      },
+      "acute physiology and chronic health evaluation II score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition explicitly states that APACHE II counts as the same ICU illness severity score construct."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference with identical wording."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "After normalisation, this is the same variable as the primary diagnosis or reason for ICU admission."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference after capitalisation normalisation."
+      }
+    },
+    {
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "'age' normalizes to the reference variable 'Age' and its child variable 'baseline age' is also an alias of that reference."
+      },
+      "baseline blood product exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is prior exposure to transfused blood products and does not match any reference variable on age, demographics, diagnoses, comorbidity, severity, surgery urgency, prior admissions, year, deprivation, frailty, ICU diagnosis, or baseline haemoglobin concentration."
+      },
+      "baseline hospital admission diagnosis": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hospital admission diagnosis is not the same construct as the reference ICU admission diagnosis, and it does not meet any other reference definition."
+      },
+      "baseline lactate": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline lactate is a laboratory measure not represented as a standalone reference variable, and it is only related to illness severity rather than the same construct."
+      },
+      "baseline hemoglobin": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "'baseline hemoglobin' matches the reference after normalization of haemoglobin/hemoglobin spelling, and its child variable explicitly names 'baseline hemoglobin concentration'."
+      },
+      "diagnosis of pulmonary disease": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pulmonary disease diagnosis is not any of the listed reference variables and is not a constituent explicitly listed under a composite reference variable."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same normalized name and construct as the reference diagnosis of cardiovascular disease."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as ICU admission diagnosis, with 'baseline' and word order not changing the meaning."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name is identical to the reference variable and denotes the same demographic construct."
+      },
+      "acute physiology and chronic health evaluation II score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition explicitly states that APACHE II, another ICU illness severity score measured in the first 24 hours, counts as the same variable as SOFA score."
+      },
+      "baseline hypoxia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hypoxia is not itself a listed reference variable and, although related to respiratory severity, it is not the same construct as the composite SOFA score or any other reference variable."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name exactly matches the reference variable and refers to biological sex."
+      },
+      "diagnosis of cardiac disease": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Cardiac disease may be a subset of cardiovascular disease, but the candidate definition does not make clear whether it is being used interchangeably with the full cardiovascular disease construct required by the reference."
+      }
+    },
+    {
+      "diagnosis of cardiac disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "This denotes the same construct as diagnosis/type of cardiovascular disease, with 'cardiac disease' used as a near-equivalent term for cardiovascular disease here."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name exactly matches the reference variable after normalisation."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as ICU admission diagnosis, differing only by the added baseline qualifier."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name exactly matches the reference variable after normalisation."
+      },
+      "baseline blood product exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Blood product exposure is not the same construct as any reference variable and does not explicitly decompose into any listed reference constituent."
+      },
+      "baseline hypoxia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hypoxia is related to illness severity but is not itself one of the listed reference variables or an explicit constituent match."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name exactly matches the reference variable after normalisation."
+      },
+      "baseline hemoglobin": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline hemoglobin is the same variable as baseline haemoglobin concentration, differing only in spelling and omission of 'concentration'."
+      },
+      "baseline hospital admission diagnosis": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Hospital admission diagnosis may or may not be the same as ICU admission diagnosis, but the definition does not make the ICU level explicit."
+      },
+      "baseline lactate": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Lactate is not a listed reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "diagnosis of pulmonary disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Pulmonary disease is a non-cardiovascular chronic condition and therefore a constituent example within the broader comorbidity construct."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name exactly matches the reference variable after normalisation."
+      },
+      "acute physiology and chronic health evaluation II score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition explicitly states that APACHE II counts as the same ICU illness severity score variable as SOFA score."
+      }
+    },
+    {
+      "baseline hospital admission diagnosis": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Hospital admission diagnosis is related to but not clearly the same as ICU admission diagnosis, so no definite match can be made."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as ICU admission diagnosis after normalisation of wording and order."
+      },
+      "baseline lactate": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Lactate is not the same as any reference variable and is not listed as a constituent of any composite reference variable."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable name after normalisation."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable name after normalisation."
+      },
+      "diagnosis of pulmonary disease": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pulmonary disease is not any reference variable and does not explicitly map to a listed composite or constituent."
+      },
+      "baseline blood product exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior blood product exposure is not the same as any reference variable and is not an explicit child or parent of one."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable name after normalisation."
+      },
+      "baseline hemoglobin": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline hemoglobin is the same variable as baseline haemoglobin concentration after normalisation of spelling and omission of concentration."
+      },
+      "acute physiology and chronic health evaluation II score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition explicitly states that APACHE II counts as the same ICU illness severity score construct as SOFA score."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable name after normalisation."
+      },
+      "diagnosis of cardiac disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Cardiac disease is a term for disease of the heart within the study’s cardiovascular disease construct and refers to the same diagnosis construct for the patient."
+      },
+      "baseline hypoxia": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hypoxia is not itself a reference variable and is only indirectly related to components of severity scores, which are not adjusted separately unless explicitly specified."
+      }
+    }
+  ]
+}

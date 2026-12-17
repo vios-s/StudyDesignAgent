@@ -1,0 +1,935 @@
+[
+  {
+    "variable": "sex",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: organism attribute/demographic-biologic characteristic. Description: Sex refers to the biological classification of an organism based on reproductive structures and related characteristics, including reproductive anatomy, function, phenotype, and genotype. In clinical and research settings, sex is commonly recorded as a biologic attribute because it can influence disease risk, presentation, treatment response, and health outcomes.",
+    "source_passages": [
+      "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+      "Randomization was stratified for ages under and over 3 years, presence of vesico-ureteral reflux, gender and participating centre.\nIn addition we explored the effect of country (the Netherlands vs. Belgium), SBU or UTI and gender as potential confounders by adding these variables to the model with AP.\nThe presence of resistance was not associated with age or gender.",
+      "Study Participant Demographics\nFemale sex, n (%)\t32 (84)",
+      "Table 1. Patient demographics\nGender \nMale \nFemale\n13 (59.1%)\n9 (40.9%)",
+      "Patients’ gender, age, voiding dysfunction, UTI history, prophylaxis status, and presence of vesicoureteral reflux (VUR) were noted.",
+      "Inclusion criteria\tSufficient data linkage quality (Supplementary Box S1)Sex recorded as female using the WDSDAged ≥18 years and alive during the study period (1 January 2010 to 31 December 2020)Registered with a SAIL-providing general practice during the study periodRegistered for ≥12 months before cohort entry for women with rUTIs or registered for ≥18 months before cohort entry for women taking prophylactic antibiotics (to capture comorbidity and urine microbiology data)Met the definition of an rUTI or prophylactic antibiotic use",
+      "Retrospective multicenter study of 855 women with RUTI receiving suppressive antibiotic treatment or bacterial vaccine between 2009 and 2013.",
+      "Eligible for inclusion were non-hospitalized (both primary care and out-patient clinic) women over 18 years who had experienced three or more symptomatic UTIs in the year preceding enrolment.",
+      "The demographics and clinical characteristics of patients whose physicians accepted and did not accept the UTIS recommendation are shown in Table 1.\nDemographics and clinical characteristics of patients\nUTIS recommendation was accepted by the physician (n = 49,945)\tUTIS recommendation was rejected by the physician (n = 25,685)\t \tGender, female - No. (%)\t43,379 (87.6%)\t24,108 (93.9%)",
+      "The integrated model accounted for personal factors influencing available treatment options: age, sex, pregnancy status, and renal function.",
+      "Each event record held more than 600 features, including gender, pregnancy status, residence in a retirement home, past urine culture results with susceptibility, matrices capturing prior antibiotics issued across 16-time bins relative to the current event, and matrices for previous antibiotic resistance and sensitivity for twelve antibiotics recorded per time bin."
+    ],
+    "children": [],
+    "paper_ids": [
+      "20139213",
+      "28081719",
+      "30776166",
+      "29382457",
+      "32347604",
+      "38950943",
+      "32595091",
+      "23166796",
+      "39870860"
+    ],
+    "frequency": 9,
+    "construct": "sex",
+    "person": "subject"
+  },
+  {
+    "variable": "ethnicity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: population group/demographic term. Description: Ethnicity refers to a group of people who share a common cultural heritage that distinguishes them from others in social contexts. In clinical care and research, it is used as a demographic characteristic because it may relate to health disparities, cultural factors, and population-based differences in disease risk or healthcare access.",
+    "source_passages": [
+      "Study Participant Demographics\nRace/ethnicity, n (%)\n Black or African American\t4 (11)\n Hispanic or Latino\t7 (18)\n White or Caucasian\t25 (66)\n Unidentified\t2 (5)",
+      "Table 1. Patient demographics\nRace \nWhite \nAfrican-American\n19 (86.4%)\n3 (13.6%)",
+      "Sociodemographic and clinical characteristics of women with recurrent UTIs and prophylactic antibiotic users\n\nEthnic group, n (%)\nWhite\nAll other ethnic groups combined\nMissing",
+      "The final cohort was balanced for sample size, race, body mass index (BMI), smoking history, EHT use, urine pH, and urinary creatinine concentration."
+    ],
+    "children": [],
+    "paper_ids": [
+      "30776166",
+      "29382457",
+      "38950943",
+      "36182683"
+    ],
+    "frequency": 4,
+    "construct": "ethnicity",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline social deprivation",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: social determinant/research baseline variable. Description: \"Baseline social deprivation\" refers to the level of social disadvantage or limited social resources present at the start of a clinical assessment or study. It is used as a baseline characteristic because factors such as reduced support, poorer living conditions, or socioeconomic disadvantage can influence health risks, access to care, adherence, and outcomes.",
+    "source_passages": [
+      "Sociodemographic and clinical characteristics of women with recurrent UTIs and prophylactic antibiotic users\n\nDeprivation quintile, WIMD, n (%)\n1 (most deprived)\n2\n3\n4\n5 (least deprived)\nMissing",
+      "The demographics and clinical characteristics of patients whose physicians accepted and did not accept the UTIS recommendation are shown in Table 1.\nDemographics and clinical characteristics of patients\nUTIS recommendation was accepted by the physician (n = 49,945)\tUTIS recommendation was rejected by the physician (n = 25,685)\t \tSocioeconomic statusa No.(%)\t3118 (6.3%)\t1618 (6.3%)\t \tLow 1–4\t9404 (19.0%)\t4983 (19.4%)\t \tMedium 5–7\t24,797 (50.1%)\t13,176 (51.3%)\t \tHigh 8–10\t15,294 (30.9%)\t7500 (29.2%)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "38950943",
+      "39870860"
+    ],
+    "frequency": 2,
+    "construct": "socioeconomic composite",
+    "person": "subject"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "roles": [
+      "treatment"
+    ],
+    "knowledge_card": "Type: medication exposure variable. Description: \"Prophylactic antibiotic exposure\" refers to the use or prior receipt of antibiotics given to prevent, rather than treat, an infection. This term is used to document preventive antibiotic use in clinical care or research, since such exposure may influence infection risk, microbial resistance, and later treatment decisions.",
+    "source_passages": [
+      "The choice of antibiotics for UTI is usually made empirically since urine culture results are not immediately available at the point of care. The selection of empiric antibiotic therapy requires careful consideration of several factors, including patient background characteristics such as age, gender, pregnancy status, past infectious histories such as prior UTIs, previous antibiotic use and culture susceptibilities, local susceptibility patterns, and patient preferences."
+    ],
+    "children": [
+      "previous antibiotic prophylaxis exposure",
+      "baseline prophylactic antibiotic exposure",
+      "baseline prophylactic antibiotic type",
+      "prophylactic antibiotic exposure duration",
+      "baseline prophylactic antibiotic adherence",
+      "baseline trimethoprim sulfamethoxazole prophylaxis exposure",
+      "baseline antibiotic dose",
+      "baseline oral prophylactic antibiotic exposure",
+      "baseline continuous prophylactic antibiotic exposure",
+      "baseline postcoital prophylactic antibiotic exposure"
+    ],
+    "paper_ids": [
+      "39870860",
+      "35264408",
+      "32347604",
+      "28081719",
+      "34115162",
+      "17459663",
+      "22329638",
+      "38950943",
+      "29382457"
+    ],
+    "frequency": 9,
+    "construct": "prophylactic antibiotic exposure",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline antibiotic exposure",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical history variable. Description: \"Baseline antibiotic exposure\" refers to whether a patient has been exposed to or treated with antibiotics before the baseline time point of a clinical assessment or study. It is used to document prior antimicrobial use as part of the patient’s initial clinical status, since earlier antibiotic exposure may influence infection risk, microbiology results, or treatment response.",
+    "source_passages": [
+      "Each event record held more than 600 features, including gender, pregnancy status, residence in a retirement home, past urine culture results with susceptibility, matrices capturing prior antibiotics issued across 16-time bins relative to the current event, and matrices for previous antibiotic resistance and sensitivity for twelve antibiotics recorded per time bin."
+    ],
+    "children": [],
+    "paper_ids": [
+      "39870860"
+    ],
+    "frequency": 1,
+    "construct": "baseline antibiotic exposure",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline estrogen exposure",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: medication or hormone exposure / clinical history term. Description: \"baseline estrogen exposure\" refers to whether a patient has been exposed to estrogen at the baseline time point, such as before study entry or initial assessment. This may include current or prior use of estrogen-containing therapy or other clinically relevant hormone exposure. The term is used to document starting hormone exposure status.",
+    "source_passages": [
+      "Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Age, mean (SD), y65.4 (8.3)63.2 (8.6)2.1 (0.1 to 4.2)UTIs in preceding year, mean (SD)c7.0 (4.9)6.8 (3.4)0.3 (–0.8 to 1.3)Women with pyelonephritis in the past year10 (7.9)17 (13.6)1.8 (0.8 to 4.2)Women with complicated UTIsd54 (42.5)54 (43.2)1.0 (0.6 to 1.7)Urinary tract anatomic/functional abnormalities27 (21.3)22 (17.6)1.3 (0.7 to 2.4)History of urologic surgery55 (43.3)42 (33.6)1.5 (0.9 to 2.5)Catheter12 (9.4)5 (4.0)2.5 (0.9 to 7.3) Intermittent11 5 2.3 (0.8 to 6.8) Indwelling1 0 1.0 (0.1 to 9.7)Diabetes mellitus12 (9.4)14 (11.2)0.8 (0.4 to 1.9) Type 12 1 2.0 (0.2 to 22.2) Type 210 13 0.7 (0.3 to 1.7)Immunosuppressive medication1 (0.8)3 (2.4)0.3 (0.0 to 3.1)Sexually active65 (51.2)63 (50.4)1.0 (0.6 to 1.7)Use of incontinence products48 (37.8)44 (35.2)1.1 (0.7 to 1.9)Use of antibiotic 3 mo before inclusion Any antibiotic101 (79.5)100 (80.0)1.0 (0.5 to 1.8) Trimethoprim9 (7.1)15 (12.0)0.6 (0.2 to 1.3) TMP-SMX9 (7.1)14 (11.2)0.6 (0.3 to 1.5) Nitrofurantoin42 (33.1)47 (37.6)0.8 (0.5 to 1.4) Fluoroquinolone29 (22.8)24 (19.2)1.2 (0.7 to 2.3) Amoxicillin/clavulanic acid12 (9.4)12 (9.6)1.0 (0.4 to 2.3) Other22 (17.3)19 (15.2)1.2 (0.6 to 2.3)Estrogen use in the past38 (29.9)49 (39.2)0.7 (0.4 to 1.1)"
+    ],
+    "children": [
+      "baseline vaginal estrogen exposure"
+    ],
+    "paper_ids": [
+      "22782199",
+      "34115162"
+    ],
+    "frequency": 2,
+    "construct": "baseline estrogen exposure",
+    "person": "subject"
+  },
+  {
+    "variable": "UTI-specific antibiotic exposure",
+    "roles": [
+      "treatment"
+    ],
+    "knowledge_card": "Type: medication exposure/clinical treatment history term. Description: \"UTI-specific antibiotic exposure\" refers to a person’s prior or current exposure to antibiotics used specifically to treat or prevent urinary tract infections. This term is used in clinical care and research to document antibiotic use related to UTI management, since such exposure may influence treatment response, recurrence risk, and antimicrobial resistance patterns.",
+    "source_passages": [
+      "Definition of prophylactic antibiotics\n\nProphylactic antibiotic use was defined as ≥3 consecutive prescriptions for the same UTI-specific antibiotic (trimethoprim, nitrofurantoin, or cefalexin) with 21–56 days between prescriptions (Supplementary Box S5 and Supplementary Figure S2)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "38950943"
+    ],
+    "frequency": 1,
+    "construct": "prophylactic antibiotic exposure",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline antibiotic type",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: medication baseline characteristic. Description: \"Baseline antibiotic type\" refers to the class or specific kind of antibiotic a patient is receiving or has been exposed to at the start of clinical assessment, treatment, or study enrollment. This term is used to document initial antimicrobial therapy or exposure, which may influence treatment response, adverse effects, and resistance patterns.",
+    "source_passages": [
+      "For women in the prophylaxis cohort, antibiotic type and dose are also reported and how many met the definition of rUTIs was calculated."
+    ],
+    "children": [],
+    "paper_ids": [
+      "38950943"
+    ],
+    "frequency": 1,
+    "construct": "baseline antibiotic type",
+    "person": "subject"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "roles": [
+      "outcome"
+    ],
+    "knowledge_card": "Type: organism attribute/microbiology term. Description: Antibiotic resistance is the ability of bacteria to resist the effects of an antibiotic, so the drug no longer kills them or stops their growth effectively. Resistant bacteria can continue to survive, multiply, and cause infections that are harder to treat. This term refers to a property of the microorganism, not resistance of the patient’s body.",
+    "source_passages": [
+      "The study’s primary outcome was to assess the impact of UTIS usage on the overall prescribed antibiotic mismatch rate. This was defined as the percentage of cases where the prescribed antibiotic was ineffective against the resistant bacteria detected in the urine culture."
+    ],
+    "children": [],
+    "paper_ids": [
+      "39870860"
+    ],
+    "frequency": 1,
+    "construct": "antibiotic resistance",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline antibiotic susceptibility",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: laboratory microbiology term. Description: Baseline antibiotic susceptibility refers to the susceptibility or resistance profile of a microorganism to antibiotics at the baseline time point, before follow-up or treatment changes. It captures the organism's initial antimicrobial response pattern used to guide therapy and characterize baseline microbiologic status.",
+    "source_passages": [
+      "Variables: Age, pre-treatment UTI, disease-free time (DFT), microbial species, sensitivity and resistance.",
+      "Sensitivity*\tUnivariate analysis†\t\tMultivariate analysis‡"
+    ],
+    "children": [
+      "baseline antibiotic resistance",
+      "baseline antibiotic sensitivity"
+    ],
+    "paper_ids": [
+      "32595091",
+      "20139213"
+    ],
+    "frequency": 2
+  },
+  {
+    "variable": "age",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: organism attribute/demographic characteristic. Description: Age refers to the length of time an organism or person has lived since birth. In clinical and research settings, age is a basic demographic variable that is important because it can influence normal physiology, disease risk, treatment decisions, and health outcomes.",
+    "source_passages": [
+      "The Criteria for initiating UTIS were as follows: patients aged 18 or older, without urine culture results in the past 96 h, and no previous UTIS activation in the past 72 h."
+    ],
+    "children": [
+      "baseline age"
+    ],
+    "paper_ids": [
+      "39870860"
+    ],
+    "frequency": 1,
+    "construct": "age",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline diagnosis of recurrent UTI",
+    "roles": [
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: clinical diagnosis/history term. Description: \"Baseline diagnosis of recurrent UTI\" refers to whether a patient has a diagnosis of recurrent urinary tract infection at the start of clinical assessment, treatment, or study enrollment. Recurrent UTI generally means repeated, separate episodes of urinary tract infection over time. This term is used to document the patient’s initial infection history and disease burden before any intervention.",
+    "source_passages": [
+      "Two cohorts were created. Cohort 1 included women who met the clinical definition of rUTIs (clinical cohort). Cohort 2 included women prescribed prophylactic antibiotics consistent with rUTI prevention (prophylaxis cohort; for definitions, see below).\n\nInclusion criteria\tSufficient data linkage quality (Supplementary Box S1)Sex recorded as female using the WDSDAged ≥18 years and alive during the study period (1 January 2010 to 31 December 2020)Registered with a SAIL-providing general practice during the study periodRegistered for ≥12 months before cohort entry for women with rUTIs or registered for ≥18 months before cohort entry for women taking prophylactic antibiotics (to capture comorbidity and urine microbiology data)Met the definition of an rUTI or prophylactic antibiotic use"
+    ],
+    "children": [
+      "history of recurrent UTI",
+      "baseline recurrent symptomatic UTI history",
+      "baseline symptomatic UTI history",
+      "baseline recurrent UTI"
+    ],
+    "paper_ids": [
+      "38950943",
+      "30776166",
+      "22782199",
+      "21788542",
+      "23166796"
+    ],
+    "frequency": 5,
+    "construct": "baseline recurrent uti",
+    "person": "subject"
+  },
+  {
+    "variable": "previous diagnosis of cystitis",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical history/diagnostic history term. Description: \"Previous diagnosis of cystitis\" refers to a documented past episode in which a patient was diagnosed with cystitis, an inflammation of the bladder that is commonly caused by infection. In clinical care and research, this term is used to capture prior bladder infection history because it may influence recurrence risk, treatment decisions, and interpretation of outcomes.",
+    "source_passages": [
+      " Previous cystitis\t1.26 (1.09 to 1.46)\t0.002\t\t1.25 (1.07 to 1.46)\t0.004"
+    ],
+    "children": [],
+    "paper_ids": [
+      "20139213"
+    ],
+    "frequency": 1,
+    "construct": "previous cystitis",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline UTI history duration",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical history variable. Description: \"Baseline UTI history duration\" refers to the length of time a patient has had a history of urinary tract infections at the starting point of a clinical assessment or study. A urinary tract infection (UTI) is an infection affecting part of the urinary tract, such as the bladder, urethra, or kidney. This term is used to document how long the patient’s prior UTI history extends before baseline, helping characterize disease history and clinical context.",
+    "source_passages": [
+      "Baseline characteristics\nVariables\tCranberry (n = 69)\tTrimethoprim (n = 68)\t \tLength of history of UTIs (years)\t\t \t median (range)\t11 (1–50)\t18 (1–53)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "19042940"
+    ],
+    "frequency": 1,
+    "construct": "baseline uti history duration",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline UTI",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: diagnosis / infectious disease term. Description: \"baseline UTI\" refers to the presence of a urinary tract infection at the baseline time point, such as at initial assessment or study entry. A UTI is an infection involving part of the urinary tract, including the bladder, urethra, or kidneys. This term is used to document the patient’s starting infection status before treatment or follow-up.",
+    "source_passages": [
+      "Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Age, mean (SD), y65.4 (8.3)63.2 (8.6)2.1 (0.1 to 4.2)UTIs in preceding year, mean (SD)c7.0 (4.9)6.8 (3.4)0.3 (–0.8 to 1.3)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "22782199"
+    ],
+    "frequency": 1,
+    "construct": "baseline uti",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline pyelonephritis",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical condition/history variable. Description: \"Baseline pyelonephritis\" refers to the presence or history of pyelonephritis at the baseline time point of a clinical assessment or study. Pyelonephritis is a bacterial infection of the kidney, usually considered an upper urinary tract infection. This variable is used to document the patient’s initial infection status or prior kidney infection history.",
+    "source_passages": [
+      "Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Age, mean (SD), y65.4 (8.3)63.2 (8.6)2.1 (0.1 to 4.2)UTIs in preceding year, mean (SD)c7.0 (4.9)6.8 (3.4)0.3 (–0.8 to 1.3)Women with pyelonephritis in the past year10 (7.9)17 (13.6)1.8 (0.8 to 4.2)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "22782199"
+    ],
+    "frequency": 1,
+    "construct": "baseline pyelonephritis",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline diagnosis of complicated UTI",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical diagnosis/history term. Description: \"Baseline diagnosis of complicated UTI\" refers to whether a patient has a diagnosis of complicated urinary tract infection at the start of clinical assessment, treatment, or study enrollment. A complicated UTI is a urinary tract infection associated with factors that increase the risk of treatment failure or serious outcomes, such as structural or functional urinary tract abnormalities, obstruction, catheters, kidney involvement, or significant comorbid conditions. This term is used to document the patient’s initial infection status at baseline.",
+    "source_passages": [
+      "We performed subgroup analysis of the mean number of CRs at 12 months for women with and without complicated UTIs separately, using Poisson regression models, including main effects and the first-order interaction between the treatment group indicator variable and the indicator variable for complicated UTIs."
+    ],
+    "children": [
+      "baseline complicated UTI"
+    ],
+    "paper_ids": [
+      "22782199",
+      "21788542"
+    ],
+    "frequency": 2,
+    "construct": "baseline complicated uti",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline history of UTI",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical history / baseline disease history variable. Description: This term refers to whether a person had a prior history of urinary tract infection at baseline, meaning before the start of a study or clinical assessment. A UTI is an infection affecting part of the urinary tract, such as the bladder, urethra, or kidneys. The key concept is the patient’s pre-existing UTI history at the baseline timepoint.",
+    "source_passages": [
+      "Patients’ gender, age, voiding dysfunction, UTI history, prophylaxis status, and presence of vesicoureteral reflux (VUR) were noted."
+    ],
+    "children": [
+      "baseline UTI episode count",
+      "baseline antibiotic-treated UTI frequency",
+      "baseline self-reported UTI frequency",
+      "baseline positive urine culture report frequency",
+      "baseline UTI frequency",
+      "baseline recurrent UTI count",
+      "baseline urinary tract infection frequency",
+      "baseline self-reported urinary tract infection frequency"
+    ],
+    "paper_ids": [
+      "32347604",
+      "23166796",
+      "19042940",
+      "35264408",
+      "21788542",
+      "34115162"
+    ],
+    "frequency": 6,
+    "construct": "baseline history of uti",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline recurrent UTI-related urology consultation",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: healthcare utilization / clinical history variable. Description: \"Baseline recurrent UTI-related urology consultation\" refers to whether a patient had a urology consultation for recurrent urinary tract infections at the baseline time point of a clinical assessment or study. Recurrent UTI is commonly defined as at least 2 infections in 6 months or at least 3 in 12 months. This variable helps document prior specialist evaluation related to the patient’s recurrent UTI history.",
+    "source_passages": [
+      "Twenty-four (63%) patients had a urology consult to evaluate for recurrent UTI (Supplemental Table 1)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "30776166"
+    ],
+    "frequency": 1,
+    "construct": "baseline recurrent uti-related urology consultation",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline BMI",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical measurement / anthropometric index. Description: \"baseline BMI\" refers to the body mass index recorded at the baseline time point, such as at initial assessment or study entry. BMI is a weight-to-height ratio, typically calculated as weight in kilograms divided by height in meters squared, and is used as a general indicator of body size. The baseline BMI provides a starting measurement for later comparison.",
+    "source_passages": [
+      "The final cohort was balanced for sample size, race, body mass index (BMI), smoking history, EHT use, urine pH, and urinary creatinine concentration."
+    ],
+    "children": [],
+    "paper_ids": [
+      "36182683"
+    ],
+    "frequency": 1,
+    "construct": "baseline bmi",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline menopausal status",
+    "roles": [
+      "covariate",
+      "selection_variable"
+    ],
+    "knowledge_card": "Type: clinical history / reproductive status variable. Description: \"baseline menopausal status\" refers to a person’s menopause status recorded at the baseline time point, such as at initial assessment or study entry. It indicates whether the person is premenopausal, perimenopausal, or postmenopausal, and is used as an important background clinical characteristic.",
+    "source_passages": [
+      "Overall, 86 out of 92 patients (93.4%) were post-menopausal and 43 out of 92 of patients (46.7%) were concurrently treated with estrogen vaginal cream, which preceded enrollment into the study. There was no significant difference between groups with regard to age, BMI, parity, reportedly being sexually active, vaginal estrogen use, post-menopausal status, the number of UTIs prior to enrollment, or smoking status. We used multivariate regression to account for baseline UTI risk factors. Our baseline UTI risk factors included age, the number of UTIs in the prior year, sexual activity, menopausal status, smoking history, duration of treatment prophylaxis, and use of estrogen vaginal cream, which is a known prophylaxis medication used in prevention of recurrent UTI."
+    ],
+    "children": [
+      "postmenopausal status",
+      "baseline premenopausal status",
+      "baseline postmenopausal status"
+    ],
+    "paper_ids": [
+      "34115162",
+      "36182683",
+      "21788542",
+      "23166796"
+    ],
+    "frequency": 4,
+    "construct": "baseline menopausal status",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline daytime urinary frequency",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: urinary symptom/clinical baseline measure. Description: \"Baseline daytime urinary frequency\" refers to how often a person urinates during waking hours at the start of an evaluation, treatment, or study period. It is used to document the patient’s initial urinary symptom burden before any intervention. Increased daytime urinary frequency may be associated with conditions such as urinary tract infection, overactive bladder, or other lower urinary tract disorders.",
+    "source_passages": [
+      " Daytime frequency (No of times)\t1.01 (1.00 to 1.02)\t0.008\t\t1.01 (1.00 to 1.02)\t0.005"
+    ],
+    "children": [
+      "baseline urinary frequency symptom severity"
+    ],
+    "paper_ids": [
+      "20139213"
+    ],
+    "frequency": 1,
+    "construct": "baseline daytime urinary frequency",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline sexual activity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: behavioral / baseline clinical characteristic. Description: This term refers to a person’s sexual activity status at baseline, meaning at the start of a study or clinical assessment. It is a behavioral variable that may be relevant to clinical risk assessment, eligibility, or interpretation of outcomes, depending on the study context.",
+    "source_passages": [
+      "Table 1. Baseline Characteristics of the Participants Characteristic TMP-SMX (n=110) Cranberry (n=111) Sexually active 104 (94.5) 99 (89.2)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "21788542"
+    ],
+    "frequency": 1,
+    "construct": "baseline sexual activity",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline smoking",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: behavioral / baseline clinical characteristic. Description: This term refers to a person’s smoking status at baseline, meaning at the start of a study or clinical assessment. It may describe whether the person is a current smoker, former smoker, or never smoker at that timepoint. The key concept is tobacco use status at baseline.",
+    "source_passages": [
+      "The final cohort was balanced for sample size, race, body mass index (BMI), smoking history, EHT use, urine pH, and urinary creatinine concentration."
+    ],
+    "children": [],
+    "paper_ids": [
+      "36182683"
+    ],
+    "frequency": 1,
+    "construct": "baseline smoking",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline parity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: obstetric history/research baseline variable. Description: \"Baseline parity\" refers to the number of prior pregnancies carried to a viable gestational age at the start of a clinical assessment or study. It is used as an initial patient characteristic in obstetric and clinical research because prior childbirth history can influence risk assessment, treatment decisions, and outcome interpretation.",
+    "source_passages": [
+      "Baseline demographic data are shown in Table 1. The mean age of enrolled patients was 71.9 ± 13 years and the mean BMI was 29.5 ± 6.9 kg/m2. There was no significant difference between groups with regard to age, BMI, parity, reportedly being sexually active, vaginal estrogen use, post-menopausal status, the number of UTIs prior to enrollment, or smoking status."
+    ],
+    "children": [],
+    "paper_ids": [
+      "34115162"
+    ],
+    "frequency": 1,
+    "construct": "baseline parity",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline previous hospitalisation",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical history / baseline healthcare utilization variable. Description: This term refers to whether a person had a prior hospitalization before baseline, meaning before the start of a study or clinical assessment. It is a history variable describing previous inpatient hospital care that was already part of the patient’s medical background at the baseline timepoint.",
+    "source_passages": [
+      "The demographics and clinical characteristics of patients whose physicians accepted and did not accept the UTIS recommendation are shown in Table 1.\nDemographics and clinical characteristics of patients\nUTIS recommendation was accepted by the physician (n = 49,945)\tUTIS recommendation was rejected by the physician (n = 25,685)\t \tPrev. Admissionb - No. (%)\t2475 (5.0%)\t1567 (6.1%)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "39870860"
+    ],
+    "frequency": 1,
+    "construct": "baseline previous hospitalisation",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline urinary tract abnormality",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "{\n  \"variable\": \"baseline urinary tract abnormality\",\n  \"knowledge card\": \"Type\": \"clinical baseline finding/anatomic abnormality\",\n  \"knowledge card\": \"Baseline urinary tract abnormality refers to a structural or functional problem of the urinary tract that is present at the start of clinical assessment, treatment, or study enrollment. This may involve the kidneys, ureters, bladder, or urethra and can increase the risk of urinary symptoms, infection, obstruction, or other complications. The term is used to document pre-existing urinary tract abnormalities at baseline.\"\n}",
+    "source_passages": [
+      "In conclusion, nitrofurantoin is recommended as the first choice prophylactic treatment of children with recurrent UTI and urinary tract abnormalities."
+    ],
+    "children": [
+      "diagnosis of neurogenic bladder",
+      "baseline nephrolithiasis",
+      "baseline vesicoureteral reflux",
+      "diagnosis of urinary tract stone",
+      "diagnosis of urinary tract structural abnormality",
+      "baseline urinary tract anatomic or functional abnormality",
+      "baseline urinary tract structural or functional abnormality"
+    ],
+    "paper_ids": [
+      "2085111",
+      "30776166",
+      "38950943",
+      "22782199",
+      "21788542"
+    ],
+    "frequency": 5,
+    "construct": "baseline urinary tract abnormality",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline voiding dysfunction",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical condition/research baseline variable. Description: \"Baseline voiding dysfunction\" refers to abnormal bladder emptying or urination function present at the start of a clinical assessment or study. It may involve problems such as difficulty voiding, incomplete bladder emptying, urgency, or incontinence. This baseline characteristic is important because it can affect urinary symptoms, infection risk, treatment decisions, and interpretation of outcomes.",
+    "source_passages": [
+      "Patients’ gender, age, voiding dysfunction, UTI history, prophylaxis status, and presence of vesicoureteral reflux (VUR) were noted."
+    ],
+    "children": [],
+    "paper_ids": [
+      "32347604"
+    ],
+    "frequency": 1,
+    "construct": "baseline voiding dysfunction",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline urological reconstruction",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: surgical history / clinical history variable. Description: \"Baseline urological reconstruction\" refers to whether a patient has a history of urological reconstructive surgery at the baseline time point of a clinical assessment or study. Urological reconstruction involves surgery to repair or restore the structure or function of the urinary tract or related genital structures. This variable is used to document relevant prior surgical history at baseline.",
+    "source_passages": [
+      "Six of the 22 patients (27.3 %) had undergone prior urological reconstruction (bladder augmentation, ureteral reimplantation, catheterizable channel formation)."
+    ],
+    "children": [
+      "history of urologic surgery",
+      "baseline history of urologic surgery"
+    ],
+    "paper_ids": [
+      "29382457",
+      "22782199",
+      "21788542"
+    ],
+    "frequency": 3,
+    "construct": "baseline urological reconstruction",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline weight",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: physical measurement variable. Description: \"Baseline weight\" refers to a patient’s body weight measured at the baseline time point, meaning the initial assessment or starting point before follow-up or intervention. It is used as a reference value for monitoring changes over time and for clinical evaluation, dosing, or study comparisons.",
+    "source_passages": [
+      "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nIntention-to-treat population\t\tModified intention-to-treat population\t \tAntibiotic prophylaxis (n=120)\tMethenamine hippurate (n=120)\t\tAntibiotic prophylaxis (n=102)\tMethenamine hippurate (n=103)\t \tMean (standard deviation) weight (kg)\t70.1 (15.3)\t75.1 (18.5)\t\t69.4 (14.6)\t75.5 (18.5)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "35264408"
+    ],
+    "frequency": 1,
+    "construct": "baseline weight",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline alcohol use",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: social history / substance use variable. Description: \"baseline alcohol use\" refers to a person’s alcohol consumption status or pattern recorded at the baseline time point, such as at initial assessment or study entry. It is used to document starting alcohol exposure, which may include whether the person drinks alcohol and sometimes the amount or frequency of use.",
+    "source_passages": [
+      "Sociodemographic and clinical characteristics of women with recurrent UTIs and prophylactic antibiotic users\n\nAlcohol status, n (%)\nNon-drinker\nCurrent drinker\nExcess drinker\nMissing"
+    ],
+    "children": [],
+    "paper_ids": [
+      "38950943"
+    ],
+    "frequency": 1,
+    "construct": "baseline alcohol use",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline pregnancy",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical baseline status/demographic-reproductive characteristic. Description: \"Baseline pregnancy\" refers to whether a person is pregnant at the start of clinical assessment, treatment, or study enrollment. It is used to document reproductive status at baseline because pregnancy can affect disease risk, diagnostic interpretation, medication safety, and treatment decisions.",
+    "source_passages": [
+      "Each event record held more than 600 features, including gender, pregnancy status, residence in a retirement home, past urine culture results with susceptibility, matrices capturing prior antibiotics issued across 16-time bins relative to the current event, and matrices for previous antibiotic resistance and sensitivity for twelve antibiotics recorded per time bin."
+    ],
+    "children": [],
+    "paper_ids": [
+      "39870860"
+    ],
+    "frequency": 1,
+    "construct": "baseline pregnancy",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline renal function",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "{\n  \"variable\": \"baseline renal function\",\n  \"knowledge card\": \"Type\": \"clinical/laboratory variable\",\n  \"knowledge card\": \"Type: clinical/laboratory variable. Description: This term refers to kidney function measured at baseline, meaning at the start of a study, treatment period, or clinical assessment. Renal function describes how well the kidneys filter blood and maintain fluid and waste balance, often assessed using measures such as serum creatinine or estimated glomerular filtration rate (eGFR). The key concept is the patient’s starting level of kidney function at the baseline timepoint.\"\n}",
+    "source_passages": [
+      "The integrated model accounted for personal factors influencing available treatment options: age, sex, pregnancy status, and renal function."
+    ],
+    "children": [
+      "diagnosis of CKD",
+      "baseline GFR"
+    ],
+    "paper_ids": [
+      "39870860",
+      "38950943",
+      "30776166"
+    ],
+    "frequency": 3,
+    "construct": "baseline renal function",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline immunosuppressive medication exposure",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: medication exposure / baseline treatment variable. Description: This term refers to prior or current exposure, at baseline, to medications that suppress immune system activity. Immunosuppressive medications are used for conditions such as autoimmune disease or to prevent transplant rejection, but they can increase infection risk. The key concept is whether the patient was already receiving immunosuppressive drug therapy at the baseline timepoint.",
+    "source_passages": [
+      "Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Age, mean (SD), y65.4 (8.3)63.2 (8.6)2.1 (0.1 to 4.2)UTIs in preceding year, mean (SD)c7.0 (4.9)6.8 (3.4)0.3 (–0.8 to 1.3)Women with pyelonephritis in the past year10 (7.9)17 (13.6)1.8 (0.8 to 4.2)Women with complicated UTIsd54 (42.5)54 (43.2)1.0 (0.6 to 1.7)Urinary tract anatomic/functional abnormalities27 (21.3)22 (17.6)1.3 (0.7 to 2.4)History of urologic surgery55 (43.3)42 (33.6)1.5 (0.9 to 2.5)Catheter12 (9.4)5 (4.0)2.5 (0.9 to 7.3) Intermittent11 5 2.3 (0.8 to 6.8) Indwelling1 0 1.0 (0.1 to 9.7)Diabetes mellitus12 (9.4)14 (11.2)0.8 (0.4 to 1.9) Type 12 1 2.0 (0.2 to 22.2) Type 210 13 0.7 (0.3 to 1.7)Immunosuppressive medication1 (0.8)3 (2.4)0.3 (0.0 to 3.1)"
+    ],
+    "children": [],
+    "paper_ids": [
+      "22782199"
+    ],
+    "frequency": 1,
+    "construct": "baseline immunosuppressive medication exposure",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline asymptomatic bacteriuria",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical condition/history variable. Description: \"Baseline asymptomatic bacteriuria\" refers to the presence of bacteria in the urine at the baseline time point without symptoms of urinary tract infection. This variable is used to document the patient’s initial urinary microbiology status and to distinguish bacterial presence without symptoms from symptomatic UTI.",
+    "source_passages": [
+      "The exclusion criteria are as follows:\n\nAsymptomatic bacteriuria;"
+    ],
+    "children": [],
+    "paper_ids": [
+      "40314011"
+    ],
+    "frequency": 1,
+    "construct": "baseline asymptomatic bacteriuria",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline bacteriuria",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical/laboratory finding. Description: \"Baseline bacteriuria\" refers to the presence of bacteria in the urine at the start of clinical assessment, treatment, or study enrollment. It may be detected by urinalysis or urine culture and can occur with or without urinary symptoms. This term is used to document the patient’s initial urinary microbiologic status at baseline.",
+    "source_passages": [
+      "Baseline characteristics\nVariables\tCranberry (n = 69)\tTrimethoprim (n = 68)\t \tBacteriuria at baseline\t5/69 (7.2%)\t7/68 (10.3%)\t \t E. coli\t2\t6\t \t K. pneumoniae\t1\t0\t \t Streptococcus B\t1\t1\t \t E. faecalis\t1\t0"
+    ],
+    "children": [
+      "baseline urine bacterial growth"
+    ],
+    "paper_ids": [
+      "19042940",
+      "36182683"
+    ],
+    "frequency": 2,
+    "construct": "baseline bacteriuria",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline urine pH",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: laboratory measurement variable. Description: \"Baseline urine pH\" refers to the acidity or alkalinity of a patient’s urine measured at the baseline time point of a clinical assessment or study. Urine pH provides information about acid-base handling and may help in evaluating urinary tract conditions, kidney function, or risk of certain urinary abnormalities. This variable is used as an initial reference value for later comparison.",
+    "source_passages": [
+      "The final cohort was balanced for sample size, race, body mass index (BMI), smoking history, EHT use, urine pH, and urinary creatinine concentration."
+    ],
+    "children": [],
+    "paper_ids": [
+      "36182683"
+    ],
+    "frequency": 1,
+    "construct": "baseline urine ph",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline bacterial species",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: microbiology/research baseline variable. Description: \"Baseline bacterial species\" refers to the bacterial organism identified at the start of a clinical assessment or study, usually from a culture or other microbiologic test. It is used to describe the patient’s initial microbiologic status and may be important for understanding infection type, antimicrobial susceptibility, and treatment response.",
+    "source_passages": [
+      "Bacterial species, type of AP used and antibiotic susceptibility (both AP and non-AP antibiotic) were described according to the randomization group (intention-to-treat) and according to the actual use of antibiotics (per protocol)."
+    ],
+    "children": [
+      "baseline Escherichia coli",
+      "baseline coliform",
+      "baseline microbial species"
+    ],
+    "paper_ids": [
+      "28081719",
+      "38950943",
+      "32595091"
+    ],
+    "frequency": 3,
+    "construct": "baseline bacterial species",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline incontinence product use",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical management / supportive care variable. Description: \"Baseline incontinence product use\" refers to whether a patient is using products for urinary incontinence at the baseline time point of a clinical assessment or study. Incontinence products include absorbent pads, briefs, or similar aids used to manage urine leakage. This variable helps document the patient’s initial symptom management and functional status.",
+    "source_passages": [
+      "Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Age, mean (SD), y65.4 (8.3)63.2 (8.6)2.1 (0.1 to 4.2)UTIs in preceding year, mean (SD)c7.0 (4.9)6.8 (3.4)0.3 (–0.8 to 1.3)Women with pyelonephritis in the past year10 (7.9)17 (13.6)1.8 (0.8 to 4.2)Women with complicated UTIsd54 (42.5)54 (43.2)1.0 (0.6 to 1.7)Urinary tract anatomic/functional abnormalities27 (21.3)22 (17.6)1.3 (0.7 to 2.4)History of urologic surgery55 (43.3)42 (33.6)1.5 (0.9 to 2.5)Catheter12 (9.4)5 (4.0)2.5 (0.9 to 7.3) Intermittent11 5 2.3 (0.8 to 6.8) Indwelling1 0 1.0 (0.1 to 9.7)Diabetes mellitus12 (9.4)14 (11.2)0.8 (0.4 to 1.9) Type 12 1 2.0 (0.2 to 22.2) Type 210 13 0.7 (0.3 to 1.7)Immunosuppressive medication1 (0.8)3 (2.4)0.3 (0.0 to 3.1)Sexually active65 (51.2)63 (50.4)1.0 (0.6 to 1.7)Use of incontinence products48 (37.8)44 (35.2)1.1 (0.7 to 1.9)"
+    ],
+    "children": [
+      "baseline incontinence material use"
+    ],
+    "paper_ids": [
+      "22782199",
+      "21788542"
+    ],
+    "frequency": 2,
+    "construct": "baseline incontinence product use",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline urinary catheter",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: device exposure/clinical baseline variable. Description: \"Baseline urinary catheter\" refers to whether a patient has a urinary catheter in place at the start of a clinical assessment or study. A urinary catheter is a tube used to drain urine from the bladder, and its presence at baseline is an important clinical characteristic because it can affect urinary function, infection risk, and interpretation of outcomes.",
+    "source_passages": [
+      "At the protocol phase, we decided to include women with a urinary catheter in this study because rUTIs are a prevalent problem in this patient group. However, the number of women with a urinary catheter was too small to examine a subgroup effect. To avoid confounding and generalization of our findings to patients with a urinary catheter, we decided to exclude this small group of patients from the analyses of CRs, MRs, and asymptomatic bacteriuria."
+    ],
+    "children": [],
+    "paper_ids": [
+      "21788542"
+    ],
+    "frequency": 1,
+    "construct": "baseline urinary catheter",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline living circumstance",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: social/demographic baseline characteristic. Description: \"Baseline living circumstance\" refers to a person’s living situation at the start of clinical assessment, treatment, or study enrollment. This can include factors such as living alone, with family, in assisted living, or in a nursing facility. It is used to document the patient’s initial social and environmental context, which may influence health status, care needs, and outcomes.",
+    "source_passages": [
+      "Baseline characteristics\nVariables\tCranberry (n = 69)\tTrimethoprim (n = 68)\t \tLiving circumstances\t\t \t living alone\t12\t18\t \t sheltered housing\t1\t7"
+    ],
+    "children": [],
+    "paper_ids": [
+      "19042940"
+    ],
+    "frequency": 1,
+    "construct": "baseline living circumstance",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline medical problem count",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical history/research baseline variable. Description: \"Baseline medical problem count\" refers to the number of documented medical conditions or health problems a patient has at the start of a clinical assessment or study. It is used as a summary measure of comorbidity or overall illness burden and can help with risk stratification, group comparison, and interpretation of outcomes.",
+    "source_passages": [
+      "‡All variables that significantly relate to outcome are included in this table and table 3. Other variables assessed in every model were: age leaving full time education, marital status, number of medical problems, previous duration of symptoms, and perception of doctor communication (communication and partnership approach, health promotion, interest in effect on life) and health anxiety (Whitely index)."
+    ],
+    "children": [],
+    "paper_ids": [
+      "20139213"
+    ],
+    "frequency": 1,
+    "construct": "baseline medical problem count",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline comorbidity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical assessment variable. Description: \"Baseline comorbidity\" refers to the presence or measure of coexisting diseases or medical conditions at a specific starting point, such as the beginning of a clinical assessment or study. It is used as an initial reference for comparing health status over time and helps describe the patient’s underlying medical burden at baseline.",
+    "source_passages": [
+      "The demographics and clinical characteristics of patients whose physicians accepted and did not accept the UTIS recommendation are shown in Table 1.\nDemographics and clinical characteristics of patients\nUTIS recommendation was accepted by the physician (n = 49,945)\tUTIS recommendation was rejected by the physician (n = 25,685)\t \tComorbiditiesc No. (%)\t \tCardiovascular disease\t3366 (6.8%)\t1849 (7.2%)\t \tDiabetes\t5642 (11.4%)\t3442 (13.4%)\t \tCancer\t4207 (8.5%)\t2517 (9.8%)\t \tOsteoporosis\t5741 (11.6%)\t3827 (14.9%)\t \tCOPD\t1336 (2.7%)\t848 (3.3%)\t \tHypertension\t12,324 (24.9%)\t7860 (30.6%)\t \tCognitive impairment\t1831 (3.7%)\t1233 (4.8%)\t \tImmunosuppression\t3316 (6.7%)\t2183 (8.5%)\t \tChronic kidney disease\t4950 (10.0%)\t3005 (11.7%)\t \tHomebound\t940 (1.9%)\t693 (2.7%)"
+    ],
+    "children": [
+      "comorbidity",
+      "diagnosis of immunosuppression",
+      "diagnosis of diabetes mellitus",
+      "diagnosis of CKD",
+      "diagnosis of diabetes"
+    ],
+    "paper_ids": [
+      "39870860",
+      "29382457",
+      "38950943",
+      "21788542"
+    ],
+    "frequency": 4,
+    "construct": "baseline comorbidity",
+    "person": "subject"
+  },
+  {
+    "variable": "frailty",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: clinical finding/syndrome. Description: Frailty is a clinically recognizable state of increased vulnerability caused by reduced physiologic reserve and function across multiple body systems. It limits a person’s ability to cope with everyday or acute stressors and is commonly characterized by muscle weakness, fatigue, slowed movement, low physical activity, and unintentional weight loss.",
+    "source_passages": [
+      "Sociodemographic and clinical characteristics of women with recurrent UTIs and prophylactic antibiotic users\n\nFrailty score via electronic frailty index, n (%)\nFit\nMild frailty\nModerate frailty\nSevere frailty"
+    ],
+    "children": [],
+    "paper_ids": [
+      "38950943"
+    ],
+    "frequency": 1,
+    "construct": "frailty",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline antimicrobial susceptibility",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: microbiology / laboratory variable. Description: This term refers to the susceptibility of a microorganism to antimicrobial agents at baseline, meaning at the start of a study or clinical assessment. Antimicrobial susceptibility describes how likely a bacterium or other pathogen is to be inhibited or killed by specific drugs, usually based on laboratory testing. The key concept is the organism’s drug sensitivity profile at the baseline timepoint.",
+    "source_passages": [
+      "Variables: Age, pre-treatment UTI, disease-free time (DFT), microbial species, sensitivity and resistance."
+    ],
+    "children": [],
+    "paper_ids": [
+      "32595091"
+    ],
+    "frequency": 1,
+    "construct": "baseline antimicrobial susceptibility",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline antibiotic resistance and sensitivity",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: laboratory microbiology term / antimicrobial susceptibility result. Description: \"baseline antibiotic resistance and sensitivity\" refers to the initial assessment of how a microorganism responds to antibiotics at the start of evaluation or treatment. It records whether the organism is resistant or sensitive (susceptible) to specific antimicrobial agents, helping guide antibiotic selection and providing a reference point for later comparison.",
+    "source_passages": [
+      "Each event record held more than 600 features, including gender, pregnancy status, residence in a retirement home, past urine culture results with susceptibility, matrices capturing prior antibiotics issued across 16-time bins relative to the current event, and matrices for previous antibiotic resistance and sensitivity for twelve antibiotics recorded per time bin."
+    ],
+    "children": [],
+    "paper_ids": [
+      "39870860"
+    ],
+    "frequency": 1,
+    "construct": "baseline antimicrobial susceptibility",
+    "person": "subject"
+  },
+  {
+    "variable": "baseline urine culture susceptibility",
+    "roles": [
+      "covariate"
+    ],
+    "knowledge_card": "Type: laboratory microbiology/research baseline variable. Description: \"Baseline urine culture susceptibility\" refers to the antimicrobial susceptibility profile of organisms grown from a urine culture at the start of a clinical assessment or study. It indicates which antibiotics the urinary pathogen is likely to be sensitive or resistant to, helping guide treatment decisions and characterize the patient’s initial microbiologic status.",
+    "source_passages": [
+      "Each event record held more than 600 features, including gender, pregnancy status, residence in a retirement home, past urine culture results with susceptibility, matrices capturing prior antibiotics issued across 16-time bins relative to the current event, and matrices for previous antibiotic resistance and sensitivity for twelve antibiotics recorded per time bin."
+    ],
+    "children": [],
+    "paper_ids": [
+      "39870860"
+    ],
+    "frequency": 1,
+    "construct": "baseline antimicrobial susceptibility",
+    "person": "subject"
+  }
+]

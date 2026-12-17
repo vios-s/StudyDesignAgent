@@ -1,0 +1,1214 @@
+[
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "Therefore, this study aimed to compare liberal and restrictive transfusion practices in post-operative CHD patients in the cardiac intensive care unit.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline haemoglobin level",
+    "role": "treatment_definition",
+    "source": "The definition of liberal transfusion is the administration of transfusion when the haemoglobin level is below 9.5 g/dL without considering clinical parameters (such as end-organ function and cardiac contractility), laboratory indicators (like lactate and mixed venous saturation), and haemodynamic factors (including blood pressure and heart rate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "The study included patients aged 1 month to 18 years undergoing CHD operations, excluding those younger than 1 month old and those with single ventricle physiology.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline single ventricle physiology",
+    "role": "selection_variable",
+    "source": "The study included patients aged 1 month to 18 years undergoing CHD operations, excluding those younger than 1 month old and those with single ventricle physiology.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline weight",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline BMI",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline congenital heart disease type",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline risk adjustment for congenital heart surgery 1 score",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline reoperative cardiac surgery",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline cardiopulmonary bypass time",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline aortic cross-clamp time",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline paediatric risk of mortality 3 score",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline paediatric logistic organ dysfunction 2 score",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline vasoactive inotropic score",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline total fluid balance",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline mechanical ventilation duration",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline high-flow oxygen therapy duration",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline cardiac ICU stay length",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "pre-operative anaemia",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "pre-operative haemoglobin level",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "Patients were randomly assigned to a restrictive transfusion strategy (transfusion triggered by hemoglobin level ≤8 g/dL) or a liberal transfusion strategy (transfusion triggered by hemoglobin level ≤10 g/dL).",
+    "paper_id": "33560322"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "The primary clinical outcome was major adverse cardiovascular events (MACE), defined as a composite of all-cause death, stroke, recurrent myocardial infarction, or emergency revascularization prompted by ischemia at 30 days.",
+    "paper_id": "33560322"
+  },
+  {
+    "variable": "baseline diagnosis of acute myocardial infarction",
+    "role": "selection_variable",
+    "source": "Patients were eligible if they were aged 18 years or older, had acute myocardial infarction, and had anemia (hemoglobin level between 7 and 10 g/dL) during hospitalization.",
+    "paper_id": "33560322"
+  },
+  {
+    "variable": "baseline anemia",
+    "role": "selection_variable",
+    "source": "Patients were eligible if they were aged 18 years or older, had acute myocardial infarction, and had anemia (hemoglobin level between 7 and 10 g/dL) during hospitalization.",
+    "paper_id": "33560322"
+  },
+  {
+    "variable": "baseline hemoglobin level",
+    "role": "selection_variable",
+    "source": "Patients were eligible if they were aged 18 years or older, had acute myocardial infarction, and had anemia (hemoglobin level between 7 and 10 g/dL) during hospitalization.",
+    "paper_id": "33560322"
+  },
+  {
+    "variable": "baseline hemoglobin level",
+    "role": "treatment_definition",
+    "source": "Patients were randomly assigned to a restrictive transfusion strategy (transfusion triggered by hemoglobin level ≤8 g/dL) or a liberal transfusion strategy (transfusion triggered by hemoglobin level ≤10 g/dL).",
+    "paper_id": "33560322"
+  },
+  {
+    "variable": "all-cause death",
+    "role": "outcome_definition",
+    "source": "The primary clinical outcome was major adverse cardiovascular events (MACE), defined as a composite of all-cause death, stroke, recurrent myocardial infarction, or emergency revascularization prompted by ischemia at 30 days.",
+    "paper_id": "33560322"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "Patients were eligible if they were aged 18 years or older, had acute myocardial infarction, and had anemia (hemoglobin level between 7 and 10 g/dL) during hospitalization.",
+    "paper_id": "33560322"
+  },
+  {
+    "variable": "liberal red blood cell transfusion threshold",
+    "role": "treatment",
+    "source": "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16¦years having non-emergency cardiac surgery, whose Hb dropped to <9¦g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5¦g/dL) or a liberal threshold (transfuse if Hb<9¦g/dL).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "However, analyses of a secondary outcome, mortality at 90¦days, found a borderline significant difference between the groups (4.2% of patients in the restrictive group died vs 2.6% of patients in the liberal group, p=0.045) creating uncertainty about recommending restrictive transfusion after cardiac surgery.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "haemoglobin",
+    "role": "treatment_definition",
+    "source": "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16¦years having non-emergency cardiac surgery, whose Hb dropped to <9¦g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5¦g/dL) or a liberal threshold (transfuse if Hb<9¦g/dL).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16¦years having non-emergency cardiac surgery, whose Hb dropped to <9¦g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5¦g/dL) or a liberal threshold (transfuse if Hb<9¦g/dL).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline cardiac surgery",
+    "role": "selection_variable",
+    "source": "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16¦years having non-emergency cardiac surgery, whose Hb dropped to <9¦g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5¦g/dL) or a liberal threshold (transfuse if Hb<9¦g/dL).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline haemoglobin",
+    "role": "selection_variable",
+    "source": "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16¦years having non-emergency cardiac surgery, whose Hb dropped to <9¦g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5¦g/dL) or a liberal threshold (transfuse if Hb<9¦g/dL).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline EQ-5D",
+    "role": "covariate",
+    "source": "Given that baseline utility directly contributes to QALY calculations, it is important to control for any potential imbalances in baseline utility in the estimation of the mean difference in QALYs between treatment groups, to avoid introducing bias.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline operation type",
+    "role": "covariate",
+    "source": "Operation type (isolated coronary artery bypass grafting (CABG) vs other operation types);",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "Age at operation (<75 vs ¥75¦years);",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "diagnosis of diabetes",
+    "role": "covariate",
+    "source": "Preoperative diagnosis of diabetes (none vs diet, oral medication or insulin controlled);",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "diagnosis of lung disease",
+    "role": "covariate",
+    "source": "Preoperative diagnosis of lung disease (none vs chronic pulmonary disease or asthma);",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline renal impairment",
+    "role": "covariate",
+    "source": "Preoperative renal impairment (estimated glomerular filtration rate ¤60¦mL/min vs estimated glomerular filtration rate >60¦mL/min);",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Sex (males vs females);",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline ventricular function",
+    "role": "covariate",
+    "source": "Preoperative ventricular function (good vs moderate or poor).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "Patients randomly allocated to the liberal transfusion strategy received one unit of packed red blood cells following randomization and then received enough blood to raise the hemoglobin concentration to 10 g/dL or above any time the hemoglobin concentration was detected to be below 10g/dL during the hospitalization for up to 30 days.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "Death at 30 days was less frequent among liberal transfusion patients (n=1, 1.8%) compared to restrictive transfusion patients (n=7, 13.0%); risk difference=11.1%, 95% confidence interval of difference 1.5% to 20.8%; p=0.032.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "age",
+    "role": "selection_variable",
+    "source": "We enrolled patients from 8 US hospitals from March 15, 2010 to May 8, 2012 who were: 1) greater than 18 years of age; 2) had either a) ST segment elevation myocardial infarction, b) Non ST segment elevation myocardial infarction, c) unstable angina, or d) stable coronary artery disease undergoing a cardiac catheterization; and 3) had a hemoglobin concentration less than 10 g/dL at the time of random allocation.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline diagnosis of ST-segment elevation myocardial infarction",
+    "role": "selection_variable",
+    "source": "We enrolled patients from 8 US hospitals from March 15, 2010 to May 8, 2012 who were: 1) greater than 18 years of age; 2) had either a) ST segment elevation myocardial infarction, b) Non ST segment elevation myocardial infarction, c) unstable angina, or d) stable coronary artery disease undergoing a cardiac catheterization; and 3) had a hemoglobin concentration less than 10 g/dL at the time of random allocation.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline diagnosis of non-ST-segment elevation myocardial infarction",
+    "role": "selection_variable",
+    "source": "We enrolled patients from 8 US hospitals from March 15, 2010 to May 8, 2012 who were: 1) greater than 18 years of age; 2) had either a) ST segment elevation myocardial infarction, b) Non ST segment elevation myocardial infarction, c) unstable angina, or d) stable coronary artery disease undergoing a cardiac catheterization; and 3) had a hemoglobin concentration less than 10 g/dL at the time of random allocation.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline diagnosis of unstable angina",
+    "role": "selection_variable",
+    "source": "We enrolled patients from 8 US hospitals from March 15, 2010 to May 8, 2012 who were: 1) greater than 18 years of age; 2) had either a) ST segment elevation myocardial infarction, b) Non ST segment elevation myocardial infarction, c) unstable angina, or d) stable coronary artery disease undergoing a cardiac catheterization; and 3) had a hemoglobin concentration less than 10 g/dL at the time of random allocation.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline coronary catheterisation",
+    "role": "selection_variable",
+    "source": "We enrolled patients from 8 US hospitals from March 15, 2010 to May 8, 2012 who were: 1) greater than 18 years of age; 2) had either a) ST segment elevation myocardial infarction, b) Non ST segment elevation myocardial infarction, c) unstable angina, or d) stable coronary artery disease undergoing a cardiac catheterization; and 3) had a hemoglobin concentration less than 10 g/dL at the time of random allocation.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline hemoglobin concentration",
+    "role": "selection_variable",
+    "source": "We enrolled patients from 8 US hospitals from March 15, 2010 to May 8, 2012 who were: 1) greater than 18 years of age; 2) had either a) ST segment elevation myocardial infarction, b) Non ST segment elevation myocardial infarction, c) unstable angina, or d) stable coronary artery disease undergoing a cardiac catheterization; and 3) had a hemoglobin concentration less than 10 g/dL at the time of random allocation.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline cardiac catheterisation puncture-site bleeding",
+    "role": "selection_variable",
+    "source": "We excluded patients who had active bleeding from cardiac catheterization puncture site, including retroperitoneal, judged to be uncontrolled or needing surgical repair or resulting in hemodynamic instability at any time during the index admission; symptoms of anemia at the time of randomization; or other health concerns (i.e., acute psychiatric illness) that would interfere with the reporting of symptoms and adherence to treatment protocols.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline anemia symptom",
+    "role": "selection_variable",
+    "source": "We excluded patients who had active bleeding from cardiac catheterization puncture site, including retroperitoneal, judged to be uncontrolled or needing surgical repair or resulting in hemodynamic instability at any time during the index admission; symptoms of anemia at the time of randomization; or other health concerns (i.e., acute psychiatric illness) that would interfere with the reporting of symptoms and adherence to treatment protocols.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "hemoglobin concentration",
+    "role": "treatment_definition",
+    "source": "Patients randomly allocated to the liberal transfusion strategy received one unit of packed red blood cells following randomization and then received enough blood to raise the hemoglobin concentration to 10 g/dL or above any time the hemoglobin concentration was detected to be below 10g/dL during the hospitalization for up to 30 days. Patients randomized to the restrictive transfusion strategy were permitted to receive a transfusion if they developed symptoms related to anemia. A blood transfusion was also permitted, but not required, in the absence of symptoms if the hemoglobin concentration fell below 8 g/dL.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "anemia symptom",
+    "role": "treatment_definition",
+    "source": "Patients randomized to the restrictive transfusion strategy were permitted to receive a transfusion if they developed symptoms related to anemia. A blood transfusion was also permitted, but not required, in the absence of symptoms if the hemoglobin concentration fell below 8 g/dL.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "angina requiring sublingual nitroglycerin exposure",
+    "role": "treatment_definition",
+    "source": "Symptoms of anemia that were indications for transfusion included definite angina requiring treatment with sublingual nitroglycerin or equivalent therapy, and unexplained tachycardia or hypotension.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "unexplained tachycardia",
+    "role": "treatment_definition",
+    "source": "Symptoms of anemia that were indications for transfusion included definite angina requiring treatment with sublingual nitroglycerin or equivalent therapy, and unexplained tachycardia or hypotension.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "hypotension",
+    "role": "treatment_definition",
+    "source": "Symptoms of anemia that were indications for transfusion included definite angina requiring treatment with sublingual nitroglycerin or equivalent therapy, and unexplained tachycardia or hypotension.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "vital status",
+    "role": "outcome_definition",
+    "source": "Vital status was determined by telephone follow-up and a review of medical records.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "Clinical characteristics (table 1) were similar between the two transfusion groups with exception of age: 74.3 years in the restrictive group compared to 67.3 years in the liberal group; p=0.004. We performed a post-hoc analysis to adjust for age, the one variable that was significantly different between assigned groups.",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tST Elevation Myocardial Infarction, %\t30.0\t30.9\t29.1\t \tNon ST Elevation Myocardial Infarction, %\t42.7\t38.2\t47.3\t \tUnstable Angina, %\t14.6\t14.6\t14.6\t \tStable Coronary Artery Disease, %\t12.7\t16.4\t9.1\t \tAge, mean (sd)*\t70.8 (12.8)\t67.3 (13.6)\t74.3 (11.1)\t \tFemale, %\t50.0\t49.1\t50.9\t \tWhite, %\t72.7\t70.9\t74.6\t \tBlack, %\t20.0\t18.2\t21.8\t \tOther, %\t7.3\t10.9\t3.6",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "prior percutaneous coronary intervention",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPrior Percutaneous Coronary Intervention, %\t41.8\t43.6\t40.0\t \tPrior Coronary Artery Bypass Graft Surgery, %\t30.9\t29.1\t32.7\t \tPrior Myocardial Infarction, %\t27.3\t23.6\t30.9\t \tCerebrovascular Accident, %\t8.2\t7.3\t9.1\t \tBleeding, %\t13.6\t10.9\t16.4\t \tCongestive Heart Failure, %\t30.0\t25.5\t34.6",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "prior coronary artery bypass graft surgery",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPrior Percutaneous Coronary Intervention, %\t41.8\t43.6\t40.0\t \tPrior Coronary Artery Bypass Graft Surgery, %\t30.9\t29.1\t32.7\t \tPrior Myocardial Infarction, %\t27.3\t23.6\t30.9\t \tCerebrovascular Accident, %\t8.2\t7.3\t9.1\t \tBleeding, %\t13.6\t10.9\t16.4\t \tCongestive Heart Failure, %\t30.0\t25.5\t34.6",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "prior myocardial infarction",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPrior Percutaneous Coronary Intervention, %\t41.8\t43.6\t40.0\t \tPrior Coronary Artery Bypass Graft Surgery, %\t30.9\t29.1\t32.7\t \tPrior Myocardial Infarction, %\t27.3\t23.6\t30.9\t \tCerebrovascular Accident, %\t8.2\t7.3\t9.1\t \tBleeding, %\t13.6\t10.9\t16.4\t \tCongestive Heart Failure, %\t30.0\t25.5\t34.6",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "diagnosis of cerebrovascular accident",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPrior Percutaneous Coronary Intervention, %\t41.8\t43.6\t40.0\t \tPrior Coronary Artery Bypass Graft Surgery, %\t30.9\t29.1\t32.7\t \tPrior Myocardial Infarction, %\t27.3\t23.6\t30.9\t \tCerebrovascular Accident, %\t8.2\t7.3\t9.1\t \tBleeding, %\t13.6\t10.9\t16.4\t \tCongestive Heart Failure, %\t30.0\t25.5\t34.6",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "diagnosis of bleeding",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPrior Percutaneous Coronary Intervention, %\t41.8\t43.6\t40.0\t \tPrior Coronary Artery Bypass Graft Surgery, %\t30.9\t29.1\t32.7\t \tPrior Myocardial Infarction, %\t27.3\t23.6\t30.9\t \tCerebrovascular Accident, %\t8.2\t7.3\t9.1\t \tBleeding, %\t13.6\t10.9\t16.4\t \tCongestive Heart Failure, %\t30.0\t25.5\t34.6",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "diagnosis of congestive heart failure",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPrior Percutaneous Coronary Intervention, %\t41.8\t43.6\t40.0\t \tPrior Coronary Artery Bypass Graft Surgery, %\t30.9\t29.1\t32.7\t \tPrior Myocardial Infarction, %\t27.3\t23.6\t30.9\t \tCerebrovascular Accident, %\t8.2\t7.3\t9.1\t \tBleeding, %\t13.6\t10.9\t16.4\t \tCongestive Heart Failure, %\t30.0\t25.5\t34.6",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "diagnosis of hypertension",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tHypertension, %\t83.6\t85.5\t81.8\t \tDiabetes Mellitus (treated with oral meds or insulin), %\t57.3\t61.8\t52.7\t \tPeripheral Arterial Disease, %\t9.1\t10.9\t7.3\t \tAnemia, %\t40.9\t41.8\t40.0\t \tHypercholesterolemia/Hyperlipidemia, %\t67.3\t69.1\t65.5\t \tRenal Failure/Insufficiency, %\t32.7\t34.6\t30.9",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "diagnosis of diabetes mellitus",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tHypertension, %\t83.6\t85.5\t81.8\t \tDiabetes Mellitus (treated with oral meds or insulin), %\t57.3\t61.8\t52.7\t \tPeripheral Arterial Disease, %\t9.1\t10.9\t7.3\t \tAnemia, %\t40.9\t41.8\t40.0\t \tHypercholesterolemia/Hyperlipidemia, %\t67.3\t69.1\t65.5\t \tRenal Failure/Insufficiency, %\t32.7\t34.6\t30.9",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "diagnosis of peripheral arterial disease",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tHypertension, %\t83.6\t85.5\t81.8\t \tDiabetes Mellitus (treated with oral meds or insulin), %\t57.3\t61.8\t52.7\t \tPeripheral Arterial Disease, %\t9.1\t10.9\t7.3\t \tAnemia, %\t40.9\t41.8\t40.0\t \tHypercholesterolemia/Hyperlipidemia, %\t67.3\t69.1\t65.5\t \tRenal Failure/Insufficiency, %\t32.7\t34.6\t30.9",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "diagnosis of anemia",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tHypertension, %\t83.6\t85.5\t81.8\t \tDiabetes Mellitus (treated with oral meds or insulin), %\t57.3\t61.8\t52.7\t \tPeripheral Arterial Disease, %\t9.1\t10.9\t7.3\t \tAnemia, %\t40.9\t41.8\t40.0\t \tHypercholesterolemia/Hyperlipidemia, %\t67.3\t69.1\t65.5\t \tRenal Failure/Insufficiency, %\t32.7\t34.6\t30.9",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "diagnosis of hyperlipidemia",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tHypertension, %\t83.6\t85.5\t81.8\t \tDiabetes Mellitus (treated with oral meds or insulin), %\t57.3\t61.8\t52.7\t \tPeripheral Arterial Disease, %\t9.1\t10.9\t7.3\t \tAnemia, %\t40.9\t41.8\t40.0\t \tHypercholesterolemia/Hyperlipidemia, %\t67.3\t69.1\t65.5\t \tRenal Failure/Insufficiency, %\t32.7\t34.6\t30.9",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "diagnosis of renal failure",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tHypertension, %\t83.6\t85.5\t81.8\t \tDiabetes Mellitus (treated with oral meds or insulin), %\t57.3\t61.8\t52.7\t \tPeripheral Arterial Disease, %\t9.1\t10.9\t7.3\t \tAnemia, %\t40.9\t41.8\t40.0\t \tHypercholesterolemia/Hyperlipidemia, %\t67.3\t69.1\t65.5\t \tRenal Failure/Insufficiency, %\t32.7\t34.6\t30.9",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "BMI",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tBMI (kg/m2), mean(sd)\t28.7 (6.7)\t29.1 (7.2)\t28.3 (6.1)\t \tSystolic BP(mmHg) - Most recent prior to randomization, mean (sd)\t126.8 (20.6)\t125.7 (20.2)\t127.8 (21.0)\t \tCongestive Heart Failure at admission, %\t22.7\t21.8\t23.6\t \tCurrent Tobacco Smoking, %\t13.6\t12.7\t14.6",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline systolic blood pressure",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tBMI (kg/m2), mean(sd)\t28.7 (6.7)\t29.1 (7.2)\t28.3 (6.1)\t \tSystolic BP(mmHg) - Most recent prior to randomization, mean (sd)\t126.8 (20.6)\t125.7 (20.2)\t127.8 (21.0)\t \tCongestive Heart Failure at admission, %\t22.7\t21.8\t23.6\t \tCurrent Tobacco Smoking, %\t13.6\t12.7\t14.6",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "diagnosis of congestive heart failure",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tBMI (kg/m2), mean(sd)\t28.7 (6.7)\t29.1 (7.2)\t28.3 (6.1)\t \tSystolic BP(mmHg) - Most recent prior to randomization, mean (sd)\t126.8 (20.6)\t125.7 (20.2)\t127.8 (21.0)\t \tCongestive Heart Failure at admission, %\t22.7\t21.8\t23.6\t \tCurrent Tobacco Smoking, %\t13.6\t12.7\t14.6",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline smoking",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tBMI (kg/m2), mean(sd)\t28.7 (6.7)\t29.1 (7.2)\t28.3 (6.1)\t \tSystolic BP(mmHg) - Most recent prior to randomization, mean (sd)\t126.8 (20.6)\t125.7 (20.2)\t127.8 (21.0)\t \tCongestive Heart Failure at admission, %\t22.7\t21.8\t23.6\t \tCurrent Tobacco Smoking, %\t13.6\t12.7\t14.6",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline in-hospital medication exposure",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tIn-hospital Medication-Prior to randomization,%\t \t \t \t \tÂ Â Â Â Â Â aspirin\t90.0\t92.7\t87.3\t \tÂ Â Â Â Â Â clopidogrel\t80.9\t81.8\t80.0\t \tÂ Â Â Â Â Â warfarin\t3.6\t7.3\t0.0\t \tÂ Â Â Â Â Â heparin\t60.0\t60.0\t60.0\t \tÂ Â Â Â Â Â statins\t66.4\t65.5\t67.3",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline angiogram",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tAngiogram within past year, %\t94.5\t94.5\t94.5\t \tÂ Â Â Â Â Â Ejection Fraction %, mean (sd) (n=81)\t47.9 (15.7)\t47.1 (16.4)\t48.8 (15.3)\t \tÂ Â Â Â Â Â Abnormal (<50%), % (n=87)\t47.1\t50.0\t44.4",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline ejection fraction",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tAngiogram within past year, %\t94.5\t94.5\t94.5\t \tÂ Â Â Â Â Â Ejection Fraction %, mean (sd) (n=81)\t47.9 (15.7)\t47.1 (16.4)\t48.8 (15.3)\t \tÂ Â Â Â Â Â Abnormal (<50%), % (n=87)\t47.1\t50.0\t44.4",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline number of obstructed coronary vessel",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tNumber of Cardiac Vessels ≥50% Obstruction, %\t \t \t \t \tÂ Â Â Â Â Â 0 or 1\t31.4\t31.4\t31.4\t \tÂ Â Â Â Â Â 2\t25.5\t31.4\t19.6\t \tÂ Â Â Â Â Â 3\t43.1\t37.3\t49.0",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "baseline percutaneous coronary intervention",
+    "role": "covariate",
+    "source": "MINT Trial Baseline Characteristics\nAll PatientsN=110\tLiberalN=55\tRestrictiveN=55\t \tPCI –during hospitalization and prior to randomization, %\t55.5\t63.6\t47.3",
+    "paper_id": "23708168"
+  },
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "The benefit of red blood cell (RBC) transfusion in anemic critically-ill patients with cardiovascular disease is uncertain, as is the optimal threshold at which RBC transfusion should be considered.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "We sought to examine the association between RBC transfusion and mortality stratified by nadir Hgb level and admission diagnosis among cardiac intensive care unit (CICU) patients.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline adult",
+    "role": "selection_variable",
+    "source": "We analyzed consecutive unique adults (aged ≥18 years) admitted to the CICU at Mayo Clinic Hospital St. Mary's Campus between January 2007 and April 2018.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline hemoglobin result",
+    "role": "selection_variable",
+    "source": "There were 12,428 unique CICU patients in the database, and after we excluded a total of 674 patients without available data on nadir Hgb levels, we identified the study population of 11,754 unique patients (Supplementary Figure 1).",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline red blood cell transfusion exposure",
+    "role": "covariate",
+    "source": "The association between RBC transfusion and hospital mortality at each nadir Hgb (<8 g/dL, 8-9.9 g/dL, ≥10 g/dL) was assessed using multivariable logistic regression adjusted for the propensity to receive RBC transfusion.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "hospital mortality",
+    "role": "outcome_definition",
+    "source": "The association between RBC transfusion and hospital mortality at each nadir Hgb (<8 g/dL, 8-9.9 g/dL, ≥10 g/dL) was assessed using multivariable logistic regression adjusted for the propensity to receive RBC transfusion.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline hemoglobin result",
+    "role": "covariate",
+    "source": "We sought to examine the association between RBC transfusion and mortality stratified by nadir Hgb level and admission diagnosis among cardiac intensive care unit (CICU) patients.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline hospital admission diagnosis",
+    "role": "covariate",
+    "source": "We sought to examine the association between RBC transfusion and mortality stratified by nadir Hgb level and admission diagnosis among cardiac intensive care unit (CICU) patients.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline diagnosis of acute coronary syndrome",
+    "role": "covariate",
+    "source": "RBC transfusion was associated with lower adjusted hospital mortality in patients with nadir Hgb <8 g/dL after propensity adjustment, including subgroups with acute coronary syndrome, cardiac arrest, or cardiogenic shock (all P <.01).",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline diagnosis of cardiac arrest",
+    "role": "covariate",
+    "source": "RBC transfusion was associated with lower adjusted hospital mortality in patients with nadir Hgb <8 g/dL after propensity adjustment, including subgroups with acute coronary syndrome, cardiac arrest, or cardiogenic shock (all P <.01).",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline diagnosis of cardiogenic shock",
+    "role": "covariate",
+    "source": "RBC transfusion was associated with lower adjusted hospital mortality in patients with nadir Hgb <8 g/dL after propensity adjustment, including subgroups with acute coronary syndrome, cardiac arrest, or cardiogenic shock (all P <.01).",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "The study population had a mean age of 68±15 years, including 38% females; 1,134 (11.4%) received RBC transfusion.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "The study population had a mean age of 68±15 years, including 38% females; 1,134 (11.4%) received RBC transfusion.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline diagnosis of heart failure",
+    "role": "covariate",
+    "source": "Admission diagnoses included: acute coronary syndrome, 42%; heart failure, 50%; cardiac arrest, 12%; and cardiogenic shock, 12%.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline diagnosis of sepsis",
+    "role": "covariate",
+    "source": "The study population had a mean age of 67.7±15.1 years, including 37.5% females. Admission diagnoses included ACS in 42.5%, HF in 49.6%, cardiac arrest (CA) in 12.0%, cardiogenic shock (CS) in 12.3%, sepsis in 6.6% and respiratory failure in 24.7%.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline diagnosis of respiratory failure",
+    "role": "covariate",
+    "source": "The study population had a mean age of 67.7±15.1 years, including 37.5% females. Admission diagnoses included ACS in 42.5%, HF in 49.6%, cardiac arrest (CA) in 12.0%, cardiogenic shock (CS) in 12.3%, sepsis in 6.6% and respiratory failure in 24.7%.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline acute illness severity",
+    "role": "covariate",
+    "source": "In this single-center study of nearly 12,000 consecutive CICU patients, approximately 11% received RBC transfusion, and these patients had more severe acute illness and a higher mortality rate.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "Patients who received RBC transfusion during the first 12 h perioperatively had substantially higher rates of strokes, postoperative pneumonia, de novo dialysis, and mortality during the index hospitalization as well as longer intensive care unit and hospital stay.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "Patients who received RBC transfusion during the first 12 h perioperatively had substantially higher rates of strokes, postoperative pneumonia, de novo dialysis, and mortality during the index hospitalization as well as longer intensive care unit and hospital stay.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline adult cardiac surgery",
+    "role": "selection_variable",
+    "source": "The present analysis includes a prospective cohort of 282 consecutive patients who underwent adult cardiac surgery from February 2016 to September 2017 at the Heart Center of the Turku University Hospital, Turku, Finland.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline open-heart surgery",
+    "role": "selection_variable",
+    "source": "The cohort consists of all the recruited patients who have undergone open-heart surgery and have 90-day follow-up data by the time of immunological analysis by December 2017.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline 90-day follow-up",
+    "role": "selection_variable",
+    "source": "The cohort consists of all the recruited patients who have undergone open-heart surgery and have 90-day follow-up data by the time of immunological analysis by December 2017.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline red blood cell transfusion exposure",
+    "role": "treatment_definition",
+    "source": "The primary outcome of this study was the evaluation of cytokine IL-6 and HIF-1α levels in respect with RBC transfusion during surgery and/or within 12 h from surgery.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline red blood cell transfusion after 12 h during index hospitalisation",
+    "role": "selection_variable",
+    "source": "We included in our final analysis patients who had open-heart surgery under CPB and who received packed red blood perioperatively excluding patients who needed red blood cells later the appointed 12 h during index hospitalization.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "We chose age and gender as the other covariates as they are known predictors of worse postoperative outcome.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "BMI",
+    "role": "covariate",
+    "source": "In multivariate regression analysis RBC transfusion considerably blunted the HIF-1α response when significant baseline characteristics were included in the model (BMI, preoperative paroxysmal atrial fibrillation, previous myocardial infarction, treatment for dyslipidemia, carotid artery disease, hypothyroidism, operation type coronary artery bypass (CABG), operation indication non-ST-elevation myocardial infarction (NSTEMI) for CABG, RBC transfusion).",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline eGFR",
+    "role": "covariate",
+    "source": "Preoperative eGFR 64.5 (± 22.2) 78.1 (67.1–89.4) < 0.001 71.7 (± 21.0) 70.3 (± 14.6) 0.713",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Patients who received RBC were more often female, older, had history of congestive heart failure, and treatment for type I diabetes, hypothyroidism and hypertension.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline dyslipidemia treatment",
+    "role": "covariate",
+    "source": "In multivariate regression analysis RBC transfusion considerably blunted the HIF-1α response when significant baseline characteristics were included in the model (BMI, preoperative paroxysmal atrial fibrillation, previous myocardial infarction, treatment for dyslipidemia, carotid artery disease, hypothyroidism, operation type coronary artery bypass (CABG), operation indication non-ST-elevation myocardial infarction (NSTEMI) for CABG, RBC transfusion).",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline type 2 diabetes treatment",
+    "role": "covariate",
+    "source": "Treatment for diabetes II 15 (21.4%) 37 (24.7%) 0.599 8 (18.6%) 9 (20.9%) 0.787",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline type 1 diabetes treatment",
+    "role": "covariate",
+    "source": "Patients who received RBC were more often female, older, had history of congestive heart failure, and treatment for type I diabetes, hypothyroidism and hypertension.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline hypertension treatment",
+    "role": "covariate",
+    "source": "Patients who received RBC were more often female, older, had history of congestive heart failure, and treatment for type I diabetes, hypothyroidism and hypertension.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "diagnosis of heart failure",
+    "role": "covariate",
+    "source": "Patients who received RBC were more often female, older, had history of congestive heart failure, and treatment for type I diabetes, hypothyroidism and hypertension.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline atrial fibrillation",
+    "role": "covariate",
+    "source": "Preoperative atrial fibrillation 16 (22.9%) 30 (20.0%) 0.627 8 (18.6%) 6 (14.0%) 0.559",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline paroxysmal atrial fibrillation",
+    "role": "covariate",
+    "source": "In multivariate regression analysis RBC transfusion considerably blunted the HIF-1α response when significant baseline characteristics were included in the model (BMI, preoperative paroxysmal atrial fibrillation, previous myocardial infarction, treatment for dyslipidemia, carotid artery disease, hypothyroidism, operation type coronary artery bypass (CABG), operation indication non-ST-elevation myocardial infarction (NSTEMI) for CABG, RBC transfusion).",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "diagnosis of coronary artery disease",
+    "role": "covariate",
+    "source": "Coronary artery disease 49 (70.0%) 90 (60.0%) 0.152 27 (62.8%) 29 (67.4%) 0.651",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "diagnosis of myocardial infarction",
+    "role": "covariate",
+    "source": "In multivariate regression analysis RBC transfusion considerably blunted the HIF-1α response when significant baseline characteristics were included in the model (BMI, preoperative paroxysmal atrial fibrillation, previous myocardial infarction, treatment for dyslipidemia, carotid artery disease, hypothyroidism, operation type coronary artery bypass (CABG), operation indication non-ST-elevation myocardial infarction (NSTEMI) for CABG, RBC transfusion).",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "diagnosis of myocardial infarction",
+    "role": "covariate",
+    "source": "Recent myocardial infarction 14 (20.0%) 16 (10.7%) 0.060 5 (11.6%) 9 (20.9%) 0.243",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline percutaneous coronary intervention",
+    "role": "covariate",
+    "source": "Prior PCI 11 (15.7%) 19 (12.7%) 0.540 8 (18.6%) 8 (18.6%) 1.000",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline stroke",
+    "role": "covariate",
+    "source": "Prior stroke 8 (11.4%) 14 (9.3%) 0.629 3 (7.0%) 1 (2.3%) 0.616",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "diagnosis of carotid artery disease",
+    "role": "covariate",
+    "source": "In multivariate regression analysis RBC transfusion considerably blunted the HIF-1α response when significant baseline characteristics were included in the model (BMI, preoperative paroxysmal atrial fibrillation, previous myocardial infarction, treatment for dyslipidemia, carotid artery disease, hypothyroidism, operation type coronary artery bypass (CABG), operation indication non-ST-elevation myocardial infarction (NSTEMI) for CABG, RBC transfusion).",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "diagnosis of peripheral artery disease",
+    "role": "covariate",
+    "source": "Peripheral artery disease 4 (5.7%) 3 (2.0%) 0.213 1 (2.3%) 1 (2.3%) 1.000",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "diagnosis of pulmonary hypertension",
+    "role": "covariate",
+    "source": "Pulmonary artery hypertension 26 (37.1%) 41 (27.3%) 0.141 14 (32.6%) 13 (30.2%) 0.816",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "diagnosis of chronic lung disease",
+    "role": "covariate",
+    "source": "Chronic lung disease 9 (12.9%) 12 (8.0%) 0.253 5 (11.6%) 3 (7.0%) 0.713",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "smoking",
+    "role": "covariate",
+    "source": "Active smoking 13 (18.6%) 25 (16.9%) 0.760 6 (14.0%) 3 (7.3%) 0.484",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline former smoking",
+    "role": "covariate",
+    "source": "Ex-smoker 30 (42.9%) 64 (43.2%) 0.957 22 (51.2%) 17 (41.5%) 0.373",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "diagnosis of obstructive sleep apnea",
+    "role": "covariate",
+    "source": "Obstructive sleep apnea 6 (8.6%) 13 (8.7%) 0.981 3 (7.05) 5 (11.6%) 0.713",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "diagnosis of malignancy",
+    "role": "covariate",
+    "source": "Any malignancy 14 (20.0%) 17 (11.3%) 0.085 8 (18.6%) 6 (14.0%) 0.559",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "chronic dialysis",
+    "role": "covariate",
+    "source": "Chronic dialysis 3 (4.3%) 0 (0.0%) 0.030 1 (2.4%) 0(0.0%) 0.494",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "diagnosis of hypothyroidism",
+    "role": "covariate",
+    "source": "In multivariate regression analysis RBC transfusion considerably blunted the HIF-1α response when significant baseline characteristics were included in the model (BMI, preoperative paroxysmal atrial fibrillation, previous myocardial infarction, treatment for dyslipidemia, carotid artery disease, hypothyroidism, operation type coronary artery bypass (CABG), operation indication non-ST-elevation myocardial infarction (NSTEMI) for CABG, RBC transfusion).",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline elective surgery",
+    "role": "covariate",
+    "source": "Elective operation 55 (78.6%) 133 (88.7%) 0.048 37 (86.0%) 39 (90.7%) 0.501",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline urgent surgery",
+    "role": "covariate",
+    "source": "Urgent operation 13 (18.6%) 16 (10.7%) 0.106 4 (9.3%) 4 (9.3%) 1.000",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline emergency surgery",
+    "role": "covariate",
+    "source": "Emergency/salvage operation 2 (2.9%) 1 (0.7%) 0.238 2 (4.7%) 0 (0.0%) 0.494",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline procedure type",
+    "role": "covariate",
+    "source": "Type of procedure AVR biological prosthesis/mechanical prosthesis CABG Isolated CABG MVP MVR Surgery on the ascending aorta David procedure Bentall-DeBono procedure Maze procedure Pericardiectomy LAA closure Other procedures",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline CABG indication",
+    "role": "covariate",
+    "source": "Indications for CABG Stable angina Unstable angina NSTEMI STEMI",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline coronary artery bypass graft surgery",
+    "role": "covariate",
+    "source": "In multivariate regression analysis RBC transfusion considerably blunted the HIF-1α response when significant baseline characteristics were included in the model (BMI, preoperative paroxysmal atrial fibrillation, previous myocardial infarction, treatment for dyslipidemia, carotid artery disease, hypothyroidism, operation type coronary artery bypass (CABG), operation indication non-ST-elevation myocardial infarction (NSTEMI) for CABG, RBC transfusion).",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "baseline CABG indication diagnosis of AMI",
+    "role": "covariate",
+    "source": "In multivariate regression analysis RBC transfusion considerably blunted the HIF-1α response when significant baseline characteristics were included in the model (BMI, preoperative paroxysmal atrial fibrillation, previous myocardial infarction, treatment for dyslipidemia, carotid artery disease, hypothyroidism, operation type coronary artery bypass (CABG), operation indication non-ST-elevation myocardial infarction (NSTEMI) for CABG, RBC transfusion).",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "operation duration",
+    "role": "covariate",
+    "source": "Patients who received RBC transfusion during the first 12 h had longer operation time and longer stay at the intensive care unit (ICU) after index operation.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "aortic cross-clamp duration",
+    "role": "covariate",
+    "source": "Aortic cross-clamping time (min) 89 (74–112) 89 (72–106) 0.363 89 (71–102) 91 (75–111) 0.678",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "cardiopulmonary bypass duration",
+    "role": "covariate",
+    "source": "Cardiopulmonary bypass time (min) 115 (102–145) 114 (94–138) 0.136 114 (93–138) 124 (± 32) 0.445",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "delayed ventilation",
+    "role": "covariate",
+    "source": "*Delayed ventilation > 24 h.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "mechanical ventilation duration",
+    "role": "covariate",
+    "source": "Duration of mechanical ventilation (hours) 11.5 (6.4–20.6) 5.0 (4.0–7.0) < 0.001 15.0 (8.5–21.5) 5.5 (4.5–8.0) < 0.001",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "blood product administration",
+    "role": "covariate",
+    "source": "Blood products administered within 12 h Packed red blood cells Fresh frozen plasma Platelets",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "fresh frozen plasma exposure",
+    "role": "covariate",
+    "source": "Platelet and fresh frozen plasma administration were not included in the model since they are administrated with red blood cells.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "platelet transfusion exposure",
+    "role": "covariate",
+    "source": "Platelet and fresh frozen plasma administration were not included in the model since they are administrated with red blood cells.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "intensive care unit variable",
+    "role": "covariate",
+    "source": "Intensive care unit variables Length of ICU stay (hours) Intravenous fluids (mL, 12 h) Chest drain output (mL, 12 h) Diuresis (mL, 12 h)",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "ICU stay duration",
+    "role": "covariate",
+    "source": "Patients who received RBC transfusion during the first 12 h had longer operation time and longer stay at the intensive care unit (ICU) after index operation.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "intravenous fluid volume",
+    "role": "covariate",
+    "source": "Intravenous fluids (mL, 12 h) 3878 (2543–5849) 2752 (2419–3290) < 0.001 4249 (2381–6081) 3060 (± 1017) 0.005",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "chest drain output",
+    "role": "covariate",
+    "source": "Chest drain output (mL, 12 h) 565 (260–1139) 368 (290–480) 0.001 600 (320–1195) 410 (295–530) 0.009",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "urine output",
+    "role": "covariate",
+    "source": "Diuresis (mL, 12 h) 1860 (1390–2520) 1960 (1655–2348) 0.605 1820 (1360–2470) 2055 (± 749) 0.678",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "We chose age and gender as the other covariates as they are known predictors of worse postoperative outcome.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "diagnosis of renal impairment",
+    "role": "covariate",
+    "source": "Risk for pneumonia was almost tenfold and only renal impairment in addition to RBC was its predictor.",
+    "paper_id": "34782683"
+  },
+  {
+    "variable": "red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "Anemia can worsen the prognosis of patients with acute cardiovascular (CV) disease; however, the effect of red blood cell (RBC) transfusion on mid-term outcomes in such patients requiring intensive care remains unclear. Therefore, this study investigated the association between RBC transfusions during hospitalization and subsequent CV events (all-cause mortality, non-fatal myocardial infarction or stroke, admission for acute heart failure [AHF], unstable angina, and other CV events) after hospital discharge in patients admitted to the cardiovascular intensive care unit (CICU).",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "We evaluated subsequent CV events after hospital discharge. The primary endpoint was the composite of major adverse CV events occurring within 180 days after discharge; these included all-cause mortality, non-fatal myocardial infarction or stroke, admission for AHF, unstable angina, and other CV events, including arrhythmic events requiring hospitalization, unplanned coronary revascularization, pericardial/myocardial diseases requiring hospitalization, and aortic diseases requiring hospitalization [20].",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "We retrospectively reviewed hospital records and enrolled consecutive patients aged ≥ 18 years who were emergently admitted to the CICU of Nippon Medical School Hospital for suspected acute CV disease between January 2018 and December 2018.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "baseline suspected acute cardiovascular disease",
+    "role": "selection_variable",
+    "source": "We retrospectively reviewed hospital records and enrolled consecutive patients aged ≥ 18 years who were emergently admitted to the CICU of Nippon Medical School Hospital for suspected acute CV disease between January 2018 and December 2018.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "baseline death",
+    "role": "selection_variable",
+    "source": "In total, 517 consecutive patients who were urgently admitted to the CICU for suspected acute CV disease were initially enrolled. Of these, 38 died and 3 developed CV disease during hospitalization; these patients were excluded.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "cardiovascular disease",
+    "role": "selection_variable",
+    "source": "In total, 517 consecutive patients who were urgently admitted to the CICU for suspected acute CV disease were initially enrolled. Of these, 38 died and 3 developed CV disease during hospitalization; these patients were excluded.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "red blood cell transfusion exposure",
+    "role": "treatment_definition",
+    "source": "The enrolled patients were divided into transfusion and non-transfusion groups based on RBC transfusion administration during hospitalization.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "all-cause mortality",
+    "role": "outcome_definition",
+    "source": "We evaluated subsequent CV events after hospital discharge. The primary endpoint was the composite of major adverse CV events occurring within 180 days after discharge; these included all-cause mortality, non-fatal myocardial infarction or stroke, admission for AHF, unstable angina, and other CV events, including arrhythmic events requiring hospitalization, unplanned coronary revascularization, pericardial/myocardial diseases requiring hospitalization, and aortic diseases requiring hospitalization [20].",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "Statistical analyses were performed using IBM SPSS Statistics version 25.0 (IBM Corp., Armonk, NY, USA). Dichotomous variables were tested using Fisher’s exact test. Continuous variables are presented as mean ± standard deviation or median (interquartile range [IQR]) and were tested using Student’s t test or the Mann–Whitney U test for non-normally distributed data. Kaplan–Meier method was used to estimate the cumulative incidence of the outcomes, and differences were analyzed using the log-rank test. For multivariate analysis, hazard ratios (HRs) and 95% confidence intervals (CIs) for the risk of each outcome were determined using a Cox proportional hazards model, and covariates, including age, sex, primary disease, chronic kidney disease, APACHE II score (severity score on admission), nadir hemoglobin level, surgery during hospitalization, use of invasive mechanical support devices during CICU stay (ventilator, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella® [Abiomed, MA, USA]), RBC transfusion, and length of CICU stay, were selected by considering their respective effects on the outcomes. After the initial data analysis, a propensity score-matched analysis was performed to minimize potential patient bias. The covariates included in the model were age, sex, primary disease, nadir hemoglobin level, and APACHE II score.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Statistical analyses were performed using IBM SPSS Statistics version 25.0 (IBM Corp., Armonk, NY, USA). Dichotomous variables were tested using Fisher’s exact test. Continuous variables are presented as mean ± standard deviation or median (interquartile range [IQR]) and were tested using Student’s t test or the Mann–Whitney U test for non-normally distributed data. Kaplan–Meier method was used to estimate the cumulative incidence of the outcomes, and differences were analyzed using the log-rank test. For multivariate analysis, hazard ratios (HRs) and 95% confidence intervals (CIs) for the risk of each outcome were determined using a Cox proportional hazards model, and covariates, including age, sex, primary disease, chronic kidney disease, APACHE II score (severity score on admission), nadir hemoglobin level, surgery during hospitalization, use of invasive mechanical support devices during CICU stay (ventilator, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella® [Abiomed, MA, USA]), RBC transfusion, and length of CICU stay, were selected by considering their respective effects on the outcomes. After the initial data analysis, a propensity score-matched analysis was performed to minimize potential patient bias. The covariates included in the model were age, sex, primary disease, nadir hemoglobin level, and APACHE II score.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "baseline primary disease",
+    "role": "covariate",
+    "source": "Statistical analyses were performed using IBM SPSS Statistics version 25.0 (IBM Corp., Armonk, NY, USA). Dichotomous variables were tested using Fisher’s exact test. Continuous variables are presented as mean ± standard deviation or median (interquartile range [IQR]) and were tested using Student’s t test or the Mann–Whitney U test for non-normally distributed data. Kaplan–Meier method was used to estimate the cumulative incidence of the outcomes, and differences were analyzed using the log-rank test. For multivariate analysis, hazard ratios (HRs) and 95% confidence intervals (CIs) for the risk of each outcome were determined using a Cox proportional hazards model, and covariates, including age, sex, primary disease, chronic kidney disease, APACHE II score (severity score on admission), nadir hemoglobin level, surgery during hospitalization, use of invasive mechanical support devices during CICU stay (ventilator, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella® [Abiomed, MA, USA]), RBC transfusion, and length of CICU stay, were selected by considering their respective effects on the outcomes. After the initial data analysis, a propensity score-matched analysis was performed to minimize potential patient bias. The covariates included in the model were age, sex, primary disease, nadir hemoglobin level, and APACHE II score.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "diagnosis of chronic kidney disease",
+    "role": "covariate",
+    "source": "The patients in the transfusion group also had a higher prevalence of chronic kidney disease (73.9% vs. 48.2%, p < 0.001), cardiopulmonary arrest on arrival (6.3% vs. 1.4%, p = 0.009), and vital signs of shock on arrival (18.9% vs. 6.3%, p < 0.001) compared to those in the non-transfusion group.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "APACHE II score",
+    "role": "covariate",
+    "source": "Statistical analyses were performed using IBM SPSS Statistics version 25.0 (IBM Corp., Armonk, NY, USA). Dichotomous variables were tested using Fisher’s exact test. Continuous variables are presented as mean ± standard deviation or median (interquartile range [IQR]) and were tested using Student’s t test or the Mann–Whitney U test for non-normally distributed data. Kaplan–Meier method was used to estimate the cumulative incidence of the outcomes, and differences were analyzed using the log-rank test. For multivariate analysis, hazard ratios (HRs) and 95% confidence intervals (CIs) for the risk of each outcome were determined using a Cox proportional hazards model, and covariates, including age, sex, primary disease, chronic kidney disease, APACHE II score (severity score on admission), nadir hemoglobin level, surgery during hospitalization, use of invasive mechanical support devices during CICU stay (ventilator, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella® [Abiomed, MA, USA]), RBC transfusion, and length of CICU stay, were selected by considering their respective effects on the outcomes. After the initial data analysis, a propensity score-matched analysis was performed to minimize potential patient bias. The covariates included in the model were age, sex, primary disease, nadir hemoglobin level, and APACHE II score.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "covariate",
+    "source": "Statistical analyses were performed using IBM SPSS Statistics version 25.0 (IBM Corp., Armonk, NY, USA). Dichotomous variables were tested using Fisher’s exact test. Continuous variables are presented as mean ± standard deviation or median (interquartile range [IQR]) and were tested using Student’s t test or the Mann–Whitney U test for non-normally distributed data. Kaplan–Meier method was used to estimate the cumulative incidence of the outcomes, and differences were analyzed using the log-rank test. For multivariate analysis, hazard ratios (HRs) and 95% confidence intervals (CIs) for the risk of each outcome were determined using a Cox proportional hazards model, and covariates, including age, sex, primary disease, chronic kidney disease, APACHE II score (severity score on admission), nadir hemoglobin level, surgery during hospitalization, use of invasive mechanical support devices during CICU stay (ventilator, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella® [Abiomed, MA, USA]), RBC transfusion, and length of CICU stay, were selected by considering their respective effects on the outcomes. After the initial data analysis, a propensity score-matched analysis was performed to minimize potential patient bias. The covariates included in the model were age, sex, primary disease, nadir hemoglobin level, and APACHE II score.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "surgery",
+    "role": "covariate",
+    "source": "Statistical analyses were performed using IBM SPSS Statistics version 25.0 (IBM Corp., Armonk, NY, USA). Dichotomous variables were tested using Fisher’s exact test. Continuous variables are presented as mean ± standard deviation or median (interquartile range [IQR]) and were tested using Student’s t test or the Mann–Whitney U test for non-normally distributed data. Kaplan–Meier method was used to estimate the cumulative incidence of the outcomes, and differences were analyzed using the log-rank test. For multivariate analysis, hazard ratios (HRs) and 95% confidence intervals (CIs) for the risk of each outcome were determined using a Cox proportional hazards model, and covariates, including age, sex, primary disease, chronic kidney disease, APACHE II score (severity score on admission), nadir hemoglobin level, surgery during hospitalization, use of invasive mechanical support devices during CICU stay (ventilator, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella® [Abiomed, MA, USA]), RBC transfusion, and length of CICU stay, were selected by considering their respective effects on the outcomes.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "invasive mechanical support device use",
+    "role": "covariate",
+    "source": "Statistical analyses were performed using IBM SPSS Statistics version 25.0 (IBM Corp., Armonk, NY, USA). Dichotomous variables were tested using Fisher’s exact test. Continuous variables are presented as mean ± standard deviation or median (interquartile range [IQR]) and were tested using Student’s t test or the Mann–Whitney U test for non-normally distributed data. Kaplan–Meier method was used to estimate the cumulative incidence of the outcomes, and differences were analyzed using the log-rank test. For multivariate analysis, hazard ratios (HRs) and 95% confidence intervals (CIs) for the risk of each outcome were determined using a Cox proportional hazards model, and covariates, including age, sex, primary disease, chronic kidney disease, APACHE II score (severity score on admission), nadir hemoglobin level, surgery during hospitalization, use of invasive mechanical support devices during CICU stay (ventilator, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella® [Abiomed, MA, USA]), RBC transfusion, and length of CICU stay, were selected by considering their respective effects on the outcomes.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "CICU stay duration",
+    "role": "covariate",
+    "source": "Statistical analyses were performed using IBM SPSS Statistics version 25.0 (IBM Corp., Armonk, NY, USA). Dichotomous variables were tested using Fisher’s exact test. Continuous variables are presented as mean ± standard deviation or median (interquartile range [IQR]) and were tested using Student’s t test or the Mann–Whitney U test for non-normally distributed data. Kaplan–Meier method was used to estimate the cumulative incidence of the outcomes, and differences were analyzed using the log-rank test. For multivariate analysis, hazard ratios (HRs) and 95% confidence intervals (CIs) for the risk of each outcome were determined using a Cox proportional hazards model, and covariates, including age, sex, primary disease, chronic kidney disease, APACHE II score (severity score on admission), nadir hemoglobin level, surgery during hospitalization, use of invasive mechanical support devices during CICU stay (ventilator, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella® [Abiomed, MA, USA]), RBC transfusion, and length of CICU stay, were selected by considering their respective effects on the outcomes.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "SOFA score",
+    "role": "covariate",
+    "source": "The patients in the transfusion group also had a higher prevalence of chronic kidney disease (73.9% vs. 48.2%, p < 0.001), cardiopulmonary arrest on arrival (6.3% vs. 1.4%, p = 0.009), and vital signs of shock on arrival (18.9% vs. 6.3%, p < 0.001) compared to those in the non-transfusion group. Furthermore, the transfusion group had significantly higher severity scores on admission than the non-transfusion group (SOFA score, 4.0 ± 3.4 vs. 2.0 ± 2.4, p < 0.001; APACHE II score, 18.0 ± 7.2 vs. 13.9 ± 5.6, p < 0.001).",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "covariate",
+    "source": "Compared with those in the non-transfusion group, patients in the transfusion group had a lower hemoglobin level on hospital admission (11.2 ± 2.9 g/dL vs. 13.4 ± 2.0 g/dL, p < 0.001) and a lower nadir hemoglobin level during hospitalization (8.9 ± 2.3 g/dL vs. 11.7 ± 1.9 g/dL, p < 0.001).",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "baseline cardiopulmonary arrest",
+    "role": "covariate",
+    "source": "The patients in the transfusion group also had a higher prevalence of chronic kidney disease (73.9% vs. 48.2%, p < 0.001), cardiopulmonary arrest on arrival (6.3% vs. 1.4%, p = 0.009), and vital signs of shock on arrival (18.9% vs. 6.3%, p < 0.001) compared to those in the non-transfusion group.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "baseline shock",
+    "role": "covariate",
+    "source": "The patients in the transfusion group also had a higher prevalence of chronic kidney disease (73.9% vs. 48.2%, p < 0.001), cardiopulmonary arrest on arrival (6.3% vs. 1.4%, p = 0.009), and vital signs of shock on arrival (18.9% vs. 6.3%, p < 0.001) compared to those in the non-transfusion group.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "anticoagulant exposure",
+    "role": "covariate",
+    "source": "The proportions of patients who received anticoagulants and gastric acid suppressants during hospitalization were significantly higher in the transfusion group than in the non-transfusion group (70.3% vs. 46.3%, p < 0.001 and 90.1% vs. 81.6%, p = 0.040, respectively).",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "gastric acid suppressant exposure",
+    "role": "covariate",
+    "source": "The proportions of patients who received anticoagulants and gastric acid suppressants during hospitalization were significantly higher in the transfusion group than in the non-transfusion group (70.3% vs. 46.3%, p < 0.001 and 90.1% vs. 81.6%, p = 0.040, respectively).",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "coronary artery bypass grafting",
+    "role": "covariate",
+    "source": "In addition, coronary artery bypass grafting (19.8% vs. 0.5%, p < 0.001) and other surgical interventions during hospitalization (17.1% vs. 2.7%, p < 0.001) were more frequent in the transfusion group than in the non-transfusion group.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "other surgical intervention",
+    "role": "covariate",
+    "source": "In addition, coronary artery bypass grafting (19.8% vs. 0.5%, p < 0.001) and other surgical interventions during hospitalization (17.1% vs. 2.7%, p < 0.001) were more frequent in the transfusion group than in the non-transfusion group.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "non-invasive positive pressure ventilation",
+    "role": "covariate",
+    "source": "The use of non-invasive positive pressure ventilation and invasive mechanical support, including mechanical ventilation, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella®, was also more frequent in the transfusion group than in the non-transfusion group.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "mechanical ventilation",
+    "role": "covariate",
+    "source": "The use of non-invasive positive pressure ventilation and invasive mechanical support, including mechanical ventilation, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella®, was also more frequent in the transfusion group than in the non-transfusion group.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "renal replacement therapy",
+    "role": "covariate",
+    "source": "The use of non-invasive positive pressure ventilation and invasive mechanical support, including mechanical ventilation, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella®, was also more frequent in the transfusion group than in the non-transfusion group.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "intra-aortic balloon pump",
+    "role": "covariate",
+    "source": "The use of non-invasive positive pressure ventilation and invasive mechanical support, including mechanical ventilation, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella®, was also more frequent in the transfusion group than in the non-transfusion group.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "percutaneous cardiopulmonary support",
+    "role": "covariate",
+    "source": "The use of non-invasive positive pressure ventilation and invasive mechanical support, including mechanical ventilation, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella®, was also more frequent in the transfusion group than in the non-transfusion group.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "Impella exposure",
+    "role": "covariate",
+    "source": "The use of non-invasive positive pressure ventilation and invasive mechanical support, including mechanical ventilation, renal replacement therapy, intra-aortic balloon pump, percutaneous cardiopulmonary support, and Impella®, was also more frequent in the transfusion group than in the non-transfusion group.",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "red blood cell transfusion volume",
+    "role": "covariate",
+    "source": "Among patients who received RBC transfusions, the cumulative incidence of CV events did not differ between the high-volume (transfusion of > 4 RBC units) and low-volume (transfusion of ≤ 4 RBC units) transfusion groups (33.3% vs. 32.0%, p = 0.800).",
+    "paper_id": "40232395"
+  },
+  {
+    "variable": "red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "Objective: To test the hypothesis that a restrictive compared with a liberal threshold for red blood cell transfusion after cardiac surgery reduces post-operative morbidity and health-care costs.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "Secondary outcomes included blood products transfused; infectious events; ischaemic events; quality of life (European Quality of Life-5 Dimensions); duration of intensive care or high-dependency unit stay; duration of hospital stay; significant pulmonary morbidity; all-cause mortality; resource use, costs and cost-effectiveness.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "baseline postoperative haemoglobin",
+    "role": "treatment_definition",
+    "source": "Participants: Patients aged > 16 years undergoing non-emergency cardiac surgery with post-operative haemoglobin < 9 g/dl.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "age",
+    "role": "selection_variable",
+    "source": "Participants: Patients aged > 16 years undergoing non-emergency cardiac surgery with post-operative haemoglobin < 9 g/dl.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "baseline cardiac surgery",
+    "role": "selection_variable",
+    "source": "Participants: Patients aged > 16 years undergoing non-emergency cardiac surgery with post-operative haemoglobin < 9 g/dl.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "baseline postoperative haemoglobin",
+    "role": "selection_variable",
+    "source": "Participants: Patients aged > 16 years undergoing non-emergency cardiac surgery with post-operative haemoglobin < 9 g/dl.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "baseline transfusion refusal",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were: unwilling to have transfusion owing to beliefs; platelet, red blood cell or clotting disorder; ongoing or recurrent sepsis; and critical limb ischaemia.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "baseline clotting disorder",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were: unwilling to have transfusion owing to beliefs; platelet, red blood cell or clotting disorder; ongoing or recurrent sepsis; and critical limb ischaemia.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "baseline sepsis",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were: unwilling to have transfusion owing to beliefs; platelet, red blood cell or clotting disorder; ongoing or recurrent sepsis; and critical limb ischaemia.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "baseline critical limb ischaemia",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were: unwilling to have transfusion owing to beliefs; platelet, red blood cell or clotting disorder; ongoing or recurrent sepsis; and critical limb ischaemia.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "all-cause mortality",
+    "role": "outcome_definition",
+    "source": "Secondary outcomes included blood products transfused; infectious events; ischaemic events; quality of life (European Quality of Life-5 Dimensions); duration of intensive care or high-dependency unit stay; duration of hospital stay; significant pulmonary morbidity; all-cause mortality; resource use, costs and cost-effectiveness.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "baseline centre",
+    "role": "covariate",
+    "source": "Design: Multicentre, parallel randomised controlled trial and within-trial cost–utility analysis from a UK NHS and Personal Social Services perspective. We could not blind health-care staff but tried to blind participants. Random allocations were generated by computer and minimised by centre and operation.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "baseline operation",
+    "role": "covariate",
+    "source": "Design: Multicentre, parallel randomised controlled trial and within-trial cost–utility analysis from a UK NHS and Personal Social Services perspective. We could not blind health-care staff but tried to blind participants. Random allocations were generated by computer and minimised by centre and operation.",
+    "paper_id": "27527344"
+  },
+  {
+    "variable": "baseline utility",
+    "role": "covariate",
+    "source": "Adjustment for baseline utility",
+    "paper_id": "27527344"
+  }
+]

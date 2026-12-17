@@ -1,0 +1,1182 @@
+[
+  {
+    "term": "baseline diagnosis of cardiogenic shock",
+    "knowledge card": "Type: diagnosis/clinical condition. Baseline diagnosis of cardiogenic shock refers to the initial identification of cardiogenic shock at the start of clinical assessment or study enrollment. Cardiogenic shock is a life-threatening state in which the heart suddenly cannot pump enough blood to meet the body’s needs, leading to poor tissue perfusion and low blood pressure, often in an emergency setting. In this phrase, 'baseline diagnosis' indicates that cardiogenic shock is the condition present at the baseline time point."
+  },
+  {
+    "term": "baseline cardiac valve replacement or repair",
+    "knowledge card": "Type: procedure/medical history term. Baseline cardiac valve replacement or repair refers to a patient’s history of heart valve surgery that is already present at the baseline time point, such as at initial evaluation or study entry. Cardiac valve replacement or repair is a procedure used to treat diseased or damaged heart valves by either fixing the native valve or replacing it with a prosthetic valve. In this phrase, 'baseline' indicates that the procedure is part of the patient’s pre-existing clinical status rather than a new event."
+  },
+  {
+    "term": "non-invasive positive pressure ventilation",
+    "knowledge card": "Type: therapeutic procedure. Non-invasive positive pressure ventilation (NIPPV) is a form of ventilatory support that delivers pressurized air to the lungs without an invasive airway such as an endotracheal tube. It is typically provided through a face or nasal mask to help improve breathing, reduce the work of breathing, and support gas exchange in patients with respiratory insufficiency."
+  },
+  {
+    "term": "diagnosis of peripheral arterial disease",
+    "knowledge card": "Type: diagnosis/disease. Diagnosis of peripheral arterial disease refers to the identification of peripheral arterial disease (PAD), a disorder caused by reduced blood flow in arteries supplying the limbs, most commonly due to atherosclerosis. It often presents with leg pain or cramping during walking that improves with rest (intermittent claudication), and may be supported clinically by a low ankle-brachial index of 0.9 or less."
+  },
+  {
+    "term": "baseline demographic characteristic",
+    "knowledge card": "Type: demographic/clinical data element. Baseline demographic characteristic refers to a person’s demographic attribute recorded at the starting point of clinical care, observation, or study enrollment. It typically includes stable background information such as age, sex, race, ethnicity, or similar population descriptors, and is used to describe the patient population at baseline."
+  },
+  {
+    "term": "in-hospital death",
+    "knowledge card": "Type: clinical outcome/finding. In-hospital death refers to the death of a patient during a hospital admission, before discharge. It is used as an outcome measure in clinical care and research to indicate mortality occurring within the hospitalization period."
+  },
+  {
+    "term": "Impella",
+    "knowledge card": "Type: medical device. Impella refers to the Impella Ventricular Support System, a mechanical circulatory support device used to help the heart pump blood. It is a catheter-based ventricular assist device commonly used for temporary support in patients with severe cardiac dysfunction, such as cardiogenic shock or during high-risk cardiac procedures."
+  },
+  {
+    "term": "baseline ejection fraction",
+    "knowledge card": "Type: clinical measurement/cardiac function parameter. Baseline ejection fraction refers to the ejection fraction measured at the initial assessment or starting time point, such as hospital presentation or study enrollment. Ejection fraction is the percentage of blood pumped out of a ventricle, usually the left ventricle, with each heartbeat and is commonly used to assess cardiac pumping function."
+  },
+  {
+    "term": "APACHE II score",
+    "knowledge card": "Type: clinical severity score/finding. APACHE II score refers to the Acute Physiology and Chronic Health Evaluation II, a standardized scoring system used in intensive care to assess the severity of illness and estimate risk of hospital mortality. It is calculated from physiologic measurements, age, and chronic health status, and higher scores generally indicate more severe disease."
+  },
+  {
+    "term": "surgery",
+    "knowledge card": "Type: medical discipline/procedure category. Surgery refers to the medical specialty and treatment approach that uses manual or operative procedures to diagnose, treat, or correct diseases, injuries, or deformities. The term may also be used more broadly to describe an individual operative procedure performed on a patient."
+  },
+  {
+    "term": "baseline acute illness severity",
+    "knowledge card": "Type: clinical assessment variable. Baseline acute illness severity refers to the degree of seriousness of a patient’s current acute medical condition at the initial assessment or starting time point, such as hospital admission or study enrollment. It is used to describe how severely ill the patient is at baseline and may be measured with clinical judgment, physiologic findings, or severity scoring systems."
+  },
+  {
+    "term": "diagnosis of anemia",
+    "knowledge card": "Type: diagnosis/disease. Diagnosis of anemia refers to the identification of anemia, a condition in which the blood has a reduced amount of hemoglobin and/or too few circulating red blood cells. This lowers the blood’s oxygen-carrying capacity and can impair oxygen delivery to body tissues."
+  },
+  {
+    "term": "assigned treatment",
+    "knowledge card": "Type: clinical trial status/concept. Assigned treatment refers to the treatment allocation given to a participant in a clinical study or trial. It indicates that the subject has been assigned to a specific protocol-defined treatment arm or intervention group."
+  },
+  {
+    "term": "baseline acute myocardial infarction-related ICU admission",
+    "knowledge card": "Type: clinical history/admission characteristic. Baseline acute myocardial infarction-related ICU admission refers to an intensive care unit admission that is already present at the baseline time point and is related to an acute myocardial infarction (heart attack). It indicates that the patient’s initial ICU stay occurred because of complications or severity of an acute heart attack at the start of observation or study enrollment."
+  },
+  {
+    "term": "baseline cardiovascular risk factor",
+    "knowledge card": "Type: risk factor/clinical data element. Baseline cardiovascular risk factor refers to a pre-existing characteristic present at the initial assessment or study entry that increases the likelihood of cardiovascular disease or events. Examples include hypertension, diabetes, smoking, high cholesterol, and obesity. In this phrase, 'baseline' indicates the factor is recorded at the starting time point."
+  },
+  {
+    "term": "baseline ST-segment elevation",
+    "knowledge card": "Type: electrocardiographic finding. Baseline ST-segment elevation refers to elevation of the ST segment on an electrocardiogram recorded at the initial assessment or starting time point. It is an ECG abnormality that may indicate acute myocardial injury or infarction, although the clinical significance depends on the overall context and associated findings."
+  },
+  {
+    "term": "gastric acid suppressant exposure",
+    "knowledge card": "Type: medication exposure. Gastric acid suppressant exposure refers to a patient’s use or receipt of medications that reduce stomach acid production. These drugs commonly include proton pump inhibitors and histamine-2 receptor blockers, and the term indicates that the patient has been exposed to such therapy during a specified clinical or study period."
+  },
+  {
+    "term": "baseline hepatic dysfunction",
+    "knowledge card": "Type: diagnosis/clinical condition. Baseline hepatic dysfunction refers to impaired liver function that is present at the initial assessment or starting time point, such as hospital admission or study enrollment. It indicates pre-existing abnormal liver function, which may be reflected by clinical findings, laboratory abnormalities, or known liver disease at baseline."
+  },
+  {
+    "term": "baseline anticoagulant exposure",
+    "knowledge card": "Type: medication exposure. Baseline anticoagulant exposure refers to a patient’s use of anticoagulant drugs at the initial assessment or starting time point, such as hospital admission or study enrollment. Anticoagulants are medicines that reduce blood clot formation, and this term indicates pre-existing exposure to such therapy at baseline."
+  },
+  {
+    "term": "baseline renal function",
+    "knowledge card": "Type: clinical measurement/organ function parameter. Baseline renal function refers to kidney function assessed at the initial time point, such as before treatment, at hospital admission, or at study enrollment. It describes the patient’s starting level of kidney performance, often evaluated using serum creatinine, estimated glomerular filtration rate, urine output, or related laboratory measures."
+  },
+  {
+    "term": "lactate",
+    "knowledge card": "Type: organic chemical/laboratory analyte. Lactate is the ionized form of lactic acid and is a normal product of metabolism. In medicine, blood lactate is commonly measured as a laboratory marker of tissue hypoperfusion, impaired oxygen utilization, or severe illness, and elevated levels may be seen in conditions such as shock or sepsis."
+  },
+  {
+    "term": "diagnosis of kidney failure",
+    "knowledge card": "Type: diagnosis/disease. Diagnosis of kidney failure refers to the identification of severe loss of kidney function, in which the kidneys cannot adequately filter waste products, maintain fluid and electrolyte balance, or support normal body functions. It may be acute or chronic and is a serious clinical condition that often requires urgent evaluation and management."
+  },
+  {
+    "term": "baseline critical illness",
+    "knowledge card": "Type: clinical condition/severity descriptor. Baseline critical illness refers to a life-threatening medical state that is already present at the initial assessment or starting time point, such as hospital admission or study enrollment. It indicates that the patient is severely ill at baseline, often with unstable vital organ function and a need for intensive monitoring or treatment."
+  },
+  {
+    "term": "baseline CABG surgery",
+    "knowledge card": "Type: procedure/medical history term. Baseline CABG surgery refers to a history of coronary artery bypass graft surgery that is already present at the baseline time point, such as at initial evaluation or study entry. CABG is a surgical procedure used to improve blood flow to the heart by bypassing blocked or narrowed coronary arteries with graft vessels."
+  },
+  {
+    "term": "prior percutaneous coronary intervention",
+    "knowledge card": "Type: procedure/medical history term. Prior percutaneous coronary intervention refers to a previous catheter-based coronary revascularization procedure in a patient’s medical history. Percutaneous coronary intervention (PCI) is used to open narrowed or blocked coronary arteries, typically with balloon angioplasty and often stent placement, to improve blood flow to the heart."
+  },
+  {
+    "term": "baseline cardiopulmonary bypass cardiac surgery",
+    "knowledge card": "Type: procedure/medical history term. Baseline cardiopulmonary bypass cardiac surgery refers to cardiac surgery involving the use of a heart-lung machine that is already present in the patient’s history at the baseline time point, such as initial evaluation or study entry. Cardiopulmonary bypass temporarily takes over the function of the heart and lungs during surgery to allow operative treatment of cardiac disease."
+  },
+  {
+    "term": "baseline diagnosis of unstable angina",
+    "knowledge card": "Type: diagnosis/disease. Baseline diagnosis of unstable angina refers to the presence of unstable angina at the initial assessment or study entry. Unstable angina is a form of acute coronary syndrome characterized by new, worsening, or rest chest pain caused by reduced blood flow to the heart, without the persistent myocardial injury seen in myocardial infarction."
+  },
+  {
+    "term": "vital status",
+    "knowledge card": "Type: clinical status/finding. Vital status refers to whether a person is alive or deceased at a given time point; in some records, it may also be listed as unknown. It is a basic outcome and follow-up variable commonly used in clinical care, registries, and research."
+  },
+  {
+    "term": "adrenaline exposure",
+    "knowledge card": "Type: medication/drug exposure. Adrenaline exposure refers to a patient’s receipt or use of adrenaline (epinephrine), a catecholamine drug and hormone that stimulates the heart and blood vessels. In clinical settings, it is commonly used for emergencies such as cardiac arrest, anaphylaxis, or severe hypotension, and the term indicates that the patient was exposed to this treatment during a specified period."
+  },
+  {
+    "term": "previous cardiac surgery",
+    "knowledge card": "Type: procedure/medical history term. Previous cardiac surgery refers to a history of one or more surgical operations on the heart or major cardiac structures performed before the current evaluation or admission. It is used as a medical history variable and may include procedures such as coronary artery bypass grafting, valve surgery, or other open-heart operations."
+  },
+  {
+    "term": "hospital death",
+    "knowledge card": "Type: clinical outcome/finding. Hospital death refers to the death of a patient during a hospital stay, before discharge. It is commonly used as an outcome measure in clinical care and research to capture mortality occurring within the hospitalization period."
+  },
+  {
+    "term": "baseline intraventricular hemorrhage",
+    "knowledge card": "Type: diagnosis/clinical condition. Baseline intraventricular hemorrhage refers to bleeding into the brain’s ventricular system that is present at the initial assessment or starting time point, such as hospital admission or study enrollment. It indicates a pre-existing intracranial hemorrhagic condition at baseline and may be associated with serious neurologic injury."
+  },
+  {
+    "term": "baseline direct admission",
+    "knowledge card": "Type: admission characteristic/administrative variable. Baseline direct admission refers to a patient being admitted directly to a hospital or care unit at the initial time point, without first being transferred through another inpatient service or location such as the emergency department. In this phrase, 'baseline' indicates that this admission status is recorded at the start of care or study observation."
+  },
+  {
+    "term": "baseline coronary angiography",
+    "knowledge card": "Type: diagnostic procedure/clinical history term. Baseline coronary angiography refers to coronary angiography performed at the initial assessment or starting time point, such as hospital presentation or study enrollment. Coronary angiography is an imaging procedure that uses contrast dye and X-ray to visualize the coronary arteries and assess for narrowing or blockage."
+  },
+  {
+    "term": "hemoglobin concentration",
+    "knowledge card": "Type: laboratory measurement/test result. Hemoglobin concentration refers to the amount of hemoglobin present in a given volume of blood. It is a standard blood test measure used to assess the blood’s oxygen-carrying capacity and is important in evaluating conditions such as anemia, bleeding, or polycythemia."
+  },
+  {
+    "term": "baseline inability to receive blood product",
+    "knowledge card": "Type: clinical status/eligibility factor. Baseline inability to receive blood product refers to a pre-existing condition or circumstance at the initial assessment or study entry that prevents a patient from receiving transfused blood products. This may reflect a medical contraindication, patient refusal, or another documented limitation present at baseline."
+  },
+  {
+    "term": "diagnosis of diabetes",
+    "knowledge card": "Type: diagnosis/disease. Diagnosis of diabetes refers to the identification of diabetes mellitus, a group of metabolic disorders characterized by abnormally high blood glucose levels due to impaired insulin production, impaired insulin action, or both. It includes conditions such as type 1 diabetes, type 2 diabetes, and gestational diabetes."
+  },
+  {
+    "term": "baseline platelet count",
+    "knowledge card": "Type: laboratory measurement/test result. Baseline platelet count refers to the number of platelets in the blood measured at the initial assessment or starting time point, such as before treatment or at study enrollment. Platelets are blood components involved in clotting, and this value is used to assess bleeding risk, thrombosis risk, and overall hematologic status."
+  },
+  {
+    "term": "baseline history of diabetes therapy",
+    "knowledge card": "Type: treatment history/clinical data element. Baseline history of diabetes therapy refers to a patient’s prior or ongoing treatment for diabetes that is documented at the initial assessment or study entry. This may include insulin, oral glucose-lowering medications, or other diabetes management therapies present before the current observation period."
+  },
+  {
+    "term": "baseline tranexamic acid exposure",
+    "knowledge card": "Type: medication exposure. Baseline tranexamic acid exposure refers to a patient’s use or receipt of tranexamic acid at the initial assessment or starting time point, such as hospital admission or study enrollment. Tranexamic acid is an antifibrinolytic medication used to reduce bleeding by helping stabilize blood clots."
+  },
+  {
+    "term": "baseline bleeding",
+    "knowledge card": "Type: clinical condition/finding. Baseline bleeding refers to active or recent bleeding that is present at the initial assessment or starting time point, such as hospital admission or study enrollment. It indicates that bleeding is part of the patient’s pre-existing clinical status at baseline."
+  },
+  {
+    "term": "baseline revascularization procedure",
+    "knowledge card": "Type: procedure/clinical history term. Baseline revascularization procedure refers to a blood flow–restoring intervention that is present in the patient’s status or history at the initial assessment or study entry. Revascularization procedures are performed to reopen or bypass narrowed or blocked blood vessels, such as with percutaneous coronary intervention or coronary artery bypass grafting."
+  },
+  {
+    "term": "baseline pupillary light reflex",
+    "knowledge card": "Type: physical examination finding. Baseline pupillary light reflex refers to the pupil’s response to light as assessed at the initial examination or starting time point. This reflex normally causes the pupil to constrict when exposed to light and is used to evaluate neurologic function at baseline."
+  },
+  {
+    "term": "diagnosis of cerebrovascular accident",
+    "knowledge card": "Type: diagnosis/disease. Diagnosis of cerebrovascular accident refers to the identification of a stroke, a condition caused by interruption of blood flow to the brain or bleeding within the brain. It can lead to sudden neurologic deficits such as weakness, speech difficulty, vision changes, or altered consciousness."
+  },
+  {
+    "term": "diagnosis of congestive heart failure",
+    "knowledge card": "Type: diagnosis/disease. Diagnosis of congestive heart failure refers to the identification of heart failure with fluid congestion, a condition in which the heart cannot pump blood effectively enough to meet the body’s needs. It is commonly associated with elevated filling pressures and signs such as leg swelling, pulmonary congestion, or edema."
+  },
+  {
+    "term": "history of angina pectoris",
+    "knowledge card": "Type: medical history/finding. History of angina pectoris refers to a documented past occurrence of angina, which is chest discomfort or pressure caused by reduced blood flow to the heart muscle. It indicates that the patient has previously experienced symptoms consistent with myocardial ischemia."
+  },
+  {
+    "term": "baseline anemia",
+    "knowledge card": "Type: diagnosis/clinical condition. Baseline anemia refers to anemia that is present at the initial assessment or starting time point, such as hospital admission or study enrollment. Anemia is a condition in which the blood has reduced hemoglobin and/or too few red blood cells, leading to decreased oxygen-carrying capacity."
+  },
+  {
+    "term": "baseline medical history",
+    "knowledge card": "Type: clinical data element/history. Baseline medical history refers to the patient’s past and pre-existing health information recorded at the initial assessment or study entry. It typically includes prior diagnoses, procedures, treatments, and other relevant medical conditions present before the current observation period."
+  },
+  {
+    "term": "baseline pregnancy",
+    "knowledge card": "Type: clinical status/demographic-reproductive variable. Baseline pregnancy refers to pregnancy status present at the initial assessment or starting time point, such as hospital admission or study enrollment. It indicates that the patient is pregnant at baseline and is commonly recorded because pregnancy can affect clinical management, eligibility, and outcomes."
+  },
+  {
+    "term": "diagnosis of systemic infection",
+    "knowledge card": "Type: diagnosis/disease. Diagnosis of systemic infection refers to the identification of an infection that affects the body beyond a single local site and may involve the bloodstream or multiple organ systems. It indicates a clinically significant infectious process that can cause widespread inflammation and serious illness."
+  },
+  {
+    "term": "baseline Glasgow Coma Scale score",
+    "knowledge card": "Type: clinical assessment score. Baseline Glasgow Coma Scale score refers to the Glasgow Coma Scale value recorded at the initial assessment or starting time point. The Glasgow Coma Scale is a standardized neurologic score based on eye opening, verbal response, and motor response, used to assess level of consciousness, with lower scores indicating more severe impairment."
+  },
+  {
+    "term": "diagnosis of preexisting disease",
+    "knowledge card": "Type: diagnosis/medical history term. Diagnosis of preexisting disease refers to the identification or documentation of a disease that was already present before the current illness, admission, treatment, or study period. It indicates an underlying condition in the patient’s prior medical history rather than a newly developed disorder."
+  },
+  {
+    "term": "baseline diagnosis of non-ST-segment elevation MI",
+    "knowledge card": "Type: diagnosis/disease. Baseline diagnosis of non-ST-segment elevation myocardial infarction (NSTEMI) refers to the presence of NSTEMI at the initial assessment or study entry. NSTEMI is a type of acute myocardial infarction caused by reduced blood flow to the heart, characterized by myocardial injury without persistent ST-segment elevation on the electrocardiogram."
+  },
+  {
+    "term": "baseline hemoglobin value",
+    "knowledge card": "Type: laboratory measurement/test result. Baseline hemoglobin value refers to the hemoglobin level measured at the initial assessment or starting time point, such as hospital admission, before treatment, or at study enrollment. It reflects the blood’s oxygen-carrying capacity at baseline and is commonly used to assess anemia, bleeding, or overall hematologic status."
+  },
+  {
+    "term": "baseline hypotension",
+    "knowledge card": "Type: clinical condition/finding. Baseline hypotension refers to low blood pressure that is present at the initial assessment or starting time point, such as hospital admission or study enrollment. It indicates that the patient has hypotension at baseline, which may reflect hemodynamic instability or an underlying medical condition."
+  },
+  {
+    "term": "baseline palliative treatment",
+    "knowledge card": "Type: treatment status/care approach. Baseline palliative treatment refers to palliative care or symptom-focused treatment that is already in place at the initial assessment or study entry. It indicates that the patient is receiving care aimed at relieving symptoms, improving comfort, and supporting quality of life rather than primarily pursuing curative treatment."
+  },
+  {
+    "term": "baseline age",
+    "knowledge card": "Type: demographic variable/finding. Baseline age refers to a person’s age at the initial assessment or starting time point, such as hospital admission or study enrollment. It is a standard demographic characteristic used to describe the patient population at baseline."
+  },
+  {
+    "term": "diagnosis of hyperlipidemia",
+    "knowledge card": "Type: diagnosis/disease. Diagnosis of hyperlipidemia refers to the identification of abnormally elevated levels of lipids or lipoproteins in the blood. It may be inherited or acquired and is an important cardiovascular risk factor associated with atherosclerosis and related disease."
+  },
+  {
+    "term": "baseline hemoglobin nadir",
+    "knowledge card": "Type: laboratory measurement/test result. Baseline hemoglobin nadir refers to the lowest hemoglobin level observed during the baseline period or around the initial clinical assessment. It is used to describe the minimum blood oxygen-carrying capacity during that starting interval and may help reflect the severity of anemia or bleeding."
+  },
+  {
+    "term": "diagnosis of chronic kidney disease",
+    "knowledge card": "Type: disease/diagnostic term. Description: This term refers to chronic kidney disease (CKD), a long-term disorder involving abnormal kidney function and/or abnormal kidney structure that persists for at least 3 months. In the UMLS reference, it is classified as a Disease or Syndrome, with a definition noting longstanding kidney disease as a complication of hypertension. Clinically, CKD is understood as persistent kidney damage or reduced kidney function over time."
+  },
+  {
+    "term": "baseline tachycardia",
+    "knowledge card": "Type: finding. Description: Baseline tachycardia refers to a persistently elevated heart rate present at a patient’s usual or initial baseline state. In UMLS, it is classified as a Finding. Clinically, tachycardia means a faster-than-normal heart rate, and the term baseline indicates that this elevated rate is present as an underlying or starting condition rather than a temporary isolated episode."
+  },
+  {
+    "term": "age",
+    "knowledge card": "Type: organism attribute. Description: Age refers to how long a person or other organism has existed, usually measured as the elapsed time since birth. In medical and clinical contexts, age is a basic demographic attribute used to describe patients and assess health risks, development, and disease patterns."
+  },
+  {
+    "term": "baseline diagnosis of HF",
+    "knowledge card": "Type: diagnostic/clinical history term. Description: This term refers to the presence of a diagnosis of heart failure (HF) at baseline, meaning at the start of observation, study enrollment, or initial clinical assessment. HF stands for heart failure, a clinical syndrome in which the heart cannot pump enough blood to meet the body’s needs. The term is used to indicate that heart failure was already present as an underlying condition at the baseline time point."
+  },
+  {
+    "term": "baseline myocardial infarction type",
+    "knowledge card": "Type: clinical classification term. Description: This term refers to the category or subtype of myocardial infarction (heart attack) documented at baseline, meaning at the start of a study, evaluation, or clinical record. Myocardial infarction is injury or death of heart muscle caused by insufficient blood supply. The word type indicates classification of the infarction, while baseline shows that this information describes the patient’s status at the initial time point."
+  },
+  {
+    "term": "diagnosis of peripheral artery disease",
+    "knowledge card": "Type: disease/diagnostic term. Description: This term refers to peripheral artery disease (PAD), a disorder in which arteries supplying the extremities, and sometimes visceral organs, become narrowed or blocked, most commonly due to atherosclerosis. In UMLS, it is classified as a Disease or Syndrome. Clinically, PAD often causes reduced blood flow to the legs, leading to cramping or pain with walking that improves with rest; it may also be identified by an ankle-brachial index of 0.9 or less."
+  },
+  {
+    "term": "baseline angina pectoris",
+    "knowledge card": "Type: clinical history/finding term. Description: This term refers to the presence of angina pectoris at baseline, meaning at the start of a study, evaluation, or clinical record. Angina pectoris is chest pain or discomfort caused by reduced blood flow to the heart muscle, usually due to coronary artery disease. The term indicates that this condition or symptom was already present at the initial assessment."
+  },
+  {
+    "term": "baseline leukocyte count",
+    "knowledge card": "Type: laboratory measurement. Description: This term refers to the white blood cell count measured at baseline, meaning at the start of a study, treatment, or clinical assessment. Leukocytes are white blood cells involved in immune defense. The baseline leukocyte count is used as an initial reference value for evaluating infection, inflammation, bone marrow function, or changes over time."
+  },
+  {
+    "term": "baseline heart failure-related ICU admission",
+    "knowledge card": "{\n  \"variable\": \"baseline heart failure-related ICU admission\",\n  \"knowledge card\": \"Type\": \"clinical history/event term\",\n  \"knowledge card\": \"Description: This term refers to an intensive care unit (ICU) admission related to heart failure that is present in the patient’s baseline history, meaning before or at the start of a study or clinical assessment. Heart failure is a condition in which the heart cannot pump blood effectively enough to meet the body’s needs. This term is used to indicate prior severe illness requiring ICU-level care because of heart failure.\"\n}"
+  },
+  {
+    "term": "other surgical intervention",
+    "knowledge card": "Type: finding/clinical history term. Description: This term refers to a surgical procedure or operative treatment that does not fall into the main predefined categories being tracked in a clinical record or study. In UMLS, it is classified as a Finding. Clinically, it is often used as a catch-all label for additional surgeries relevant to the patient’s history or management."
+  },
+  {
+    "term": "baseline left ventricular function",
+    "knowledge card": "Type: clinical measurement/cardiac function term. Description: This term refers to the functional status of the left ventricle measured at baseline, meaning at the start of a study, treatment, or clinical assessment. Left ventricular function describes how well the heart’s main pumping chamber fills with blood and pumps it to the body. It is commonly assessed by measures such as ejection fraction and is used to evaluate cardiac performance and heart failure severity."
+  },
+  {
+    "term": "baseline hematoma volume",
+    "knowledge card": "Type: imaging/clinical measurement. Description: This term refers to the size or amount of a hematoma measured at baseline, meaning at the initial assessment before treatment or follow-up. A hematoma is a localized collection of blood outside blood vessels, usually caused by bleeding into tissue or an organ. Baseline hematoma volume is used as a starting reference to assess severity and monitor change over time."
+  },
+  {
+    "term": "baseline angiography",
+    "knowledge card": "Type: diagnostic imaging term. Description: This term refers to angiography performed at baseline, meaning at the initial time point of a clinical assessment or study. Angiography is an imaging procedure used to visualize blood vessels, usually after injection of contrast material, to detect narrowing, blockage, bleeding, or other vascular abnormalities. Baseline angiography provides the starting reference for later comparison."
+  },
+  {
+    "term": "baseline number of obstructed cardiac vessel",
+    "knowledge card": "Type: cardiovascular imaging/clinical measurement. Description: This term refers to the count of heart blood vessels, usually coronary arteries, found to be obstructed at baseline, meaning at the initial clinical assessment or study entry. It is used to describe the extent of coronary artery disease, with a higher number indicating more widespread blockage and potentially greater disease severity."
+  },
+  {
+    "term": "history of cancer",
+    "knowledge card": "Type: finding/medical history term. Description: This term refers to a documented background of cancer in a patient’s medical history and, in some contexts, may also include cancer-related history in close blood relatives. In UMLS, it is classified as a Finding. Clinically, it indicates prior or existing relevance of cancer for risk assessment, diagnosis, treatment planning, or prognosis."
+  },
+  {
+    "term": "baseline elective cardiac surgery with cardiopulmonary bypass",
+    "knowledge card": "Type: procedure/clinical history term. Description: This term refers to planned heart surgery involving the use of cardiopulmonary bypass that is recorded at baseline, meaning at the start of a study or clinical assessment. Cardiopulmonary bypass is a technique in which a machine temporarily takes over the function of the heart and lungs during surgery. The term indicates that the patient underwent or was scheduled for this type of elective cardiac procedure at the initial time point."
+  },
+  {
+    "term": "cardiac death",
+    "knowledge card": "Type: pathologic outcome. Description: Cardiac death refers to death caused by heart disease or a serious abnormality of heart function. In UMLS, it is classified as a Pathologic Function and is defined as the cessation of life due to heart abnormalities or disease. Clinically, it may include fatal events related to arrhythmia, heart failure, myocardial infarction, or other cardiac causes."
+  },
+  {
+    "term": "hospital mortality",
+    "knowledge card": "Type: qualitative concept/outcome measure. Description: Hospital mortality refers to the rate or occurrence of death from any cause among hospitalized patients. In UMLS, it is classified as a Qualitative Concept and described as a vital statistic that measures or records deaths in hospitalized populations. Clinically and in research, it is used as an important outcome indicator of disease severity, quality of care, and patient prognosis."
+  },
+  {
+    "term": "diagnosis of cardiac disease",
+    "knowledge card": "Type: disease/diagnostic term. Description: This term refers to the identification or documented presence of a heart disease or disorder affecting the heart’s structure or function. In UMLS, it is classified as a Disease or Syndrome. Clinically, cardiac disease is a broad category that can include conditions such as coronary artery disease, heart failure, arrhythmias, or valvular heart disease."
+  },
+  {
+    "term": "baseline diagnosis of heart failure",
+    "knowledge card": "Type: diagnostic/clinical history term. Description: This term refers to the presence of a diagnosis of heart failure at baseline, meaning at the start of a study, treatment period, or clinical assessment. Heart failure is a clinical syndrome in which the heart cannot pump enough blood to meet the body’s needs or can do so only at increased filling pressures. The term indicates that heart failure was already present at the initial time point."
+  },
+  {
+    "term": "baseline suspected acute cardiovascular disease",
+    "knowledge card": "Type: clinical assessment/diagnostic term. Description: This term refers to a suspected acute cardiovascular condition present at baseline, meaning at the initial clinical evaluation or study entry. Acute cardiovascular disease includes sudden or newly worsening disorders affecting the heart or blood vessels, such as acute coronary syndrome, acute heart failure, or other urgent cardiac or vascular events. The term indicates suspicion of such a condition before confirmation."
+  },
+  {
+    "term": "baseline eGFR",
+    "knowledge card": "Type: laboratory/renal function measurement. Description: This term refers to the estimated glomerular filtration rate measured at baseline, meaning at the start of a study, treatment, or clinical assessment. eGFR is an estimate of how well the kidneys filter waste from the blood and is commonly used to assess kidney function and stage chronic kidney disease. The baseline value serves as the initial reference for later comparison."
+  },
+  {
+    "term": "renal replacement therapy",
+    "knowledge card": "Type: therapeutic procedure. Description: Renal replacement therapy refers to treatments that temporarily or permanently replace impaired kidney function, especially the kidneys’ ability to remove waste and excess fluid from the body. In UMLS, it is classified as a Therapeutic or Preventive Procedure. It commonly includes dialysis methods and kidney transplantation."
+  },
+  {
+    "term": "baseline diagnosis of respiratory failure",
+    "knowledge card": "Type: diagnostic/clinical history term. Description: This term refers to the presence of a diagnosis of respiratory failure at baseline, meaning at the start of a study or clinical assessment. Respiratory failure is a serious condition in which the respiratory system cannot adequately oxygenate the blood and/or remove carbon dioxide. The term indicates that this condition was already present at the initial time point."
+  },
+  {
+    "term": "baseline diagnosis of acute MI",
+    "knowledge card": "Type: diagnostic/clinical history term. Description: This term refers to the presence of a diagnosis of acute myocardial infarction (MI) at baseline, meaning at the start of a study, hospitalization, or clinical assessment. Acute MI, commonly called a heart attack, is sudden injury or death of heart muscle caused by reduced or blocked blood flow to the heart. The term indicates that this condition was identified at the initial time point."
+  },
+  {
+    "term": "baseline hemoglobin level",
+    "knowledge card": "Type: laboratory measurement. Description: This term refers to the concentration of hemoglobin measured at baseline, meaning at the start of a study, treatment, or clinical assessment. Hemoglobin is the oxygen-carrying protein in red blood cells. The baseline hemoglobin level is used as an initial reference to assess anemia, blood loss, oxygen-carrying capacity, and changes over time."
+  },
+  {
+    "term": "baseline additive euroscore i score",
+    "knowledge card": "Type: clinical risk score. Description: This term refers to the additive EuroSCORE I value recorded at baseline, meaning at the initial clinical assessment. EuroSCORE I is a cardiac surgery risk model used to estimate the probability of death after heart surgery based on preoperative patient and procedural factors. The additive version assigns points to risk factors and sums them to produce the score."
+  },
+  {
+    "term": "myocardial infarction",
+    "knowledge card": "Type: disease. Description: Myocardial infarction is a heart attack, a condition in which part of the heart muscle dies because blood flow to the heart is suddenly blocked, usually in a coronary artery. In UMLS, it is classified as a Disease or Syndrome. It commonly causes chest pain, shortness of breath, and other symptoms, and is a major medical emergency requiring prompt treatment."
+  },
+  {
+    "term": "intracranial pressure monitoring",
+    "knowledge card": "Type: therapeutic/monitoring procedure. Description: Intracranial pressure monitoring is the measurement and interpretation of pressure inside the skull to help regulate and manage intracranial pressure. In UMLS, it is classified as a Therapeutic or Preventive Procedure. Clinically, it is used in patients at risk of elevated pressure in the brain, such as those with traumatic brain injury, hemorrhage, or hydrocephalus."
+  },
+  {
+    "term": "baseline diagnosis of non-ST-segment elevation myocardial infarction",
+    "knowledge card": "Type: diagnostic/clinical history term. Description: This term refers to the presence of a diagnosis of non-ST-segment elevation myocardial infarction (NSTEMI) at baseline, meaning at the start of a study or clinical assessment. NSTEMI is a type of heart attack caused by reduced blood flow to the heart muscle that results in myocardial injury without the classic ST-segment elevation on electrocardiogram. The term indicates that this condition was already identified at the initial time point."
+  },
+  {
+    "term": "baseline ICU admission diagnosis",
+    "knowledge card": "Type: clinical history/diagnostic term. Description: This term refers to the diagnosis recorded at baseline for a patient’s admission to the intensive care unit (ICU), meaning at the initial time point of hospitalization, study entry, or clinical assessment. It identifies the main condition or reason requiring ICU-level care and serves as an important reference for severity assessment, treatment planning, and outcome analysis."
+  },
+  {
+    "term": "hemoglobin level",
+    "knowledge card": "Type: laboratory measurement. Description: Hemoglobin level is a quantitative measurement of the amount of hemoglobin in a blood or other biospecimen. In UMLS, it is classified as a Laboratory Procedure. Clinically, it is used to assess oxygen-carrying capacity and to help evaluate conditions such as anemia, blood loss, and polycythemia."
+  },
+  {
+    "term": "red blood cell transfusion exposure",
+    "knowledge card": "Type: treatment exposure/clinical event. Description: This term refers to whether a patient has received a transfusion of red blood cells. Red blood cell transfusion is the administration of donor red blood cells to increase oxygen-carrying capacity, usually in the setting of anemia, blood loss, or critical illness. The word exposure indicates that the patient was subjected to or received this treatment."
+  },
+  {
+    "term": "baseline preoperative autologous blood donation program participation",
+    "knowledge card": "Type: clinical history/program participation term. Description: This term refers to whether a patient was participating at baseline in a preoperative autologous blood donation program, meaning before surgery at the initial assessment. In this type of program, a patient donates their own blood in advance so it can be used later if transfusion is needed during or after surgery. It is recorded as part of preoperative planning and transfusion management."
+  },
+  {
+    "term": "prior coronary artery bypass graft surgery",
+    "knowledge card": "Type: procedure/medical history term. Description: This term refers to a history of previous coronary artery bypass graft (CABG) surgery. CABG is an operation in which blood vessels from another part of the body are used to bypass blocked or narrowed coronary arteries and improve blood flow to the heart. The term indicates that the patient underwent this cardiac surgery before the current evaluation or treatment period."
+  },
+  {
+    "term": "history of peripheral artery disease",
+    "knowledge card": "Type: finding/medical history term. Description: This term refers to a documented past or existing history of peripheral artery disease (PAD). In UMLS, it is classified as a Finding. PAD is a vascular disorder in which arteries, usually those supplying the legs, become narrowed or blocked, most often due to atherosclerosis, leading to reduced blood flow and symptoms such as leg pain with walking."
+  },
+  {
+    "term": "baseline drug exposure",
+    "knowledge card": "Type: treatment/medication exposure term. Description: This term refers to a patient’s exposure to a drug or medication at baseline, meaning at the start of a study, treatment period, or clinical assessment. It indicates that the person was taking, receiving, or had been exposed to a medication at the initial time point. This information is used to describe prior treatment status and assess its possible effect on outcomes."
+  },
+  {
+    "term": "baseline diagnosis of type 4c myocardial infarction",
+    "knowledge card": "Type: diagnostic/clinical history term. Description: This term refers to the presence of a diagnosis of type 4c myocardial infarction at baseline, meaning at the start of a study or clinical assessment. Type 4c myocardial infarction is a subtype of heart attack associated with restenosis, or re-narrowing, after a coronary intervention. The term indicates that this specific myocardial infarction subtype was already identified at the initial time point."
+  },
+  {
+    "term": "baseline cardiac surgical procedure",
+    "knowledge card": "Type: procedure/clinical history term. Description: This term refers to a cardiac surgery documented at baseline, meaning at the start of a study, treatment period, or clinical assessment. A cardiac surgical procedure is an operative intervention involving the heart or major cardiac vessels, such as bypass surgery or valve surgery. The term is used to record the patient’s initial surgical status or planned procedure."
+  },
+  {
+    "term": "baseline lactation",
+    "knowledge card": "Type: finding/physiologic status term. Description: This term refers to lactation status at baseline, meaning whether a person is producing breast milk at the start of a study, treatment, or clinical assessment. In UMLS, it is classified as a Finding. Clinically, this information is important because lactation can affect medication use, eligibility for studies, and patient management."
+  },
+  {
+    "term": "baseline diagnosis of type 1 myocardial infarction",
+    "knowledge card": "Type: diagnostic/clinical history term. Description: This term refers to the presence of a diagnosis of type 1 myocardial infarction at baseline, meaning at the start of a study or clinical assessment. Type 1 myocardial infarction is a heart attack caused by a primary coronary event, usually plaque rupture or erosion with thrombus formation, leading to reduced blood flow and injury to heart muscle. The term indicates that this condition was already identified at the initial time point."
+  },
+  {
+    "term": "baseline chronic anemia",
+    "knowledge card": "Type: diagnostic/clinical history term. Description: This term refers to chronic anemia present at baseline, meaning at the start of a study, treatment period, or clinical assessment. Chronic anemia is a long-standing condition in which the blood has a reduced hemoglobin level or reduced red blood cell mass, leading to decreased oxygen-carrying capacity. The term indicates that this condition was already present at the initial time point."
+  },
+  {
+    "term": "cardiopulmonary bypass duration",
+    "knowledge card": "Type: procedural measurement. Description: This term refers to the length of time a patient is supported by cardiopulmonary bypass during surgery. Cardiopulmonary bypass is a technique in which a machine temporarily takes over the function of the heart and lungs to maintain circulation and oxygenation. The duration is an important operative variable because longer bypass times may be associated with greater procedural complexity and risk of complications."
+  },
+  {
+    "term": "baseline glucose",
+    "knowledge card": "Type: quantitative/laboratory measurement. Description: This term refers to the blood glucose value measured at baseline, meaning at the start of a study, treatment, or clinical assessment. In UMLS, it is classified as a Quantitative Concept. Clinically, baseline glucose is used as an initial reference for evaluating blood sugar status, including hyperglycemia, hypoglycemia, diabetes, and metabolic response over time."
+  },
+  {
+    "term": "diagnosis of comorbid heart disease",
+    "knowledge card": "Type: diagnostic/comorbidity term. Description: This term refers to the documented presence of heart disease as a comorbid condition, meaning a cardiac disorder that exists in addition to the patient’s primary disease or reason for care. Comorbid heart disease may include conditions such as coronary artery disease, heart failure, arrhythmias, or valvular disease. The term is used to indicate additional cardiovascular burden that may affect treatment and prognosis."
+  },
+  {
+    "term": "baseline hemoglobin concentration",
+    "knowledge card": "Type: laboratory measurement. Description: This term refers to the concentration of hemoglobin measured at baseline, meaning at the start of a study, treatment, or clinical assessment. Hemoglobin is the oxygen-carrying protein in red blood cells. The baseline hemoglobin concentration serves as an initial reference for evaluating anemia, blood loss, oxygen-carrying capacity, and changes over time."
+  },
+  {
+    "term": "baseline American Society of Anaesthesiologists class",
+    "knowledge card": "Type: clinical risk classification. Description: This term refers to the American Society of Anaesthesiologists (ASA) physical status class recorded at baseline, meaning at the initial preoperative or clinical assessment. The ASA class is a standard system used to rate a patient’s overall health and operative risk before anesthesia and surgery, ranging from a healthy patient to one with severe systemic disease. The baseline value serves as an initial measure of preoperative status."
+  },
+  {
+    "term": "ST-segment depression",
+    "knowledge card": "Type: electrocardiographic finding. Description: ST-segment depression is an ECG abnormality in which the ST segment lies below the baseline or isoelectric line. In UMLS, it is classified as a Finding. Clinically, it may suggest myocardial ischemia or other cardiac stress and can be described as horizontal, downsloping, or upsloping."
+  },
+  {
+    "term": "baseline blood urea nitrogen",
+    "knowledge card": "Type: clinical attribute/laboratory measurement. Description: This term refers to the blood urea nitrogen (BUN) value measured at baseline, meaning at the start of a study, treatment, or clinical assessment. In UMLS, it is classified as a Clinical Attribute. BUN reflects the amount of nitrogen in the blood from urea and is commonly used to help assess kidney function, hydration status, and metabolic balance."
+  },
+  {
+    "term": "infection",
+    "knowledge card": "Type: pathologic process. Description: Infection is the invasion of the body by pathogenic microorganisms such as bacteria, viruses, fungi, or parasites, followed by their growth and the host response. In UMLS, it is classified as a Pathologic Function. Clinically, infection may lead to local or systemic signs and symptoms and can range from mild illness to severe disease."
+  },
+  {
+    "term": "baseline diagnosis of acute psychiatric illness",
+    "knowledge card": "Type: diagnostic/clinical history term. Description: This term refers to the presence of an acute psychiatric illness at baseline, meaning at the start of a study, hospitalization, or clinical assessment. Acute psychiatric illness includes sudden or severe mental health conditions that require prompt evaluation or treatment, such as acute psychosis, severe mood episodes, or acute behavioral disturbance. The term indicates that this condition was already identified at the initial time point."
+  },
+  {
+    "term": "diagnosis of diabetes mellitus",
+    "knowledge card": "Type: disease/diagnostic term. Description: This term refers to diabetes mellitus, a disease in which blood glucose levels are abnormally high because the body does not make enough insulin, cannot use insulin properly, or both. In UMLS, it is classified as a Disease or Syndrome. Diabetes mellitus includes several forms, such as type 1, type 2, and gestational diabetes, and is diagnosed using blood glucose testing."
+  },
+  {
+    "term": "baseline intubation",
+    "knowledge card": "Type: procedure/clinical status term. Description: This term refers to intubation status at baseline, meaning whether a patient had an airway tube in place at the start of a study, hospitalization, or clinical assessment. Intubation is the placement of a tube into the trachea to keep the airway open and support breathing. The term is used to indicate the patient’s initial respiratory support status."
+  },
+  {
+    "term": "baseline BMI",
+    "knowledge card": "Type: anthropometric measurement. Description: This term refers to body mass index (BMI) measured at baseline, meaning at the start of a study, treatment, or clinical assessment. BMI is a calculation based on weight and height used to estimate body size and categorize underweight, normal weight, overweight, or obesity. The baseline BMI serves as an initial reference for nutritional and health risk assessment."
+  },
+  {
+    "term": "baseline clinical bleeding",
+    "knowledge card": "Type: clinical finding. Description: This term refers to bleeding that is present or documented at baseline, meaning at the start of a study, treatment, or clinical assessment. Clinical bleeding means observable or clinically significant loss of blood, either external or internal. The term is used to record the patient’s initial bleeding status because it may affect diagnosis, treatment decisions, and risk assessment."
+  },
+  {
+    "term": "baseline intracerebral hemorrhage location",
+    "knowledge card": "Type: imaging/clinical characteristic. Description: This term refers to the anatomical site of an intracerebral hemorrhage recorded at baseline, meaning at the initial assessment. An intracerebral hemorrhage is bleeding within the brain tissue. The location of the hemorrhage, such as lobar, deep, brainstem, or cerebellar, is an important feature used to describe the event, assess severity, and help predict outcome."
+  },
+  {
+    "term": "baseline shock",
+    "knowledge card": "Type: clinical condition/status term. Description: This term refers to shock present at baseline, meaning at the start of a study, hospitalization, or clinical assessment. Shock is a life-threatening state of inadequate tissue perfusion and circulatory failure that can lead to organ dysfunction. The term indicates that this critical condition was already present at the initial time point."
+  },
+  {
+    "term": "protocol adherence",
+    "knowledge card": "Type: research/clinical process term. Description: Protocol adherence refers to following the procedures, requirements, and interventions specified in a clinical or research protocol. In UMLS, it is linked to an Intellectual Product context through the ICH M11 protocol guideline. Clinically and in research, the term is used to describe how closely patients, investigators, or sites comply with the planned study or treatment protocol."
+  },
+  {
+    "term": "history of renal failure",
+    "knowledge card": "Type: finding/medical history term. Description: This term refers to a documented past or existing history of renal failure. In UMLS, it is classified as a Finding. Renal failure is a condition in which the kidneys are unable to adequately filter waste products and maintain fluid, electrolyte, and metabolic balance. The term is used to indicate kidney dysfunction relevant to the patient’s clinical background and risk assessment."
+  },
+  {
+    "term": "intracranial hypertension-related second-tier therapy",
+    "knowledge card": "Type: therapeutic management approach. Intracranial hypertension-related second-tier therapy refers to escalation treatments used when first-line measures do not adequately control elevated intracranial pressure. It is typically used for refractory intracranial hypertension, especially in severe brain injury or other critical neurologic conditions. These therapies may include interventions such as barbiturate coma, decompressive craniectomy, hypothermia, or other advanced measures. In short, the term describes second-line or rescue treatment strategies aimed at lowering dangerously high intracranial pressure when standard initial therapy is insufficient."
+  },
+  {
+    "term": "baseline red blood cell transfusion unit count",
+    "knowledge card": "Type: clinical measurement / transfusion data element. Baseline red blood cell transfusion unit count refers to the number of units of red blood cells a patient has received at the starting reference time point, such as before treatment, study enrollment, or a defined observation period. It is used to document transfusion burden and to help assess a patient’s initial clinical status, blood product needs, or response to later care. In short, it is the initial count of red blood cell transfusion units recorded for comparison with future measurements."
+  },
+  {
+    "term": "baseline bleeding complication",
+    "knowledge card": "Type: clinical condition / baseline assessment finding. Baseline bleeding complication refers to a bleeding-related adverse condition or history of bleeding that is present at the initial assessment or starting time point, such as before treatment, a procedure, or study enrollment. It is used to describe the patient’s pre-existing bleeding status and may affect risk stratification, treatment decisions, and interpretation of later outcomes. In short, it means a bleeding complication already present at baseline."
+  },
+  {
+    "term": "baseline reoperation",
+    "knowledge card": "Type: clinical history / surgical status data element. Baseline reoperation refers to a prior or existing repeat surgical procedure that is documented at the starting reference time point, such as before a new treatment, study enrollment, or follow-up period. It indicates that the patient has already undergone an additional operation related to an earlier procedure or complication. In short, it captures reoperation status at baseline for comparison with later outcomes."
+  },
+  {
+    "term": "baseline coexisting illness",
+    "knowledge card": "Type: clinical condition / baseline patient characteristic. Baseline coexisting illness refers to a disease or medical condition that is already present in a patient at the initial assessment or starting time point, such as before treatment or study enrollment, in addition to the main condition being evaluated. It is used to describe comorbidity status at baseline and can influence prognosis, treatment choice, and outcome interpretation. In short, it means a pre-existing concurrent illness documented at baseline."
+  },
+  {
+    "term": "diagnosis of stroke or TIA",
+    "knowledge card": "Type: diagnosis / clinical event. Diagnosis of stroke or TIA refers to the clinical identification that a patient has had either a stroke or a transient ischemic attack. A stroke is a sudden neurologic injury caused by interrupted blood flow to the brain or by bleeding in the brain, while a TIA is a temporary episode of neurologic dysfunction caused by brief interruption of blood flow without lasting infarction. In short, this term indicates that a clinician has determined the patient experienced a cerebrovascular event, either permanent or transient."
+  },
+  {
+    "term": "diagnosis of type 2 myocardial infarction",
+    "knowledge card": "Type: diagnosis / disease. Diagnosis of type 2 myocardial infarction refers to the clinical determination that a patient has had myocardial infarction caused by an imbalance between myocardial oxygen supply and demand, rather than by acute atherothrombotic coronary plaque rupture. It is typically associated with conditions such as anemia, hypoxia, hypotension, arrhythmia, or severe hypertension that reduce oxygen supply or increase cardiac demand. In short, it means a heart attack secondary to supply-demand mismatch causing ischemic myocardial injury."
+  },
+  {
+    "term": "baseline diagnosis of neoplasm",
+    "knowledge card": "Type: diagnosis / baseline clinical condition. Baseline diagnosis of neoplasm refers to documentation, at the initial assessment or starting time point, that a patient has a neoplasm. A neoplasm is an abnormal growth of tissue caused by uncontrolled cell proliferation and may be benign, premalignant, or malignant. This term is used to record the presence of a tumor-related condition before treatment, study enrollment, or follow-up. In short, it means a pre-existing tumor diagnosis noted at baseline."
+  },
+  {
+    "term": "baseline anemia symptom",
+    "knowledge card": "Type: symptom / baseline clinical finding. Baseline anemia symptom refers to a symptom attributable to anemia that is present at the initial assessment or starting time point, such as before treatment or study enrollment. Anemia is a condition in which the blood has reduced oxygen-carrying capacity, often due to low hemoglobin or too few red blood cells, and it can cause symptoms such as fatigue, weakness, shortness of breath, dizziness, or pallor. In short, this term means anemia-related symptoms already present at baseline."
+  },
+  {
+    "term": "baseline diagnosis of sepsis",
+    "knowledge card": "Type: diagnosis / baseline clinical condition. Baseline diagnosis of sepsis refers to documentation, at the initial assessment or starting time point, that a patient has sepsis. Sepsis is a life-threatening organ dysfunction caused by a dysregulated host response to infection. This term is used to record that sepsis is already present before treatment, study enrollment, or a defined follow-up period. In short, it means a pre-existing diagnosis of sepsis noted at baseline."
+  },
+  {
+    "term": "baseline diagnosis of congenital heart defect",
+    "knowledge card": "Type: diagnosis / baseline clinical condition. Baseline diagnosis of congenital heart defect refers to documentation, at the initial assessment or starting time point, that a patient has a structural abnormality of the heart present from birth. Congenital heart defects can alter normal blood flow through the heart and may range from mild to severe. This term is used to record the presence of this pre-existing cardiac condition before treatment, study enrollment, or follow-up. In short, it means a congenital heart defect already identified at baseline."
+  },
+  {
+    "term": "baseline hospital admission diagnosis",
+    "knowledge card": "Type: clinical data element / baseline diagnosis. Baseline hospital admission diagnosis refers to the main diagnosis or reason for hospitalization that is documented at the initial admission or starting reference time point. It describes the condition identified when the patient first enters the hospital and serves as an important baseline characteristic for clinical care, research, and outcome comparison. In short, it is the diagnosis recorded at hospital admission as the patient’s baseline condition."
+  },
+  {
+    "term": "baseline diagnosis of acute coronary syndrome",
+    "knowledge card": "Type: diagnosis / baseline clinical condition. Baseline diagnosis of acute coronary syndrome refers to documentation, at the initial assessment or starting time point, that a patient has acute coronary syndrome. Acute coronary syndrome is a group of conditions caused by sudden reduced blood flow to the heart, including unstable angina and myocardial infarction. This term is used to record that the condition is already present before treatment, study enrollment, or follow-up. In short, it means acute coronary syndrome identified at baseline."
+  },
+  {
+    "term": "baseline surgery type",
+    "knowledge card": "Type: clinical data element / procedural characteristic. Baseline surgery type refers to the category or kind of surgical procedure documented at the initial assessment or starting reference time point. It is used to describe the patient’s operative status before subsequent treatment, follow-up, or outcome evaluation, and may distinguish among different procedures such as cardiac, orthopedic, abdominal, elective, or emergency surgery. In short, it records the type of surgery present at baseline for clinical or research comparison."
+  },
+  {
+    "term": "baseline medical ICU episode",
+    "knowledge card": "Type: clinical encounter / baseline care setting variable. Baseline medical ICU episode refers to an intensive care unit stay for a medical, rather than primarily surgical, condition that is present or recorded at the starting reference time point. It is used to document that the patient is in, or has entered, a medical ICU episode at baseline for clinical characterization and later outcome comparison. In short, it means a baseline critical care admission related to medical illness."
+  },
+  {
+    "term": "coronary artery bypass grafting",
+    "knowledge card": "Type: therapeutic procedure / cardiac surgery. Coronary artery bypass grafting (CABG) is a surgical procedure used to treat coronary artery disease by creating a new route for blood to flow around narrowed or blocked coronary arteries. It uses a healthy blood vessel, often taken from the leg, chest, or arm, to bypass the obstructed artery and improve blood supply to the heart muscle. In short, CABG is heart bypass surgery performed to restore coronary blood flow and reduce complications such as angina or heart attack."
+  },
+  {
+    "term": "baseline diagnosis of endocarditis",
+    "knowledge card": "Type: diagnosis / baseline clinical condition. Baseline diagnosis of endocarditis refers to documentation, at the initial assessment or starting time point, that a patient has endocarditis. Endocarditis is inflammation of the inner lining of the heart, often involving the heart valves and commonly caused by infection. This term is used to record that the condition is already present before treatment, study enrollment, or follow-up. In short, it means a pre-existing diagnosis of endocarditis noted at baseline."
+  },
+  {
+    "term": "diagnosis of hypercholesterolemia",
+    "knowledge card": "Type: diagnosis / disease. Diagnosis of hypercholesterolemia refers to the clinical identification that a patient has abnormally high levels of cholesterol in the blood. It is generally defined by cholesterol values above the normal range for the population and is an important risk factor for atherosclerotic cardiovascular disease. In short, this term means a diagnosis of elevated blood cholesterol."
+  },
+  {
+    "term": "baseline myocardial infarction-related revascularization",
+    "knowledge card": "Type: clinical history / cardiovascular procedure data element. Baseline myocardial infarction-related revascularization refers to a revascularization procedure already documented at the starting reference time point that was performed in relation to a myocardial infarction. Revascularization means restoring blood flow to heart muscle, typically through procedures such as percutaneous coronary intervention or coronary artery bypass grafting. In short, this term indicates that treatment to reopen or bypass blocked coronary arteries after a heart attack is part of the patient’s baseline history."
+  },
+  {
+    "term": "liberal transfusion strategy",
+    "knowledge card": "Type: treatment strategy / transfusion management approach. Liberal transfusion strategy refers to a clinical approach in which red blood cell transfusion is given at a higher hemoglobin threshold or earlier in the course of anemia compared with a restrictive strategy. It is used to maintain higher hemoglobin levels and potentially improve oxygen delivery, although it may expose patients to more transfusions. In short, it means a more permissive approach to giving blood transfusions."
+  },
+  {
+    "term": "baseline creatinine clearance",
+    "knowledge card": "Type: laboratory measurement / renal function parameter. Baseline creatinine clearance refers to the creatinine clearance value measured or estimated at the initial assessment or starting reference time point. Creatinine clearance compares creatinine in blood and urine and is used as an indicator of kidney function, roughly reflecting glomerular filtration. In short, this term means the patient’s kidney filtration capacity recorded at baseline."
+  },
+  {
+    "term": "baseline in-hospital medication exposure",
+    "knowledge card": "Type: clinical data element / medication history. Baseline in-hospital medication exposure refers to the medications a patient has already received or been exposed to in the hospital at the initial assessment or starting reference time point. It is used to document existing inpatient drug treatment before a study intervention, outcome evaluation, or later follow-up. In short, it means the patient’s hospital medication exposure status at baseline."
+  },
+  {
+    "term": "baseline emergency surgery",
+    "knowledge card": "Type: clinical history / procedural status data element. Baseline emergency surgery refers to an urgent or unplanned surgical procedure that is present in the patient’s history or documented at the starting reference time point. Emergency surgery is performed when immediate operative treatment is needed to address a serious or life-threatening condition. In short, this term records whether emergency surgery is part of the patient’s baseline clinical status."
+  },
+  {
+    "term": "baseline left bundle branch block",
+    "knowledge card": "Type: cardiac conduction abnormality / baseline clinical finding. Baseline left bundle branch block refers to the presence of left bundle branch block documented at the initial assessment or starting reference time point. Left bundle branch block is an abnormality of the heart’s electrical conduction system in which activation of the left ventricle is delayed, typically identified on an electrocardiogram. In short, this term means a pre-existing left bundle branch block noted at baseline."
+  },
+  {
+    "term": "baseline comorbidity",
+    "knowledge card": "Type: clinical condition / baseline patient characteristic. Baseline comorbidity refers to a coexisting disease or medical condition that is already present at the initial assessment or starting reference time point, in addition to the primary condition being studied or treated. It is used to describe the patient’s pre-existing health status and may influence prognosis, treatment decisions, and outcome interpretation. In short, it means a pre-existing concurrent medical condition documented at baseline."
+  },
+  {
+    "term": "baseline hip fracture repair surgery",
+    "knowledge card": "Type: surgical history / baseline procedural status. Baseline hip fracture repair surgery refers to documentation, at the initial assessment or starting reference time point, that a patient has undergone or is undergoing surgery to repair a hip fracture. Hip fracture repair surgery includes operative procedures used to stabilize or replace the damaged hip structures after fracture. In short, this term records hip fracture surgical repair as part of the patient’s baseline clinical status."
+  },
+  {
+    "term": "baseline index myocardial infarction",
+    "knowledge card": "Type: diagnosis / baseline clinical event. Baseline index myocardial infarction refers to the initial or qualifying myocardial infarction documented at the starting reference time point. Myocardial infarction is injury and death of heart muscle caused by inadequate blood supply, usually from coronary artery blockage. In clinical studies or care records, the term “index” usually identifies the main event used as the reference for follow-up and outcome assessment. In short, this term means the primary heart attack recorded at baseline."
+  },
+  {
+    "term": "invasive mechanical support device use",
+    "knowledge card": "Type: therapeutic intervention / device use. Invasive mechanical support device use refers to the clinical use of a device that provides mechanical support to a vital organ system through an invasive approach, typically requiring insertion into the body or vascular system. Depending on context, this may include devices such as invasive mechanical ventilation, ventricular assist devices, intra-aortic balloon pumps, or extracorporeal support systems. In short, the term describes the use of advanced invasive devices to support organ function in critically ill patients."
+  },
+  {
+    "term": "anticoagulant exposure",
+    "knowledge card": "Type: medication exposure / treatment history. Anticoagulant exposure refers to a patient’s use of or treatment with anticoagulant drugs, which reduce the blood’s ability to clot. These medications, such as warfarin, heparin, or direct oral anticoagulants, are commonly used to prevent or treat thrombosis but can increase bleeding risk. In short, this term means that the patient has been exposed to blood-thinning medication."
+  },
+  {
+    "term": "baseline diagnosis of type 4b myocardial infarction",
+    "knowledge card": "Type: diagnosis / baseline clinical condition. Baseline diagnosis of type 4b myocardial infarction refers to documentation, at the initial assessment or starting time point, that a patient has had a type 4b myocardial infarction. Type 4b myocardial infarction is a heart attack related to stent thrombosis, meaning clot formation in a previously placed coronary stent that causes myocardial ischemia and injury. In short, this term means a pre-existing diagnosis of stent thrombosis-related myocardial infarction noted at baseline."
+  },
+  {
+    "term": "baseline coronary artery stenosis",
+    "knowledge card": "Type: cardiovascular condition / baseline clinical finding. Baseline coronary artery stenosis refers to narrowing of one or more coronary arteries that is documented at the initial assessment or starting reference time point. Coronary artery stenosis reduces blood flow to the heart muscle, usually because of atherosclerotic plaque, and may contribute to angina or myocardial infarction. In short, this term means pre-existing coronary artery narrowing recorded at baseline."
+  },
+  {
+    "term": "treatment discontinuation",
+    "knowledge card": "Type: healthcare activity / treatment outcome. Treatment discontinuation refers to stopping a prescribed therapy or intervention before it is completed or intended to continue. It may occur for many reasons, such as adverse effects, lack of benefit, patient choice, nonadherence, or administrative decisions. In short, this term means that a treatment has been ended or withdrawn."
+  },
+  {
+    "term": "baseline diagnosis of coronary artery disease",
+    "knowledge card": "Type: diagnosis / baseline clinical condition. Baseline diagnosis of coronary artery disease refers to documentation, at the initial assessment or starting time point, that a patient has coronary artery disease. Coronary artery disease is narrowing or blockage of the coronary arteries, usually due to atherosclerotic plaque, which can reduce blood flow to the heart muscle. This term is used to record that the condition is already present before treatment, study enrollment, or follow-up. In short, it means a pre-existing diagnosis of coronary artery disease noted at baseline."
+  },
+  {
+    "term": "baseline admission information",
+    "knowledge card": "Type: clinical data element / baseline patient information. Baseline admission information refers to the set of patient details recorded at the time of hospital or study admission that establish the starting clinical status. This may include demographic data, presenting condition, vital signs, diagnoses, laboratory values, medications, and other relevant findings documented at entry. In short, it means the initial admission data used as the reference point for later care or outcome assessment."
+  },
+  {
+    "term": "history of heart failure",
+    "knowledge card": "Type: medical history / clinical finding. History of heart failure refers to documentation that a patient has previously been diagnosed with or experienced heart failure. Heart failure is a chronic clinical syndrome in which the heart cannot pump enough blood to meet the body’s needs or can do so only at elevated filling pressures. In short, this term means the patient has a prior record of heart failure as part of their medical history."
+  },
+  {
+    "term": "diagnosis of myocardial infarction",
+    "knowledge card": "Type: diagnosis / disease. Diagnosis of myocardial infarction refers to the clinical identification that a patient has had a heart attack. Myocardial infarction is necrosis or injury of heart muscle caused by inadequate blood supply, usually due to obstruction of a coronary artery. It is commonly associated with symptoms such as chest pain or shortness of breath and is supported by electrocardiographic changes and elevated cardiac biomarkers such as troponin. In short, this term means a diagnosis of heart muscle damage caused by ischemia."
+  },
+  {
+    "term": "hematocrit",
+    "knowledge card": "Type: laboratory measurement. Hematocrit is the proportion of blood volume that is made up of red blood cells, usually expressed as a percentage. It is measured from a blood sample and helps assess red blood cell status and oxygen-carrying capacity. Low hematocrit may suggest anemia, while high hematocrit may occur with polycythemia or dehydration. In short, hematocrit tells how much of the blood consists of red blood cells."
+  },
+  {
+    "term": "baseline New York Heart Association class",
+    "knowledge card": "Type: clinical classification / baseline functional status measure. Baseline New York Heart Association (NYHA) class refers to the patient’s heart failure functional class recorded at the initial assessment or starting reference time point. The NYHA classification describes how much cardiac symptoms, such as shortness of breath or fatigue, limit physical activity, typically ranging from Class I (no limitation) to Class IV (symptoms at rest). In short, this term records the patient’s baseline level of heart failure-related functional impairment."
+  },
+  {
+    "term": "baseline white blood cell count",
+    "knowledge card": "Type: laboratory measurement / hematologic parameter. Baseline white blood cell count refers to the number of white blood cells measured in a blood sample at the initial assessment or starting reference time point. White blood cells are part of the immune system, and their count helps evaluate infection, inflammation, bone marrow function, and other clinical conditions. In short, this term means the patient’s white blood cell count recorded at baseline."
+  },
+  {
+    "term": "mortality",
+    "knowledge card": "Type: outcome measure / quantitative concept. Mortality refers to death or the occurrence of deaths within a defined population, often measured over a specific period of time. In medicine and public health, it is commonly used as an outcome to describe the frequency or rate of death associated with a disease, treatment, or population group. In short, mortality means death occurrence or death rate."
+  },
+  {
+    "term": "baseline acute bleeding",
+    "knowledge card": "Type: clinical condition / baseline finding. Baseline acute bleeding refers to active or recent sudden-onset bleeding that is present at the initial assessment or starting reference time point. Acute bleeding implies a rapid loss of blood that may range from mild to life-threatening and can affect clinical stability, treatment decisions, and outcome interpretation. In short, this term means acute bleeding already present at baseline."
+  },
+  {
+    "term": "baseline hospitalisation-to-randomization duration",
+    "knowledge card": "Type: time interval / study baseline variable. Baseline hospitalisation-to-randomization duration refers to the amount of time between a patient’s hospital admission and their randomization in a clinical study, measured at baseline. It is used to describe how long the patient was hospitalized before being assigned to a study group and can help characterize disease course, treatment timing, and study population comparability. In short, it means the baseline time from hospitalization to trial randomization."
+  },
+  {
+    "term": "sepsis",
+    "knowledge card": "Type: disease / syndrome. Sepsis is a life-threatening condition caused by a dysregulated body response to infection, leading to widespread inflammation and organ dysfunction. It can arise from suspected or proven infection and may progress to septic shock if severe hypotension persists despite adequate fluid treatment. In short, sepsis is a severe systemic response to infection that can rapidly cause organ failure and death."
+  },
+  {
+    "term": "baseline diagnosis of cardiac arrest",
+    "knowledge card": "Type: diagnosis / baseline clinical condition. Baseline diagnosis of cardiac arrest refers to documentation, at the initial assessment or starting time point, that a patient has experienced cardiac arrest. Cardiac arrest is the sudden cessation of effective heart activity, causing loss of blood flow to the brain and other organs and requiring immediate resuscitation. This term is used to record that this serious event is part of the patient’s baseline clinical status. In short, it means a pre-existing or presenting diagnosis of cardiac arrest noted at baseline."
+  },
+  {
+    "term": "all-cause death",
+    "knowledge card": "Type: clinical outcome / mortality measure. All-cause death refers to death from any cause, without restricting the outcome to a specific disease or mechanism. It is commonly used in clinical research and outcome reporting as a broad mortality endpoint because it captures every death regardless of attribution. In short, this term means death from any cause."
+  },
+  {
+    "term": "baseline source of admission",
+    "knowledge card": "Type: administrative/clinical data element. Baseline source of admission refers to where the patient came from at the time of the initial hospital or study admission, as recorded at baseline. Examples may include home, emergency department, another hospital, nursing facility, or another care setting. In short, it identifies the origin of the patient’s admission at the starting reference point."
+  },
+  {
+    "term": "diagnosis of stroke",
+    "knowledge card": "Type: diagnosis / clinical event. Diagnosis of stroke refers to the clinical identification that a patient has had a stroke, a condition in which blood flow to part of the brain is interrupted or bleeding occurs in the brain, causing brain cell injury or death. Stroke may be ischemic or hemorrhagic and can lead to sudden neurologic deficits such as weakness, speech difficulty, or loss of coordination. In short, this term means a diagnosis of acute cerebrovascular injury."
+  },
+  {
+    "term": "antiepileptic medication exposure",
+    "knowledge card": "Type: medication exposure / treatment history. Antiepileptic medication exposure refers to a patient’s use of or treatment with antiepileptic drugs. These medications are primarily used to prevent or control seizures, though some are also used for conditions such as neuropathic pain or mood disorders. In short, this term means that the patient has been exposed to seizure-controlling medication."
+  },
+  {
+    "term": "diagnosis of atrial fibrillation",
+    "knowledge card": "Type: diagnosis / cardiac arrhythmia. Diagnosis of atrial fibrillation refers to the clinical identification that a patient has atrial fibrillation, a common heart rhythm disorder in which the atria beat rapidly and irregularly. This causes loss of coordinated atrial contraction and can lead to an irregular, often fast heartbeat, reduced cardiac efficiency, and increased risk of stroke or heart failure. In short, this term means a diagnosis of an irregular atrial rhythm known as AFib."
+  },
+  {
+    "term": "baseline Acute Physiology and Chronic Health Evaluation score",
+    "knowledge card": "Type: clinical severity score / baseline risk assessment measure. Baseline Acute Physiology and Chronic Health Evaluation (APACHE) score refers to the APACHE severity score recorded at the initial assessment or starting reference time point, usually in critically ill patients. This score combines acute physiologic measurements and chronic health information to estimate illness severity and risk of death in the intensive care setting. In short, it is a baseline ICU severity score used to assess how sick a patient is at the start."
+  },
+  {
+    "term": "diabetes",
+    "knowledge card": "Type: disease. Diabetes, or diabetes mellitus, is a group of metabolic disorders characterized by high blood glucose levels due to problems with insulin production, insulin action, or both. Major types include type 1 diabetes, type 2 diabetes, and gestational diabetes. In short, diabetes is a condition in which the body cannot properly regulate blood sugar, which can lead to serious long-term complications if not controlled."
+  },
+  {
+    "term": "baseline dialysis",
+    "knowledge card": "Type: treatment status / baseline clinical attribute. Baseline dialysis refers to whether a patient is receiving dialysis at the initial assessment or starting reference time point. Dialysis is a renal replacement therapy used when the kidneys cannot adequately remove waste products and excess fluid from the blood. In short, this term records the patient’s dialysis status at baseline."
+  },
+  {
+    "term": "baseline hemoglobin oxygen-carrying capacity defect",
+    "knowledge card": "Type: hematologic condition / baseline clinical finding. Baseline hemoglobin oxygen-carrying capacity defect refers to a pre-existing abnormality, documented at the initial assessment, in hemoglobin’s ability to transport oxygen in the blood. Such defects may result from abnormal hemoglobin structure or function and can impair oxygen delivery to tissues. In short, this term means an oxygen transport problem due to hemoglobin dysfunction that is already present at baseline."
+  },
+  {
+    "term": "baseline angiogram result",
+    "knowledge card": "Type: diagnostic test result / baseline clinical finding. Baseline angiogram result refers to the findings from an angiographic imaging study that are recorded at the initial assessment or starting reference time point. An angiogram is used to visualize blood vessels and identify abnormalities such as narrowing, blockage, aneurysm, or altered blood flow. In short, this term means the vascular imaging result documented at baseline."
+  },
+  {
+    "term": "baseline left ventricular aneurysm resection",
+    "knowledge card": "Type: surgical history / baseline procedural status. Baseline left ventricular aneurysm resection refers to documentation, at the initial assessment or starting reference time point, that a patient has undergone surgical removal or repair of a left ventricular aneurysm. A left ventricular aneurysm is an abnormal bulging area of the left ventricular wall, often occurring after myocardial infarction. In short, this term records prior surgery for a left ventricular aneurysm as part of the patient’s baseline status."
+  },
+  {
+    "term": "baseline cardiac catheterization puncture site bleeding",
+    "knowledge card": "Type: procedure-related complication / baseline clinical finding. Baseline cardiac catheterization puncture site bleeding refers to bleeding at the vascular access site used for cardiac catheterization that is present or documented at the initial assessment or starting reference time point. This usually involves bleeding from the artery or vein puncture site, such as the femoral or radial access site, after catheter-based cardiac procedures. In short, this term means access-site bleeding from cardiac catheterization already noted at baseline."
+  },
+  {
+    "term": "baseline diagnosis of myocardial infarction",
+    "knowledge card": "Type: diagnosis / baseline clinical condition. Baseline diagnosis of myocardial infarction refers to documentation, at the initial assessment or starting time point, that a patient has myocardial infarction. Myocardial infarction is death or injury of heart muscle caused by inadequate blood supply, usually due to blockage of a coronary artery. This term is used to record that the condition is already present before treatment, study enrollment, or follow-up. In short, it means a pre-existing diagnosis of heart attack noted at baseline."
+  },
+  {
+    "term": "history of anemia",
+    "knowledge card": "Type: medical history / clinical finding. History of anemia refers to documentation that a patient has previously had anemia. Anemia is a condition in which the blood has reduced oxygen-carrying capacity, usually because of low hemoglobin or too few red blood cells. In short, this term means the patient has a prior record of anemia as part of their medical history."
+  },
+  {
+    "term": "baseline country",
+    "knowledge card": "Type: demographic / study data element. Baseline country refers to the country recorded for a patient, participant, or study site at the initial assessment or starting reference time point. It is used as a geographic descriptor for baseline characterization and may be relevant for population comparisons, healthcare setting differences, or regional analyses. In short, this term means the country documented at baseline."
+  },
+  {
+    "term": "baseline thoracic aortic procedure",
+    "knowledge card": "Type: clinical/procedural term. Description: 'Baseline thoracic aortic procedure' refers to a prior or initial medical or surgical procedure involving the thoracic aorta, the portion of the aorta within the chest. In clinical documentation and research, 'baseline' usually indicates a procedure that was present in the patient history at the starting point of evaluation or study follow-up. This term does not appear to represent a single specific operation, but rather a general category that may include thoracic aortic repair, grafting, stent placement, or other interventions on the thoracic aorta."
+  },
+  {
+    "term": "baseline blood test value",
+    "knowledge card": "Type: clinical measurement/laboratory term. Description: 'Baseline blood test value' refers to the initial measured result of a blood laboratory test at the start of clinical evaluation, treatment, or study follow-up. It serves as a reference point against which later blood test results are compared to assess change over time. This term is general and may apply to any blood-based laboratory parameter, such as hemoglobin, glucose, creatinine, or liver enzyme levels."
+  },
+  {
+    "term": "baseline left ventricular ejection fraction severity",
+    "knowledge card": "Type: clinical assessment/cardiac function term. Description: 'Baseline left ventricular ejection fraction severity' refers to the initial classification of how reduced or preserved the left ventricular ejection fraction is at the start of evaluation, treatment, or study follow-up. Left ventricular ejection fraction is the proportion of blood pumped out of the left ventricle with each heartbeat, and its severity category helps describe the degree of systolic dysfunction or preserved function. This baseline measure is used as a reference for later comparison in clinical care or research."
+  },
+  {
+    "term": "sex",
+    "knowledge card": "Type: organism attribute/demographic characteristic. Description: In the medical context, 'sex' refers to the set of biological characteristics related to reproductive structures, functions, phenotype, and genotype that distinguish male and female organisms. It is used in clinical care and research as a biological attribute and should not be confused with sexual behavior or gender identity."
+  },
+  {
+    "term": "baseline ScvO2",
+    "knowledge card": "Type: clinical measurement/hemodynamic parameter. Description: 'Baseline ScvO2' refers to the initial central venous oxygen saturation measured at the start of clinical assessment, treatment, or study follow-up. ScvO2 reflects the oxygen saturation of blood in the central veins and is used as an indicator of the balance between oxygen delivery and tissue oxygen consumption. The baseline value serves as a reference point for monitoring changes in a patient's hemodynamic and metabolic status over time."
+  },
+  {
+    "term": "baseline uncontrolled bleeding",
+    "knowledge card": "Type: clinical condition/status term. Description: 'Baseline uncontrolled bleeding' refers to active bleeding that is not adequately stopped or controlled at the initial time of patient assessment, treatment start, or study enrollment. In clinical care and research, 'baseline' indicates that this condition is present at the starting point and serves as an important reference for risk assessment, management decisions, and later comparison."
+  },
+  {
+    "term": "baseline emergency procedure",
+    "knowledge card": "Type: clinical/procedural status term. Description: 'Baseline emergency procedure' refers to an emergency medical or surgical procedure that is recorded as part of the patient's status at the initial point of assessment, treatment, or study enrollment. In this context, 'baseline' indicates that the procedure occurred before or at the starting time used for comparison. The term is general and may include any urgent intervention performed to address an acute or life-threatening condition."
+  },
+  {
+    "term": "hemoglobin",
+    "knowledge card": "Type: protein/biologically active substance. Description: Hemoglobin is the oxygen-carrying protein in red blood cells (erythrocytes). It is a complex protein made of heme groups and globin chains, and its main function is to transport oxygen in the blood. In clinical practice, hemoglobin is also commonly measured as a laboratory value to assess oxygen-carrying capacity and conditions such as anemia or polycythemia."
+  },
+  {
+    "term": "history of diabetes",
+    "knowledge card": "Type: clinical history finding. Description: 'History of diabetes' indicates that a person has a documented past or existing diagnosis of diabetes mellitus. In medical records and research, it is used as a finding that identifies diabetes as part of the patient's health history, which may affect risk assessment, treatment decisions, and outcome interpretation."
+  },
+  {
+    "term": "baseline year",
+    "knowledge card": "Type: temporal/reference term. Description: 'Baseline year' refers to the year used as the starting reference point for clinical assessment, data collection, or study follow-up. It identifies when baseline measurements or patient status were established, allowing later events or outcomes to be compared against that initial time point."
+  },
+  {
+    "term": "baseline diagnosis of acute myocardial infarction",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: 'Baseline diagnosis of acute myocardial infarction' indicates that acute myocardial infarction (heart attack) was identified as a diagnosis at the initial point of patient assessment, treatment, or study enrollment. In this context, 'baseline' means the diagnosis is recorded at the starting reference time and may be used for risk stratification, treatment planning, and comparison with later outcomes."
+  },
+  {
+    "term": "mechanical ventilation",
+    "knowledge card": "Type: therapeutic or preventive procedure. Description: Mechanical ventilation is a medical procedure that mechanically assists or replaces spontaneous breathing using a powered device, typically a ventilator, that delivers oxygenated air into the lungs. It is used when a patient cannot breathe adequately on their own or needs support to maintain effective ventilation."
+  },
+  {
+    "term": "baseline cardiac surgery",
+    "knowledge card": "Type: clinical/procedural history term. Description: 'Baseline cardiac surgery' refers to a cardiac surgical procedure that is part of the patient's status or history at the initial point of assessment, treatment, or study enrollment. In this context, 'baseline' indicates that the surgery occurred before or at the starting reference time and is recorded for clinical characterization, risk assessment, or later comparison."
+  },
+  {
+    "term": "comorbid condition",
+    "knowledge card": "Type: clinical condition/history term. Description: A comorbid condition is a disease or medical disorder that exists in addition to a patient's primary condition or index disease. In clinical care and research, comorbid conditions are important because they can affect symptoms, treatment choices, prognosis, and health outcomes."
+  },
+  {
+    "term": "baseline anemia type",
+    "knowledge card": "Type: clinical classification/history term. Description: 'Baseline anemia type' refers to the category of anemia identified at the initial point of patient assessment, treatment, or study enrollment. It describes the form of anemia present at baseline, such as iron deficiency anemia, hemolytic anemia, or another subtype, and serves as a reference for clinical evaluation and later comparison."
+  },
+  {
+    "term": "baseline refusal of blood product",
+    "knowledge card": "Type: clinical history/status term. Description: 'Baseline refusal of blood product' indicates that, at the initial point of assessment, treatment, or study enrollment, the patient had a documented refusal to receive blood products. This is an important baseline status because it can directly affect transfusion planning, emergency management, and treatment decisions."
+  },
+  {
+    "term": "diagnosis of coronary artery disease",
+    "knowledge card": "Type: disease or syndrome. Description: Diagnosis of coronary artery disease refers to the identification of disease affecting the coronary arteries, most commonly due to atherosclerotic plaque buildup that narrows or hardens these vessels. This reduces blood flow and oxygen delivery to the heart muscle and can lead to angina, myocardial infarction, heart failure, or arrhythmias."
+  },
+  {
+    "term": "baseline comorbidity grouping",
+    "knowledge card": "Type: clinical classification/assessment term. Description: 'Baseline comorbidity grouping' refers to the categorization of a patient's coexisting medical conditions at the initial point of assessment, treatment, or study enrollment. It is used to summarize comorbidity burden at baseline and serves as a reference for risk adjustment, patient characterization, and comparison with later outcomes."
+  },
+  {
+    "term": "baseline myocardial infarction",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: 'Baseline myocardial infarction' indicates that myocardial infarction (heart attack) is present or documented at the initial point of patient assessment, treatment, or study enrollment. In this context, 'baseline' means it is recorded as part of the patient's starting clinical status and may be used for risk assessment, treatment planning, and comparison with later outcomes."
+  },
+  {
+    "term": "diagnosis of cerebrovascular disease",
+    "knowledge card": "Type: disease or syndrome. Description: Diagnosis of cerebrovascular disease refers to the identification of a disorder caused by impaired blood flow in the vessels supplying the brain. It includes a range of conditions such as brain ischemia, cerebral embolism, cerebral infarction, cerebral hemorrhage, and other vascular disorders affecting the cerebrum, cerebellum, or brainstem."
+  },
+  {
+    "term": "bleeding",
+    "knowledge card": "Type: pathologic function/clinical sign. Description: Bleeding is the escape or loss of blood from the vascular system. It may occur externally through a wound or body opening, or internally into tissues or body cavities. In clinical care, bleeding can range from minor blood loss to severe hemorrhage requiring urgent treatment."
+  },
+  {
+    "term": "baseline systolic blood pressure",
+    "knowledge card": "Type: clinical measurement/finding. Description: 'Baseline systolic blood pressure' refers to the initial systolic blood pressure recorded at the start of clinical assessment, treatment, or study follow-up. Systolic blood pressure is the pressure in the arteries when the heart contracts, and the baseline value serves as a reference point for monitoring changes over time."
+  },
+  {
+    "term": "baseline cardiac catheterization for diagnosis of stable coronary artery disease",
+    "knowledge card": "{\n  \"variable\": \"baseline cardiac catheterization for diagnosis of stable coronary artery disease\",\n  \"knowledge card\": \"Type\": \"clinical/procedural history term\",\n  \"knowledge card\": \"Description: 'Baseline cardiac catheterization for diagnosis of stable coronary artery disease' refers to a cardiac catheterization procedure documented at the initial point of assessment, treatment, or study enrollment that was performed to evaluate or confirm stable coronary artery disease. In this context, 'baseline' indicates the procedure is part of the patient's starting clinical history and serves as a reference for later management or outcome comparison.\"\n}"
+  },
+  {
+    "term": "hypertension",
+    "knowledge card": "Type: disease or syndrome. Description: Hypertension is a condition characterized by persistently elevated arterial blood pressure. It is commonly defined as repeated blood pressure measurements above 140/90 mmHg. Hypertension may be essential (primary) or secondary to another disorder, and over time it can contribute to complications such as heart failure, coronary artery disease, stroke, and kidney damage."
+  },
+  {
+    "term": "baseline left ventricular ejection fraction",
+    "knowledge card": "Type: clinical measurement/cardiac function parameter. Description: 'Baseline left ventricular ejection fraction' refers to the initial measurement of the percentage of blood ejected from the left ventricle with each heartbeat at the start of clinical assessment, treatment, or study follow-up. It is an important indicator of left ventricular systolic function and serves as a reference point for monitoring cardiac status over time."
+  },
+  {
+    "term": "baseline medical finding or therapy",
+    "knowledge card": "Type: clinical status term. Description: 'Baseline medical finding or therapy' refers to a medical condition, observation, or treatment that is present or documented at the initial point of patient assessment, treatment, or study enrollment. In this context, 'baseline' indicates the starting clinical status used as a reference for later comparison."
+  },
+  {
+    "term": "baseline angina requiring nitroglycerin exposure",
+    "knowledge card": "Type: clinical history/status term. Description: 'Baseline angina requiring nitroglycerin exposure' indicates that, at the initial point of assessment, treatment, or study enrollment, the patient had angina symptoms that required treatment with nitroglycerin. In this context, it reflects baseline symptomatic coronary ischemia and the use of nitroglycerin as part of the patient's starting clinical status."
+  },
+  {
+    "term": "baseline diagnosis of blood disease",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: 'Baseline diagnosis of blood disease' indicates that a disorder affecting the blood or blood-forming tissues is documented at the initial point of patient assessment, treatment, or study enrollment. In this context, 'baseline' means the diagnosis is part of the patient's starting clinical status and may be used for risk assessment, treatment planning, and later comparison."
+  },
+  {
+    "term": "baseline death",
+    "knowledge card": "Type: clinical outcome/status term. Description: 'Baseline death' refers to death recorded at or before the initial point of assessment, treatment, or study enrollment. In clinical datasets, 'baseline' indicates the starting reference time, so this term is used to document death status relative to that initial time point."
+  },
+  {
+    "term": "baseline hemofiltration or dialysis",
+    "knowledge card": "Type: clinical/procedural history term. Description: 'Baseline hemofiltration or dialysis' indicates that hemofiltration or dialysis was present in the patient's treatment history or status at the initial point of assessment, treatment, or study enrollment. These are renal replacement therapies used to remove waste products and excess fluid from the blood when kidney function is severely impaired, and the baseline record serves as a reference for later clinical evaluation."
+  },
+  {
+    "term": "baseline unstable angina-related ICU admission",
+    "knowledge card": "Type: clinical history/status term. Description: 'Baseline unstable angina-related ICU admission' indicates that, at the initial point of assessment, treatment, or study enrollment, the patient had an intensive care unit admission related to unstable angina. This term captures serious baseline cardiovascular status and may be used for patient characterization, risk assessment, and comparison with later outcomes."
+  },
+  {
+    "term": "baseline sodium",
+    "knowledge card": "Type: clinical measurement/laboratory term. Description: 'Baseline sodium' refers to the initial sodium level measured in a patient, usually in blood, at the start of clinical assessment, treatment, or study follow-up. Sodium is a major electrolyte important for fluid balance, nerve function, and muscle activity, and the baseline value serves as a reference for monitoring changes over time."
+  },
+  {
+    "term": "baseline serum albumin",
+    "knowledge card": "Type: clinical measurement/laboratory term. Description: 'Baseline serum albumin' refers to the initial measured concentration of albumin in the blood serum at the start of clinical assessment, treatment, or study follow-up. Serum albumin is the most abundant plasma protein and is commonly used as an indicator of nutritional status, liver function, fluid balance, and overall clinical condition."
+  },
+  {
+    "term": "baseline myocardial infarction presentation",
+    "knowledge card": "Type: clinical presentation/history term. Description: 'Baseline myocardial infarction presentation' refers to how myocardial infarction was clinically manifested at the initial point of patient assessment, treatment, or study enrollment. It describes the presenting features of the heart attack at baseline, such as symptoms, ECG findings, or other initial clinical characteristics, and serves as a reference for later evaluation."
+  },
+  {
+    "term": "baseline anticipated ICU stay",
+    "knowledge card": "Type: clinical planning/status term. Description: 'Baseline anticipated ICU stay' refers to the expected need for or projected duration of intensive care unit stay identified at the initial point of patient assessment, treatment, or study enrollment. It is a baseline estimate used for patient characterization, care planning, and comparison with actual outcomes."
+  },
+  {
+    "term": "baseline hematocrit",
+    "knowledge card": "Type: clinical measurement/laboratory term. Description: 'Baseline hematocrit' refers to the initial hematocrit value measured at the start of clinical assessment, treatment, or study follow-up. Hematocrit is the proportion of blood volume occupied by red blood cells, and the baseline value is used as a reference for monitoring changes in blood status over time."
+  },
+  {
+    "term": "baseline antiplatelet exposure",
+    "knowledge card": "Type: medication history term. Description: 'Baseline antiplatelet exposure' refers to documented use or prior exposure to antiplatelet medication at the initial point of assessment, treatment, or study enrollment. Antiplatelet drugs reduce platelet aggregation and are commonly used to prevent arterial thrombosis, so this baseline information is important for evaluating bleeding risk, cardiovascular treatment, and outcomes."
+  },
+  {
+    "term": "baseline mechanical ventilation",
+    "knowledge card": "Type: clinical/procedural status term. Description: 'Baseline mechanical ventilation' indicates that mechanical ventilatory support was present at the initial point of patient assessment, treatment, or study enrollment. Mechanical ventilation is the use of a powered device to assist or replace spontaneous breathing, and its baseline presence reflects important information about the patient's respiratory status and severity of illness."
+  },
+  {
+    "term": "baseline comorbid condition",
+    "knowledge card": "Type: clinical history/status term. Description: 'Baseline comorbid condition' refers to a coexisting disease or medical disorder that is present at the initial point of patient assessment, treatment, or study enrollment. In this context, 'baseline' indicates the condition is part of the patient's starting clinical profile and may influence risk assessment, treatment decisions, and outcomes."
+  },
+  {
+    "term": "baseline treadmill exercise electrocardiography result",
+    "knowledge card": "Type: diagnostic test result. Description: 'Baseline treadmill exercise electrocardiography result' refers to the initial recorded result of an exercise ECG stress test performed on a treadmill at the start of clinical assessment, treatment, or study follow-up. It reflects the heart's electrical response to exercise and serves as a reference for evaluating ischemia, exercise tolerance, or later changes over time."
+  },
+  {
+    "term": "baseline diagnosis of spontaneous intracerebral hemorrhage",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: 'Baseline diagnosis of spontaneous intracerebral hemorrhage' indicates that spontaneous bleeding within the brain tissue is documented at the initial point of patient assessment, treatment, or study enrollment. In this context, 'baseline' means the diagnosis is part of the patient's starting clinical status and is used for patient characterization, risk assessment, and comparison with later outcomes."
+  },
+  {
+    "term": "baseline hemoglobin",
+    "knowledge card": "Type: clinical measurement/laboratory term. Description: 'Baseline hemoglobin' refers to the initial hemoglobin level measured at the start of clinical assessment, treatment, or study follow-up. Hemoglobin is the oxygen-carrying protein in red blood cells, and the baseline value is used as a reference for evaluating anemia, blood loss, oxygen-carrying capacity, and changes over time."
+  },
+  {
+    "term": "angiogram",
+    "knowledge card": "Type: diagnostic procedure. Description: An angiogram is an imaging test that uses X-ray radiography after injection of a contrast medium to visualize the inside of blood vessels or the chambers of the heart. It is used to assess blood flow and detect abnormalities such as narrowing, blockage, or other vascular disease."
+  },
+  {
+    "term": "liberal red blood cell transfusion exposure",
+    "knowledge card": "Type: treatment exposure term. Description: 'Liberal red blood cell transfusion exposure' refers to receipt of red blood cell transfusion under a liberal transfusion strategy, in which transfusions are given at a higher hemoglobin threshold or more readily than in a restrictive strategy. In clinical studies, this term is used to describe exposure to a transfusion approach intended to maintain higher hemoglobin levels."
+  },
+  {
+    "term": "baseline diagnosis of ST-segment elevation MI or non-ST-segment elevation MI",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: 'Baseline diagnosis of ST-segment elevation MI or non-ST-segment elevation MI' indicates that, at the initial point of assessment, treatment, or study enrollment, the patient was diagnosed with either ST-segment elevation myocardial infarction (STEMI) or non-ST-segment elevation myocardial infarction (NSTEMI). This term classifies the type of acute myocardial infarction present at baseline and is important for treatment decisions, risk assessment, and outcome comparison."
+  },
+  {
+    "term": "baseline surgery without cardiopulmonary bypass",
+    "knowledge card": "Type: clinical/procedural history term. Description: 'Baseline surgery without cardiopulmonary bypass' refers to a surgical procedure documented at the initial point of assessment, treatment, or study enrollment that was performed without use of a heart-lung machine. In cardiac care, this often describes off-pump surgery, and the baseline record serves as part of the patient's starting procedural history for risk assessment and later comparison."
+  },
+  {
+    "term": "intracranial hypertension-related salvage therapy",
+    "knowledge card": "Type: therapeutic intervention term. Description: 'Intracranial hypertension-related salvage therapy' refers to rescue treatment used when elevated intracranial pressure is severe or not adequately controlled with standard measures. It is an escalation therapy intended to prevent further brain injury and may include advanced medical or procedural interventions in critically ill patients."
+  },
+  {
+    "term": "baseline coronary stenosis",
+    "knowledge card": "Type: clinical finding/cardiovascular condition term. Description: 'Baseline coronary stenosis' refers to narrowing of a coronary artery that is documented at the initial point of patient assessment, treatment, or study enrollment. In this context, 'baseline' means the stenosis is part of the patient's starting cardiovascular status and may be used for disease characterization, treatment planning, and comparison with later findings."
+  },
+  {
+    "term": "diagnosis of heart failure",
+    "knowledge card": "Type: disease or syndrome. Description: Diagnosis of heart failure refers to the identification of a condition in which the heart cannot pump enough blood to meet the body's metabolic needs, or can do so only at elevated filling pressures. Heart failure may result from structural heart disease, ventricular dysfunction, ischemia, hypertension, valvular disease, or other cardiac disorders, and it may be acute or chronic."
+  },
+  {
+    "term": "baseline laboratory measure",
+    "knowledge card": "Type: clinical measurement/laboratory term. Description: 'Baseline laboratory measure' refers to an initial laboratory test result obtained at the start of clinical assessment, treatment, or study follow-up. It provides a reference snapshot of a patient's biological status and is used for comparison with later laboratory values to assess change over time."
+  },
+  {
+    "term": "death",
+    "knowledge card": "Type: clinical finding/outcome term. Description: Death is the irreversible cessation of the biological functions that sustain life. In medical care and research, it is recorded as a major clinical outcome and may be classified by timing, cause, or circumstances."
+  },
+  {
+    "term": "baseline blood transfusion refusal",
+    "knowledge card": "Type: clinical history/status term. Description: 'Baseline blood transfusion refusal' indicates that, at the initial point of assessment, treatment, or study enrollment, the patient had a documented refusal to receive blood transfusion. This baseline status is clinically important because it can affect emergency care, transfusion planning, and treatment decisions."
+  },
+  {
+    "term": "baseline primary disease",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: 'Baseline primary disease' refers to the main disease or principal diagnosis present at the initial point of patient assessment, treatment, or study enrollment. In this context, 'baseline' indicates the condition is part of the patient's starting clinical status and serves as the main reference condition for evaluation, management, and outcome comparison."
+  },
+  {
+    "term": "baseline coagulopathy",
+    "knowledge card": "Type: clinical condition/history term. Description: 'Baseline coagulopathy' refers to a disorder of blood clotting that is present at the initial point of patient assessment, treatment, or study enrollment. In this context, 'baseline' means the coagulation abnormality is part of the patient's starting clinical status and is important for bleeding risk assessment, treatment planning, and outcome interpretation."
+  },
+  {
+    "term": "baseline smoking",
+    "knowledge card": "Type: behavioral risk factor/history term. Description: 'Baseline smoking' refers to a patient's smoking status or tobacco use recorded at the initial point of assessment, treatment, or study enrollment. It serves as a starting reference for evaluating health risk, treatment effects, and changes in smoking behavior over time."
+  },
+  {
+    "term": "all-cause mortality",
+    "knowledge card": "Type: outcome measure/group attribute. Description: All-cause mortality refers to the total number of deaths from any cause in a defined population over a specified period of time. In clinical research and public health, it is used as a broad outcome measure because it captures overall death risk without restricting the cause of death."
+  },
+  {
+    "term": "baseline surgical admitting diagnosis in operative case",
+    "knowledge card": "Type: clinical diagnosis/history term. Description: 'Baseline surgical admitting diagnosis in operative case' refers to the diagnosis recorded at the time of hospital admission for a patient undergoing surgery, as documented at the initial point of assessment or study enrollment. It identifies the main surgical reason for admission and serves as part of the patient's baseline clinical profile for treatment planning and outcome comparison."
+  },
+  {
+    "term": "baseline nadir hemoglobin level",
+    "knowledge card": "Type: clinical measurement/laboratory term. Description: 'Baseline nadir hemoglobin level' refers to the lowest hemoglobin value identified at or around the initial baseline assessment period. Hemoglobin is the oxygen-carrying protein in red blood cells, and this nadir value is used to characterize the severity of anemia or blood loss at baseline and to support later comparison over time."
+  },
+  {
+    "term": "baseline prothrombin time",
+    "knowledge card": "Type: clinical measurement/coagulation laboratory term. Description: 'Baseline prothrombin time' refers to the initial prothrombin time measured at the start of clinical assessment, treatment, or study follow-up. Prothrombin time is a laboratory test used to evaluate the extrinsic and common pathways of blood coagulation, and the baseline value serves as a reference for assessing clotting status and later changes."
+  },
+  {
+    "term": "baseline hydrocephalus",
+    "knowledge card": "Type: clinical condition/history finding. Baseline hydrocephalus refers to hydrocephalus that is present at the patient’s baseline, meaning it existed before the current evaluation, treatment, or change in condition. Hydrocephalus is a condition in which excess cerebrospinal fluid accumulates in the brain, causing enlargement of the ventricles and potentially increasing pressure on the brain. In clinical use, the word 'baseline' helps distinguish a pre-existing or chronic hydrocephalus from a new or worsening episode."
+  },
+  {
+    "term": "baseline cardiopulmonary arrest",
+    "knowledge card": "Type: clinical event/history finding. Baseline cardiopulmonary arrest refers to a cardiopulmonary arrest that is part of the patient’s baseline history or pre-existing status before the current encounter. Cardiopulmonary arrest is the sudden cessation of effective heart and lung function, resulting in loss of circulation and breathing. In clinical documentation, the term 'baseline' is used to distinguish a prior or pre-existing arrest history from a new acute arrest occurring during the current episode of care."
+  },
+  {
+    "term": "baseline blood loss",
+    "knowledge card": "Type: clinical measurement/history finding. Baseline blood loss refers to the amount or pattern of blood loss that is present at a patient’s usual baseline or before a current procedure, illness, or change in condition. Blood loss means loss of blood from the body, which may be acute or chronic and can occur from trauma, surgery, bleeding disorders, or other medical causes. In clinical use, 'baseline' indicates the pre-existing level used for comparison with new or worsening blood loss."
+  },
+  {
+    "term": "combined disease",
+    "knowledge card": "Type: disease. Based on the available medical reference, 'combined disease' corresponds to a combined immunodeficiency disorder. It refers to a broad group of inherited disorders, usually present at birth, that impair both cell-mediated and humoral immune function. T-cell and B-cell function are profoundly deficient, and NK cells may also be affected. The main clinical consequence is marked susceptibility to infections, along with possible noninfectious complications."
+  },
+  {
+    "term": "baseline residence altitude",
+    "knowledge card": "Type: demographic/environmental exposure variable. Baseline residence altitude refers to the usual altitude above sea level at which a person lives at baseline, meaning before a study, clinical event, or change in condition. It is used as a reference characteristic because living at higher altitude can influence physiology, especially oxygenation, cardiopulmonary adaptation, and risk of altitude-related effects."
+  },
+  {
+    "term": "diagnosis of renal failure",
+    "knowledge card": "Type: diagnosis/disease. Diagnosis of renal failure refers to the identification of kidney failure, a condition in which the kidneys can no longer adequately remove waste products, concentrate urine, or maintain fluid, electrolyte, blood pressure, and calcium balance. The referenced medical definition emphasizes a severe decline in kidney function, often irreversible in chronic forms. In clinical use, this diagnosis indicates significant impairment of renal function requiring evaluation and management."
+  },
+  {
+    "term": "history of hypertension",
+    "knowledge card": "Type: finding/family history. Based on the provided medical reference, 'history of hypertension' refers to a history of hypertension in a first-degree relative. Hypertension means persistently elevated blood pressure. In clinical documentation, this term is used as a family history finding because a close relative with hypertension may indicate increased cardiovascular risk for the patient."
+  },
+  {
+    "term": "baseline pathological Q wave",
+    "knowledge card": "Type: electrocardiographic finding. Baseline pathological Q wave refers to an abnormal Q wave already present on the patient’s baseline ECG, before the current event or treatment. A pathological Q wave is an ECG finding that is larger or deeper than expected and commonly suggests prior myocardial infarction or loss of electrically active heart muscle. In clinical use, 'baseline' indicates that the finding is pre-existing and serves as a reference for comparison with new ECG changes."
+  },
+  {
+    "term": "coronary revascularization",
+    "knowledge card": "Type: procedure/treatment. Coronary revascularization is a medical procedure used to restore or improve blood flow to the heart muscle when coronary arteries are narrowed or blocked. It is commonly performed to treat coronary artery disease and may be done by percutaneous coronary intervention (such as angioplasty with stenting) or coronary artery bypass grafting. In clinical use, the term refers to intervention aimed at relieving ischemia and improving myocardial perfusion."
+  },
+  {
+    "term": "history of atrial fibrillation",
+    "knowledge card": "Type: medical history finding. History of atrial fibrillation refers to a documented prior occurrence of atrial fibrillation in a patient. Atrial fibrillation is an abnormal heart rhythm characterized by rapid and irregular electrical activity in the atria, leading to an irregular heartbeat. In clinical use, this term indicates that the patient has had AF in the past, which is important because it may affect stroke risk, anticoagulation decisions, and ongoing cardiac management."
+  },
+  {
+    "term": "baseline cardiovascular disease",
+    "knowledge card": "Type: clinical condition/history finding. Baseline cardiovascular disease refers to cardiovascular disease that is already present at the patient’s baseline, before the current study, treatment, or clinical event. Cardiovascular disease is a broad term for disorders affecting the heart and blood vessels, such as coronary artery disease, heart failure, or cerebrovascular disease. In clinical use, 'baseline' indicates a pre-existing condition used as a reference when assessing later outcomes or changes."
+  },
+  {
+    "term": "baseline critical care",
+    "knowledge card": "Type: healthcare utilization/status variable. Baseline critical care refers to a patient’s critical care status at baseline, meaning before the current intervention, study period, or clinical change. Critical care involves intensive monitoring and treatment for life-threatening illness or organ dysfunction, typically in an intensive care setting. In clinical documentation, this term is used to indicate whether the patient already required critical care at the starting point for comparison with later status."
+  },
+  {
+    "term": "baseline euroscore i score",
+    "knowledge card": "Type: clinical risk score. Baseline EuroSCORE I score refers to the patient’s EuroSCORE I value measured at baseline, before cardiac surgery or study follow-up. EuroSCORE I (European System for Cardiac Operative Risk Evaluation) is a risk assessment tool used to estimate the likelihood of operative mortality in patients undergoing cardiac surgery. In clinical use, the baseline score summarizes preoperative risk and serves as a reference for outcome comparison."
+  },
+  {
+    "term": "diagnosis of hypertension",
+    "knowledge card": "Type: diagnosis/disease. Diagnosis of hypertension refers to the identification of persistently elevated arterial blood pressure. The provided medical reference defines hypertension as repeated blood pressure readings above 140/90 mmHg. It is a common condition that may be primary (essential) or secondary to another disorder, and it is clinically important because it increases the risk of heart disease, stroke, kidney damage, and other complications."
+  },
+  {
+    "term": "baseline tumor metastasis",
+    "knowledge card": "Type: cancer status/history finding. Baseline tumor metastasis refers to metastatic tumor disease that is already present at baseline, before the current treatment, study period, or clinical change. Metastasis means the spread of cancer cells from the original tumor site to distant organs or tissues. In clinical use, 'baseline' indicates pre-existing metastatic disease that serves as a reference for assessing progression, response to therapy, or outcomes."
+  },
+  {
+    "term": "history of MI",
+    "knowledge card": "Type: finding/family history. Based on the provided medical reference, 'history of MI' refers to a history of myocardial infarction in a first-degree relative. Myocardial infarction (MI), also called a heart attack, occurs when blood flow to part of the heart muscle is blocked, causing tissue injury or death. In clinical documentation, this term is used as a family history finding because it may indicate increased cardiovascular risk."
+  },
+  {
+    "term": "percutaneous cardiopulmonary support",
+    "knowledge card": "Type: health care procedure/support technique. Percutaneous cardiopulmonary support is a temporary mechanical support method used to assist the heart and lungs through percutaneous vascular cannulation. It provides circulatory and oxygenation support in patients with severe cardiac or cardiopulmonary failure, such as cardiogenic shock or cardiac arrest. In clinical practice, it is closely related to extracorporeal life support techniques used to stabilize critically ill patients."
+  },
+  {
+    "term": "baseline serum creatinine",
+    "knowledge card": "Type: laboratory value/clinical attribute. Baseline serum creatinine refers to the patient’s serum creatinine level at baseline, before a treatment, procedure, or change in clinical status. Serum creatinine is a blood measurement of creatinine, a breakdown product of muscle metabolism, and it is commonly used as an indicator of kidney function. In clinical use, the baseline value serves as a reference for detecting acute kidney injury or changes in renal function over time."
+  },
+  {
+    "term": "baseline diagnosis of ST-segment elevation myocardial infarction",
+    "knowledge card": "Type: diagnosis/history finding. Baseline diagnosis of ST-segment elevation myocardial infarction refers to a STEMI diagnosis that is present at baseline, before the current intervention, follow-up period, or clinical change. ST-segment elevation myocardial infarction is a type of acute heart attack characterized by ST-segment elevation on ECG, usually caused by complete blockage of a coronary artery and resulting myocardial injury. In clinical use, 'baseline' indicates that this diagnosis is the starting reference condition for later comparison."
+  },
+  {
+    "term": "CICU stay duration",
+    "knowledge card": "Type: healthcare utilization measure. CICU stay duration refers to the length of time a patient remains in the Cardiac Intensive Care Unit (CICU). It is usually measured in hours or days and reflects the period during which the patient requires intensive cardiac monitoring and critical care. In clinical and research settings, this measure is used to assess illness severity, resource use, and recovery course."
+  },
+  {
+    "term": "ethnicity",
+    "knowledge card": "Type: population group/demographic characteristic. Ethnicity refers to a group of people who share a common cultural heritage and identify with one another based on shared attributes that distinguish them from other groups. In clinical and research settings, ethnicity is recorded as a demographic variable because it may be relevant to health patterns, social determinants, and population-based analysis."
+  },
+  {
+    "term": "diagnosis of cancer",
+    "knowledge card": "Type: diagnostic procedure. Diagnosis of cancer refers to the process of detecting and classifying cancer in a patient. Cancer is a group of diseases characterized by abnormal, uncontrolled cell growth that can invade nearby tissues and spread to other parts of the body. In clinical use, this term covers the identification of cancer and determination of its type to guide treatment and prognosis."
+  },
+  {
+    "term": "baseline percutaneous coronary intervention",
+    "knowledge card": "Type: procedure/history finding. Baseline percutaneous coronary intervention refers to a percutaneous coronary intervention that is already part of the patient’s baseline status or prior history before the current study, treatment, or clinical event. Percutaneous coronary intervention (PCI) is a minimally invasive procedure used to open narrowed or blocked coronary arteries, often with balloon angioplasty and stent placement. In clinical use, 'baseline' indicates a pre-existing or prior PCI used as a reference characteristic."
+  },
+  {
+    "term": "baseline red blood cell transfusion exposure",
+    "knowledge card": "Type: treatment exposure/history variable. Baseline red blood cell transfusion exposure refers to whether a patient had already received red blood cell transfusion at baseline, before the current study period, intervention, or clinical change. A red blood cell transfusion is the administration of donor red blood cells to treat or prevent complications of anemia or blood loss. In clinical and research use, this baseline variable helps describe prior treatment exposure and provides a reference for later outcomes."
+  },
+  {
+    "term": "baseline diagnosis of end-stage renal disease",
+    "knowledge card": "Type: diagnosis/history finding. Baseline diagnosis of end-stage renal disease refers to end-stage renal disease that is already present at baseline, before the current treatment, study period, or clinical change. End-stage renal disease is the most advanced stage of kidney failure, in which the kidneys can no longer adequately support the body’s needs and renal replacement therapy such as dialysis or transplantation is typically required. In clinical use, 'baseline' indicates a pre-existing diagnosis used as a reference for later assessment."
+  },
+  {
+    "term": "diagnosis of type 1 myocardial infarction",
+    "knowledge card": "Type: diagnostic finding. Diagnosis of type 1 myocardial infarction refers to the clinical determination of whether type 1 myocardial infarction is present or excluded. Type 1 myocardial infarction is the classic heart attack caused by a primary coronary event such as plaque rupture or erosion with thrombus formation, leading to reduced blood flow and myocardial injury. In clinical use, this term indicates diagnostic assessment of this specific MI subtype."
+  },
+  {
+    "term": "baseline cardiopulmonary bypass duration",
+    "knowledge card": "Type: procedural time variable. Baseline cardiopulmonary bypass duration refers to the amount of time a patient spends on cardiopulmonary bypass as a baseline procedural characteristic. Cardiopulmonary bypass is a technique in which a machine temporarily takes over the function of the heart and lungs during cardiac surgery. This duration is usually measured in minutes and is used clinically and in research as an indicator of procedural complexity and potential risk."
+  },
+  {
+    "term": "euroscore",
+    "knowledge card": "Type: clinical risk score. EuroSCORE stands for European System for Cardiac Operative Risk Evaluation. It is a scoring system used to estimate the risk of death after cardiac surgery based on preoperative patient and procedural factors. In clinical practice, it helps assess operative risk and support decision-making before heart surgery."
+  },
+  {
+    "term": "intra-aortic balloon pump",
+    "knowledge card": "Type: medical device/circulatory support device. An intra-aortic balloon pump is a mechanical assist device consisting of an inflatable balloon placed in the aorta and a control system synchronized with the cardiac cycle. It improves myocardial oxygen perfusion and helps increase cardiac output by reducing afterload and supporting coronary blood flow. It is used in life-threatening cardiac emergencies and severe cardiac failure as temporary circulatory support."
+  },
+  {
+    "term": "baseline heart transplantation",
+    "knowledge card": "Type: procedure/history finding. Baseline heart transplantation refers to a heart transplant that is already part of the patient’s baseline status or prior medical history before the current study, treatment, or clinical event. Heart transplantation is the surgical replacement of a diseased heart with a donor heart. In clinical use, 'baseline' indicates a pre-existing transplant history that serves as an important reference for risk assessment and outcome interpretation."
+  },
+  {
+    "term": "baseline palliative treatment exposure",
+    "knowledge card": "Type: treatment exposure/history variable. Baseline palliative treatment exposure refers to whether a patient had already received palliative treatment at baseline, before the current study period, intervention, or clinical change. Palliative treatment is care aimed at relieving symptoms, reducing suffering, and improving quality of life in people with serious illness, rather than curing the underlying disease. In clinical and research settings, this variable helps describe prior supportive care exposure and provides context for later outcomes."
+  },
+  {
+    "term": "diagnosis of HF",
+    "knowledge card": "Type: diagnosis/disease. Diagnosis of HF refers to the identification of heart failure, a clinical syndrome in which the heart cannot pump enough blood to meet the body’s needs or can do so only at elevated filling pressures. Heart failure typically causes symptoms such as shortness of breath, fatigue, and fluid retention. In clinical use, this diagnosis indicates significant cardiac dysfunction requiring evaluation and management."
+  },
+  {
+    "term": "diagnosis of chronic obstructive pulmonary disease or diagnosis of asthma",
+    "knowledge card": "Type: disease/diagnostic category. Based on the provided medical reference, this term corresponds to a disorder with features of both asthma and chronic obstructive pulmonary disease (COPD), often called asthma-COPD overlap. It is characterized by persistent airflow limitation together with clinical features usually associated with both asthma and COPD. In clinical use, the term indicates overlapping obstructive airway disease rather than a purely isolated diagnosis of only one condition."
+  },
+  {
+    "term": "baseline diagnosis of anemia",
+    "knowledge card": "Type: diagnosis/history finding. Baseline diagnosis of anemia refers to anemia that is already present at baseline, before the current treatment, study period, or clinical change. Anemia is a condition in which the blood has a reduced number of red blood cells or a decreased hemoglobin concentration, leading to reduced oxygen-carrying capacity. In clinical use, 'baseline' indicates a pre-existing diagnosis used as a reference for later comparison and management."
+  },
+  {
+    "term": "arrhythmia",
+    "knowledge card": "Type: disease/disorder. Arrhythmia is an abnormal heart rhythm, meaning any cardiac rhythm other than normal sinus rhythm. It may involve abnormalities in heart rate, regularity, or the sequence of electrical activation, and can be too fast, too slow, regular, or irregular. Arrhythmias result from disturbances in impulse formation, conduction, or both."
+  },
+  {
+    "term": "baseline creatinine",
+    "knowledge card": "Type: laboratory value/finding. Baseline creatinine refers to a patient’s creatinine level at baseline, before a treatment, procedure, or change in clinical condition. Creatinine is a waste product from muscle metabolism and is commonly measured in blood as an indicator of kidney function. In clinical use, the baseline creatinine value serves as a reference point for detecting changes in renal function, including acute kidney injury."
+  },
+  {
+    "term": "baseline ventricular assist device insertion surgery",
+    "knowledge card": "Type: procedure/history finding. Baseline ventricular assist device insertion surgery refers to prior surgical placement of a ventricular assist device that is already part of the patient’s baseline status before the current study, treatment, or clinical event. A ventricular assist device is a mechanical pump that helps the heart circulate blood in patients with severe heart failure. In clinical use, 'baseline' indicates a pre-existing device implantation history that is important for risk assessment and outcome interpretation."
+  },
+  {
+    "term": "baseline anticoagulant or antiplatelet count",
+    "knowledge card": "Type: medication exposure/count variable. Baseline anticoagulant or antiplatelet count refers to the number of anticoagulant and/or antiplatelet medications a patient is taking at baseline, before the current treatment, study period, or clinical change. Anticoagulants reduce blood clot formation by interfering with the coagulation cascade, while antiplatelet drugs reduce platelet aggregation. In clinical and research use, this baseline count helps describe bleeding and thrombotic risk as well as prior treatment intensity."
+  },
+  {
+    "term": "baseline patient characteristic",
+    "knowledge card": "Type: clinical/demographic variable. Baseline patient characteristic refers to any attribute of a patient measured or recorded at baseline, before treatment, follow-up, or a clinical change. This can include demographic factors, medical history, laboratory values, disease status, or other relevant clinical features. In research and clinical documentation, baseline characteristics are used to describe the starting condition of patients and to support comparison of outcomes over time."
+  },
+  {
+    "term": "baseline SpO2",
+    "knowledge card": "Type: physiologic measurement/finding. Baseline SpO2 refers to a patient’s oxygen saturation level at baseline, before treatment, intervention, or a change in clinical status. SpO2 is the peripheral capillary oxygen saturation, usually measured noninvasively by pulse oximetry, and reflects the percentage of hemoglobin saturated with oxygen. In clinical use, the baseline value serves as a reference for assessing oxygenation and detecting deterioration or response to therapy."
+  },
+  {
+    "term": "history of stroke or transient ischemic attack",
+    "knowledge card": "Type: medical history finding. History of stroke or transient ischemic attack refers to a documented prior occurrence of either stroke or TIA in a patient. A stroke is brain injury caused by interruption of blood flow or bleeding in the brain, while a transient ischemic attack is a temporary episode of neurologic dysfunction caused by brief cerebral ischemia without lasting infarction. In clinical use, this history is important because it indicates increased future cerebrovascular and cardiovascular risk."
+  },
+  {
+    "term": "baseline ICU length of stay",
+    "knowledge card": "Type: healthcare utilization measure. Baseline ICU length of stay refers to the duration of a patient’s stay in the intensive care unit as a baseline clinical or utilization characteristic. It is usually measured in hours or days and reflects the amount of time the patient required intensive monitoring and critical care. In research and clinical reporting, this measure is used to describe illness severity, resource use, and the starting status for later comparisons."
+  },
+  {
+    "term": "diagnosis of peripheral vascular disease",
+    "knowledge card": "Type: diagnosis/disease. Diagnosis of peripheral vascular disease refers to the identification of a disorder affecting blood flow through arteries or veins outside the heart. It includes vascular conditions involving the peripheral circulation and may impair blood supply to the limbs or other tissues. In clinical use, this diagnosis indicates disease of the extracardiac blood vessels that may require monitoring and treatment."
+  },
+  {
+    "term": "baseline brain death or imminent death",
+    "knowledge card": "Type: critical clinical status/history finding. Baseline brain death or imminent death refers to brain death or a state of expected near-term death that is already present at baseline, before the current intervention, study period, or clinical change. Brain death is the irreversible loss of all brain function, while imminent death indicates a patient is expected to die soon because of overwhelming illness or injury. In clinical use, 'baseline' marks this as a pre-existing status used for eligibility assessment, prognosis, or outcome interpretation."
+  },
+  {
+    "term": "adverse event",
+    "knowledge card": "Type: clinical safety event/pathologic function. An adverse event is any unfavorable or unintended disease, sign, symptom, or abnormal laboratory finding that occurs in temporal association with a medical treatment or procedure. It may or may not be caused by the treatment itself. In clinical care and research, adverse events are tracked to monitor patient safety and evaluate possible harms related to interventions."
+  },
+  {
+    "term": "baseline liberal red blood cell transfusion exposure",
+    "knowledge card": "Type: treatment exposure/history variable. Baseline liberal red blood cell transfusion exposure refers to prior exposure at baseline to a liberal red blood cell transfusion strategy, before the current study period, intervention, or clinical change. A liberal transfusion strategy generally means transfusing red blood cells at a higher hemoglobin threshold or more readily than a restrictive strategy. In clinical and research use, this variable describes pre-existing transfusion management exposure and provides context for later outcomes."
+  },
+  {
+    "term": "baseline coronary artery bypass graft surgery",
+    "knowledge card": "Type: procedure/history finding. Baseline coronary artery bypass graft surgery refers to prior coronary artery bypass grafting that is already part of the patient’s baseline status before the current study, treatment, or clinical event. Coronary artery bypass graft surgery is an operation that restores blood flow to the heart by using grafted vessels to bypass blocked or narrowed coronary arteries. In clinical use, 'baseline' indicates a pre-existing surgical history that is important for risk assessment and outcome interpretation."
+  },
+  {
+    "term": "baseline diagnosis of type 2 myocardial infarction",
+    "knowledge card": "Type: diagnosis/history finding. Baseline diagnosis of type 2 myocardial infarction refers to type 2 myocardial infarction that is already present at baseline, before the current intervention, study period, or clinical change. Type 2 myocardial infarction is myocardial injury with ischemia caused by an imbalance between oxygen supply and demand rather than a primary coronary plaque rupture. In clinical use, 'baseline' indicates a pre-existing diagnosis that serves as a reference for later assessment and outcomes."
+  },
+  {
+    "term": "baseline symptom-to-hospitalisation duration",
+    "knowledge card": "Type: clinical timeline variable. Baseline symptom-to-hospitalisation duration refers to the amount of time between the onset of a patient’s symptoms and their hospital admission, recorded at baseline. It is usually measured in hours or days and helps describe how long the patient was symptomatic before receiving inpatient care. In clinical and research settings, this variable is used to assess disease course, delays in presentation, and potential impact on outcomes."
+  },
+  {
+    "term": "baseline Sequential Organ Failure Assessment score",
+    "knowledge card": "Type: clinical severity score. Baseline Sequential Organ Failure Assessment (SOFA) score refers to the patient’s SOFA score measured at baseline, before treatment, follow-up, or a major clinical change. The SOFA score is used to assess the degree of dysfunction across multiple organ systems in critically ill patients. In clinical and research use, the baseline score provides a reference for illness severity and for tracking progression or response over time."
+  },
+  {
+    "term": "SOFA score",
+    "knowledge card": "Type: clinical severity score/finding. The SOFA score, or Sequential Organ Failure Assessment score, is a clinical scoring system used to evaluate the degree of dysfunction or failure across six organ systems: respiratory, cardiovascular, hepatic, coagulation, renal, and neurologic. It is commonly used in critically ill patients to assess illness severity and track changes over time."
+  },
+  {
+    "term": "central venous oxygen saturation",
+    "knowledge card": "Type: physiologic measurement/clinical attribute. Central venous oxygen saturation is the percentage of hemoglobin saturated with oxygen in blood from the central venous circulation, usually measured from a central venous catheter. It reflects the balance between oxygen delivery and tissue oxygen consumption. In clinical practice, it is used to help assess perfusion, circulatory status, and the adequacy of resuscitation in critically ill patients."
+  },
+  {
+    "term": "heart failure",
+    "knowledge card": "Type: disease/disorder. Heart failure is a condition in which the heart cannot pump blood well enough to meet the body’s metabolic needs, or can do so only at elevated filling pressures. It may be acute or chronic and can result from structural or functional heart problems such as ischemic heart disease, hypertension, or valve disease. Common consequences include shortness of breath, fluid retention, and reduced exercise tolerance."
+  },
+  {
+    "term": "baseline ventricular wall motion decrease",
+    "knowledge card": "Type: cardiac imaging finding. Baseline ventricular wall motion decrease refers to reduced movement of part of the ventricular wall that is already present at baseline, before the current event, treatment, or follow-up. Decreased ventricular wall motion is an abnormal finding on cardiac imaging, such as echocardiography, and may reflect prior myocardial injury, ischemia, or impaired ventricular function. In clinical use, 'baseline' indicates a pre-existing abnormality used as a reference for later comparison."
+  },
+  {
+    "term": "baseline coronary revascularization",
+    "knowledge card": "Type: procedure/history finding. Baseline coronary revascularization refers to coronary revascularization that is already part of the patient’s baseline status or prior medical history before the current study, treatment, or clinical event. Coronary revascularization is a procedure to restore or improve blood flow to the heart muscle, usually by percutaneous coronary intervention or coronary artery bypass graft surgery. In clinical use, 'baseline' indicates a pre-existing revascularization history used as a reference characteristic."
+  },
+  {
+    "term": "diagnosis of pulmonary disease",
+    "knowledge card": "Type: diagnosis/disease category. Diagnosis of pulmonary disease refers to the identification of a disorder affecting the lungs. Pulmonary disease is a broad category that includes conditions such as asthma, chronic obstructive pulmonary disease, infections, lung cancer, and other breathing disorders. In clinical use, this diagnosis indicates pathologic processes involving the lungs that may impair breathing and gas exchange."
+  },
+  {
+    "term": "baseline MI type",
+    "knowledge card": "Type: diagnostic classification variable. Baseline MI type refers to the category of myocardial infarction assigned at baseline, before follow-up or later clinical changes. Myocardial infarction (MI) is heart muscle injury caused by ischemia, and its type may be classified by mechanism, such as type 1 MI from acute coronary plaque rupture or type 2 MI from oxygen supply-demand imbalance. In clinical and research use, this baseline variable helps define the starting diagnosis and supports outcome comparison."
+  },
+  {
+    "term": "baseline euvolemia",
+    "knowledge card": "Type: clinical volume status finding. Baseline euvolemia refers to normal body fluid volume status present at baseline, before treatment, intervention, or a change in condition. Euvolemia means the patient has an appropriate circulating fluid volume, without evidence of fluid overload or dehydration. In clinical use, this baseline finding serves as a reference for assessing later changes in volume status."
+  },
+  {
+    "term": "prior myocardial infarction",
+    "knowledge card": "Type: medical history finding. Prior myocardial infarction refers to a documented history of a previous heart attack, typically supported by objective evidence such as positive biomarkers of myocardial necrosis. Myocardial infarction occurs when blood flow to part of the heart is blocked, causing injury or death of heart muscle. In clinical use, this history is important because it indicates established coronary disease and increased future cardiovascular risk."
+  }
+]

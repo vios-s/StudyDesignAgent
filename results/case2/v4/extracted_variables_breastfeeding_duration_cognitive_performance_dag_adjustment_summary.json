@@ -1,0 +1,102 @@
+{
+  "adjustment_set": [
+    "baseline occupation",
+    "gestational age at birth",
+    "baseline paternal education",
+    "baseline residence",
+    "parental marital status",
+    "sex",
+    "birth order",
+    "baseline household income",
+    "baseline social class",
+    "small for gestational age",
+    "baseline birth anthropometry",
+    "baseline maternal education",
+    "ethnicity",
+    "baseline parental age"
+  ],
+  "eligibility_variables": [
+    "gestational age at birth",
+    "baseline age"
+  ],
+  "hidden_variables": [
+    "diagnosis of pre-eclampsia",
+    "maternal gestational weight gain"
+  ],
+  "assumptions": [
+    {
+      "variable": "diagnosis of intrauterine growth restriction",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'diagnosis of intrauterine growth restriction' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'diagnosis of intrauterine growth restriction' is negligible."
+    }
+  ],
+  "refinement_log": [
+    {
+      "variable": "diagnosis of pre-eclampsia",
+      "action": "hidden",
+      "new_adjustment_set": [
+        "baseline occupation",
+        "gestational age at birth",
+        "maternal gestational weight gain",
+        "baseline paternal education",
+        "baseline residence",
+        "parental marital status",
+        "sex",
+        "birth order",
+        "baseline household income",
+        "baseline social class",
+        "small for gestational age",
+        "diagnosis of intrauterine growth restriction",
+        "baseline maternal education",
+        "ethnicity",
+        "baseline parental age"
+      ]
+    },
+    {
+      "variable": "maternal gestational weight gain",
+      "action": "hidden",
+      "new_adjustment_set": [
+        "baseline occupation",
+        "gestational age at birth",
+        "baseline paternal education",
+        "baseline residence",
+        "parental marital status",
+        "sex",
+        "birth order",
+        "baseline household income",
+        "baseline social class",
+        "small for gestational age",
+        "baseline birth anthropometry",
+        "diagnosis of intrauterine growth restriction",
+        "baseline maternal education",
+        "ethnicity",
+        "baseline parental age"
+      ]
+    },
+    {
+      "variable": "diagnosis of intrauterine growth restriction",
+      "action": "assumed_not_found"
+    }
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "baseline social class": "derivable",
+    "baseline occupation": "direct_match",
+    "small for gestational age": "derivable",
+    "gestational age at birth": "direct_match",
+    "baseline paternal education": "direct_match",
+    "baseline residence": "derivable",
+    "parental marital status": "derivable",
+    "baseline maternal education": "direct_match",
+    "sex": "direct_match",
+    "diagnosis of pre-eclampsia": "not_found",
+    "birth order": "derivable",
+    "ethnicity": "direct_match",
+    "baseline parental age": "direct_match",
+    "baseline household income": "direct_match",
+    "baseline age": "direct_match",
+    "maternal gestational weight gain": "not_found",
+    "diagnosis of intrauterine growth restriction": "not_found",
+    "baseline birth anthropometry": "direct_match"
+  }
+}

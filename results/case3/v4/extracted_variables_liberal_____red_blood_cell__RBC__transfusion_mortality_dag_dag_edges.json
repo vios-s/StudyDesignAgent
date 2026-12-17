@@ -1,0 +1,142 @@
+[
+  {
+    "from": "sex",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Sex affects mortality through differences in cardiovascular biology and complication patterns.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Sex can influence transfusion decisions through differences in body size, circulating blood volume, and observed haemoglobin values.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "liberal red blood cell transfusion exposure",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "A liberal transfusion strategy may change survival by altering oxygen delivery and exposure to transfusion-related complications.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Ethnicity can affect mortality through differences in access to care, treatment, and background risk.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Ethnicity can influence treatment through differences in access, communication, and clinician decision-making patterns.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of pre-existing disease",
+    "to": "baseline ventricular function",
+    "score": 1.0,
+    "reason": "Pre-existing cardiovascular and systemic disease can impair myocardial function.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline haemoglobin",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Lower baseline haemoglobin can worsen prognosis through reduced oxygen-carrying capacity and may reflect anemia or bleeding severity.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline haemoglobin",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Baseline haemoglobin is the direct clinical indication used to decide whether transfusion is given under a liberal threshold.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline cardiac procedure type",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Procedure type determines operative complexity and complication profile, which directly influence risk of death.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline cardiac procedure type",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Different cardiac procedures carry different expected blood loss and ischemic risk, which can influence transfusion thresholds.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Older age increases mortality risk through lower physiologic reserve and greater vulnerability to critical illness.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Older patients may be managed with higher transfusion thresholds because clinicians perceive less physiologic reserve and greater risk from anemia.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of pre-existing disease",
+    "score": 1.0,
+    "reason": "Older age gives more time for chronic diseases and comorbidities to develop before ICU admission.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of pre-existing disease",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Comorbidity increases vulnerability to complications and death during ICU care.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of pre-existing disease",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Greater comorbidity can make clinicians more likely to choose a liberal transfusion strategy because anemia is seen as less well tolerated.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline ventricular function",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Poor ventricular function reduces cardiac reserve and raises the risk of shock, hypoperfusion, and death.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline ventricular function",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Impaired ventricular function can prompt clinicians to transfuse at higher haemoglobin levels to preserve oxygen delivery.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "ethnicity",
+    "to": "diagnosis of pre-existing disease",
+    "score": 0.6,
+    "reason": "Differences in lifetime cardiovascular risk exposure and access to preventive care can change the burden of diagnosed chronic disease.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "sex",
+    "to": "baseline haemoglobin",
+    "score": 0.6,
+    "reason": "Sex affects baseline haemoglobin through physiological differences in erythropoiesis and blood volume.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of pre-existing disease",
+    "to": "baseline EQ-5D result",
+    "score": 0.6,
+    "reason": "Chronic comorbidity can reduce mobility, usual activities, and overall health status.",
+    "votes": "A→B:0, B→A:3, None:2"
+  }
+]

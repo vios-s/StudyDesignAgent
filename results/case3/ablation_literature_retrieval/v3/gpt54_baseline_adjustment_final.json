@@ -1,0 +1,328 @@
+[
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at or before ICU admission, measured before the transfusion strategy exposure period begins",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Age is a standard pre-exposure determinant of anemia tolerance, transfusion practice, and mortality, and is routinely recorded in DataLoch-linked hospital data.",
+    "supporting_papers": [
+      "9971864",
+      "23708168",
+      "26653625",
+      "37952133"
+    ]
+  },
+  {
+    "variable": "Sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient sex recorded before ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Sex influences baseline hemoglobin, cardiovascular risk, and transfusion patterns and is routinely available in Scottish routine care data.",
+    "supporting_papers": [
+      "33468068",
+      "39826701",
+      "39348705"
+    ]
+  },
+  {
+    "variable": "Hemoglobin at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Last hemoglobin measurement before or at ICU admission and before any post-ICU-admission RBC transfusion",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Baseline hemoglobin concentration"
+    ],
+    "rationale": "This is the key measured determinant of both liberal versus restrictive transfusion behavior and mortality risk; laboratory results are expected to be available in DataLoch or derivable from linked lab systems.",
+    "supporting_papers": [
+      "9971864",
+      "33468068",
+      "23708168",
+      "26653625",
+      "37952133",
+      "39348705",
+      "39485351"
+    ]
+  },
+  {
+    "variable": "ICU admission SOFA score",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Sequential Organ Failure Assessment score calculated from data at or near ICU admission and before the early-ICU transfusion strategy is implemented",
+    "children": [
+      "Respiratory function",
+      "Coagulation",
+      "Liver function",
+      "Cardiovascular support",
+      "Neurologic status",
+      "Renal function"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Acute severity of illness at ICU admission"
+    ],
+    "rationale": "A summary severity measure is needed to block confounding by indication. DataLoch is likely to contain enough observations, labs, and support variables to derive SOFA for many ICU stays.",
+    "supporting_papers": [
+      "9971864",
+      "20940381",
+      "26653625"
+    ]
+  },
+  {
+    "variable": "Cardiovascular ICU admission diagnosis category",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Primary cardiovascular condition at ICU admission, such as acute coronary syndrome, heart failure, cardiogenic shock, arrhythmia, valvular disease, or other cardiovascular diagnosis, defined before exposure",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Cardiovascular disease subtype at ICU admission",
+      "Cardiovascular disease diagnosis"
+    ],
+    "rationale": "This both defines the target population and controls confounding because transfusion thresholds and mortality differ across cardiovascular presentations. It should be derivable from diagnosis and admission coding.",
+    "supporting_papers": [
+      "23708168",
+      "26653625",
+      "37952133",
+      "33497698",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "History of heart failure",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Documented heart failure before the index ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Pre-existing heart failure affects clinicians' willingness to transfuse and baseline mortality risk. It should be derivable from prior hospital diagnoses/problem lists.",
+    "supporting_papers": [
+      "20940381",
+      "40135329",
+      "37952133"
+    ]
+  },
+  {
+    "variable": "History of myocardial infarction",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Documented myocardial infarction before the index ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Prior MI marks underlying ischemic burden and may influence transfusion decisions and mortality. It is usually derivable from linked historical diagnoses.",
+    "supporting_papers": [
+      "23708168",
+      "20940381",
+      "37952133",
+      "39826701"
+    ]
+  },
+  {
+    "variable": "Estimated glomerular filtration rate at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Kidney function estimated from creatinine measured before or at ICU admission and before post-admission transfusion",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Chronic kidney disease severity"
+    ],
+    "rationale": "Renal dysfunction is a strong determinant of chronic anemia, transfusion practice, and mortality. Admission eGFR is a practical available proxy that captures much of the same backdoor path.",
+    "supporting_papers": [
+      "26653625",
+      "39826701",
+      "37952133",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Chronic kidney disease history",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Documented chronic kidney disease before the index ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Chronic kidney disease severity"
+    ],
+    "rationale": "Historical CKD complements admission eGFR by distinguishing chronic renal disease from acute changes and is likely derivable from prior coded diagnoses.",
+    "supporting_papers": [
+      "26653625",
+      "39826701",
+      "37952133",
+      "40232395"
+    ]
+  },
+  {
+    "variable": "Diabetes mellitus",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Diabetes diagnosed before ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Diabetes is a common cardiovascular comorbidity associated with illness severity and outcomes and may influence treatment choices; it is usually derivable from prior diagnoses and prescribing.",
+    "supporting_papers": [
+      "33468068",
+      "23708168",
+      "20940381",
+      "26653625",
+      "39826701",
+      "37952133"
+    ]
+  },
+  {
+    "variable": "Hypertension",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Hypertension diagnosed before ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Hypertension is a marker of cardiovascular disease profile and baseline risk and is commonly derivable from prior coded records.",
+    "supporting_papers": [
+      "33468068",
+      "20940381",
+      "26653625",
+      "39826701",
+      "37952133"
+    ]
+  },
+  {
+    "variable": "Prior percutaneous coronary intervention",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any PCI before the index ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior coronary revascularization"
+    ],
+    "rationale": "Prior coronary intervention captures established coronary disease severity and prior revascularization history; procedure history is often derivable from linked records.",
+    "supporting_papers": [
+      "23708168",
+      "39826701",
+      "37952133"
+    ]
+  },
+  {
+    "variable": "Prior coronary artery bypass graft surgery",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any CABG before the index ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior coronary revascularization"
+    ],
+    "rationale": "Prior CABG is another distinct marker of coronary disease burden and prior revascularization that may affect transfusion decisions and prognosis.",
+    "supporting_papers": [
+      "23708168",
+      "39826701",
+      "37952133"
+    ]
+  },
+  {
+    "variable": "Active bleeding at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Evidence of ongoing bleeding before or at ICU admission and before early-ICU transfusion decisions",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Active bleeding strongly drives transfusion intensity and mortality. It may be derivable from diagnosis/procedure codes, clinical documentation, or blood loss-related interventions around ICU admission.",
+    "supporting_papers": [
+      "23708168",
+      "37952133",
+      "39348705",
+      "39485351"
+    ]
+  },
+  {
+    "variable": "RBC transfusion before ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any red blood cell transfusion administered before ICU admission or before the start of the early-ICU exposure window",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Prior transfusion indicates preceding anemia or bleeding severity and affects subsequent transfusion strategy and mortality risk; transfusion events are typically recorded in hospital systems.",
+    "supporting_papers": [
+      "40159118",
+      "39826701",
+      "39485351"
+    ]
+  },
+  {
+    "variable": "Invasive mechanical ventilation at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mechanical ventilation already in use before the early-ICU transfusion strategy is applied",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Ventilation status is a strong marker of acute severity and is usually recorded in ICU systems linked into DataLoch.",
+    "supporting_papers": [
+      "9971864",
+      "40159118",
+      "39485351"
+    ]
+  },
+  {
+    "variable": "Treatment in Scotland",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the index ICU care occurred in a Scottish hospital",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Scotland residence or treatment location in Scotland"
+    ],
+    "rationale": "The research question targets patients in Scotland; hospital location is available from provider identifiers in DataLoch-linked data.",
+    "supporting_papers": []
+  }
+]

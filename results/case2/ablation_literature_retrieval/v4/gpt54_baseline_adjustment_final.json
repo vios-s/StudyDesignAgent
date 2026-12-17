@@ -1,0 +1,205 @@
+[
+  {
+    "variable": "Country of residence",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Country in which the youth resides at the time of CFPS sampling",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "CFPS is a China household survey; all participants are in China, so this selection characteristic is recorded implicitly by study membership and can be represented as country.",
+    "supporting_papers": [
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Youth age",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Age of the child or youth at cognitive assessment",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Needed both to define youths and to account for strong age-patterning in cognitive test performance.",
+    "supporting_papers": [
+      "19946010",
+      "31831094",
+      "25749651",
+      "40531703",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Biological sex of the child or youth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Sex can influence breastfeeding patterns and cognitive test performance.",
+    "supporting_papers": [
+      "19946010",
+      "19653092",
+      "25749651",
+      "29677187",
+      "29794831"
+    ]
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's highest educational attainment completed before the child's birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "A core family-background confounder associated with breastfeeding decisions and offspring cognitive environment.",
+    "supporting_papers": [
+      "19946010",
+      "19653092",
+      "40531703",
+      "23977075",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Paternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Father's highest educational attainment completed before the child's birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Captures additional parental human capital and family background beyond maternal education.",
+    "supporting_papers": [
+      "19946010",
+      "40531703",
+      "23977075"
+    ]
+  },
+  {
+    "variable": "Household income per capita",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Household economic resources around the survey period, used as a proxy for family socioeconomic position",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Household socioeconomic status at or before birth"
+    ],
+    "rationale": "CFPS records detailed household economic measures. Although birth-time SES may not be directly available for all youths, household income is an available proxy for long-run family socioeconomic position that helps block the same backdoor paths through social advantage.",
+    "supporting_papers": [
+      "19946010",
+      "40531703",
+      "23977075",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Household asset-based wealth index",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Composite measure of household material assets and living conditions at the survey, used as a proxy for family socioeconomic position",
+    "children": [
+      "housing characteristics",
+      "durable assets",
+      "household facilities"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Household socioeconomic status at or before birth"
+    ],
+    "rationale": "A derivable wealth measure complements income and better captures persistent socioeconomic advantage relevant to breastfeeding and cognition.",
+    "supporting_papers": [
+      "19946010",
+      "40531703",
+      "23977075",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Maternal age at childbirth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's age when the child was born",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Can be derived from mother and child ages or birth years in CFPS and is a standard pre-exposure determinant of breastfeeding and child development.",
+    "supporting_papers": [
+      "19946010",
+      "40531703",
+      "23977075"
+    ]
+  },
+  {
+    "variable": "Parity",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of children the mother had before the index child was born",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Birth order/family size structure can shape breastfeeding duration and cognitive resources available to the child.",
+    "supporting_papers": [
+      "19946010",
+      "40531703",
+      "31831094"
+    ]
+  },
+  {
+    "variable": "Urban or rural hukou/residence at birth or early life",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Urban versus rural household registration or residence status for the child in early life",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "In China, urban-rural context strongly structures infant feeding practices and educational opportunity.",
+    "supporting_papers": [
+      "19946010",
+      "23977075",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Maternal vocabulary test score",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's measured cognitive ability from CFPS adult cognitive testing, assessed after the child's birth but representing pre-existing maternal cognitive ability",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Maternal cognitive ability"
+    ],
+    "rationale": "CFPS includes adult cognitive measures; maternal vocabulary is a practical proxy for maternal cognitive ability, a key confounder emphasized in the breastfeeding-cognition literature.",
+    "supporting_papers": [
+      "19653092",
+      "29100140"
+    ]
+  }
+]

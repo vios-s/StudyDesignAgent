@@ -1,0 +1,233 @@
+[
+  {
+    "variable": "age",
+    "design_roles": [
+      "confounder",
+      "selection"
+    ],
+    "knowledge_card": "Woman's age in years at initiation of prophylactic antibiotic use or matched cohort entry, measured before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Age affects likelihood of receiving prophylaxis and risk of resistant urinary isolates; adult age also defines the target population.",
+    "supporting_papers": [
+      "30037647",
+      "32347604",
+      "21788542",
+      "22782199",
+      "38950943",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "sex",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Recorded sex of the person, used to identify women in the source population",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "The research question targets women only; sex is routinely recorded in SAIL demographic data.",
+    "supporting_papers": [
+      "21788542",
+      "22782199",
+      "38950943",
+      "35264408",
+      "34115162"
+    ]
+  },
+  {
+    "variable": "recurrent urinary tract infection status",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the woman met the recurrent urinary tract infection definition before cohort entry",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "This defines the target population and can be derived in SAIL from primary care and hospital UTI codes plus timing rules, as shown in prior SAIL work.",
+    "supporting_papers": [
+      "38950943",
+      "35264408",
+      "34115162"
+    ]
+  },
+  {
+    "variable": "history of recurrent urinary tract infection frequency",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of acute symptomatic urinary tract infection episodes in the 12 months before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Underlying recurrence burden strongly drives prophylaxis prescribing and also predicts subsequent resistant isolates through prior infection and treatment burden.",
+    "supporting_papers": [
+      "30037647",
+      "21788542",
+      "22782199",
+      "38950943",
+      "23166796",
+      "35264408"
+    ]
+  },
+  {
+    "variable": "menopausal status proxy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Age-based proxy for menopausal status before initiation of prophylactic antibiotic use",
+    "children": [
+      "age"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "menopausal status"
+    ],
+    "rationale": "True menopausal status is not reliably recorded in SAIL; age is available and captures much of the same confounding pathway for prophylaxis choice and resistance risk.",
+    "supporting_papers": [
+      "22782199",
+      "35264408"
+    ]
+  },
+  {
+    "variable": "urinary tract structural abnormality",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded diagnosis of structural urinary tract abnormality before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Anatomical abnormalities increase recurrence severity and may influence both prophylaxis decisions and resistant infection risk; such diagnoses are typically captured in linked primary and secondary care records.",
+    "supporting_papers": [
+      "21788542",
+      "22782199",
+      "41184777"
+    ]
+  },
+  {
+    "variable": "lower urinary tract dysfunction",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded diagnosis of functional bladder dysfunction or neurogenic lower urinary tract dysfunction before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Bladder dysfunction affects infection risk, management intensity, and prophylaxis use; diagnostic codes should be available in SAIL records.",
+    "supporting_papers": [
+      "30037647",
+      "41184777",
+      "38860440"
+    ]
+  },
+  {
+    "variable": "catheter use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded use of intermittent self-catheterisation or indwelling urinary catheter before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Catheterisation is a major determinant of recurrent infection burden and prophylaxis prescribing and is associated with resistant organisms.",
+    "supporting_papers": [
+      "30037647",
+      "21788542",
+      "22782199",
+      "38860440"
+    ]
+  },
+  {
+    "variable": "diabetes mellitus",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded diagnosis of diabetes mellitus before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Diabetes increases infection risk and may influence prescribing and resistance risk; it is routinely coded in primary care data.",
+    "supporting_papers": [
+      "21788542",
+      "22782199"
+    ]
+  },
+  {
+    "variable": "chronic kidney disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded chronic kidney disease stage or impaired renal function before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Kidney dysfunction affects antibiotic choice and dosing and may correlate with recurrent infection severity and healthcare exposure.",
+    "supporting_papers": [
+      "30037647",
+      "38950943"
+    ]
+  },
+  {
+    "variable": "immunosuppression",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded immunosuppressive condition or immunosuppressive medication use before initiation of prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Immunosuppression can increase infection risk and influence clinicians toward prophylaxis and broader antibiotic exposure.",
+    "supporting_papers": [
+      "38950943",
+      "34115162"
+    ]
+  },
+  {
+    "variable": "recent non-prophylactic antibiotic use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any systemic antibiotic prescriptions in the 3 months before initiation of prophylactic antibiotic use, excluding the prophylaxis regimen itself",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Recent treatment antibiotics are a direct driver of resistance and also predict selection into prophylaxis; prescribing records in SAIL allow derivation.",
+    "supporting_papers": [
+      "21788542",
+      "22782199",
+      "23166796"
+    ]
+  },
+  {
+    "variable": "baseline urine culture resistance to the prophylactic antibiotic",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Resistance status of the most recent urinary isolate before initiation to the antibiotic subsequently used for prophylaxis",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Pre-existing resistance strongly influences which prophylactic antibiotic is chosen and predicts subsequent resistance outcomes; can be derived from linked WRRS microbiology and prescribing data when a pre-exposure culture exists.",
+    "supporting_papers": [
+      "38950943",
+      "22329638",
+      "20139213"
+    ]
+  }
+]

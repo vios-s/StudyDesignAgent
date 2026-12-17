@@ -1,0 +1,891 @@
+[
+  {
+    "from": "diagnosis of maternal pre-eclampsia",
+    "to": "gestational age at birth",
+    "score": 1.0,
+    "reason": "Pre-eclampsia often leads to medically indicated earlier delivery.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Sex can affect neurodevelopmental trajectories and test performance patterns.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "maternal ethnicity",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal ethnicity captures cultural, language, and social-context factors affecting child development.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Prematurity interrupts brain maturation and increases risk of later cognitive deficits.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Ethnicity affects cognitive performance through social stratification, language environment, and schooling context.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of maternal depression",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Prenatal maternal depression may affect fetal stress biology and postnatal caregiving quality.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Infant sex can influence parental feeding practices through cultural preference or perceived infant needs.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "maternal ethnicity",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Maternal cultural background influences infant-feeding beliefs and practices.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Prematurity can cause immature suck-swallow coordination and neonatal care needs that shorten breastfeeding duration.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Ethnic cultural norms can shape infant-feeding practices.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of maternal depression",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Depression can reduce breastfeeding initiation and persistence through low motivation and impaired bonding.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "breastfeeding duration",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Breastfeeding may support cognitive development through breast-milk nutrients and mother-infant interaction.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "birth weight for gestational age",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Fetal growth restriction relative to gestation reflects adverse intrauterine conditions that can affect brain development.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of maternal pre-pregnancy diabetes",
+    "to": "birth weight",
+    "score": 1.0,
+    "reason": "Maternal hyperglycemia can increase fetal insulin and somatic growth.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "birth weight",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Low birth weight or fetal growth restriction can directly impair brain development.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "birth weight",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Small or medically fragile infants may have feeding difficulties that alter breastfeeding duration.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "birth order",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Prior childrearing experience can change maternal confidence and feeding practices.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social class",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Social class affects educational opportunity and developmental stimulation.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social class",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Social class shapes infant-feeding norms, support, and constraints around breastfeeding.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of maternal depression",
+    "to": "baseline smoking during pregnancy",
+    "score": 1.0,
+    "reason": "Maternal depression may increase smoking during pregnancy as a coping behavior.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline smoking during pregnancy",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Prenatal tobacco exposure can impair fetal brain development.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline smoking during pregnancy",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Maternal smoking is associated with reduced milk production and earlier breastfeeding cessation.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline residence",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Residence shapes school quality, environmental exposures, and access to developmental resources.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline residence",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Urban-rural residence affects maternity support, cultural norms, and work patterns related to breastfeeding.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline paternal occupation",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Paternal occupation reflects socioeconomic position that shapes the child's learning environment.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline paternal occupation",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Paternal job conditions shape household resources and support for breastfeeding.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental marital status",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Family structure affects household stress, supervision, and consistency of developmental support.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental marital status",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Partner support and household stability can facilitate breastfeeding continuation.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Parental education improves the home learning environment and educational support.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "More educated parents are more likely to know breastfeeding benefits and sustain breastfeeding longer.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "baseline social class",
+    "score": 1.0,
+    "reason": "Educational attainment is a major determinant of socioeconomic position.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "baseline paternal occupation",
+    "score": 1.0,
+    "reason": "Education helps qualify fathers for higher-status occupations.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "baseline parental marital status",
+    "score": 1.0,
+    "reason": "Education influences partnership formation and marital stability through social and economic pathways.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Parental age can influence reproductive biology and parenting context relevant to cognition.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Older parents may have more parenting experience and stability that support breastfeeding.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "birth order",
+    "score": 1.0,
+    "reason": "Older parents have had more time to have previous children.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "baseline parental marital status",
+    "score": 1.0,
+    "reason": "Age influences the likelihood of marriage or a stable partnership.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "birth order",
+    "to": "baseline number of older sibling",
+    "score": 1.0,
+    "reason": "Later birth order directly implies more older siblings.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline maternal passive smoking",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Prenatal secondhand smoke exposure can impair fetal neurodevelopment.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal passive smoking",
+    "to": "birth weight",
+    "score": 1.0,
+    "reason": "Secondhand smoke exposure reduces fetal oxygen delivery and growth.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal height",
+    "to": "birth weight",
+    "score": 1.0,
+    "reason": "Taller maternal stature is associated with greater fetal growth capacity and higher birth weight.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal folic acid intake",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Folate supports fetal neural tube and brain development.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal folic acid intake",
+    "to": "birth weight",
+    "score": 1.0,
+    "reason": "Adequate folate supports placental and fetal growth.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal employment status",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal employment can affect childcare time, supervision, and household resources relevant to cognition.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal employment status",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Return to work and workplace constraints can shorten breastfeeding duration.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "baseline maternal employment status",
+    "score": 1.0,
+    "reason": "Higher education tends to improve mothers' labor-market opportunities and participation.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "baseline maternal employment status",
+    "score": 1.0,
+    "reason": "Age affects labor-force attachment and employment stability.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline maternal IQ",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal cognitive ability contributes both genetic endowment and cognitively stimulating parenting.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal IQ",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Higher maternal cognitive ability may improve uptake of breastfeeding knowledge and persistence.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal BMI",
+    "to": "maternal gestational weight gain",
+    "score": 1.0,
+    "reason": "Prepregnancy body size influences pregnancy weight-gain trajectory.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal BMI",
+    "to": "diagnosis of maternal pre-pregnancy diabetes",
+    "score": 1.0,
+    "reason": "Higher adiposity increases insulin resistance and the risk of pre-pregnancy diabetes.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal BMI",
+    "to": "birth weight",
+    "score": 1.0,
+    "reason": "Maternal adiposity alters nutrient supply and fetal growth.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household income",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Household income improves nutrition, schooling, and access to cognitively stimulating resources.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household income",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Household resources affect the time, support, and conditions needed to continue breastfeeding.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline paternal occupation",
+    "to": "baseline household income",
+    "score": 1.0,
+    "reason": "Fathers' occupations contribute directly to household earnings.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "baseline household income",
+    "score": 1.0,
+    "reason": "Higher parental schooling tends to increase earning potential and access to better-paid work.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline household head occupation",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Household head occupation reflects household socioeconomic conditions that shape child learning opportunities.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household head occupation",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Occupation-based socioeconomic position affects household conditions for sustained breastfeeding.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "baseline household head occupation",
+    "score": 1.0,
+    "reason": "Education affects access to skilled and higher-rank occupations for the household head.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline household head occupation",
+    "to": "baseline household income",
+    "score": 1.0,
+    "reason": "The household head's occupation is a direct source of household earnings.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "mode of delivery",
+    "to": "Apgar score",
+    "score": 1.0,
+    "reason": "Difficult or emergency delivery can affect immediate neonatal adaptation.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of fetal distress",
+    "to": "mode of delivery",
+    "score": 0.8,
+    "reason": "Non-reassuring fetal status often prompts operative or cesarean delivery.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "mode of delivery",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Cesarean or complicated delivery can delay skin-to-skin contact and breastfeeding establishment.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of maternal pre-pregnancy diabetes",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Maternal metabolic disease and related perinatal complications can hinder lactation and continuation.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of maternal pre-eclampsia",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Maternal illness and preterm or complicated delivery can disrupt breastfeeding establishment.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of maternal pre-eclampsia",
+    "to": "birth weight for gestational age",
+    "score": 0.8,
+    "reason": "Placental insufficiency in pre-eclampsia restricts fetal growth relative to gestational age.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "maternal gestational weight gain",
+    "to": "birth weight",
+    "score": 0.8,
+    "reason": "Greater pregnancy weight gain can increase fetal nutrient supply and growth.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "birth weight",
+    "score": 0.8,
+    "reason": "Longer gestation allows more time for fetal growth.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of maternal pre-eclampsia",
+    "to": "birth weight",
+    "score": 0.8,
+    "reason": "Placental insufficiency in pre-eclampsia can restrict fetal growth.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "birth order",
+    "to": "cognitive performance",
+    "score": 0.8,
+    "reason": "Birth order may affect parental time and cognitive stimulation.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "birth head circumference",
+    "to": "cognitive performance",
+    "score": 0.8,
+    "reason": "Neonatal head size reflects prenatal brain growth.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline smoking during pregnancy",
+    "to": "birth weight",
+    "score": 0.8,
+    "reason": "Smoking reduces placental blood flow and oxygen delivery, impairing fetal growth.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "maternal gestational weight gain",
+    "score": 0.8,
+    "reason": "Maternal age influences metabolic physiology and pregnancy weight-gain patterns.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "diagnosis of maternal pre-pregnancy diabetes",
+    "score": 0.8,
+    "reason": "Older maternal age is associated with a higher prevalence of pre-existing diabetes.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "diagnosis of maternal pre-eclampsia",
+    "score": 0.8,
+    "reason": "Advanced maternal age increases the risk of hypertensive disorders in pregnancy.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline number of older sibling",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Having more prior children gives mothers prior breastfeeding experience that can affect duration.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline number of older sibling",
+    "to": "baseline number of children",
+    "score": 0.8,
+    "reason": "Having more older siblings necessarily implies a larger total number of children in the family.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline maternal mid-upper arm circumference",
+    "to": "birth weight",
+    "score": 0.8,
+    "reason": "Better maternal nutritional reserves support fetal growth.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline maternal height",
+    "to": "birth length",
+    "score": 0.8,
+    "reason": "Maternal stature contributes to fetal linear growth potential.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline maternal height",
+    "to": "birth head circumference",
+    "score": 0.8,
+    "reason": "Maternal body size is associated with fetal skeletal and head growth.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "baseline maternal folic acid intake",
+    "score": 0.8,
+    "reason": "Older mothers may be more likely to plan pregnancy and use supplements.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline maternal BMI",
+    "to": "diagnosis of maternal pre-eclampsia",
+    "score": 0.8,
+    "reason": "Maternal adiposity promotes pathways that increase the risk of pre-eclampsia.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline maternal BMI",
+    "to": "cognitive performance",
+    "score": 0.8,
+    "reason": "Maternal metabolic and inflammatory exposures may affect fetal neurodevelopment.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline maternal BMI",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Maternal obesity can delay lactogenesis and make breastfeeding harder to sustain.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "baseline household income",
+    "score": 0.8,
+    "reason": "Older parents often have higher earnings because of greater work experience.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline household income",
+    "to": "baseline maternal employment status",
+    "score": 0.8,
+    "reason": "Household finances affect whether mothers need or choose paid employment.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "Apgar score",
+    "score": 0.8,
+    "reason": "Prematurity can impair physiologic adaptation at birth and lower Apgar scores.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "mode of delivery",
+    "score": 0.6,
+    "reason": "Delivery method varies with gestational age because of preterm labor and obstetric indications.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of maternal pre-pregnancy diabetes",
+    "to": "mode of delivery",
+    "score": 0.6,
+    "reason": "Diabetic pregnancy increases cesarean delivery through macrosomia and obstetric risk.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of maternal pre-pregnancy diabetes",
+    "to": "gestational age at birth",
+    "score": 0.6,
+    "reason": "Maternal diabetes increases the likelihood of indicated early delivery.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of maternal pre-eclampsia",
+    "to": "mode of delivery",
+    "score": 0.6,
+    "reason": "Maternal or fetal compromise from pre-eclampsia increases the likelihood of cesarean delivery.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of maternal pre-eclampsia",
+    "to": "diagnosis of fetal distress",
+    "score": 0.6,
+    "reason": "Placental insufficiency in pre-eclampsia increases the risk of fetal hypoxia and distress.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of maternal pre-pregnancy diabetes",
+    "to": "cognitive performance",
+    "score": 0.6,
+    "reason": "Maternal hyperglycemia can alter fetal brain development through oxidative and metabolic stress.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of fetal distress",
+    "to": "cognitive performance",
+    "score": 0.6,
+    "reason": "Intrapartum hypoxia can injure the developing brain.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of maternal pre-pregnancy diabetes",
+    "to": "birth weight for gestational age",
+    "score": 0.6,
+    "reason": "Maternal diabetes promotes excessive fetal growth for gestational age.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "birth length",
+    "score": 0.6,
+    "reason": "Longer gestation permits greater linear fetal growth.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "birth head circumference",
+    "score": 0.6,
+    "reason": "Longer gestation permits continued brain and skull growth.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline smoking during pregnancy",
+    "to": "birth weight for gestational age",
+    "score": 0.6,
+    "reason": "Prenatal tobacco exposure can cause fetal growth restriction relative to gestation.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "maternal ethnicity",
+    "to": "baseline residence",
+    "score": 0.6,
+    "reason": "Maternal ethnic groups may be geographically concentrated because of migration patterns and segregation.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline residence",
+    "score": 0.6,
+    "reason": "Ethnic groups may be geographically concentrated because of migration history and housing access.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline social class",
+    "to": "baseline residence",
+    "score": 0.6,
+    "reason": "Social position influences neighborhood and urban-rural placement.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "maternal ethnicity",
+    "to": "baseline parental education",
+    "score": 0.6,
+    "reason": "Maternal ethnic background can shape educational opportunity.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline parental education",
+    "score": 0.6,
+    "reason": "Ethnic stratification can affect access to schooling.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "baseline smoking during pregnancy",
+    "score": 0.6,
+    "reason": "Greater education is associated with better health knowledge and lower smoking during pregnancy.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "baseline residence",
+    "score": 0.6,
+    "reason": "Education affects the ability to live in urban or otherwise better-resourced areas.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "diagnosis of maternal depression",
+    "score": 0.6,
+    "reason": "Parental age can influence depression risk through life-stage and psychosocial pathways.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline number of older sibling",
+    "to": "cognitive performance",
+    "score": 0.6,
+    "reason": "More older siblings can alter resource dilution and home learning interactions.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline number of children",
+    "to": "cognitive performance",
+    "score": 0.6,
+    "reason": "Larger family size may dilute household resources and parental attention for learning.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline maternal passive smoking",
+    "to": "birth weight for gestational age",
+    "score": 0.6,
+    "reason": "Passive smoke exposure can contribute to fetal growth restriction.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline maternal mid-upper arm circumference",
+    "to": "cognitive performance",
+    "score": 0.6,
+    "reason": "Maternal nutritional reserves before pregnancy affect fetal nutrient supply relevant to brain development.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline maternal mid-upper arm circumference",
+    "to": "birth weight for gestational age",
+    "score": 0.6,
+    "reason": "Maternal nutritional status affects fetal growth adequacy for gestation.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline maternal height",
+    "to": "cognitive performance",
+    "score": 0.6,
+    "reason": "Maternal height reflects intergenerational nutrition and genetic growth potential relevant to offspring neurodevelopment.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "baseline maternal folic acid intake",
+    "score": 0.6,
+    "reason": "More educated mothers are more likely to understand and follow prenatal supplement guidance.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline maternal bleeding during pregnancy",
+    "to": "gestational age at birth",
+    "score": 0.6,
+    "reason": "Antepartum bleeding can trigger preterm labor or early delivery.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline parental education",
+    "to": "baseline maternal IQ",
+    "score": 0.6,
+    "reason": "Schooling develops literacy, problem-solving, and test-related skills captured by maternal IQ measures.",
+    "votes": "A→B:1, B→A:3, None:1"
+  },
+  {
+    "from": "baseline maternal BMI",
+    "to": "mode of delivery",
+    "score": 0.6,
+    "reason": "Maternal obesity increases the likelihood of cesarean delivery through obstetric complications and labor dystocia.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline maternal BMI",
+    "to": "birth weight for gestational age",
+    "score": 0.6,
+    "reason": "Maternal adiposity alters fetal growth relative to gestational age.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "maternal ethnicity",
+    "to": "baseline household income",
+    "score": 0.6,
+    "reason": "Maternal ethnic background may affect access to jobs and earnings through social stratification.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline household income",
+    "score": 0.6,
+    "reason": "Ethnic stratification can affect economic opportunities and income.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline household income",
+    "to": "baseline smoking during pregnancy",
+    "score": 0.6,
+    "reason": "Lower-income households tend to have higher stress and smoking prevalence during pregnancy.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline household income",
+    "to": "baseline residence",
+    "score": 0.6,
+    "reason": "Greater financial resources allow families to live in better-served neighborhoods or urban settings.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline social class",
+    "to": "baseline household head occupation",
+    "score": 0.6,
+    "reason": "Social class structures the occupational position of the household head.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of fetal distress",
+    "to": "Apgar score",
+    "score": 0.6,
+    "reason": "Intrapartum hypoxia from fetal distress can worsen neonatal condition at birth.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "Apgar score",
+    "to": "breastfeeding duration",
+    "score": 0.6,
+    "reason": "Poor neonatal condition can delay direct feeding and early breastfeeding success.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "birth weight",
+    "to": "Apgar score",
+    "score": 0.6,
+    "reason": "Very low or very high birth weight can worsen neonatal condition at birth.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "birth head circumference",
+    "to": "Apgar score",
+    "score": 0.6,
+    "reason": "Abnormal head size can complicate delivery and immediate neonatal adaptation.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline smoking during pregnancy",
+    "to": "Apgar score",
+    "score": 0.6,
+    "reason": "Prenatal tobacco exposure can worsen neonatal condition at birth through fetal hypoxia.",
+    "votes": "A→B:0, B→A:3, None:2"
+  }
+]

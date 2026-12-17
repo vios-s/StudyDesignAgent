@@ -1,0 +1,163 @@
+[
+  {
+    "variable": "Country of residence",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Country in which the child or adolescent resides at the time of CFPS participation",
+    "children": [],
+    "supporting_papers": []
+  },
+  {
+    "variable": "Youth age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Age indicating membership in the youth population named in the question, measured at the time cognitive performance is assessed",
+    "children": [],
+    "supporting_papers": []
+  },
+  {
+    "variable": "Child age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Age of the child or adolescent at cognitive assessment, measured at the time of the outcome assessment",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23880156",
+      "24410811"
+    ]
+  },
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Biological sex of the child, measured before or at birth",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23880156",
+      "24410811"
+    ]
+  },
+  {
+    "variable": "Gestational age at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Completed weeks of gestation for the child at birth",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "23880156",
+      "24410811",
+      "37995276"
+    ]
+  },
+  {
+    "variable": "Birth weight",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Birth weight of the child measured at birth",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23880156",
+      "24410811",
+      "37995276"
+    ]
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Highest educational attainment of the child's mother, measured before the breastfeeding period",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23880156",
+      "24410811",
+      "19653092",
+      "37995276"
+    ]
+  },
+  {
+    "variable": "Paternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Highest educational attainment of the child's father, measured before the breastfeeding period",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23977075",
+      "40531703"
+    ]
+  },
+  {
+    "variable": "Household socioeconomic position",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Household socioeconomic resources during infancy, measured before or during the breastfeeding period",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23880156",
+      "24410811",
+      "23977075",
+      "40531703"
+    ]
+  },
+  {
+    "variable": "Maternal age at childbirth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Age of the child's mother at the child's birth",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23880156",
+      "40531703"
+    ]
+  },
+  {
+    "variable": "Parity",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of previous live births the child's mother had before the index child was born",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "31831094",
+      "37995276"
+    ]
+  },
+  {
+    "variable": "Urban or rural residence in childhood",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the child lived in an urban or rural area during infancy or early childhood, before the outcome assessment",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23977075"
+    ]
+  }
+]

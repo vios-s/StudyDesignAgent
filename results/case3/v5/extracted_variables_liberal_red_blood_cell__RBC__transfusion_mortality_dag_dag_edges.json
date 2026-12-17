@@ -1,0 +1,1003 @@
+[
+  {
+    "from": "sex",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Sex-related differences in cardiovascular biology and complications affect survival.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Sex is a default demographic confounder and may affect transfusion practice through different haemoglobin norms and clinician decision-making.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "liberal red blood cell transfusion exposure",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Transfusion can affect oxygen delivery, volume status, and transfusion-related complications, thereby changing survival.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of shock",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Shock causes tissue hypoperfusion and multiorgan failure.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of respiratory failure",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Respiratory failure causes life-threatening hypoxemia or hypercapnia.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of renal impairment",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Kidney dysfunction causes metabolic derangement, fluid overload, and multiorgan vulnerability.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of pulmonary hypertension",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Pulmonary hypertension can cause right heart failure and refractory hypoxemia.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of myocardial infarction",
+    "score": 1.0,
+    "reason": "Sex differences in coronary atherosclerosis and thrombosis affect MI risk.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of myocardial infarction",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Myocardial damage predisposes to arrhythmia, pump failure, and death.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of malignancy",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Cancer and its complications increase short- and long-term death risk.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of lung disease",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Chronic lung disease reduces reserve and increases respiratory complications.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of lung disease",
+    "to": "diagnosis of respiratory failure",
+    "score": 1.0,
+    "reason": "Chronic lung disease impairs gas exchange and ventilatory reserve, predisposing to respiratory failure.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of hypertension",
+    "to": "diagnosis of stroke",
+    "score": 1.0,
+    "reason": "Hypertension damages cerebral vessels and promotes ischemic and hemorrhagic stroke.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of hypertension",
+    "to": "diagnosis of renal impairment",
+    "score": 1.0,
+    "reason": "Chronic high intraglomerular pressure damages renal vasculature and nephrons.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of hyperlipidemia",
+    "to": "diagnosis of peripheral arterial disease",
+    "score": 1.0,
+    "reason": "Dyslipidemia accelerates atherosclerosis in peripheral arteries.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of heart failure",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Impaired cardiac output and congestion increase risk of fatal decompensation.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of myocardial infarction",
+    "to": "diagnosis of heart failure",
+    "score": 1.0,
+    "reason": "Infarcted myocardium reduces contractile function and causes remodeling.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of hypertension",
+    "to": "diagnosis of heart failure",
+    "score": 1.0,
+    "reason": "Pressure overload causes left ventricular hypertrophy and dysfunction.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of diabetes",
+    "to": "diagnosis of stroke",
+    "score": 1.0,
+    "reason": "Diabetes accelerates cerebrovascular atherosclerosis and small-vessel disease.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of diabetes",
+    "to": "diagnosis of renal impairment",
+    "score": 1.0,
+    "reason": "Diabetic microvascular injury causes chronic kidney disease.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of diabetes",
+    "to": "diagnosis of peripheral arterial disease",
+    "score": 1.0,
+    "reason": "Diabetes accelerates systemic atherosclerosis in limb arteries.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of diabetes",
+    "to": "diagnosis of heart failure",
+    "score": 1.0,
+    "reason": "Diabetes causes diabetic cardiomyopathy and ischemic injury leading to heart failure.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of coronary artery disease",
+    "score": 1.0,
+    "reason": "Sex-related differences in atherosclerosis burden and presentation affect coronary disease prevalence.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of coronary artery disease",
+    "to": "diagnosis of myocardial infarction",
+    "score": 1.0,
+    "reason": "Coronary plaque rupture or occlusion causes myocardial infarction.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of hypertension",
+    "to": "diagnosis of coronary artery disease",
+    "score": 1.0,
+    "reason": "Hypertension injures endothelium and accelerates coronary atherosclerosis.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of hyperlipidemia",
+    "to": "diagnosis of coronary artery disease",
+    "score": 1.0,
+    "reason": "Elevated atherogenic lipoproteins drive coronary plaque formation.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of diabetes",
+    "to": "diagnosis of coronary artery disease",
+    "score": 1.0,
+    "reason": "Diabetes accelerates coronary atherosclerosis.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of carotid artery disease",
+    "to": "diagnosis of stroke",
+    "score": 1.0,
+    "reason": "Carotid plaque embolization or flow limitation causes cerebral ischemia.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of hyperlipidemia",
+    "to": "diagnosis of carotid artery disease",
+    "score": 1.0,
+    "reason": "Elevated lipids drive carotid atherosclerotic plaque formation.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of bleeding",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Bleeding can cause hemodynamic collapse and worsen anemia, increasing death risk.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of bleeding",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Active blood loss directly prompts RBC transfusion.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of atrial fibrillation",
+    "score": 1.0,
+    "reason": "Sex differences in atrial structure and electrophysiology affect atrial fibrillation prevalence.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of atrial fibrillation",
+    "to": "diagnosis of stroke",
+    "score": 1.0,
+    "reason": "Atrial fibrillation causes left atrial thrombus formation with embolization to the brain.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of anemia",
+    "score": 1.0,
+    "reason": "Sex-related differences in iron loss and baseline haemoglobin influence anemia prevalence.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of anemia",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Anemia worsens tissue oxygen delivery and ischemic injury.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of anemia",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Anemia is the clinical indication for RBC transfusion and prompts use of a liberal strategy.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of renal impairment",
+    "to": "diagnosis of anemia",
+    "score": 1.0,
+    "reason": "Reduced erythropoietin production in kidney disease causes anemia.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of acute coronary syndrome",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Active coronary ischemia can cause fatal arrhythmia, infarction, and shock.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of acute coronary syndrome",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Active myocardial ischemia lowers clinician tolerance for anemia and can directly prompt earlier transfusion.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of acute coronary syndrome",
+    "to": "diagnosis of shock",
+    "score": 1.0,
+    "reason": "Severe acute ischemia can impair pump function and cause cardiogenic shock.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline ventricular function",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Poor ventricular function reduces cardiac reserve and increases risk of fatal hemodynamic compromise and arrhythmia.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of myocardial infarction",
+    "to": "baseline ventricular function",
+    "score": 1.0,
+    "reason": "Prior infarction leaves scar and lowers ventricular systolic performance.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of heart failure",
+    "to": "baseline ventricular function",
+    "score": 1.0,
+    "reason": "Heart failure reflects impaired ventricular pump performance.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline smoking",
+    "to": "diagnosis of peripheral arterial disease",
+    "score": 1.0,
+    "reason": "Smoking causes diffuse atherosclerotic and thrombotic limb arterial disease.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline smoking",
+    "to": "diagnosis of lung disease",
+    "score": 1.0,
+    "reason": "Tobacco smoke causes chronic airway and parenchymal injury.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline smoking",
+    "to": "diagnosis of coronary artery disease",
+    "score": 1.0,
+    "reason": "Smoking accelerates coronary atherosclerosis and thrombosis.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline reoperative cardiac surgery",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Redo surgery increases technical difficulty, bleeding, and perioperative complications.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline reoperative cardiac surgery",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Redo cardiac surgery is associated with greater expected bleeding and transfusion need, affecting strategy.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline procedure type",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Procedure complexity changes operative risk and complication burden.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline procedure type",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "More complex procedures produce greater blood loss and postoperative anemia, increasing transfusion.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline primary disease",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "The main presenting disease determines the immediate pathophysiologic threat and baseline risk of death.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline primary disease",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "The main admitting disease determines bleeding and ischemia context and therefore transfusion decisions.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of coronary artery disease",
+    "to": "baseline percutaneous coronary intervention",
+    "score": 1.0,
+    "reason": "Obstructive coronary disease leads clinicians to perform PCI for revascularization.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "baseline haemoglobin level",
+    "score": 1.0,
+    "reason": "Biological sex affects normal haemoglobin levels through hormonal effects and menstrual blood loss.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline haemoglobin level",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Lower haemoglobin reduces oxygen delivery to vulnerable organs and worsens prognosis.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline haemoglobin level",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Haemoglobin threshold directly triggers whether clinicians use a liberal transfusion strategy.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of bleeding",
+    "to": "baseline haemoglobin level",
+    "score": 1.0,
+    "reason": "Active blood loss lowers circulating haemoglobin concentration.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline cardiopulmonary arrest",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Arrest causes anoxic injury and severe post-resuscitation syndrome with high death risk.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline acute illness severity",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Greater physiologic derangement directly increases risk of death.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline acute illness severity",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Greater physiologic instability increases perceived need to improve oxygen delivery with transfusion.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Older age reduces physiologic reserve and increases fatal complications.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Age is a default demographic confounder and older patients are often managed with lower tolerance for anemia because of reduced physiologic reserve.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of stroke",
+    "score": 1.0,
+    "reason": "Age promotes vascular disease and atrial disease, increasing stroke risk.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of pulmonary hypertension",
+    "score": 1.0,
+    "reason": "Age increases pulmonary hypertension risk through more left heart disease and pulmonary vascular remodeling.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of peripheral arterial disease",
+    "score": 1.0,
+    "reason": "Cumulative atherosclerotic burden with age causes peripheral arterial disease.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of myocardial infarction",
+    "score": 1.0,
+    "reason": "Ageing increases coronary atherosclerosis and plaque instability, raising MI risk.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of hypertension",
+    "score": 1.0,
+    "reason": "Arterial stiffening with age raises blood pressure.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of hyperlipidemia",
+    "score": 1.0,
+    "reason": "Age-related metabolic change increases dyslipidemia prevalence.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of heart failure",
+    "score": 1.0,
+    "reason": "Ageing promotes myocardial stiffness, ischemic disease, and valvular degeneration, causing heart failure.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of diabetes",
+    "score": 1.0,
+    "reason": "Ageing increases insulin resistance and beta-cell dysfunction, raising diabetes prevalence.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of coronary artery disease",
+    "score": 1.0,
+    "reason": "Age drives progressive coronary atherosclerosis.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of atrial fibrillation",
+    "score": 1.0,
+    "reason": "Atrial fibrosis and enlargement with age predispose to atrial fibrillation.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "baseline haemoglobin level",
+    "score": 1.0,
+    "reason": "Older age is associated with more chronic illness, reduced marrow reserve, and nutritional deficiency, which can lower haemoglobin before ICU transfusion decisions.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of stroke",
+    "score": 0.8,
+    "reason": "Sex differences in vascular risk and atrial fibrillation complications affect stroke risk.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of stroke",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Prior cerebrovascular disease marks severe vascular burden and neurologic vulnerability.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of stroke",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Prior stroke indicates cerebrovascular vulnerability, making clinicians less tolerant of anemia.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of shock",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Shock signals inadequate oxygen delivery and prompts transfusion to augment oxygen-carrying capacity.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of renal impairment",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Renal impairment is associated with chronic anemia and reduced tolerance of physiologic stress, increasing transfusion use.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of pulmonary hypertension",
+    "score": 0.8,
+    "reason": "Sex-related differences in pulmonary vascular biology affect pulmonary hypertension risk.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of pulmonary hypertension",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Pulmonary hypertension reduces cardiopulmonary reserve and may prompt earlier transfusion to support oxygen delivery.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of peripheral arterial disease",
+    "score": 0.8,
+    "reason": "Sex differences in atherosclerosis distribution affect PAD prevalence.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of peripheral arterial disease",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Peripheral arterial disease indicates diffuse atherosclerosis and higher risk of fatal cardiovascular events.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of peripheral arterial disease",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Peripheral arterial disease indicates diffuse ischemic vascular disease and poorer tolerance of reduced oxygen delivery.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of myocardial infarction",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Prior myocardial injury reduces cardiac reserve and tolerance of anemia, increasing transfusion likelihood.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of malignancy",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Malignancy can cause chronic anemia and frailty, increasing likelihood of transfusion.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of lung disease",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Chronic lung disease reduces oxygenation reserve and may prompt clinicians to transfuse at higher haemoglobin levels.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of hypothyroidism",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Hypothyroidism can worsen cardiac function and tolerance of systemic illness.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of hypertension",
+    "score": 0.8,
+    "reason": "Sex hormones and vascular biology affect hypertension prevalence.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of hypertension",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Hypertension contributes to fatal cardiovascular and cerebrovascular events.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of hypertension",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Hypertension marks cardiovascular disease burden and may lower clinician tolerance of anemia in high-risk patients.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of hyperlipidemia",
+    "to": "diagnosis of stroke",
+    "score": 0.8,
+    "reason": "Dyslipidemia promotes cerebrovascular atherosclerotic disease by mechanisms not fully represented by listed intermediates.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of heart failure",
+    "score": 0.8,
+    "reason": "Sex-related differences in myocardial remodeling and ischemic burden affect heart failure risk.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of heart failure",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Heart failure reduces tolerance of anemia and may prompt higher transfusion thresholds.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of heart failure",
+    "to": "diagnosis of pulmonary hypertension",
+    "score": 0.8,
+    "reason": "Elevated left-sided filling pressures cause post-capillary pulmonary hypertension.",
+    "votes": "A→B:4, B→A:1, None:0"
+  },
+  {
+    "from": "diagnosis of diabetes",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Diabetes worsens vascular disease, infection risk, and healing, increasing death risk.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of coronary artery disease",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Coronary disease causes recurrent ischemia, infarction, and arrhythmic death.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of coronary artery disease",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Known coronary disease lowers clinician tolerance for anemia because reduced oxygen delivery may provoke ischemia.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of atrial fibrillation",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Atrial fibrillation increases risk of embolic stroke, heart failure, and hemodynamic instability.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of atrial fibrillation",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Atrial fibrillation can worsen hemodynamic tolerance of anemia and influence transfusion choice.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of hypertension",
+    "to": "diagnosis of atrial fibrillation",
+    "score": 0.8,
+    "reason": "Hypertension causes left atrial enlargement and fibrosis, predisposing to atrial fibrillation.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of coronary artery disease",
+    "to": "diagnosis of acute coronary syndrome",
+    "score": 0.8,
+    "reason": "Acute plaque disruption in coronary disease presents as acute coronary syndrome.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline ventricular function",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Poor ventricular function lowers tolerance of anemia and may prompt earlier transfusion.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "sex",
+    "to": "baseline smoking",
+    "score": 0.8,
+    "reason": "Smoking uptake and cessation patterns differ by sex.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline smoking",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Smoking-related vascular and pulmonary injury worsens survival.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline smoking",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Smoking-related cardiopulmonary disease can reduce reserve against anemia and influence transfusion decisions.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline smoking",
+    "to": "diagnosis of stroke",
+    "score": 0.8,
+    "reason": "Smoking promotes cerebrovascular atherosclerosis and thrombosis.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of renal impairment",
+    "to": "baseline haemoglobin level",
+    "score": 0.8,
+    "reason": "Reduced erythropoietin production in kidney disease lowers haemoglobin.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline cardiopulmonary arrest",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Post-arrest patients have severe oxygen debt and instability, prompting transfusion.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of shock",
+    "to": "baseline acute illness severity",
+    "score": 0.8,
+    "reason": "Shock is a major component of acute physiologic derangement.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of respiratory failure",
+    "to": "baseline acute illness severity",
+    "score": 0.8,
+    "reason": "Respiratory failure causes severe gas exchange derangement and organ stress.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of acute coronary syndrome",
+    "to": "baseline acute illness severity",
+    "score": 0.8,
+    "reason": "Active coronary ischemia increases hemodynamic instability and organ risk.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline cardiopulmonary arrest",
+    "to": "baseline acute illness severity",
+    "score": 0.8,
+    "reason": "Arrest causes profound global ischemia and extreme instability.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "sex",
+    "to": "baseline BMI",
+    "score": 0.8,
+    "reason": "Sex differences in body composition and fat distribution affect BMI.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "diagnosis of hypertension",
+    "score": 0.8,
+    "reason": "Adiposity increases sympathetic tone and renin-angiotensin activation, raising blood pressure.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "diagnosis of heart failure",
+    "score": 0.8,
+    "reason": "Obesity increases volume load and cardiometabolic injury, contributing to heart failure.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "diagnosis of diabetes",
+    "score": 0.8,
+    "reason": "Excess adiposity causes insulin resistance and diabetes.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of renal impairment",
+    "score": 0.8,
+    "reason": "Ageing reduces kidney function through nephron loss and vascular sclerosis.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of malignancy",
+    "score": 0.8,
+    "reason": "Cancer risk rises with cumulative mutational burden over age.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of lung disease",
+    "score": 0.8,
+    "reason": "Older age increases chronic lung disease through cumulative exposures and age-related pulmonary vulnerability.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of hypothyroidism",
+    "score": 0.8,
+    "reason": "Thyroid failure and autoimmune disease become more common with age.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of carotid artery disease",
+    "score": 0.8,
+    "reason": "Age promotes carotid atherosclerotic plaque formation.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "baseline ventricular function",
+    "score": 0.8,
+    "reason": "Age-related ischemic and structural heart disease impairs ventricular function.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "baseline smoking",
+    "score": 0.8,
+    "reason": "Baseline smoking reflects age-related cohort patterns and cumulative lifetime exposure.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of respiratory failure",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.6,
+    "reason": "Respiratory failure limits oxygen delivery reserve, making clinicians more likely to transfuse.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of myocardial infarction",
+    "to": "diagnosis of shock",
+    "score": 0.6,
+    "reason": "Large infarction can acutely depress cardiac output causing cardiogenic shock.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of hypothyroidism",
+    "score": 0.6,
+    "reason": "Autoimmune thyroid disease is more common in females.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of hypothyroidism",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.6,
+    "reason": "Hypothyroidism can contribute to anemia and reduced physiologic reserve, influencing transfusion decisions.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of hypertension",
+    "to": "diagnosis of peripheral arterial disease",
+    "score": 0.6,
+    "reason": "Hypertension accelerates systemic atherosclerosis.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of hyperlipidemia",
+    "score": 0.6,
+    "reason": "Sex hormones alter lipid metabolism and dyslipidemia prevalence.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of hyperlipidemia",
+    "to": "mortality",
+    "score": 0.6,
+    "reason": "Hyperlipidemia promotes fatal atherosclerotic cardiovascular events.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of hyperlipidemia",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.6,
+    "reason": "Hyperlipidemia marks diffuse atherosclerotic disease and lower tolerance of anemia in cardiovascular patients.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of heart failure",
+    "to": "diagnosis of renal impairment",
+    "score": 0.6,
+    "reason": "Low cardiac output and venous congestion impair renal perfusion and function.",
+    "votes": "A→B:3, B→A:1, None:1"
+  },
+  {
+    "from": "diagnosis of diabetes",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.6,
+    "reason": "Diabetes increases diffuse vascular disease and reduces physiologic reserve, lowering tolerance of anemia.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of carotid artery disease",
+    "to": "mortality",
+    "score": 0.6,
+    "reason": "Carotid disease marks advanced systemic atherosclerosis and stroke risk.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of bleeding",
+    "to": "diagnosis of anemia",
+    "score": 0.6,
+    "reason": "Blood loss directly lowers red cell mass and causes anemia.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of acute coronary syndrome",
+    "to": "diagnosis of bleeding",
+    "score": 0.6,
+    "reason": "ACS treatment commonly includes antiplatelet and anticoagulant therapy that can precipitate bleeding.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "sex",
+    "to": "baseline weight",
+    "score": 0.6,
+    "reason": "Sex strongly determines body size and lean mass.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline weight",
+    "to": "mortality",
+    "score": 0.6,
+    "reason": "Very low or very high body weight reflects altered physiologic reserve and affects critical illness outcomes.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline weight",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.6,
+    "reason": "Very low body weight may reduce physiologic reserve and influence clinician transfusion thresholds.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline smoking",
+    "to": "diagnosis of myocardial infarction",
+    "score": 0.6,
+    "reason": "Smoking promotes coronary thrombosis and atherosclerosis.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline smoking",
+    "to": "diagnosis of carotid artery disease",
+    "score": 0.6,
+    "reason": "Smoking accelerates carotid atherosclerosis.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "mortality",
+    "score": 0.6,
+    "reason": "Extremes of BMI affect cardiometabolic reserve, ventilation, and perioperative risk, influencing mortality.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "diagnosis of atrial fibrillation",
+    "score": 0.6,
+    "reason": "Obesity causes atrial enlargement and inflammation, promoting atrial fibrillation.",
+    "votes": "A→B:3, B→A:0, None:2"
+  }
+]

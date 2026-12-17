@@ -1,0 +1,213 @@
+[
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at the start of early ICU care, before the liberal versus restrictive RBC transfusion strategy is implemented",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Age affects transfusion decisions and mortality risk in cardiovascular ICU patients and is routinely recorded in linked hospital/ICU data.",
+    "supporting_papers": [
+      "9971864.0",
+      "23708168.0",
+      "34782683.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient sex recorded before the start of early ICU care",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Sex is routinely recorded and is associated with transfusion likelihood and prognosis.",
+    "supporting_papers": [
+      "34782683.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Hemoglobin concentration nearest ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Hemoglobin concentration measured before or at the start of early ICU care and before the early-ICU transfusion strategy is classified",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Baseline hemoglobin concentration"
+    ],
+    "rationale": "Directly captures the main clinical driver of transfusion threshold choice and mortality risk; laboratory hemoglobin is commonly available in DataLoch-linked records.",
+    "supporting_papers": [
+      "9971864.0",
+      "23708168.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Acute illness severity score",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "A pre-exposure ICU severity score summarizing physiologic derangement at or near ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Severity of acute illness"
+    ],
+    "rationale": "ICU datasets linked within DataLoch commonly contain severity measures such as APACHE-type information or derived severity scores; these block confounding by baseline acuity.",
+    "supporting_papers": [
+      "9971864.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Primary cardiovascular diagnosis category",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Primary cardiovascular condition for the indexed ICU admission, classified before the transfusion strategy is applied",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Type of cardiovascular disease at ICU admission",
+      "Cardiovascular disease diagnosis"
+    ],
+    "rationale": "Can be derived from diagnosis and procedure coding to identify the cardiovascular population and distinguish ACS, heart failure, post-cardiac surgery, arrhythmia, and other cardiovascular presentations with different transfusion practices and mortality risks.",
+    "supporting_papers": [
+      "9971864.0",
+      "23708168.0",
+      "34782683.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Heart failure diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of heart failure before or at ICU admission for the indexed episode",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Heart failure status"
+    ],
+    "rationale": "Can be derived from diagnosis codes and prior records; heart failure influences both tolerance of anemia/transfusion decisions and mortality.",
+    "supporting_papers": [
+      "23708168.0",
+      "34782683.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Serum creatinine concentration nearest ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Creatinine concentration measured before or at the start of early ICU care",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Renal function"
+    ],
+    "rationale": "Available laboratory measure that captures baseline renal impairment, an important determinant of both transfusion practice and mortality.",
+    "supporting_papers": [
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Chronic kidney disease diagnosis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "History of chronic kidney disease or renal failure recorded before the indexed ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Renal function"
+    ],
+    "rationale": "Complements admission creatinine by capturing chronic renal disease from coded history; together these variables block confounding through renal status.",
+    "supporting_papers": [
+      "34782683.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Red blood cell units transfused before ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of RBC units transfused before the start of early ICU care during the indexed hospitalization",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Active bleeding or recent blood loss severity"
+    ],
+    "rationale": "In routine data, active bleeding is often incompletely captured; pre-ICU transfusion burden is a practical proxy for recent blood loss severity and hemodynamic compromise that drives subsequent liberal versus restrictive practice.",
+    "supporting_papers": [
+      "9971864.0",
+      "34782683.0"
+    ]
+  },
+  {
+    "variable": "Emergency cardiac surgery during indexed admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Indicator that the indexed ICU episode follows emergency or urgent cardiac surgery rather than a non-surgical cardiovascular admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Pre-ICU surgical status"
+    ],
+    "rationale": "Derivable from procedure and admission records; separates postoperative cardiac-surgery patients from medical cardiovascular ICU patients, a major determinant of transfusion practice and mortality.",
+    "supporting_papers": [
+      "34782683.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Scotland treatment indicator",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the indexed ICU care occurred in Scotland",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "DataLoch is a Scottish regional linked dataset; treatment location can identify the Scotland population named in the question.",
+    "supporting_papers": []
+  },
+  {
+    "variable": "ICU admission record",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the indexed episode includes an ICU admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "ICU admission is directly recorded in linked critical care data and defines the target population of ICU patients.",
+    "supporting_papers": [
+      "9971864.0"
+    ]
+  }
+]

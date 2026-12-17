@@ -1,0 +1,90 @@
+{
+  "adjustment_set": [
+    "baseline blood product exposure",
+    "baseline hemoglobin",
+    "baseline hospital admission diagnosis",
+    "diagnosis of cardiac disease",
+    "baseline lactate",
+    "diagnosis of pulmonary disease",
+    "age",
+    "baseline hypoxia",
+    "acute physiology and chronic health evaluation II score",
+    "ethnicity",
+    "baseline ICU admission diagnosis",
+    "sex"
+  ],
+  "eligibility_variables": [
+    "diagnosis of cardiovascular disease"
+  ],
+  "hidden_variables": [],
+  "assumptions": [
+    {
+      "variable": "baseline left ventricular function",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline left ventricular function' is needed to block confounding between 'liberal red blood cell transfusion exposure' and 'mortality' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline left ventricular function' is negligible."
+    },
+    {
+      "variable": "baseline renal function",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline renal function' is needed to block confounding between 'liberal red blood cell transfusion exposure' and 'mortality' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline renal function' is negligible."
+    },
+    {
+      "variable": "baseline sequential organ failure assessment score",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline sequential organ failure assessment score' is needed to block confounding between 'liberal red blood cell transfusion exposure' and 'mortality' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline sequential organ failure assessment score' is negligible."
+    },
+    {
+      "variable": "baseline simplified acute physiology score II",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline simplified acute physiology score II' is needed to block confounding between 'liberal red blood cell transfusion exposure' and 'mortality' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline simplified acute physiology score II' is negligible."
+    },
+    {
+      "variable": "ICU admission",
+      "type": "eligibility_variable_not_found",
+      "assumption": "Eligibility criterion 'ICU admission' was not found in the metadata database; the cohort cannot be restricted on it."
+    }
+  ],
+  "refinement_log": [
+    {
+      "variable": "baseline left ventricular function",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline renal function",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline sequential organ failure assessment score",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline simplified acute physiology score II",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "ICU admission",
+      "action": "dropped_eligibility"
+    }
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "baseline blood product exposure": "direct_match",
+    "baseline hemoglobin": "derivable",
+    "baseline hospital admission diagnosis": "direct_match",
+    "diagnosis of cardiac disease": "direct_match",
+    "baseline lactate": "derivable",
+    "diagnosis of pulmonary disease": "direct_match",
+    "age": "derivable",
+    "baseline hypoxia": "direct_match",
+    "baseline left ventricular function": "not_found",
+    "acute physiology and chronic health evaluation II score": "direct_match",
+    "ethnicity": "direct_match",
+    "baseline renal function": "not_found",
+    "baseline ICU admission diagnosis": "direct_match",
+    "baseline sequential organ failure assessment score": "not_found",
+    "baseline simplified acute physiology score II": "not_found",
+    "sex": "direct_match",
+    "diagnosis of cardiovascular disease": "direct_match",
+    "ICU admission": "not_found"
+  }
+}

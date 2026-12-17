@@ -1,0 +1,1632 @@
+[
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "During the acute post-injury recovery period (until intracranial pressure monitoring and ventilatory support were no longer required), the assigned hemoglobin threshold was maintained with transfusion of leukoreduced PRBCs.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "The three primary safety outcomes for the transfusion threshold comparison were mortality, the incidence of Adult Respiratory Distress Syndrome (ARDS), and the incidence of infections (total number of incidences of pneumonia, bacteremia, urinary tract infection, and ventriculitis).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline diagnosis of closed head injury",
+    "role": "selection_variable",
+    "source": "The study population included patients admitted to the two level 1 trauma centers in Houston with a closed head injury who were not able to follow commands after resuscitation and could be enrolled within 6 hours of injury.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline inability to follow commands",
+    "role": "selection_variable",
+    "source": "The study population included patients admitted to the two level 1 trauma centers in Houston with a closed head injury who were not able to follow commands after resuscitation and could be enrolled within 6 hours of injury.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline penetrating trauma",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline pregnancy",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline systemic injury severity",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "pre-existing disease",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included Glasgow Coma Score (GCS) of 3 with fixed and dilated pupils, penetrating trauma, pregnancy, life-threatening systemic injuries, and severe pre-existing disease.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "treatment_definition",
+    "source": "A randomized trial using a factorial (2 × 2) design compared administration of Epo or placebo and separately compared hemoglobin transfusion thresholds (7 or 10 g/dl). During the acute post-injury recovery period (until intracranial pressure monitoring and ventilatory support were no longer required), the assigned hemoglobin threshold was maintained with transfusion of leukoreduced PRBCs.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline active bleeding",
+    "role": "treatment_definition",
+    "source": "In patients who were actively bleeding, as may occur in the early post-injury period and during surgical procedures for intracranial injuries, hemodynamic instability was also used as an indication for transfusion in both transfusion threshold arms.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline hemodynamic instability",
+    "role": "treatment_definition",
+    "source": "In patients who were actively bleeding, as may occur in the early post-injury period and during surgical procedures for intracranial injuries, hemodynamic instability was also used as an indication for transfusion in both transfusion threshold arms.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "Baseline information on age, gender, and type and severity of injury were obtained on admission. Demographic and Injury Characteristics of Patients. Age, median (25th-75th).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Baseline information on age, gender, and type and severity of injury were obtained on admission. Demographic and Injury Characteristics of Patients. Gender, n (%).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "ethnicity",
+    "role": "covariate",
+    "source": "Race/ethnicity was also collected as a baseline factor that might affect access to rehabilitation and other resources that could contribute to improved outcome. Demographic and Injury Characteristics of Patients. Race/Ethnicity, n (%).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline injury mechanism",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients. Mechanism of Injury, n (%).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline motor Glasgow Coma Scale score",
+    "role": "covariate",
+    "source": "The GCS and pupillary reactivity obtained in the emergency center after resuscitation was used for the baseline neurological assessment. Demographic and Injury Characteristics of Patients. Enrollment motor GCSb, n (%).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline pupil reactivity",
+    "role": "covariate",
+    "source": "The GCS and pupillary reactivity obtained in the emergency center after resuscitation was used for the baseline neurological assessment. Demographic and Injury Characteristics of Patients. ED pupil reactivity, n (%).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients. Enrollment sum GCSc, n (%).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline Marshall computed tomography category",
+    "role": "covariate",
+    "source": "The initial CT scan was classified by the Marshall scoring system, and additional factors of basal cistern compression, midline shift, the presence of subarachnoid hemorrhage and epidural hematoma were noted. Demographic and Injury Characteristics of Patients. ED Marshall CT scan category, n(%).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline computed tomography subarachnoid hemorrhage",
+    "role": "covariate",
+    "source": "The initial CT scan was classified by the Marshall scoring system, and additional factors of basal cistern compression, midline shift, the presence of subarachnoid hemorrhage and epidural hematoma were noted. Demographic and Injury Characteristics of Patients. ED CT scan, subarachnoid hemorrhage present, n (%).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline computed tomography epidural hematoma",
+    "role": "covariate",
+    "source": "The initial CT scan was classified by the Marshall scoring system, and additional factors of basal cistern compression, midline shift, the presence of subarachnoid hemorrhage and epidural hematoma were noted. Demographic and Injury Characteristics of Patients. ED CT scan, epidural hematoma present, n (%). After adjustment for prespecified covariates (Table 4), a transfusion threshold association with the GOS outcome was not detected (OR=0.75, 95% CI=0.36-1.55, p=0.43). In a post-hoc analysis adjusting for incidence of epidural hematoma as an additional covariate in the logistic regression model, a transfusion threshold association with GOS was also not detected (OR=0.61, 95% CI=0.28-1.30, p=0.20).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline surgery",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients. Surgery on admission, n (%).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline hypotension",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients. Prehospital hypotension, n (%). n #events HazardRatio 95%ConfidenceInterval p-Value Hypotension 0.6 0.23-1.59 0.3.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline hypoxia",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients. Prehospital hypoxia, n (%). In the absence of evidence to the contrary, multiple imputation for missing 6-month GOS data was performed assuming data were missing at random using chained equations (mice package in R). The imputation was based on a logistic regression model with baseline covariates transfusion threshold group, ISS, the IMPACT lab model score, presence of hypoxia, the treatment group (Epo versus placebo), and presence of epidural hematoma. Table 4 details the results of the logistic regression analyses where the GOS was adjusted for pre-specified covariates and for the presence of prehospital hypoxia, which was more common in the placebo treated patients.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline injury severity score",
+    "role": "covariate",
+    "source": "The Injury Severity Score (ISS) was calculated prior to randomization by the research team. As a secondary analysis of GOS, study drug group and transfusion threshold group were separately compared using logistic regression, adjusted for pre-specified covariates of injury severity: the ISS and the IMPACT probability lab model predictions of unfavorable outcome described by Steyerberg et al. Demographic and Injury Characteristics of Patients. Injury Severity Score, median (25th-75th).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline IMPACT probability of poor outcome",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients. IMPACT probability of poor outcome, mean (sd). As a secondary analysis of GOS, study drug group and transfusion threshold group were separately compared using logistic regression, adjusted for pre-specified covariates of injury severity: the ISS and the IMPACT probability lab model predictions of unfavorable outcome described by Steyerberg et al.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients. ED Hemoglobin (g/dl), median (25th-75th).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline glucose",
+    "role": "covariate",
+    "source": "Demographic and Injury Characteristics of Patients. ED Glucose (mmol/L), median (25th-75th).",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline transfusion threshold group",
+    "role": "covariate",
+    "source": "In the absence of evidence to the contrary, multiple imputation for missing 6-month GOS data was performed assuming data were missing at random using chained equations (mice package in R). The imputation was based on a logistic regression model with baseline covariates transfusion threshold group, ISS, the IMPACT lab model score, presence of hypoxia, the treatment group (Epo versus placebo), and presence of epidural hematoma.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline erythropoietin exposure",
+    "role": "covariate",
+    "source": "In the absence of evidence to the contrary, multiple imputation for missing 6-month GOS data was performed assuming data were missing at random using chained equations (mice package in R). The imputation was based on a logistic regression model with baseline covariates transfusion threshold group, ISS, the IMPACT lab model score, presence of hypoxia, the treatment group (Epo versus placebo), and presence of epidural hematoma.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score",
+    "role": "covariate",
+    "source": "Details of Cox proportional hazard model for ARDS analysis. Enrollment GCS-sum(per 1 unit of increment) -- -- 0.84 0.74-0.96 0.01.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline place of intubation",
+    "role": "covariate",
+    "source": "Details of Cox proportional hazard model for ARDS analysis. Place of intubation 3.48 1.40-8.65 0.007.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "baseline computed tomography category",
+    "role": "covariate",
+    "source": "Details of Cox proportional hazard model for ARDS analysis. CT category 0.61 0.32-1.19 0.15.",
+    "paper_id": "25058216"
+  },
+  {
+    "variable": "red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "All eligible consecutive adult patients admitted to the intensive care unit (ICU) with moderate or severe TBI were randomized to a “restrictive” (hemoglobin transfusion threshold of 7 g/dL), or a “liberal” (threshold 9 g/dL) transfusion strategy.",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "The primary outcome was the mean difference in hemoglobin between groups. Secondary outcomes included transfusion requirements, intracranial pressure management, cerebral hemodynamics, length of stay, mortality and 6-month neurological outcome.",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "Patients were considered eligible if they were older than 18 years; were admitted to the ICU with moderate or severe TBI (Glasgow Coma Scale (GCS) score ≤ 12 at hospital admission); and had a hemoglobin concentration less than 9 g/dL within 7 days from hospital admission.",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline diagnosis of traumatic brain injury",
+    "role": "selection_variable",
+    "source": "Patients were considered eligible if they were older than 18 years; were admitted to the ICU with moderate or severe TBI (Glasgow Coma Scale (GCS) score ≤ 12 at hospital admission); and had a hemoglobin concentration less than 9 g/dL within 7 days from hospital admission.",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score",
+    "role": "selection_variable",
+    "source": "Patients were considered eligible if they were older than 18 years; were admitted to the ICU with moderate or severe TBI (Glasgow Coma Scale (GCS) score ≤ 12 at hospital admission); and had a hemoglobin concentration less than 9 g/dL within 7 days from hospital admission.",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "selection_variable",
+    "source": "Patients were considered eligible if they were older than 18 years; were admitted to the ICU with moderate or severe TBI (Glasgow Coma Scale (GCS) score ≤ 12 at hospital admission); and had a hemoglobin concentration less than 9 g/dL within 7 days from hospital admission.",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included patients who had a GCS of 3, with dilated pupils bilaterally; had previous known neurological sequelae; were pregnant; were Jehovah's witnesses; had hemorrhagic shock at randomization; were moribund.",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "history of neurological sequela",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included patients who had a GCS of 3, with dilated pupils bilaterally; had previous known neurological sequelae; were pregnant; were Jehovah's witnesses; had hemorrhagic shock at randomization; were moribund.",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "pregnancy",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included patients who had a GCS of 3, with dilated pupils bilaterally; had previous known neurological sequelae; were pregnant; were Jehovah's witnesses; had hemorrhagic shock at randomization; were moribund.",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline hemorrhagic shock",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included patients who had a GCS of 3, with dilated pupils bilaterally; had previous known neurological sequelae; were pregnant; were Jehovah's witnesses; had hemorrhagic shock at randomization; were moribund.",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline moribund state",
+    "role": "selection_variable",
+    "source": "Exclusion criteria included patients who had a GCS of 3, with dilated pupils bilaterally; had previous known neurological sequelae; were pregnant; were Jehovah's witnesses; had hemorrhagic shock at randomization; were moribund.",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "treatment_definition",
+    "source": "Hemoglobin concentrations were assessed at least daily and patients were randomized to the liberal or restrictive blood transfusion strategy when their hemoglobin concentration was less than 9 g/dL. In the liberal group, patients were transfused if the hemoglobin concentration was less than 9 g/dL and in the restrictive group, if their hemoglobin concentration was less than 7 g/dL.",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "Patient demographics\nCharacteristics\tTotal (44)\tLiberal (21)\tRestrictive (23)\tp value \t \tAge, years\t35 ± 13\t33 ± 11\t36 ± 15\t0.34",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Patient demographics\nCharacteristics\tTotal (44)\tLiberal (21)\tRestrictive (23)\tp value \t \tAge, years\t35 ± 13\t33 ± 11\t36 ± 15\t0.34 \t \tMale\t40 (81)\t20 (95)\t20 (87)\t0.61",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score",
+    "role": "covariate",
+    "source": "Patient demographics\nCharacteristics\tTotal (44)\tLiberal (21)\tRestrictive (23)\tp value \t \tAge, years\t35 ± 13\t33 ± 11\t36 ± 15\t0.34 \t \tMale\t40 (81)\t20 (95)\t20 (87)\t0.61 \t \tGCS at hospital admission\t4 [3–7]\t4 [3–7]\t5 [3–7]\t0.90",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline systolic blood pressure",
+    "role": "covariate",
+    "source": "Patient demographics\nCharacteristics\tTotal (44)\tLiberal (21)\tRestrictive (23)\tp value \t \tSystolic blood pressure, mmHg\t120 ± 24\t118 ± 20\t122 ± 28\t0.64",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline pulse rate",
+    "role": "covariate",
+    "source": "Patient demographics\nCharacteristics\tTotal (44)\tLiberal (21)\tRestrictive (23)\tp value \t \tPulse rate, bpm\t90 ± 25\t96 ± 28\t84 ± 20\t0.10",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline pupil abnormality",
+    "role": "covariate",
+    "source": "Patient demographics\nCharacteristics\tTotal (44)\tLiberal (21)\tRestrictive (23)\tp value \t \tPupil alteration (one or both)\t20 (46)\t7 (33)\t13 (59)\t0.09",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline red blood cell transfusion exposure",
+    "role": "covariate",
+    "source": "Patient demographics\nCharacteristics\tTotal (44)\tLiberal (21)\tRestrictive (23)\tp value \t \tPatients transfused RBC before randomization\t24 (55)\t9 (43)\t15 (65)\t0.14",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline red blood cell transfusion unit count",
+    "role": "covariate",
+    "source": "Patient demographics\nCharacteristics\tTotal (44)\tLiberal (21)\tRestrictive (23)\tp value \t \tRBC units per patient transfused before randomization\t4.4 ± 6.2\t3.1 ± 5.2\t5.6 ± 6.9\t0.24",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline blood product exposure",
+    "role": "covariate",
+    "source": "Patient demographics\nCharacteristics\tTotal (44)\tLiberal (21)\tRestrictive (23)\tp value \t \tPatients transfused other blood products before randomization\t4 (10)\t0\t4 (17)\t0.11",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline brain computed tomography",
+    "role": "covariate",
+    "source": "Patient demographics\nBrain CT \n Compressed cisterns\n Midline deviation ≥ 5 mm\n Diffuse axonal lesion\n Subarachnoid hemorrhage\n Intracranial hematoma",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline neurosurgical intervention",
+    "role": "covariate",
+    "source": "Patient demographics\nNeurosurgical intervention \n None\n Epidural hematoma drainage\n Subdural hematoma drainage\n Intracerebral hemorrhage drainage\n Decompressive craniectomy\n Other",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline associated trauma lesion",
+    "role": "covariate",
+    "source": "Patient demographics\nAssociated trauma lesions \n Face\n Neck\n Thorax\n Abdomen\n Pelvis and limbs\n Spine",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline mechanism of injury",
+    "role": "covariate",
+    "source": "Patient demographics\nMechanism of injury\t0.66 \n Fall\n Motorcycle crash\n Run over\n Physical aggression\n Car/bus crash\n Other",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline pre-hospital transportation",
+    "role": "covariate",
+    "source": "Patient demographics\nPre-hospital transportation\t0.638 \n EMS ambulance\n EMS helicopter\n Other",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline prognostic score",
+    "role": "covariate",
+    "source": "Patient demographics\nPrognostic scores \n SAPS3 at ICU admission\n CRASH 14-day death risk\n CRASH 6-month unfavorable outcome risk\n Injury severity score\n IMPACT",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "baseline injury-to-randomization time",
+    "role": "covariate",
+    "source": "Patient demographics\nCharacteristics\tTotal (44)\tLiberal (21)\tRestrictive (23)\tp value \t \tInjury-to-randomization time, h\t71 ± 38\t75 ± 41\t65 ± 34\t0.35",
+    "paper_id": "30871608"
+  },
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "We enrolled 838 critically ill patients with euvolemia after initial treatment who had hemoglobin concentrations of less than 9.0 g per deciliter within 72 hours after admission to the intensive care unit and randomly assigned 418 patients to a restrictive strategy of transfusion, in which red cells were transfused if the hemoglobin concentration dropped below 7.0 g per deciliter and hemoglobin concentrations were maintained at 7.0 to 9.0 g per deciliter, and 420 patients to a liberal strategy, in which transfusions were given when the hemoglobin concentration fell below 10.0 g per deciliter and hemoglobin concentrations were maintained at 10.0 to 12.0 g per deciliter.",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "all-cause mortality",
+    "role": "outcome",
+    "source": "To determine whether a restrictive strategy of red-cell transfusion and a liberal strategy produced equivalent results in critically ill patients, we compared the rates of death from all causes at 30 days and the severity of organ dysfunction. The primary outcome measure was death from all causes in the 30 days after randomization.",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "baseline hemoglobin concentration",
+    "role": "treatment_definition",
+    "source": "We enrolled 838 critically ill patients with euvolemia after initial treatment who had hemoglobin concentrations of less than 9.0 g per deciliter within 72 hours after admission to the intensive care unit and randomly assigned 418 patients to a restrictive strategy of transfusion, in which red cells were transfused if the hemoglobin concentration dropped below 7.0 g per deciliter and hemoglobin concentrations were maintained at 7.0 to 9.0 g per deciliter, and 420 patients to a liberal strategy, in which transfusions were given when the hemoglobin concentration fell below 10.0 g per deciliter and hemoglobin concentrations were maintained at 10.0 to 12.0 g per deciliter. The hemoglobin concentrations of patients assigned to the restrictive strategy of transfusion were maintained in the range of 7.0 to 9.0 g per deciliter, with a transfusion given when the hemoglobin concentration fell below 7.0 g per deciliter. Among patients assigned to the liberal strategy of transfusion, the hemoglobin concentrations were maintained in the range of 10.0 to 12.0 g per deciliter, with a threshold for transfusion of 10.0 g per deciliter.",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "baseline euvolemia",
+    "role": "selection_variable",
+    "source": "We enrolled 838 critically ill patients with euvolemia after initial treatment who had hemoglobin concentrations of less than 9.0 g per deciliter within 72 hours after admission to the intensive care unit and randomly assigned 418 patients to a restrictive strategy of transfusion, in which red cells were transfused if the hemoglobin concentration dropped below 7.0 g per deciliter and hemoglobin concentrations were maintained at 7.0 to 9.0 g per deciliter, and 420 patients to a liberal strategy, in which transfusions were given when the hemoglobin concentration fell below 10.0 g per deciliter and hemoglobin concentrations were maintained at 10.0 to 12.0 g per deciliter. We included patients who were expected to stay in the intensive care unit more than 24 hours, had a hemoglobin concentration of 9.0 g per deciliter or less within 72 hours after admission to the intensive care unit, and were considered to have euvolemia after initial treatment by attending physicians.",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "baseline hemoglobin concentration",
+    "role": "selection_variable",
+    "source": "We enrolled 838 critically ill patients with euvolemia after initial treatment who had hemoglobin concentrations of less than 9.0 g per deciliter within 72 hours after admission to the intensive care unit and randomly assigned 418 patients to a restrictive strategy of transfusion, in which red cells were transfused if the hemoglobin concentration dropped below 7.0 g per deciliter and hemoglobin concentrations were maintained at 7.0 to 9.0 g per deciliter, and 420 patients to a liberal strategy, in which transfusions were given when the hemoglobin concentration fell below 10.0 g per deciliter and hemoglobin concentrations were maintained at 10.0 to 12.0 g per deciliter. We included patients who were expected to stay in the intensive care unit more than 24 hours, had a hemoglobin concentration of 9.0 g per deciliter or less within 72 hours after admission to the intensive care unit, and were considered to have euvolemia after initial treatment by attending physicians.",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "baseline active blood loss",
+    "role": "selection_variable",
+    "source": "Patients were excluded for any of the following reasons: an age of less than 16 years; inability to receive blood products; active blood loss at the time of enrollment, defined as evidence of ongoing blood loss accompanied by a decrease in the hemoglobin concentration of 3.0 g per deciliter in the preceding 12 hours or a requirement for at least 3 units of packed red cells during the same period; chronic anemia, defined as a hemoglobin concentration of less than 9.0 g per deciliter on at least one occasion more than one month before admission to the hospital; pregnancy; brain death or imminent death (within 24 hours); a question on the part of attending physicians whether to withhold or withdraw ongoing treatment; and admission after a routine cardiac surgical procedure.",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "baseline diagnosis of chronic anemia",
+    "role": "selection_variable",
+    "source": "Patients were excluded for any of the following reasons: an age of less than 16 years; inability to receive blood products; active blood loss at the time of enrollment, defined as evidence of ongoing blood loss accompanied by a decrease in the hemoglobin concentration of 3.0 g per deciliter in the preceding 12 hours or a requirement for at least 3 units of packed red cells during the same period; chronic anemia, defined as a hemoglobin concentration of less than 9.0 g per deciliter on at least one occasion more than one month before admission to the hospital; pregnancy; brain death or imminent death (within 24 hours); a question on the part of attending physicians whether to withhold or withdraw ongoing treatment; and admission after a routine cardiac surgical procedure.",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "baseline pregnancy",
+    "role": "selection_variable",
+    "source": "Patients were excluded for any of the following reasons: an age of less than 16 years; inability to receive blood products; active blood loss at the time of enrollment, defined as evidence of ongoing blood loss accompanied by a decrease in the hemoglobin concentration of 3.0 g per deciliter in the preceding 12 hours or a requirement for at least 3 units of packed red cells during the same period; chronic anemia, defined as a hemoglobin concentration of less than 9.0 g per deciliter on at least one occasion more than one month before admission to the hospital; pregnancy; brain death or imminent death (within 24 hours); a question on the part of attending physicians whether to withhold or withdraw ongoing treatment; and admission after a routine cardiac surgical procedure.",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "baseline brain death or imminent death",
+    "role": "selection_variable",
+    "source": "Patients were excluded for any of the following reasons: an age of less than 16 years; inability to receive blood products; active blood loss at the time of enrollment, defined as evidence of ongoing blood loss accompanied by a decrease in the hemoglobin concentration of 3.0 g per deciliter in the preceding 12 hours or a requirement for at least 3 units of packed red cells during the same period; chronic anemia, defined as a hemoglobin concentration of less than 9.0 g per deciliter on at least one occasion more than one month before admission to the hospital; pregnancy; brain death or imminent death (within 24 hours); a question on the part of attending physicians whether to withhold or withdraw ongoing treatment; and admission after a routine cardiac surgical procedure.",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "baseline cardiac surgical procedure",
+    "role": "selection_variable",
+    "source": "Patients were excluded for any of the following reasons: an age of less than 16 years; inability to receive blood products; active blood loss at the time of enrollment, defined as evidence of ongoing blood loss accompanied by a decrease in the hemoglobin concentration of 3.0 g per deciliter in the preceding 12 hours or a requirement for at least 3 units of packed red cells during the same period; chronic anemia, defined as a hemoglobin concentration of less than 9.0 g per deciliter on at least one occasion more than one month before admission to the hospital; pregnancy; brain death or imminent death (within 24 hours); a question on the part of attending physicians whether to withhold or withdraw ongoing treatment; and admission after a routine cardiac surgical procedure.",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "A second logistic regression was performed in which potential confounders, including age, APACHE II score, coexisting illnesses, diagnostic category, and study center, were forced into the model. A priori subgroup analyses of patients at potential risk for the adverse effects of anemia included patients who were 55 years of age or older, patients with cardiac disease, and patients with APACHE II scores indicating more severe illness. The unadjusted odds ratio for death within 30 days in the restrictive-strategy group as compared with the liberal-strategy group was 0.75 (P=0.09). Adjustment for the influence of age, APACHE II score, diagnosis, and coexisting illnesses with use of logistic-regression analysis did not change the odds ratio significantly (odds ratio, 0.72; 95 percent confidence interval, 0.50 to 1.07; P=0.07).",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "APACHE II score",
+    "role": "covariate",
+    "source": "Consecutive critically ill patients with normovolemia were assigned to one of two treatment groups, stratified according to center and disease severity (an Acute Physiology and Chronic Health Evaluation [APACHE II] score of 15 or less or a score of more than 15, with higher scores indicating more severe disease),[11] and balanced with the use of permuted blocks of four or six. A second logistic regression was performed in which potential confounders, including age, APACHE II score, coexisting illnesses, diagnostic category, and study center, were forced into the model. A priori subgroup analyses of patients at potential risk for the adverse effects of anemia included patients who were 55 years of age or older, patients with cardiac disease, and patients with APACHE II scores indicating more severe illness.",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "baseline coexisting illness",
+    "role": "covariate",
+    "source": "The principal reason for admission to the intensive care unit was recorded. We included as many as three secondary diagnoses and eight coexisting conditions. A second logistic regression was performed in which potential confounders, including age, APACHE II score, coexisting illnesses, diagnostic category, and study center, were forced into the model. The unadjusted odds ratio for death within 30 days in the restrictive-strategy group as compared with the liberal-strategy group was 0.75 (P=0.09). Adjustment for the influence of age, APACHE II score, diagnosis, and coexisting illnesses with use of logistic-regression analysis did not change the odds ratio significantly (odds ratio, 0.72; 95 percent confidence interval, 0.50 to 1.07; P=0.07).",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "baseline ICU admission diagnosis",
+    "role": "covariate",
+    "source": "A second logistic regression was performed in which potential confounders, including age, APACHE II score, coexisting illnesses, diagnostic category, and study center, were forced into the model. The principal reason for admission to the intensive care unit was recorded. We included as many as three secondary diagnoses and eight coexisting conditions.",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "diagnosis of cardiac disease",
+    "role": "covariate",
+    "source": "A priori subgroup analyses of patients at potential risk for the adverse effects of anemia included patients who were 55 years of age or older, patients with cardiac disease, and patients with APACHE II scores indicating more severe illness. However, 30-day mortality was significantly lower in the restrictive-strategy group than in the liberal-strategy group among the patients with an APACHE II score of 20 or less (8.7 percent vs. 16.1 percent; 95 percent confidence interval for the absolute difference, 1.0 to 13.6 percent; P=0.03) and among the patients who were less than 55 years of age (5.7 percent vs. 13.0 percent; 95 percent confidence interval, 1.1 to 13.5 percent; P=0.02). There were no significant differences in 30-day mortality between treatment groups in the subgroup of patients with a primary or secondary diagnosis of cardiac disease (20.5 percent in the restrictive-strategy group and 22.9 percent in the liberal-strategy group; 95 percent confidence interval for the difference, –6.7 to 11.3 percent; P=0.69).",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "diagnosis of systemic infection",
+    "role": "covariate",
+    "source": "We also examined patients with systemic infections. There were no significant differences in 30-day mortality between treatment groups in the subgroup of patients with severe infections and septic shock (22.8 percent and 29.7 percent, respectively; P=0.36).",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "traumatic injury",
+    "role": "covariate",
+    "source": "In the restrictive-strategy group, 173 patients were younger than 55 years, 207 patients had an APACHE II score of 20 or less, 151 had cardiac disease, 100 had a traumatic injury, and 114 had a severe infection or septic shock. In the liberal-strategy group, 161 patients were younger than 55 years, 217 had an APACHE II score of 20 or less, 175 had cardiac disease, 100 had a traumatic injury, and 104 had a severe infection or septic shock. There were no significant differences in 30-day mortality between treatment groups in the subgroup of patients with trauma (10.0 percent and 8.8 percent, respectively; P=0.81).",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "diagnosis of severe infection or septic shock",
+    "role": "covariate",
+    "source": "In the restrictive-strategy group, 173 patients were younger than 55 years, 207 patients had an APACHE II score of 20 or less, 151 had cardiac disease, 100 had a traumatic injury, and 114 had a severe infection or septic shock. In the liberal-strategy group, 161 patients were younger than 55 years, 217 had an APACHE II score of 20 or less, 175 had cardiac disease, 100 had a traumatic injury, and 104 had a severe infection or septic shock. There were no significant differences in 30-day mortality between treatment groups in the subgroup of patients with severe infections and septic shock (22.8 percent and 29.7 percent, respectively; P=0.36).",
+    "paper_id": "9971864"
+  },
+  {
+    "variable": "red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "Patients who were randomly assigned to the liberal transfusion strategy received a red-cell transfusion if their hemoglobin concentration was less than 9.5 g per deciliter intraoperatively or postoperatively in the intensive care unit (ICU) or if the hemoglobin concentration was less than 8.5 g per deciliter when the patient was in the non-ICU ward.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "Mortality was 3.0% in the restrictive-threshold group and 3.6% in the liberal-threshold group (absolute risk difference, −0.53 percentage points; 95% CI, −1.54 to 0.47; odds ratio, 0.85; 95% CI, 0.62 to 1.16).",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline hemoglobin concentration",
+    "role": "treatment_definition",
+    "source": "Patients who were randomly assigned to the liberal transfusion strategy received a red-cell transfusion if their hemoglobin concentration was less than 9.5 g per deciliter intraoperatively or postoperatively in the intensive care unit (ICU) or if the hemoglobin concentration was less than 8.5 g per deciliter when the patient was in the non-ICU ward.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline cardiopulmonary bypass cardiac surgery",
+    "role": "selection_variable",
+    "source": "We enrolled participants 18 years of age or older who were scheduled to undergo cardiac surgery with cardiopulmonary bypass and who had a preoperative additive EuroSCORE I of 6 or higher.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline additive euroscore i",
+    "role": "selection_variable",
+    "source": "We enrolled participants 18 years of age or older who were scheduled to undergo cardiac surgery with cardiopulmonary bypass and who had a preoperative additive EuroSCORE I of 6 or higher.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "We enrolled participants 18 years of age or older who were scheduled to undergo cardiac surgery with cardiopulmonary bypass and who had a preoperative additive EuroSCORE I of 6 or higher.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline heart transplantation",
+    "role": "selection_variable",
+    "source": "We excluded patients if they were unable to receive blood products, declined blood products, were involved in a preoperative autologous donation program, were undergoing heart transplantation, were having surgery solely for the insertion of a ventricular assist device, or were pregnant or lactating.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline ventricular assist device insertion surgery",
+    "role": "selection_variable",
+    "source": "We excluded patients if they were unable to receive blood products, declined blood products, were involved in a preoperative autologous donation program, were undergoing heart transplantation, were having surgery solely for the insertion of a ventricular assist device, or were pregnant or lactating.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline pregnancy",
+    "role": "selection_variable",
+    "source": "We excluded patients if they were unable to receive blood products, declined blood products, were involved in a preoperative autologous donation program, were undergoing heart transplantation, were having surgery solely for the insertion of a ventricular assist device, or were pregnant or lactating.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline lactation",
+    "role": "selection_variable",
+    "source": "We excluded patients if they were unable to receive blood products, declined blood products, were involved in a preoperative autologous donation program, were undergoing heart transplantation, were having surgery solely for the insertion of a ventricular assist device, or were pregnant or lactating.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "For binary outcomes, analyses were adjusted with the use of a logistic-regression model that included age, sex, preoperative renal function, preexisting chronic pulmonary disease (defined as the long-term use of bronchodilators or glucocorticoids for lung disease), preoperative left ventricular function, history of diabetes, type of surgery (coronary-artery bypass grafting [CABG] only, CABG plus another procedure, or other, non-CABG procedure), and preoperative hemoglobin concentration.",
+    "source_2": "Subgroup analyses did not show a significant interaction with treatment, except with regard to age.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "For binary outcomes, analyses were adjusted with the use of a logistic-regression model that included age, sex, preoperative renal function, preexisting chronic pulmonary disease (defined as the long-term use of bronchodilators or glucocorticoids for lung disease), preoperative left ventricular function, history of diabetes, type of surgery (coronary-artery bypass grafting [CABG] only, CABG plus another procedure, or other, non-CABG procedure), and preoperative hemoglobin concentration.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline renal function",
+    "role": "covariate",
+    "source": "For binary outcomes, analyses were adjusted with the use of a logistic-regression model that included age, sex, preoperative renal function, preexisting chronic pulmonary disease (defined as the long-term use of bronchodilators or glucocorticoids for lung disease), preoperative left ventricular function, history of diabetes, type of surgery (coronary-artery bypass grafting [CABG] only, CABG plus another procedure, or other, non-CABG procedure), and preoperative hemoglobin concentration.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "diagnosis of chronic pulmonary disease",
+    "role": "covariate",
+    "source": "For binary outcomes, analyses were adjusted with the use of a logistic-regression model that included age, sex, preoperative renal function, preexisting chronic pulmonary disease (defined as the long-term use of bronchodilators or glucocorticoids for lung disease), preoperative left ventricular function, history of diabetes, type of surgery (coronary-artery bypass grafting [CABG] only, CABG plus another procedure, or other, non-CABG procedure), and preoperative hemoglobin concentration.",
+    "source_2": "Chronic pulmonary disease was defined as the long-term use of bronchodilators or glucocorticoids for lung disease.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline left ventricular function",
+    "role": "covariate",
+    "source": "For binary outcomes, analyses were adjusted with the use of a logistic-regression model that included age, sex, preoperative renal function, preexisting chronic pulmonary disease (defined as the long-term use of bronchodilators or glucocorticoids for lung disease), preoperative left ventricular function, history of diabetes, type of surgery (coronary-artery bypass grafting [CABG] only, CABG plus another procedure, or other, non-CABG procedure), and preoperative hemoglobin concentration.",
+    "source_2": "Left ventricular function was defined according to the following categories: good (left ventricular ejection fraction, ≥51%), moderately reduced (31 to 50%), poor (21 to 30%), and very poor (≤20%).",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "diagnosis of diabetes",
+    "role": "covariate",
+    "source": "For binary outcomes, analyses were adjusted with the use of a logistic-regression model that included age, sex, preoperative renal function, preexisting chronic pulmonary disease (defined as the long-term use of bronchodilators or glucocorticoids for lung disease), preoperative left ventricular function, history of diabetes, type of surgery (coronary-artery bypass grafting [CABG] only, CABG plus another procedure, or other, non-CABG procedure), and preoperative hemoglobin concentration.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline surgery type",
+    "role": "covariate",
+    "source": "For binary outcomes, analyses were adjusted with the use of a logistic-regression model that included age, sex, preoperative renal function, preexisting chronic pulmonary disease (defined as the long-term use of bronchodilators or glucocorticoids for lung disease), preoperative left ventricular function, history of diabetes, type of surgery (coronary-artery bypass grafting [CABG] only, CABG plus another procedure, or other, non-CABG procedure), and preoperative hemoglobin concentration.",
+    "source_2": "The distribution of type of surgery was CABG only (26.1%), CABG with another procedure (27.7%), and other, non-CABG procedure (46.2%).",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline hemoglobin concentration",
+    "role": "covariate",
+    "source": "For binary outcomes, analyses were adjusted with the use of a logistic-regression model that included age, sex, preoperative renal function, preexisting chronic pulmonary disease (defined as the long-term use of bronchodilators or glucocorticoids for lung disease), preoperative left ventricular function, history of diabetes, type of surgery (coronary-artery bypass grafting [CABG] only, CABG plus another procedure, or other, non-CABG procedure), and preoperative hemoglobin concentration.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline protocol adherence",
+    "role": "covariate",
+    "source": "Additional sensitivity analyses aimed to determine whether specific subgroups of patients that were defined according to protocol adherence, transfusion exposure, and hemoglobin levels and the use of a mixed-effects model to account for variation between sites would yield similar results.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline transfusion exposure",
+    "role": "covariate",
+    "source": "Additional sensitivity analyses aimed to determine whether specific subgroups of patients that were defined according to protocol adherence, transfusion exposure, and hemoglobin levels and the use of a mixed-effects model to account for variation between sites would yield similar results.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline hemoglobin level",
+    "role": "covariate",
+    "source": "Additional sensitivity analyses aimed to determine whether specific subgroups of patients that were defined according to protocol adherence, transfusion exposure, and hemoglobin levels and the use of a mixed-effects model to account for variation between sites would yield similar results.",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "diagnosis of diabetes",
+    "role": "covariate",
+    "source": "Adjusted analyses with the use of logistic regression to control for age, sex, status with respect to diabetes, left ventricular function, type of surgery, and statuses with respect to preoperative renal function, anemia, and pulmonary disease were consistent with the primary analyses (Table S3 in the Supplementary Appendix).",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "baseline left ventricular function",
+    "role": "covariate",
+    "source": "Adjusted analyses with the use of logistic regression to control for age, sex, status with respect to diabetes, left ventricular function, type of surgery, and statuses with respect to preoperative renal function, anemia, and pulmonary disease were consistent with the primary analyses (Table S3 in the Supplementary Appendix).",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "diagnosis of anemia",
+    "role": "covariate",
+    "source": "Adjusted analyses with the use of logistic regression to control for age, sex, status with respect to diabetes, left ventricular function, type of surgery, and statuses with respect to preoperative renal function, anemia, and pulmonary disease were consistent with the primary analyses (Table S3 in the Supplementary Appendix).",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "diagnosis of pulmonary disease",
+    "role": "covariate",
+    "source": "Adjusted analyses with the use of logistic regression to control for age, sex, status with respect to diabetes, left ventricular function, type of surgery, and statuses with respect to preoperative renal function, anemia, and pulmonary disease were consistent with the primary analyses (Table S3 in the Supplementary Appendix).",
+    "paper_id": "29130845"
+  },
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "In this multicenter, parallel-group trial, we randomly assigned patients in the intensive care unit (ICU) who had septic shock and a hemoglobin concentration of 9 g per deciliter or less to receive 1 unit of leukoreduced red cells when the hemoglobin level was 7 g per deciliter or less (lower threshold) or when the level was 9 g per deciliter or less (higher threshold) during the ICU stay.",
+    "paper_id": "25270275"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "The primary outcome measure was death by 90 days after randomization.",
+    "paper_id": "25270275"
+  },
+  {
+    "variable": "baseline diagnosis of septic shock",
+    "role": "selection_variable",
+    "source": "We screened patients 18 years of age or older who were in the ICU, fulfilled the criteria for septic shock, and had a blood concentration of hemoglobin of 9 g per deciliter or less as measured by means of valid point-of-care testing (see the Supplementary Appendix, available at NEJM.org).",
+    "paper_id": "25270275"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "selection_variable",
+    "source": "We screened patients 18 years of age or older who were in the ICU, fulfilled the criteria for septic shock, and had a blood concentration of hemoglobin of 9 g per deciliter or less as measured by means of valid point-of-care testing (see the Supplementary Appendix, available at NEJM.org).",
+    "paper_id": "25270275"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "treatment_definition",
+    "source": "Enrolled patients were given single units of cross-matched, prestorage leukoreduced red cells suspended in a saline–adenine–glucose–mannitol solution when the blood concentration of hemoglobin had decreased to the assigned transfusion threshold (≤7 g per deciliter [lower threshold] or ≤9 g per deciliter [higher threshold]).",
+    "paper_id": "25270275"
+  },
+  {
+    "variable": "diagnosis of active hematologic cancer",
+    "role": "covariate",
+    "source": "This trial was a multicenter, stratified, parallel-group, clinical trial. Randomization was performed with the use of a centralized computer-generated assignment sequence, with stratification according to study site and the presence or absence of active hematologic cancer, because these characteristics may influence outcome.",
+    "paper_id": "25270275"
+  },
+  {
+    "variable": "diagnosis of chronic cardiovascular disease",
+    "role": "covariate",
+    "source": "We compared the primary outcome in the per-protocol populations and in prespecified subgroups defined according to the presence or absence of chronic cardiovascular disease (i.e., any history of myocardial infarction, any history of stable or unstable angina pectoris, previous treatment with nitrates, percutaneous coronary intervention, coronary-artery bypass grafting or noncoronary vascular interventions, any history of chronic heart failure [defined as New York Heart Association class III or IV], or any history of cerebral infarction or transitory cerebral ischemia), an age of 70 years or younger versus an age older than 70 years, and a Simplified Acute Physiology Score (SAPS) II above 53 versus 53 or lower at baseline (with the score calculated from 17 variables and ranging from 0 to 163, with higher scores indicating higher severity of disease) and used multiple logistic-regression analyses in the intention-to-treat population to adjust for differences in prespecified risk factors at baseline.",
+    "paper_id": "25270275"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "We compared the primary outcome in the per-protocol populations and in prespecified subgroups defined according to the presence or absence of chronic cardiovascular disease (i.e., any history of myocardial infarction, any history of stable or unstable angina pectoris, previous treatment with nitrates, percutaneous coronary intervention, coronary-artery bypass grafting or noncoronary vascular interventions, any history of chronic heart failure [defined as New York Heart Association class III or IV], or any history of cerebral infarction or transitory cerebral ischemia), an age of 70 years or younger versus an age older than 70 years, and a Simplified Acute Physiology Score (SAPS) II above 53 versus 53 or lower at baseline (with the score calculated from 17 variables and ranging from 0 to 163, with higher scores indicating higher severity of disease) and used multiple logistic-regression analyses in the intention-to-treat population to adjust for differences in prespecified risk factors at baseline.",
+    "paper_id": "25270275"
+  },
+  {
+    "variable": "baseline simplified acute physiology score II",
+    "role": "covariate",
+    "source": "We compared the primary outcome in the per-protocol populations and in prespecified subgroups defined according to the presence or absence of chronic cardiovascular disease (i.e., any history of myocardial infarction, any history of stable or unstable angina pectoris, previous treatment with nitrates, percutaneous coronary intervention, coronary-artery bypass grafting or noncoronary vascular interventions, any history of chronic heart failure [defined as New York Heart Association class III or IV], or any history of cerebral infarction or transitory cerebral ischemia), an age of 70 years or younger versus an age older than 70 years, and a Simplified Acute Physiology Score (SAPS) II above 53 versus 53 or lower at baseline (with the score calculated from 17 variables and ranging from 0 to 163, with higher scores indicating higher severity of disease) and used multiple logistic-regression analyses in the intention-to-treat population to adjust for differences in prespecified risk factors at baseline.",
+    "paper_id": "25270275"
+  },
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "The guidelines are based on results from several randomized clinical studies that showed that liberal transfusion strategies (keeping Hb > 9–10 g/dL) provided no clinical benefit in different populations when compared to a restrictive strategy.",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "The primary outcome of the study was 90-day mortality.",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline arteriovenous oxygen difference",
+    "role": "treatment_definition",
+    "source": "We used the median A-V O2diff value in the study cohort (3.7 mL) to classify the transfusion strategy in each patient as “appropriate” (patient transfused when the A-V O2diff > 3.7 mL or not transfused when the A-V O2diff ≤ 3.7 mL) or “inappropriate” (patient transfused when the A-V O2diff ≤ 3.7 mL or not transfused when the A-V O2diff > 3.7 mL).",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline non-bleeding status",
+    "role": "selection_variable",
+    "source": "We included non-bleeding adult patients who had a Hb concentration between 7.0 and 10.0 g/dL within 72 h after admission to the ICU.",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline adult status",
+    "role": "selection_variable",
+    "source": "We included non-bleeding adult patients who had a Hb concentration between 7.0 and 10.0 g/dL within 72 h after admission to the ICU.",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "selection_variable",
+    "source": "We included non-bleeding adult patients who had a Hb concentration between 7.0 and 10.0 g/dL within 72 h after admission to the ICU.",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline acute bleeding",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were as follows: age < 18 years, acute bleeding, pregnancy, and no central venous catheter or central venous catheter placed in a femoral vein.",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline pregnancy",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were as follows: age < 18 years, acute bleeding, pregnancy, and no central venous catheter or central venous catheter placed in a femoral vein.",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline central venous catheter",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were as follows: age < 18 years, acute bleeding, pregnancy, and no central venous catheter or central venous catheter placed in a femoral vein.",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Age, years 72 ± 12 71 ± 14 72 ± 10 0.73 BMI, kg/m2 28 ± 5 27 ± 4 29 ± 6 0.08 SAPS II score at admission 42 [29–50] 42 [30–48] 45 [33–55] 0.06 SOFA score at admission 5 [2–6] 5 [3–6] 5 [2–6] 0.81 SOFA score at study inclusion 5 [3–7] 5 [3–7] 5 [3–7] 0.46 RASS score at study inclusion − 1 [− 2; 1] − 2 [− 2; 1] − 1 [− 2; 1] 0.33 ICU days before study inclusion 1 [0–2] 1 [0–2] 1 [0–2] 0.91 Transfused, n (%) 95 (54) 48 (50) 47 (58) 0.36",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline BMI",
+    "role": "covariate",
+    "source": "Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Age, years 72 ± 12 71 ± 14 72 ± 10 0.73 BMI, kg/m2 28 ± 5 27 ± 4 29 ± 6 0.08 SAPS II score at admission 42 [29–50] 42 [30–48] 45 [33–55] 0.06 SOFA score at admission 5 [2–6] 5 [3–6] 5 [2–6] 0.81 SOFA score at study inclusion 5 [3–7] 5 [3–7] 5 [3–7] 0.46 RASS score at study inclusion − 1 [− 2; 1] − 2 [− 2; 1] − 1 [− 2; 1] 0.33 ICU days before study inclusion 1 [0–2] 1 [0–2] 1 [0–2] 0.91 Transfused, n (%) 95 (54) 48 (50) 47 (58) 0.36",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline simplified acute physiology score ii",
+    "role": "covariate",
+    "source": "The Simplified Acute Physiology Score (SAPS) was recorded on admission. Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Age, years 72 ± 12 71 ± 14 72 ± 10 0.73 BMI, kg/m2 28 ± 5 27 ± 4 29 ± 6 0.08 SAPS II score at admission 42 [29–50] 42 [30–48] 45 [33–55] 0.06 SOFA score at admission 5 [2–6] 5 [3–6] 5 [2–6] 0.81 SOFA score at study inclusion 5 [3–7] 5 [3–7] 5 [3–7] 0.46 RASS score at study inclusion − 1 [− 2; 1] − 2 [− 2; 1] − 1 [− 2; 1] 0.33 ICU days before study inclusion 1 [0–2] 1 [0–2] 1 [0–2] 0.91 Transfused, n (%) 95 (54) 48 (50) 47 (58) 0.36",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline sequential organ failure assessment score",
+    "role": "covariate",
+    "source": "Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Age, years 72 ± 12 71 ± 14 72 ± 10 0.73 BMI, kg/m2 28 ± 5 27 ± 4 29 ± 6 0.08 SAPS II score at admission 42 [29–50] 42 [30–48] 45 [33–55] 0.06 SOFA score at admission 5 [2–6] 5 [3–6] 5 [2–6] 0.81 SOFA score at study inclusion 5 [3–7] 5 [3–7] 5 [3–7] 0.46 RASS score at study inclusion − 1 [− 2; 1] − 2 [− 2; 1] − 1 [− 2; 1] 0.33 ICU days before study inclusion 1 [0–2] 1 [0–2] 1 [0–2] 0.91 Transfused, n (%) 95 (54) 48 (50) 47 (58) 0.36",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline sequential organ failure assessment score",
+    "role": "covariate",
+    "source": "The Sequential Organ Failure Assessment (SOFA) score was calculated at the time of study inclusion and on the subsequent 5 days. Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Age, years 72 ± 12 71 ± 14 72 ± 10 0.73 BMI, kg/m2 28 ± 5 27 ± 4 29 ± 6 0.08 SAPS II score at admission 42 [29–50] 42 [30–48] 45 [33–55] 0.06 SOFA score at admission 5 [2–6] 5 [3–6] 5 [2–6] 0.81 SOFA score at study inclusion 5 [3–7] 5 [3–7] 5 [3–7] 0.46 RASS score at study inclusion − 1 [− 2; 1] − 2 [− 2; 1] − 1 [− 2; 1] 0.33 ICU days before study inclusion 1 [0–2] 1 [0–2] 1 [0–2] 0.91 Transfused, n (%) 95 (54) 48 (50) 47 (58) 0.36",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline richmond agitation-sedation scale score",
+    "role": "covariate",
+    "source": "Demographic data and clinical variables, including heart rate, arterial pressure Glasgow coma scale score, and the Richmond Agitation-Sedation Scale, were recorded at the time of study inclusion (i.e., the first point at which the Hb concentration was measured as being between 7.0 and 10.0 g/dL). Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Age, years 72 ± 12 71 ± 14 72 ± 10 0.73 BMI, kg/m2 28 ± 5 27 ± 4 29 ± 6 0.08 SAPS II score at admission 42 [29–50] 42 [30–48] 45 [33–55] 0.06 SOFA score at admission 5 [2–6] 5 [3–6] 5 [2–6] 0.81 SOFA score at study inclusion 5 [3–7] 5 [3–7] 5 [3–7] 0.46 RASS score at study inclusion − 1 [− 2; 1] − 2 [− 2; 1] − 1 [− 2; 1] 0.33 ICU days before study inclusion 1 [0–2] 1 [0–2] 1 [0–2] 0.91 Transfused, n (%) 95 (54) 48 (50) 47 (58) 0.36",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline ICU day before study inclusion",
+    "role": "covariate",
+    "source": "Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Age, years 72 ± 12 71 ± 14 72 ± 10 0.73 BMI, kg/m2 28 ± 5 27 ± 4 29 ± 6 0.08 SAPS II score at admission 42 [29–50] 42 [30–48] 45 [33–55] 0.06 SOFA score at admission 5 [2–6] 5 [3–6] 5 [2–6] 0.81 SOFA score at study inclusion 5 [3–7] 5 [3–7] 5 [3–7] 0.46 RASS score at study inclusion − 1 [− 2; 1] − 2 [− 2; 1] − 1 [− 2; 1] 0.33 ICU days before study inclusion 1 [0–2] 1 [0–2] 1 [0–2] 0.91 Transfused, n (%) 95 (54) 48 (50) 47 (58) 0.36",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline red blood cell transfusion exposure",
+    "role": "covariate",
+    "source": "A patient was considered “non-transfused” if he/she did not receive RBC units on the day of study inclusion. Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Age, years 72 ± 12 71 ± 14 72 ± 10 0.73 BMI, kg/m2 28 ± 5 27 ± 4 29 ± 6 0.08 SAPS II score at admission 42 [29–50] 42 [30–48] 45 [33–55] 0.06 SOFA score at admission 5 [2–6] 5 [3–6] 5 [2–6] 0.81 SOFA score at study inclusion 5 [3–7] 5 [3–7] 5 [3–7] 0.46 RASS score at study inclusion − 1 [− 2; 1] − 2 [− 2; 1] − 1 [− 2; 1] 0.33 ICU days before study inclusion 1 [0–2] 1 [0–2] 1 [0–2] 0.91 Transfused, n (%) 95 (54) 48 (50) 47 (58) 0.36",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline comorbidity",
+    "role": "covariate",
+    "source": "Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Comorbidity Heart disease, n (%) 102 (58) 58 (60) 44 (54) 0.50 Hypertension, n (%) 118 (67) 62 (65) 56 (69) 0.63 Diabetes, n (%) 53 (30) 26 (27) 27 (33) 0.46 Chronic anemia, n (%) 28 (16) 15 (16) 13 (16) 0.99 COPD/asthma, n (%) 30 (17) 11 (11) 19 (23) 0.06 History of smoking, n (%) 45 (26) 25 (26) 14 (17) 0.22 Chronic renal disease, n (%) 49 (28) 22 (23) 27 (33) 0.22",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline ICU admission diagnosis",
+    "role": "covariate",
+    "source": "The most common reasons for ICU admission were sepsis/septic shock (n = 58 [33%]) and respiratory failure (n = 50 [28%]) (Table 1). Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Reason for admission Sepsis/septic shock, n (%) 58 (33) 30 (31) 28 (35) 0.76 Respiratory failure, n (%) 50 (28) 30 (31) 20 (25) 0.42 Hypovolemic shock, n (%) 28 (16) 15 (16) 13 (16) 0.94 Cardiogenic shock, n (%) 19 (11) 6 (6) 13 (16) 0.06 Trauma, n (%) 8 (4) 4 (4) 4 (5) 0.80 Others 13 (7) 11 (11) 3 (1) 0.10",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline intervention on admission",
+    "role": "covariate",
+    "source": "Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Interventions on admission Mechanical ventilation, n (%) 157 (88) 88 (93) 69 (85) 0.18 Vasopressors, n (%) 81 (46) 47 (49) 34 (42) 0.40",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline laboratory value",
+    "role": "covariate",
+    "source": "Results of routine arterial and central venous blood sampling for blood gas analysis (GEM Premier™ 4000, Werfen, Le Pré-Saint-Gervais, France) and hematologic variables (Sysmex K-1000 auto-analyzer, Block Scientific, Bohemia, NY, USA) were recorded at the time of study inclusion. Characteristic All patients (n = 177) “Appropriate” strategy (n = 96) “Inappropriate” strategy (n = 81) p value Laboratory values on inclusion Hemoglobin, g/dL 8.7 ± 0.7 8.8 ± 0.6 8.6 ± 0.8 0.06 MCV, fL 88 ± 9 90 ± 6 87 ± 11 0.07 RDW, % 15.9 ± 3.0 15.4 ± 2.5 16.4 ± 3.3 0.02 Platelets, 103/μL 179 [129–266] 178 [132–282] 189 [126–244] 0.72 INR 1.27 ± 0.3 1.26 ± 0.3 1.32 ± 0.3 0.12 Creatinine, mg/dL 1.09 [0.89–2.01] 1.08 [0.77–1.96] 1.10 [0.98–2.40] 0.15 Bilirubin, mg/dL 0.72 [0.41–1.10] 0.85 [0.45–1.00] 0.63 [0.41–1.00] 0.26 Lactate, mmol/L 1.6 [1.1–2.0] 1.4 [1.0–2.0] 2.0 [1.2–2.0] 0.04 CaO2, mL 12.4 ± 1.6 12.5 ± 1.1 12.2 ± 2.1 0.26 ScvO2, % 71 ± 9 71 ± 10 73 ± 9 0.16",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline simplified acute physiology score ii",
+    "role": "covariate",
+    "source": "Higher SAPS II score, RBC distribution width (RDW) values, and lactate concentrations on admission were associated with higher 90-day mortality in univariate analysis, but these were not significant after multivariable adjustment (Table 2). Variables Unadjusted odds ratio p value Adjusted odds ratio p value Age, years 1.02 [0.98–1.03] 0.85 BMI, kg/m2 1.09 [0.99–1.20] 0.73 SAPS II 1.02 [1.00–1.05] 0.05 1.01 [0.99–1.04] 0.39",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline appropriate group membership",
+    "role": "covariate",
+    "source": "Variables Unadjusted odds ratio p value Adjusted odds ratio p value Age, years 1.02 [0.98–1.03] 0.85 BMI, kg/m2 1.09 [0.99–1.20] 0.73 SAPS II 1.02 [1.00–1.05] 0.05 1.01 [0.99–1.04] 0.39 Transfused, n (%) 0.93 [0.49–1.74] 0.83 “Appropriate” group 0.39 [0.21–0.75] 0.004 0.48 [0.25–0.92] 0.03 SOFA score 1.07 [0.95–1.22] 0.26",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline sequential organ failure assessment score",
+    "role": "covariate",
+    "source": "Variables Unadjusted odds ratio p value Adjusted odds ratio p value Age, years 1.02 [0.98–1.03] 0.85 BMI, kg/m2 1.09 [0.99–1.20] 0.73 SAPS II 1.02 [1.00–1.05] 0.05 1.01 [0.99–1.04] 0.39 Transfused, n (%) 0.93 [0.49–1.74] 0.83 “Appropriate” group 0.39 [0.21–0.75] 0.004 0.48 [0.25–0.92] 0.03 SOFA score 1.07 [0.95–1.22] 0.26",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline red blood cell distribution width",
+    "role": "covariate",
+    "source": "Higher SAPS II score, RBC distribution width (RDW) values, and lactate concentrations on admission were associated with higher 90-day mortality in univariate analysis, but these were not significant after multivariable adjustment (Table 2). Variables Unadjusted odds ratio p value Adjusted odds ratio p value RDW, % 1.12 [1.01–1.25] 0.04 1.11 [0.99–1.24] 0.07",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline lactate",
+    "role": "covariate",
+    "source": "Higher SAPS II score, RBC distribution width (RDW) values, and lactate concentrations on admission were associated with higher 90-day mortality in univariate analysis, but these were not significant after multivariable adjustment (Table 2). Variables Unadjusted odds ratio p value Adjusted odds ratio p value Lactate, mmol/L 1.36 [1.04–1.78] 0.02 1.22 [0.95–1.59] 0.12",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline arteriovenous oxygen difference",
+    "role": "covariate",
+    "source": "A-V O2diff as a continuous variable was associated with 90-day mortality in non-transfused patients (OR = 1.50 [95% CI 1.02–2.20], p = 0.04); this association was confirmed in the multivariable analysis (Supplemental Table 2).",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline central venous oxygen saturation",
+    "role": "covariate",
+    "source": "The third was to compare the results obtained using the A-V O2diff as a physiological marker of an “appropriate” strategy with those obtained using ScvO2 and O2ER as other oxygen-derived parameters. For this purpose, the area under the A-V O2diff receiver operating characteristic (AUROC) curve for 90-day mortality was compared with the AUROCs for ScvO2 and O2ER, using the median ScvO2 and O2ER values to define ScvO2-based and O2ER-based “appropriate” and “inappropriate” strategies.",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "baseline oxygen extraction ratio",
+    "role": "covariate",
+    "source": "The third was to compare the results obtained using the A-V O2diff as a physiological marker of an “appropriate” strategy with those obtained using ScvO2 and O2ER as other oxygen-derived parameters. For this purpose, the area under the A-V O2diff receiver operating characteristic (AUROC) curve for 90-day mortality was compared with the AUROCs for ScvO2 and O2ER, using the median ScvO2 and O2ER values to define ScvO2-based and O2ER-based “appropriate” and “inappropriate” strategies.",
+    "paper_id": "32312299"
+  },
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "Therefore, this study aimed to compare liberal and restrictive transfusion practices in post-operative CHD patients in the cardiac intensive care unit.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline haemoglobin level",
+    "role": "treatment_definition",
+    "source": "The definition of liberal transfusion is the administration of transfusion when the haemoglobin level is below 9.5 g/dL without considering clinical parameters (such as end-organ function and cardiac contractility), laboratory indicators (like lactate and mixed venous saturation), and haemodynamic factors (including blood pressure and heart rate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "The study included patients aged 1 month to 18 years undergoing CHD operations, excluding those younger than 1 month old and those with single ventricle physiology.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline single ventricle physiology",
+    "role": "selection_variable",
+    "source": "The study included patients aged 1 month to 18 years undergoing CHD operations, excluding those younger than 1 month old and those with single ventricle physiology.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline weight",
+    "role": "covariate",
+    "source": "Table 1. Characteristic features of the patients in the study group.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "BMI",
+    "role": "covariate",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline congenital heart disease type",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline risk adjustment for congenital heart surgery 1 score",
+    "role": "covariate",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline reoperative cardiac surgery",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline cardiopulmonary bypass time",
+    "role": "covariate",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline aortic cross-clamp time",
+    "role": "covariate",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline pediatric risk of mortality 3 score",
+    "role": "covariate",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline pediatric logistic organ dysfunction 2 score",
+    "role": "covariate",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline vasoactive inotropic score",
+    "role": "covariate",
+    "source": "Patients with a mean arterial pressure below two standard deviations from the normal range for their age were considered hypotensive and started on inotropic agents. The inotropic score in these patients was calculated using the vasoactive inotropic score, with the maximum value (VISmax) included in the analysis.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "baseline fluid balance",
+    "role": "covariate",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "mechanical ventilation duration",
+    "role": "covariate",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "high-flow oxygen therapy duration",
+    "role": "covariate",
+    "source": "As shown in Table 1, there were no differences in age, gender, body mass index, cyanotic patients, Risk Adjustment for Congenital Heart Surgery-1, redo, cardiopulmonary bypass time, aortic cross-clamp time, VISmax, Paediatric Risk of Mortality-3, Paediatric Logistic Organ Dysfunction-2, total fluid balance, duration of mechanical ventilation, high flow oxygen therapy duration, length of stay, and, as well as, mortality.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "cardiac ICU stay duration",
+    "role": "covariate",
+    "source": "Both groups were retrospectively compared and analysed based on patient characteristics (age, gender, weight, body mass index, CHD type [cyanotic versus acyanotic], and Risk Adjustment for Congenital Heart Surgery-1 score), reoperative cardiac surgery (redo), intraoperative variables (cardiopulmonary bypass time and aortic cross-clamp time), post-operative variables (Paediatric Risk of Mortality-3 score, Paediatric Logistic Organ Dysfunction-2 score, vasoactive inotropic score, total fluid balance, total duration of mechanical ventilation, duration of high flow oxygen therapy, length of cardiac intensive care unit stay), as well as pre-operative anaemia, pre-operative haemoglobin level, first post-operative haemoglobin level, minimum and maximum haemoglobin levels during cardiac intensive care unit stay, hospital discharge haemoglobin levels, first post-operative international normalised ratio, activated partial thromboplastin time and fibrinogen levels, number of transfused red blood cells, and other blood products (cryoprecipitate [Cryo], fresh frozen plasma, platelet concentrate).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "pre-operative anaemia",
+    "role": "covariate",
+    "source": "The liberal transfusion group had a higher pre-operative haemoglobin level than the restrictive group (p < 0.05), with no differences in pre-operative anaemia.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "pre-operative haemoglobin level",
+    "role": "covariate",
+    "source": "The liberal transfusion group had a higher pre-operative haemoglobin level than the restrictive group (p < 0.05), with no differences in pre-operative anaemia.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "first post-operative haemoglobin level",
+    "role": "covariate",
+    "source": "When comparing the first post-operative haemoglobin level, it was significantly higher in the liberal group (12.03 ± 1.62) compared to the restrictive group (10.39 ± 1.67, p < 0.001).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "haemoglobin level",
+    "role": "covariate",
+    "source": "Regarding the minimum and maximum post-operative haemoglobin levels during a cardiac intensive care unit stay, the liberal group had higher haemoglobin levels in both cases (p<0.01 and p=0.019, respectively).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "haemoglobin level",
+    "role": "covariate",
+    "source": "However, there were no differences in hospital discharge haemoglobin levels between the two groups (restrictive: 11.46 ± 1.49, liberal: 11.42 ± 1.24, respectively, p = 0.86) (Table 2).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "first post-operative international normalised ratio",
+    "role": "covariate",
+    "source": "The results also showed no statistical difference in the 1st post-operative international normalised ratio, activated partial thromboplastin time, and fibrinogen levels between the two groups (p = 0.085, 0.1, and 0.13, respectively).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "activated partial thromboplastin time",
+    "role": "covariate",
+    "source": "The results also showed no statistical difference in the 1st post-operative international normalised ratio, activated partial thromboplastin time, and fibrinogen levels between the two groups (p = 0.085, 0.1, and 0.13, respectively).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "fibrinogen level",
+    "role": "covariate",
+    "source": "The results also showed no statistical difference in the 1st post-operative international normalised ratio, activated partial thromboplastin time, and fibrinogen levels between the two groups (p = 0.085, 0.1, and 0.13, respectively).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "red blood cell transfusion count",
+    "role": "covariate",
+    "source": "The number of red blood cell transfusions received by the liberal group was higher than that of the restrictive group (p < 0.001).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "cryoprecipitate exposure",
+    "role": "covariate",
+    "source": "The liberal group also received more platelet concentrate transfusions, whereas the restrictive group received more cryoprecipitate (Cryo) transfusions (p = 0.013 and p = 0.029, respectively).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "fresh frozen plasma exposure",
+    "role": "covariate",
+    "source": "The two groups had no significant differences in fresh frozen plasma transfusions (p > 0.5).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "platelet concentrate exposure",
+    "role": "covariate",
+    "source": "The liberal group also received more platelet concentrate transfusions, whereas the restrictive group received more cryoprecipitate (Cryo) transfusions (p = 0.013 and p = 0.029, respectively).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "haemoglobin level",
+    "role": "covariate",
+    "source": "Table 4 displays haemoglobin and lactate levels during and after red blood cell transfusion. The liberal group showed higher levels of haemoglobin at the time of and after the red blood cell transfusion (p < 0.001 and p < 0.001, respectively).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "lactate level",
+    "role": "covariate",
+    "source": "There were no differences in lactate levels during and after red blood cell transfusion between the liberal and restrictive groups (p > 0.5).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "haemoglobin level",
+    "role": "covariate",
+    "source": "Table 4 displays haemoglobin and lactate levels during and after red blood cell transfusion. The liberal group showed higher levels of haemoglobin at the time of and after the red blood cell transfusion (p < 0.001 and p < 0.001, respectively).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "lactate level",
+    "role": "covariate",
+    "source": "There were no differences in lactate levels during and after red blood cell transfusion between the liberal and restrictive groups (p > 0.5).",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "transfusion reaction",
+    "role": "covariate",
+    "source": "Comparison of clinical features in the restrictive and liberal transfusion groups revealed no differences in the incidence of transfusion reaction, bleeding, re-operation, dialysis, need for extracorporeal membrane oxygenation, acute kidney injury, neurological complications, haematologic and hepatic-related organ dysfunction, coagulopathy, systemic inflammatory response syndrome, and sepsis, as shown in Table 5.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "bleeding",
+    "role": "covariate",
+    "source": "Comparison of clinical features in the restrictive and liberal transfusion groups revealed no differences in the incidence of transfusion reaction, bleeding, re-operation, dialysis, need for extracorporeal membrane oxygenation, acute kidney injury, neurological complications, haematologic and hepatic-related organ dysfunction, coagulopathy, systemic inflammatory response syndrome, and sepsis, as shown in Table 5.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "re-operation",
+    "role": "covariate",
+    "source": "Comparison of clinical features in the restrictive and liberal transfusion groups revealed no differences in the incidence of transfusion reaction, bleeding, re-operation, dialysis, need for extracorporeal membrane oxygenation, acute kidney injury, neurological complications, haematologic and hepatic-related organ dysfunction, coagulopathy, systemic inflammatory response syndrome, and sepsis, as shown in Table 5.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "dialysis",
+    "role": "covariate",
+    "source": "Comparison of clinical features in the restrictive and liberal transfusion groups revealed no differences in the incidence of transfusion reaction, bleeding, re-operation, dialysis, need for extracorporeal membrane oxygenation, acute kidney injury, neurological complications, haematologic and hepatic-related organ dysfunction, coagulopathy, systemic inflammatory response syndrome, and sepsis, as shown in Table 5.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "extracorporeal membrane oxygenation",
+    "role": "covariate",
+    "source": "Comparison of clinical features in the restrictive and liberal transfusion groups revealed no differences in the incidence of transfusion reaction, bleeding, re-operation, dialysis, need for extracorporeal membrane oxygenation, acute kidney injury, neurological complications, haematologic and hepatic-related organ dysfunction, coagulopathy, systemic inflammatory response syndrome, and sepsis, as shown in Table 5.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "acute kidney injury",
+    "role": "covariate",
+    "source": "Comparison of clinical features in the restrictive and liberal transfusion groups revealed no differences in the incidence of transfusion reaction, bleeding, re-operation, dialysis, need for extracorporeal membrane oxygenation, acute kidney injury, neurological complications, haematologic and hepatic-related organ dysfunction, coagulopathy, systemic inflammatory response syndrome, and sepsis, as shown in Table 5.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "neurological complication",
+    "role": "covariate",
+    "source": "Comparison of clinical features in the restrictive and liberal transfusion groups revealed no differences in the incidence of transfusion reaction, bleeding, re-operation, dialysis, need for extracorporeal membrane oxygenation, acute kidney injury, neurological complications, haematologic and hepatic-related organ dysfunction, coagulopathy, systemic inflammatory response syndrome, and sepsis, as shown in Table 5.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "hematologic organ dysfunction",
+    "role": "covariate",
+    "source": "Single or multiple organ failure (neurologic, respiratory, gastrointestinal, hepatic, haematologic, and coagulopathy) was defined by using Pediatric Organ Dysfunction Information Update Mandate contemporary organ dysfunction criteria.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "coagulopathy",
+    "role": "covariate",
+    "source": "Comparison of clinical features in the restrictive and liberal transfusion groups revealed no differences in the incidence of transfusion reaction, bleeding, re-operation, dialysis, need for extracorporeal membrane oxygenation, acute kidney injury, neurological complications, haematologic and hepatic-related organ dysfunction, coagulopathy, systemic inflammatory response syndrome, and sepsis, as shown in Table 5.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "hepatic organ dysfunction",
+    "role": "covariate",
+    "source": "Single or multiple organ failure (neurologic, respiratory, gastrointestinal, hepatic, haematologic, and coagulopathy) was defined by using Pediatric Organ Dysfunction Information Update Mandate contemporary organ dysfunction criteria.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "sepsis",
+    "role": "covariate",
+    "source": "Comparison of clinical features in the restrictive and liberal transfusion groups revealed no differences in the incidence of transfusion reaction, bleeding, re-operation, dialysis, need for extracorporeal membrane oxygenation, acute kidney injury, neurological complications, haematologic and hepatic-related organ dysfunction, coagulopathy, systemic inflammatory response syndrome, and sepsis, as shown in Table 5.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "systemic inflammatory response syndrome",
+    "role": "covariate",
+    "source": "Comparison of clinical features in the restrictive and liberal transfusion groups revealed no differences in the incidence of transfusion reaction, bleeding, re-operation, dialysis, need for extracorporeal membrane oxygenation, acute kidney injury, neurological complications, haematologic and hepatic-related organ dysfunction, coagulopathy, systemic inflammatory response syndrome, and sepsis, as shown in Table 5.",
+    "paper_id": "37800309"
+  },
+  {
+    "variable": "liberal red blood cell transfusion threshold",
+    "role": "treatment",
+    "source": "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16 years having non-emergency cardiac surgery, whose Hb dropped to <9 g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5 g/dL) or a liberal threshold (transfuse if Hb<9 g/dL).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "However, analyses of a secondary outcome, mortality at 90 days, found a borderline significant difference between the groups (4.2% of patients in the restrictive group died vs 2.6% of patients in the liberal group, p=0.045) creating uncertainty about recommending restrictive transfusion after cardiac surgery.",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16 years having non-emergency cardiac surgery, whose Hb dropped to <9 g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5 g/dL) or a liberal threshold (transfuse if Hb<9 g/dL).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline cardiac surgery",
+    "role": "selection_variable",
+    "source": "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16 years having non-emergency cardiac surgery, whose Hb dropped to <9 g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5 g/dL) or a liberal threshold (transfuse if Hb<9 g/dL).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline haemoglobin",
+    "role": "selection_variable",
+    "source": "In summary, TITRe2 was a multicentre superiority trial in which patients aged >16 years having non-emergency cardiac surgery, whose Hb dropped to <9 g/dL during the postoperative hospital stay, were randomised to a restrictive threshold (transfuse if Hb <7.5 g/dL) or a liberal threshold (transfuse if Hb<9 g/dL).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline EQ-5D result",
+    "role": "covariate",
+    "source": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline operation type",
+    "role": "covariate",
+    "source": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "diagnosis of diabetes",
+    "role": "covariate",
+    "source": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "diagnosis of lung disease",
+    "role": "covariate",
+    "source": "There was evidence of only one subgroup effect: participants in the restrictive group with chronic pulmonary disease or asthma had slightly less QALYs compared to other participants (p=0.003).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline renal impairment",
+    "role": "covariate",
+    "source": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline ventricular function",
+    "role": "covariate",
+    "source": "The impact of subgroups was evaluated using ordinary least squares regression separately for total costs and for QALYs, conditional on treatment group, subgroup and an interaction between treatment group and subgroup, (and baseline EQ-5D for QALYs only).",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline cardiac procedure type",
+    "role": "covariate",
+    "source": " Coronary artery bypass grafting  Valve  Coronary artery bypass grafting and valve  Other",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline blood product exposure",
+    "role": "covariate",
+    "source": " Fresh frozen plasma  Platelets  Cryoprecipitate",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "inpatient complication",
+    "role": "covariate",
+    "source": "Primary outcome—number (%) of participants  Antibiotics for infectious complication  Stroke  Suspected myocardial infarction  Gut infarction  Acute kidney injury—stage 3",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "complication",
+    "role": "covariate",
+    "source": " Reoperation  Reintubation  Tracheostomy  Mask continuous positive airway pressure  Pneumothorax requiring chest drainage  Pleural effusion requiring drainage  Pacing  SVT/AF requiring treatment  VF/VT requiring intervention  Low cardiac output",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "inpatient length of stay",
+    "role": "covariate",
+    "source": " Cardiac intensive care unit (CICU)  High dependency unit (HDU)  Ward  Another unit / hospital",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline blood-saving technique",
+    "role": "covariate",
+    "source": " Tranexamic acid  Trasylol  Intraoperative cell salvage  Postoperative cell salvage",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "baseline theatre or ICU or high dependency unit fluid exposure",
+    "role": "covariate",
+    "source": " Inotropes  Gelofusine  Hydroxyethyl starch (HES)",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "hospital readmission",
+    "role": "covariate",
+    "source": " Length of stay—days/participant",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "accident and emergency attendance",
+    "role": "covariate",
+    "source": " Total A&E visits—number/participant",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "outpatient appointment",
+    "role": "covariate",
+    "source": " Cardiac surgery outpatient visits  Cardiology outpatient visits  Other outpatient visits",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "healthcare contact",
+    "role": "covariate",
+    "source": " General practitioner at surgery  General practitioner at home  Practice nurse  District nurse",
+    "paper_id": "27481621"
+  },
+  {
+    "variable": "red blood cell transfusion strategy",
+    "role": "treatment",
+    "source": "Interventions.—Patients were randomly allocated to one of two RBC transfusion strategies. Hemoglobin values were maintained between 100 and 120 g/L in the liberal transfusion group and between 70 and 90 g/L in the restrictive group.",
+    "paper_id": "7723158"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "Objective.—To evaluate the effects of a restrictive and a liberal red blood cell (RBC) transfusion strategy on mortality and morbidity in critically ill patients. The 30-day mortality rate was 24% in the restrictive group compared with 25% in the liberal group; the 95% confidence interval around the absolute difference was −19% to 21%.",
+    "paper_id": "7723158"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "treatment_definition",
+    "source": "Patient Population.—Sixty-nine normovolemic critically ill patients admitted to one of five tertiary level intensive care units with hemoglobin values less than 90 g/L within 72 hours of admission. Interventions.—Patients were randomly allocated to one of two RBC transfusion strategies. Hemoglobin values were maintained between 100 and 120 g/L in the liberal transfusion group and between 70 and 90 g/L in the restrictive group.",
+    "paper_id": "7723158"
+  },
+  {
+    "variable": "baseline normovolemia",
+    "role": "selection_variable",
+    "source": "Patient Population.—Sixty-nine normovolemic critically ill patients admitted to one of five tertiary level intensive care units with hemoglobin values less than 90 g/L within 72 hours of admission.",
+    "paper_id": "7723158"
+  },
+  {
+    "variable": "baseline critical illness",
+    "role": "selection_variable",
+    "source": "Objective.—To evaluate the effects of a restrictive and a liberal red blood cell (RBC) transfusion strategy on mortality and morbidity in critically ill patients. Patient Population.—Sixty-nine normovolemic critically ill patients admitted to one of five tertiary level intensive care units with hemoglobin values less than 90 g/L within 72 hours of admission.",
+    "paper_id": "7723158"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "selection_variable",
+    "source": "Patient Population.—Sixty-nine normovolemic critically ill patients admitted to one of five tertiary level intensive care units with hemoglobin values less than 90 g/L within 72 hours of admission.",
+    "paper_id": "7723158"
+  },
+  {
+    "variable": "baseline primary diagnosis",
+    "role": "covariate",
+    "source": "Results.—Primary diagnosis and mean±SD age (58.6±15 vs 59.0±21 years) and Acute Physiology and Chronic Health Evaluation II score (20±6.2 vs 21 ±7.2) were similar in the restrictive and liberal groups, respectively.",
+    "paper_id": "7723158"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "Results.—Primary diagnosis and mean±SD age (58.6±15 vs 59.0±21 years) and Acute Physiology and Chronic Health Evaluation II score (20±6.2 vs 21 ±7.2) were similar in the restrictive and liberal groups, respectively.",
+    "paper_id": "7723158"
+  },
+  {
+    "variable": "acute physiology and chronic health evaluation II score",
+    "role": "covariate",
+    "source": "Results.—Primary diagnosis and mean±SD age (58.6±15 vs 59.0±21 years) and Acute Physiology and Chronic Health Evaluation II score (20±6.2 vs 21 ±7.2) were similar in the restrictive and liberal groups, respectively.",
+    "paper_id": "7723158"
+  },
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "The benefit of red blood cell (RBC) transfusion in anemic critically-ill patients with cardiovascular disease is uncertain, as is the optimal threshold at which RBC transfusion should be considered.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "We sought to examine the association between RBC transfusion and mortality stratified by nadir Hgb level and admission diagnosis among cardiac intensive care unit (CICU) patients.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "We analyzed consecutive unique adults (aged ≥18 years) admitted to the CICU at Mayo Clinic Hospital St. Mary's Campus between January 2007 and April 2018.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline hemoglobin result",
+    "role": "selection_variable",
+    "source": "There were 12,428 unique CICU patients in the database, and after we excluded a total of 674 patients without available data on nadir Hgb levels, we identified the study population of 11,754 unique patients (Supplementary Figure 1).",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline hemoglobin result",
+    "role": "covariate",
+    "source": "We sought to examine the association between RBC transfusion and mortality stratified by nadir Hgb level and admission diagnosis among cardiac intensive care unit (CICU) patients. The association between RBC transfusion and hospital mortality at each nadir Hgb (<8 g/dL, 8-9.9 g/dL, ≥10 g/dL) was assessed using multivariable logistic regression adjusted for the propensity to receive RBC transfusion.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline hospital admission diagnosis",
+    "role": "covariate",
+    "source": "We sought to examine the association between RBC transfusion and mortality stratified by nadir Hgb level and admission diagnosis among cardiac intensive care unit (CICU) patients. Admission diagnoses included ACS in 42.5%, HF in 49.6%, cardiac arrest (CA) in 12.0%, cardiogenic shock (CS) in 12.3%, sepsis in 6.6% and respiratory failure in 24.7%.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "The study population had a mean age of 68±15 years, including 38% females; 1,134 (11.4%) received RBC transfusion.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "The study population had a mean age of 68±15 years, including 38% females; 1,134 (11.4%) received RBC transfusion.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline diagnosis of acute coronary syndrome",
+    "role": "covariate",
+    "source": "Admission diagnoses included: acute coronary syndrome , 42%; heart failure, 50%; cardiac arrest , 12%; and cardiogenic shock , 12%. RBC transfusion was associated with lower adjusted hospital mortality in patients with nadir Hgb <8 g/dL after propensity adjustment, including subgroups with acute coronary syndrome, cardiac arrest, or cardiogenic shock (all P <.01).",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline diagnosis of heart failure",
+    "role": "covariate",
+    "source": "Admission diagnoses included: acute coronary syndrome , 42%; heart failure, 50%; cardiac arrest , 12%; and cardiogenic shock , 12%.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline diagnosis of cardiac arrest",
+    "role": "covariate",
+    "source": "Admission diagnoses included: acute coronary syndrome , 42%; heart failure, 50%; cardiac arrest , 12%; and cardiogenic shock , 12%. RBC transfusion was associated with lower adjusted hospital mortality in patients with nadir Hgb <8 g/dL after propensity adjustment, including subgroups with acute coronary syndrome, cardiac arrest, or cardiogenic shock (all P <.01).",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline diagnosis of cardiogenic shock",
+    "role": "covariate",
+    "source": "Admission diagnoses included: acute coronary syndrome , 42%; heart failure, 50%; cardiac arrest , 12%; and cardiogenic shock , 12%. RBC transfusion was associated with lower adjusted hospital mortality in patients with nadir Hgb <8 g/dL after propensity adjustment, including subgroups with acute coronary syndrome, cardiac arrest, or cardiogenic shock (all P <.01).",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline diagnosis of sepsis",
+    "role": "covariate",
+    "source": "The study population had a mean age of 67.7±15.1 years, including 37.5% females. Admission diagnoses included ACS in 42.5%, HF in 49.6%, cardiac arrest (CA) in 12.0%, cardiogenic shock (CS) in 12.3%, sepsis in 6.6% and respiratory failure in 24.7%.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "baseline diagnosis of respiratory failure",
+    "role": "covariate",
+    "source": "The study population had a mean age of 67.7±15.1 years, including 37.5% females. Admission diagnoses included ACS in 42.5%, HF in 49.6%, cardiac arrest (CA) in 12.0%, cardiogenic shock (CS) in 12.3%, sepsis in 6.6% and respiratory failure in 24.7%.",
+    "paper_id": "33497698"
+  },
+  {
+    "variable": "liberal red blood cell transfusion exposure",
+    "role": "treatment",
+    "source": "Eligible patients were randomly assigned in a 1:1 ratio to 1 of 2 transfusion strategies: a restrictive group (transfusion triggered at hemoglobin <7 g/dL) or a liberal group (transfusion triggered at hemoglobin <9 g/dL).",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "mortality",
+    "role": "outcome",
+    "source": "The secondary outcomes mirrored those of the main study and included: 28-day mortality; distribution of GOS-E in the restrictive and in the liberal group; ICU and hospital length of stay; incidence of organ failure, evaluated through daily assessment of Sequential Organ Failure Assessment score and composite outcome, defined as the 28-day occurrence of death and/or organ failure.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "treatment_definition",
+    "source": "When the hemoglobin level reached the specified threshold, patients received 1 unit of packed red blood cells.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline diagnosis of spontaneous intracerebral hemorrhage",
+    "role": "selection_variable",
+    "source": "For this secondary analysis, only patients with spontaneous ICH from the initial cohort were included.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "The TRAIN study enrolled adult patients (aged ≥18 years) admitted to the ICU with traumatic brain injury, subarachnoid hemorrhage, or ICH within the first 10 days following injury.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score",
+    "role": "selection_variable",
+    "source": "Patients were eligible for inclusion if they had a Glasgow Coma Scale (GCS) score of ≤13, an anticipated ICU stay of at least 3 days, and a hemoglobin level ≤9 g/dL (measured by a validated point-of-care test) within 10 days after the initial injury.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline anticipated ICU stay",
+    "role": "selection_variable",
+    "source": "Patients were eligible for inclusion if they had a Glasgow Coma Scale (GCS) score of ≤13, an anticipated ICU stay of at least 3 days, and a hemoglobin level ≤9 g/dL (measured by a validated point-of-care test) within 10 days after the initial injury.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline hemoglobin",
+    "role": "selection_variable",
+    "source": "Patients were eligible for inclusion if they had a Glasgow Coma Scale (GCS) score of ≤13, an anticipated ICU stay of at least 3 days, and a hemoglobin level ≤9 g/dL (measured by a validated point-of-care test) within 10 days after the initial injury.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "Subgroup exploratory analyses according to age, GCS at randomization, Sequential Organ Failure Assessment score, ICH volume, presence of intraventricular hemorrhage, presence of hydrocephalus, intracranial pressure monitoring within 48 hours from admission, intracranial hypertension salvage therapies, and sepsis were also performed for the primary outcome.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "preexisting disease",
+    "role": "covariate",
+    "source": "We collected patients baseline characteristics, such as age, sex, preexisting disease, and use of anticoagulant and antiplatelet agents.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline anticoagulant exposure",
+    "role": "covariate",
+    "source": "Intracerebral hemorrhage characteristics (such as volume, localization, presence of intraventricular hemorrhage, and hydrocephalus on admission) were also similar in the 2 groups; no difference was found in the use of antiplatelet and anticoagulant therapies at randomization.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline antiplatelet exposure",
+    "role": "covariate",
+    "source": "Intracerebral hemorrhage characteristics (such as volume, localization, presence of intraventricular hemorrhage, and hydrocephalus on admission) were also similar in the 2 groups; no difference was found in the use of antiplatelet and anticoagulant therapies at randomization.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline Acute Physiology and Chronic Health Evaluation score",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline Sequential Organ Failure Assessment score",
+    "role": "covariate",
+    "source": "Subgroup exploratory analyses according to age, GCS at randomization, Sequential Organ Failure Assessment score, ICH volume, presence of intraventricular hemorrhage, presence of hydrocephalus, intracranial pressure monitoring within 48 hours from admission, intracranial hypertension salvage therapies, and sepsis were also performed for the primary outcome.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline Glasgow Coma Scale score",
+    "role": "covariate",
+    "source": "In a multivariate analysis, adjusted for hematoma volume >30 mL, presence of hydrocephalus on admission, and GCS on admission, being randomized to a liberal transfusion strategy (odds ratio, 2.31 [95% CI, 0.89–5.99]; P=0.082) was not significantly associated with the primary outcome (Table S2).",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline pupillary light reflex",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline hydrocephalus",
+    "role": "covariate",
+    "source": "In a multivariate analysis, adjusted for hematoma volume >30 mL, presence of hydrocephalus on admission, and GCS on admission, being randomized to a liberal transfusion strategy (odds ratio, 2.31 [95% CI, 0.89–5.99]; P=0.082) was not significantly associated with the primary outcome (Table S2).",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline sodium",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline glucose",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "hemoglobin",
+    "role": "covariate",
+    "source": "For repeated daily measurements (eg, hemoglobin values), a generalized mixed model was used to compare the differences between groups and over time.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline source of admission",
+    "role": "covariate",
+    "source": "On admission to the ICU, we collected severity scores, such as Acute Physiology and Chronic Health Evaluation and Sequential Organ Failure Assessment score, GCS, pupillary light reflex, presence of hydrocephalus, sodium, glucose, hemoglobin levels, and source of admission.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "mechanical ventilation",
+    "role": "covariate",
+    "source": "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "renal replacement therapy",
+    "role": "covariate",
+    "source": "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "intracranial pressure monitoring",
+    "role": "covariate",
+    "source": "Subgroup exploratory analyses according to age, GCS at randomization, Sequential Organ Failure Assessment score, ICH volume, presence of intraventricular hemorrhage, presence of hydrocephalus, intracranial pressure monitoring within 48 hours from admission, intracranial hypertension salvage therapies, and sepsis were also performed for the primary outcome.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "intracranial hypertension-related second-tier therapy",
+    "role": "covariate",
+    "source": "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "intracranial hypertension-related salvage therapy",
+    "role": "covariate",
+    "source": "Subgroup exploratory analyses according to age, GCS at randomization, Sequential Organ Failure Assessment score, ICH volume, presence of intraventricular hemorrhage, presence of hydrocephalus, intracranial pressure monitoring within 48 hours from admission, intracranial hypertension salvage therapies, and sepsis were also performed for the primary outcome.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "antiepileptic exposure",
+    "role": "covariate",
+    "source": "During the ICU stay, we collected data on the need for mechanical ventilation, renal replacement therapy, intracranial pressure monitoring within 48 hours of admission, and need the for second-tier therapy to treat intracranial hypertension (eg, barbiturates, decompressive craniectomy, or hypothermia), as well as the use of antiepileptic medication.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline hematoma volume",
+    "role": "covariate",
+    "source": "In a multivariate analysis, adjusted for hematoma volume >30 mL, presence of hydrocephalus on admission, and GCS on admission, being randomized to a liberal transfusion strategy (odds ratio, 2.31 [95% CI, 0.89–5.99]; P=0.082) was not significantly associated with the primary outcome (Table S2).",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline intraventricular hemorrhage",
+    "role": "covariate",
+    "source": "Subgroup exploratory analyses according to age, GCS at randomization, Sequential Organ Failure Assessment score, ICH volume, presence of intraventricular hemorrhage, presence of hydrocephalus, intracranial pressure monitoring within 48 hours from admission, intracranial hypertension salvage therapies, and sepsis were also performed for the primary outcome.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "baseline intracerebral hemorrhage location",
+    "role": "covariate",
+    "source": "We also collected data on hematoma volume (eg, ≤30 or >30 mL), the presence of intraventricular hemorrhage, and location of the ICH.",
+    "paper_id": "40525290"
+  },
+  {
+    "variable": "sepsis",
+    "role": "covariate",
+    "source": "In a multivariate analysis adjusted for the occurrence of sepsis, being allocated to the liberal transfusion strategy (odds ratio, 2.31 [95% CI, 0.88–6.09]) was not independently associated with unfavorable outcome at 180 days (Table S6).",
+    "paper_id": "40525290"
+  }
+]

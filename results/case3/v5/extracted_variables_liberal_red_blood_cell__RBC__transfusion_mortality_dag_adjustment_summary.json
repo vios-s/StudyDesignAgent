@@ -1,0 +1,86 @@
+{
+  "adjustment_set": [
+    "diagnosis of myocardial infarction",
+    "baseline haemoglobin level",
+    "diagnosis of renal impairment",
+    "diagnosis of coronary artery disease",
+    "baseline procedure type",
+    "diagnosis of diabetes",
+    "diagnosis of respiratory failure",
+    "diagnosis of shock",
+    "diagnosis of heart failure",
+    "diagnosis of hyperlipidemia",
+    "diagnosis of stroke",
+    "baseline ventricular function",
+    "diagnosis of hypothyroidism",
+    "baseline smoking",
+    "diagnosis of hypertension",
+    "age",
+    "baseline weight",
+    "diagnosis of acute coronary syndrome",
+    "diagnosis of lung disease",
+    "sex",
+    "baseline acute illness severity",
+    "diagnosis of anemia",
+    "baseline cardiopulmonary arrest",
+    "diagnosis of atrial fibrillation",
+    "diagnosis of malignancy",
+    "diagnosis of bleeding",
+    "diagnosis of peripheral arterial disease",
+    "diagnosis of pulmonary hypertension",
+    "baseline primary disease"
+  ],
+  "eligibility_variables": [
+    "cardiovascular disease",
+    "early ICU care"
+  ],
+  "hidden_variables": [],
+  "assumptions": [
+    {
+      "variable": "baseline reoperative cardiac surgery",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline reoperative cardiac surgery' is needed to block confounding between 'liberal red blood cell transfusion exposure' and 'mortality' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline reoperative cardiac surgery' is negligible."
+    }
+  ],
+  "refinement_log": [
+    {
+      "variable": "baseline reoperative cardiac surgery",
+      "action": "assumed_not_found"
+    }
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "diagnosis of myocardial infarction": "direct_match",
+    "baseline haemoglobin level": "direct_match",
+    "diagnosis of renal impairment": "direct_match",
+    "diagnosis of coronary artery disease": "direct_match",
+    "baseline procedure type": "direct_match",
+    "diagnosis of diabetes": "direct_match",
+    "diagnosis of respiratory failure": "direct_match",
+    "diagnosis of shock": "direct_match",
+    "diagnosis of heart failure": "direct_match",
+    "baseline reoperative cardiac surgery": "not_found",
+    "diagnosis of hyperlipidemia": "direct_match",
+    "diagnosis of stroke": "direct_match",
+    "baseline ventricular function": "derivable",
+    "diagnosis of hypothyroidism": "direct_match",
+    "baseline smoking": "direct_match",
+    "diagnosis of hypertension": "direct_match",
+    "age": "derivable",
+    "baseline weight": "direct_match",
+    "diagnosis of acute coronary syndrome": "direct_match",
+    "diagnosis of lung disease": "direct_match",
+    "sex": "direct_match",
+    "baseline acute illness severity": "direct_match",
+    "diagnosis of anemia": "direct_match",
+    "baseline cardiopulmonary arrest": "direct_match",
+    "diagnosis of atrial fibrillation": "direct_match",
+    "diagnosis of malignancy": "direct_match",
+    "diagnosis of bleeding": "direct_match",
+    "diagnosis of peripheral arterial disease": "direct_match",
+    "diagnosis of pulmonary hypertension": "direct_match",
+    "baseline primary disease": "direct_match",
+    "cardiovascular disease": "direct_match",
+    "early ICU care": "derivable"
+  }
+}

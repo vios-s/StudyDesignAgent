@@ -1,0 +1,116 @@
+[
+  {
+    "variable": "Youth age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Age of the respondent at cognitive assessment, for identifying youths in the target population",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Needed to identify the population of youths named in the question; CFPS records respondent age or date of birth."
+  },
+  {
+    "variable": "Province or region of residence",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Respondent's place of residence within China at survey, used as the recorded indicator that the respondent is in China",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Country"
+    ],
+    "rationale": "CFPS is a China survey and records subnational residence rather than cross-national country; being observed in a Chinese province identifies membership in the China population."
+  },
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Sex of the youth, measured at or before birth and before breastfeeding duration",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "A pre-exposure determinant of breastfeeding practices and later cognitive performance."
+  },
+  {
+    "variable": "Birth year",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Calendar year in which the youth was born, measured before breastfeeding duration",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Captures cohort differences in infant feeding norms and educational/cognitive environments."
+  },
+  {
+    "variable": "Birth order",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "The youth's order among siblings, determined at birth and before breastfeeding duration",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Likely related to breastfeeding duration and cognitive development through parental time and resource allocation; can be derived from household roster and sibling information."
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Highest educational attainment of the youth's mother, measured before or at the time of the youth's infancy and before breastfeeding duration is completed",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "A key common cause of breastfeeding behavior and offspring cognitive performance."
+  },
+  {
+    "variable": "Household socioeconomic status at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Household material and social resources during the youth's infancy, before or during the breastfeeding period",
+    "children": [
+      "Household income",
+      "Parental occupation",
+      "Household asset ownership"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "CFPS records multiple socioeconomic indicators; a single SES index can summarize pre-exposure household advantage affecting both breastfeeding and cognition."
+  },
+  {
+    "variable": "Maternal smoking during pregnancy or infancy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's tobacco use during pregnancy or the youth's infancy, before breastfeeding duration is completed",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Maternal smoking can influence breastfeeding duration and child neurodevelopment; CFPS includes adult smoking behavior, which may provide this measure or a close infancy-period proxy in family data."
+  },
+  {
+    "variable": "Birthweight",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Weight of the youth at birth, measured at birth and before breastfeeding duration",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "A pre-exposure child health indicator related to breastfeeding duration and later cognition."
+  }
+]

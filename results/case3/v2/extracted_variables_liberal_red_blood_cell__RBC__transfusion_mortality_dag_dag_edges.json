@@ -1,0 +1,716 @@
+[
+  {
+    "from": "sex",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Sex can affect mortality through biological differences in cardiovascular disease phenotype and response to critical illness.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Sex can influence transfusion decisions through differences in usual hemoglobin levels, body size, and clinician judgment about tolerance of anemia.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "liberal red blood cell transfusion exposure",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Transfusion strategy changes transfusion intensity and achieved hemoglobin, affecting oxygen delivery and risks such as volume overload and transfusion complications.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Ethnicity may affect mortality through differences in access to care, treatment quality, and comorbidity patterning.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Ethnicity may influence transfusion strategy through differences in anemia prevalence, access, and clinician decision-making.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of diabetes",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Diabetes increases mortality through vascular disease, infection risk, and impaired recovery from critical illness.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline sodium",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Sodium abnormalities can directly worsen outcomes and also indicate severe physiologic instability.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of diabetes",
+    "to": "baseline renal function",
+    "score": 1.0,
+    "reason": "Diabetes can directly cause chronic kidney disease.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline renal function",
+    "to": "baseline sodium",
+    "score": 1.0,
+    "reason": "Renal dysfunction alters sodium and water handling, changing serum sodium.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline red blood cell distribution width",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "High RDW reflects disordered erythropoiesis and systemic illness associated with worse survival.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of cardiac disease",
+    "to": "baseline left ventricular function",
+    "score": 1.0,
+    "reason": "Cardiac disease can directly impair ventricular function.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline lactate",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Elevated lactate reflects severe hypoperfusion and metabolic stress associated with death.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline lactate",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Clinicians may transfuse more readily when elevated lactate suggests inadequate oxygen delivery.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline hypoxia",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Hypoxia causes tissue injury and organ failure.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline hypoxia",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Hypoxia raises concern about inadequate oxygen delivery and can directly prompt transfusion at a higher threshold.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline hemoglobin",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Baseline hemoglobin directly affects whether transfusion thresholds are crossed and therefore strongly influences liberal transfusion exposure.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of anemia",
+    "to": "baseline hemoglobin",
+    "score": 1.0,
+    "reason": "Anemia directly lowers hemoglobin concentration.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline glucose",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Severe dysglycemia can worsen mortality through metabolic instability, endothelial injury, and immune dysfunction.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of diabetes",
+    "to": "baseline glucose",
+    "score": 1.0,
+    "reason": "Diabetes directly causes abnormal glucose regulation through impaired insulin secretion or action.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline ICU admission diagnosis",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "The acute ICU condition directly determines immediate lethal risk.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline ICU admission diagnosis",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "The acute ICU diagnosis directly affects expected oxygen demand, bleeding risk, and transfusion threshold choice.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline hospital admission diagnosis",
+    "to": "baseline ICU admission diagnosis",
+    "score": 1.0,
+    "reason": "The hospital presenting diagnosis determines the pathway and immediate diagnosis at ICU admission.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "age",
+    "to": "mortality",
+    "score": 1.0,
+    "reason": "Older age increases mortality through frailty, lower organ reserve, and poorer recovery from critical illness.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "age",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 1.0,
+    "reason": "Older patients may be viewed as less able to tolerate anemia, making liberal transfusion more likely.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of pulmonary disease",
+    "score": 0.8,
+    "reason": "Biological sex affects respiratory disease risk through differences in lung structure, hormones, and exposure susceptibility.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of pulmonary disease",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Pulmonary disease increases mortality through hypoxemic or ventilatory failure.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "ethnicity",
+    "to": "diagnosis of diabetes",
+    "score": 0.8,
+    "reason": "Ethnicity affects diabetes risk through genetic susceptibility and socially patterned diet and adiposity.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of cardiac disease",
+    "score": 0.8,
+    "reason": "Sex affects prevalence and phenotype of cardiac disease.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of cardiac disease",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Cardiac disease increases risk of ischemia, arrhythmia, pump failure, and death during critical illness.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of cardiac disease",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Clinicians may transfuse more liberally in cardiac disease because anemia may worsen myocardial oxygen supply-demand imbalance.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "ethnicity",
+    "to": "diagnosis of cardiac disease",
+    "score": 0.8,
+    "reason": "Ethnicity can affect cardiac disease risk through genetic susceptibility and socially patterned exposures.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of anemia",
+    "score": 0.8,
+    "reason": "Sex affects anemia prevalence through menstrual blood loss and different erythropoietic set points.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline source of admission",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Transfer from another facility or ward often indicates delayed presentation or greater illness complexity.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline simplified acute physiology score II",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Higher SAPS II reflects severe physiologic derangement that increases risk of death.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline simplified acute physiology score II",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Greater illness severity can make clinicians less tolerant of anemia and more likely to transfuse.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline sequential organ failure assessment score",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "More severe organ failure directly increases mortality risk.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline sequential organ failure assessment score",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Greater organ failure can increase clinician preference to maintain oxygen delivery with transfusion.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline renal function",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Kidney dysfunction increases fluid, electrolyte, acid-base, and toxin-related complications that increase death risk.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline left ventricular function",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Poor ventricular function causes low cardiac output and cardiogenic complications that increase death risk.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline left ventricular function",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Clinicians may transfuse more liberally when poor cardiac function makes anemia less tolerable.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline left ventricular function",
+    "to": "baseline lactate",
+    "score": 0.8,
+    "reason": "Poor left ventricular function can reduce cardiac output and tissue perfusion, increasing lactate.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of pulmonary disease",
+    "to": "baseline hypoxia",
+    "score": 0.8,
+    "reason": "Pulmonary disease causes hypoxia through impaired ventilation or diffusion.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline hypoxia",
+    "to": "baseline lactate",
+    "score": 0.8,
+    "reason": "Inadequate oxygen delivery promotes anaerobic metabolism and lactate production.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of pulmonary disease",
+    "to": "baseline hospital admission diagnosis",
+    "score": 0.8,
+    "reason": "Pulmonary disease predisposes to hospital admission for acute respiratory illness.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "sex",
+    "to": "baseline hemoglobin",
+    "score": 0.8,
+    "reason": "Sex affects usual hemoglobin concentration through androgen effects and menstrual blood loss differences.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline hemoglobin",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Lower hemoglobin reduces oxygen delivery and can worsen ischemia and organ dysfunction.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline hemoglobin",
+    "score": 0.8,
+    "reason": "Ethnicity can affect baseline hemoglobin through inherited red cell traits and differing prevalence of chronic anemia causes.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "preexisting disease",
+    "to": "baseline comorbidity",
+    "score": 0.8,
+    "reason": "Having prior disease increases measured burden of coexisting conditions.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline comorbidity",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Greater comorbidity burden lowers physiologic reserve and increases risk of death.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline comorbidity",
+    "score": 0.8,
+    "reason": "Ethnicity affects cumulative comorbidity burden through lifelong differences in disease risk and access to care.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of pulmonary disease",
+    "to": "baseline comorbidity",
+    "score": 0.8,
+    "reason": "Pulmonary disease contributes directly to overall comorbidity burden.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of cardiac disease",
+    "to": "baseline comorbidity",
+    "score": 0.8,
+    "reason": "Cardiac disease contributes directly to overall comorbidity burden.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of anemia",
+    "to": "baseline comorbidity",
+    "score": 0.8,
+    "reason": "Chronic anemia contributes directly to measured comorbidity burden.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline blood product exposure",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Recent blood product use indicates active bleeding or coagulopathy, making liberal transfusion more likely.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline ICU admission diagnosis",
+    "to": "baseline simplified acute physiology score II",
+    "score": 0.8,
+    "reason": "The ICU admitting illness determines acute severity captured by SAPS II.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline ICU admission diagnosis",
+    "to": "baseline sequential organ failure assessment score",
+    "score": 0.8,
+    "reason": "The ICU admitting illness determines the extent and pattern of organ dysfunction.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "sex",
+    "to": "baseline BMI",
+    "score": 0.8,
+    "reason": "Sex affects body composition and fat distribution, influencing BMI.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Extreme BMI can directly worsen respiratory mechanics, thrombosis risk, and metabolic reserve in critical illness.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline BMI",
+    "score": 0.8,
+    "reason": "Ethnicity is associated with body composition and adiposity patterning that alter BMI.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "diagnosis of pulmonary disease",
+    "score": 0.8,
+    "reason": "Obesity can contribute to pulmonary disease through impaired lung mechanics and sleep-disordered breathing.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "diagnosis of diabetes",
+    "score": 0.8,
+    "reason": "Higher adiposity promotes insulin resistance and diabetes.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "diagnosis of cardiac disease",
+    "score": 0.8,
+    "reason": "Obesity promotes atherosclerosis, hypertension, and cardiac remodeling.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "preexisting disease",
+    "score": 0.8,
+    "reason": "Longer lifetime exposure increases accumulation of chronic disease before ICU care.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of pulmonary disease",
+    "score": 0.8,
+    "reason": "Age increases pulmonary disease risk through declining respiratory reserve and cumulative exposures.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of diabetes",
+    "score": 0.8,
+    "reason": "Diabetes risk increases with age.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of cardiac disease",
+    "score": 0.8,
+    "reason": "Aging promotes atherosclerosis, myocardial fibrosis, and vascular stiffening.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of anemia",
+    "score": 0.8,
+    "reason": "Age increases anemia through chronic disease, renal impairment, and reduced marrow reserve.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "baseline renal function",
+    "score": 0.8,
+    "reason": "Aging reduces renal function through nephron loss and vascular disease.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "baseline left ventricular function",
+    "score": 0.8,
+    "reason": "Age contributes to ventricular dysfunction through myocardial stiffening and cumulative ischemic injury.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "baseline comorbidity",
+    "score": 0.8,
+    "reason": "Comorbidity burden accumulates with age.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "age",
+    "to": "baseline BMI",
+    "score": 0.8,
+    "reason": "Age changes body composition and weight status.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "acute physiology and chronic health evaluation II score",
+    "to": "mortality",
+    "score": 0.8,
+    "reason": "Higher APACHE II reflects more severe illness and higher risk of death.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "acute physiology and chronic health evaluation II score",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.8,
+    "reason": "Higher APACHE II at baseline may influence clinicians toward a liberal transfusion strategy.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline comorbidity",
+    "to": "acute physiology and chronic health evaluation II score",
+    "score": 0.8,
+    "reason": "Comorbidity contributes chronic health points within APACHE II.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "preexisting disease",
+    "to": "mortality",
+    "score": 0.6,
+    "reason": "Preexisting disease increases vulnerability to complications and death during critical illness.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of pulmonary disease",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.6,
+    "reason": "Pulmonary disease reduces oxygenation reserve and can directly influence transfusion threshold choice.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "ethnicity",
+    "to": "diagnosis of pulmonary disease",
+    "score": 0.6,
+    "reason": "Ethnicity affects pulmonary disease risk through exposure patterning and access to prevention and treatment.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of diabetes",
+    "score": 0.6,
+    "reason": "Biological sex affects insulin sensitivity and fat distribution, which changes diabetes risk.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "sex",
+    "to": "diagnosis of chronic pulmonary disease",
+    "score": 0.6,
+    "reason": "Sex affects susceptibility and patterns of chronic pulmonary disease.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of chronic pulmonary disease",
+    "to": "mortality",
+    "score": 0.6,
+    "reason": "Chronic pulmonary disease reduces respiratory reserve and increases risk of fatal decompensation.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of anemia",
+    "to": "mortality",
+    "score": 0.6,
+    "reason": "Anemia reduces oxygen-carrying capacity and reflects underlying disease burden that increases death risk.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "ethnicity",
+    "to": "diagnosis of anemia",
+    "score": 0.6,
+    "reason": "Ethnicity affects prevalence of hemoglobinopathies and other causes of anemia.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "preexisting disease",
+    "to": "baseline renal function",
+    "score": 0.6,
+    "reason": "Preexisting chronic disease can directly impair kidney function.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline renal function",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.6,
+    "reason": "Renal dysfunction is associated with chronic anemia and lower tolerance of physiologic stress, which may lead clinicians to transfuse more liberally.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline renal function",
+    "to": "baseline simplified acute physiology score II",
+    "score": 0.6,
+    "reason": "Renal dysfunction contributes directly to acute physiologic abnormality captured in SAPS II.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline renal function",
+    "to": "baseline sequential organ failure assessment score",
+    "score": 0.6,
+    "reason": "Kidney dysfunction contributes directly to organ failure severity captured in SOFA.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of anemia",
+    "to": "baseline red blood cell distribution width",
+    "score": 0.6,
+    "reason": "Many anemias increase heterogeneity of red cell size, raising RDW.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline left ventricular function",
+    "to": "baseline simplified acute physiology score II",
+    "score": 0.6,
+    "reason": "Impaired cardiac function contributes directly to physiologic derangement summarized in SAPS II.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline left ventricular function",
+    "to": "baseline sequential organ failure assessment score",
+    "score": 0.6,
+    "reason": "Reduced cardiac output contributes directly to organ dysfunction captured in SOFA.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of chronic pulmonary disease",
+    "to": "baseline hypoxia",
+    "score": 0.6,
+    "reason": "Chronic pulmonary disease causes hypoxia through impaired ventilation and gas exchange.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline hospital admission diagnosis",
+    "to": "mortality",
+    "score": 0.6,
+    "reason": "The presenting illness directly carries different risks of death.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline hospital admission diagnosis",
+    "to": "liberal red blood cell transfusion exposure",
+    "score": 0.6,
+    "reason": "The acute admitting syndrome affects bleeding risk, ischemic risk, and clinician transfusion threshold.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of cardiac disease",
+    "to": "baseline hospital admission diagnosis",
+    "score": 0.6,
+    "reason": "Preexisting cardiac disease can precipitate admission for acute coronary syndrome, heart failure, or cardiogenic shock.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of diabetes",
+    "to": "baseline comorbidity",
+    "score": 0.6,
+    "reason": "Diabetes contributes to overall burden of chronic coexisting illness.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of chronic pulmonary disease",
+    "to": "baseline comorbidity",
+    "score": 0.6,
+    "reason": "Chronic pulmonary disease directly contributes to measured comorbidity burden.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline comorbidity",
+    "to": "baseline simplified acute physiology score II",
+    "score": 0.6,
+    "reason": "Greater comorbidity burden reduces reserve and contributes directly to higher acute severity at presentation.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline blood product exposure",
+    "to": "mortality",
+    "score": 0.6,
+    "reason": "Prior blood product use indicates active bleeding or coagulopathy that directly increases risk of death.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline source of admission",
+    "to": "baseline ICU admission diagnosis",
+    "score": 0.6,
+    "reason": "Admission source reflects referral pathway and case mix entering ICU.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "age",
+    "to": "diagnosis of chronic pulmonary disease",
+    "score": 0.6,
+    "reason": "Age increases chronic pulmonary disease through cumulative exposure and declining lung function.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline sodium",
+    "to": "acute physiology and chronic health evaluation II score",
+    "score": 0.6,
+    "reason": "Sodium abnormality contributes to acute physiologic disturbance summarized by APACHE II.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline glucose",
+    "to": "acute physiology and chronic health evaluation II score",
+    "score": 0.6,
+    "reason": "Abnormal baseline glucose contributes to APACHE II as a marker of acute physiologic disturbance.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline ICU admission diagnosis",
+    "to": "acute physiology and chronic health evaluation II score",
+    "score": 0.6,
+    "reason": "The ICU admitting illness determines the acute physiologic abnormalities included in APACHE II.",
+    "votes": "A→B:0, B→A:3, None:2"
+  }
+]

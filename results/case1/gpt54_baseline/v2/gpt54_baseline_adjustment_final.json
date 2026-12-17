@@ -1,0 +1,253 @@
+[
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Woman's age at start of follow-up, before prophylactic antibiotic use",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Age is routinely recorded in SAIL and is a common cause of prophylaxis decisions and resistance risk."
+  },
+  {
+    "variable": "Sex",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Recorded sex of the person, used to identify women in the target population",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Sex is routinely recorded and defines the target population of women."
+  },
+  {
+    "variable": "Number of prior UTI episodes",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Count of the woman's UTI episodes before prophylactic antibiotic use, within the lookback window used to define recurrent UTI",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Baseline recurrent UTI severity"
+    ],
+    "rationale": "SAIL contains primary care and hospital diagnosis/prescribing data from which prior UTI episodes can usually be derived. This captures both recurrent UTI eligibility and an important determinant of prophylaxis and resistance."
+  },
+  {
+    "variable": "Time since most recent prior UTI episode",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Elapsed time between the most recent pre-exposure UTI episode and start of prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Baseline recurrent UTI severity"
+    ],
+    "rationale": "Derivable from dated records of UTI episodes and helps represent baseline recurrence severity and recency."
+  },
+  {
+    "variable": "Number of urine cultures before exposure",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of urine microbiology cultures for the woman before prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior urine culture testing intensity"
+    ],
+    "rationale": "Microbiology data linkage in SAIL can support derivation of prior culture frequency, which affects detection of resistance and may influence prophylaxis decisions."
+  },
+  {
+    "variable": "Number of prior antibiotic prescriptions",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of systemic antibiotic prescriptions issued to the woman before prophylactic antibiotic use, excluding the prophylactic exposure episode",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior antibiotic treatment history"
+    ],
+    "rationale": "Primary care prescribing is a core SAIL data source; cumulative prior antibiotic exposure is a major cause of both prophylaxis initiation and resistance."
+  },
+  {
+    "variable": "Classes of prior antibiotics prescribed",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Antibiotic classes prescribed to the woman before prophylactic antibiotic use, excluding the prophylactic exposure episode",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior antibiotic treatment history"
+    ],
+    "rationale": "Different prior antibiotic classes exert different selection pressure for resistance and are derivable from prescribing records."
+  },
+  {
+    "variable": "Diabetes mellitus",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-exposure diagnosis of diabetes mellitus in the woman",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden related to UTI risk and resistant organisms"
+    ],
+    "rationale": "Diagnoses and treatment records in SAIL generally allow ascertainment of diabetes, an important confounder."
+  },
+  {
+    "variable": "Chronic kidney disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-exposure chronic kidney disease in the woman",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden related to UTI risk and resistant organisms"
+    ],
+    "rationale": "CKD can be identified from coded diagnoses and influences infection risk, prescribing, and resistance."
+  },
+  {
+    "variable": "Immunosuppression",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-exposure immunosuppressed status of the woman based on diagnoses and immunosuppressive medication use",
+    "children": [
+      "Immunosuppressive condition codes",
+      "Immunosuppressive drug prescriptions"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden related to UTI risk and resistant organisms"
+    ],
+    "rationale": "Not usually a single recorded field, but can be derived from linked diagnoses and prescribing."
+  },
+  {
+    "variable": "Neurologic bladder dysfunction",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-exposure neurologic conditions causing bladder dysfunction in the woman",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden related to UTI risk and resistant organisms"
+    ],
+    "rationale": "Can often be approximated from diagnosis codes and is relevant to both recurrent infection severity and resistance risk."
+  },
+  {
+    "variable": "Urinary catheter use",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of urinary catheter use before prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Urinary tract structural or functional abnormality"
+    ],
+    "rationale": "Catheter use may be captured through procedure, device, or clinical codes and is a strong confounder."
+  },
+  {
+    "variable": "Nephrolithiasis",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-exposure history of kidney or urinary tract stones in the woman",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Urinary tract structural or functional abnormality"
+    ],
+    "rationale": "Stone disease is commonly coded and affects both prophylaxis decisions and resistant infection risk."
+  },
+  {
+    "variable": "Urinary retention",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-exposure urinary retention in the woman",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Urinary tract structural or functional abnormality"
+    ],
+    "rationale": "Can be identified from diagnosis codes and contributes to recurrent complicated infection."
+  },
+  {
+    "variable": "Urinary incontinence",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Pre-exposure urinary incontinence in the woman",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Urinary tract structural or functional abnormality"
+    ],
+    "rationale": "Often coded in primary care and associated with recurrent infection management patterns."
+  },
+  {
+    "variable": "Care home residence",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the woman lived in a care home before prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "In SAIL this may be derivable from residence linkage rather than directly recorded; it is associated with both antibiotic exposure patterns and resistant organisms."
+  },
+  {
+    "variable": "Number of GP consultations",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of the woman's general practice consultations before prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Healthcare utilization"
+    ],
+    "rationale": "Primary care encounter history is generally derivable in SAIL and captures healthcare-seeking and prescribing opportunity."
+  },
+  {
+    "variable": "Number of hospital admissions",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of the woman's hospital admissions before prophylactic antibiotic use",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Healthcare utilization"
+    ],
+    "rationale": "Hospital use is available through linked admissions data and is associated with both prophylaxis decisions and resistant organism exposure."
+  }
+]

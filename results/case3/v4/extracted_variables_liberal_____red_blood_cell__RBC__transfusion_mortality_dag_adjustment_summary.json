@@ -1,0 +1,40 @@
+{
+  "adjustment_set": [
+    "sex",
+    "baseline ventricular function",
+    "diagnosis of pre-existing disease",
+    "ethnicity",
+    "age",
+    "baseline cardiac procedure type",
+    "baseline haemoglobin"
+  ],
+  "eligibility_variables": [
+    "diagnosis of cardiovascular disease"
+  ],
+  "hidden_variables": [],
+  "assumptions": [
+    {
+      "variable": "Intensive Care Unit admission",
+      "type": "eligibility_variable_not_found",
+      "assumption": "Eligibility criterion 'Intensive Care Unit admission' was not found in the metadata database; the cohort cannot be restricted on it."
+    }
+  ],
+  "refinement_log": [
+    {
+      "variable": "Intensive Care Unit admission",
+      "action": "dropped_eligibility"
+    }
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "sex": "direct_match",
+    "baseline ventricular function": "direct_match",
+    "diagnosis of pre-existing disease": "direct_match",
+    "ethnicity": "direct_match",
+    "age": "derivable",
+    "baseline cardiac procedure type": "direct_match",
+    "baseline haemoglobin": "derivable",
+    "diagnosis of cardiovascular disease": "direct_match",
+    "Intensive Care Unit admission": "not_found"
+  }
+}

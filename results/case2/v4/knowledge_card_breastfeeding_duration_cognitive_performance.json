@@ -1,0 +1,998 @@
+[
+  {
+    "term": "baseline maternal characteristic",
+    "knowledge card": "Type: clinical/research descriptor. Description: 'Baseline maternal characteristic' refers to a mother's demographic, clinical, biological, or obstetric features measured at the start of a study, pregnancy assessment, or clinical observation period. These characteristics are used to describe the maternal population before outcomes occur and may include factors such as age, body mass index, medical history, parity, and other initial health or background variables. In clinical research, the term helps summarize and compare groups and assess how maternal factors relate to pregnancy or perinatal outcomes."
+  },
+  {
+    "term": "parental marital status",
+    "knowledge card": "Type: finding / demographic characteristic. Description: 'Parental marital status' refers to the legal or social relationship status of a child's parents, such as married, divorced, separated, widowed, or never married. In medical, public health, and research settings, it is used as a demographic and social factor that may influence family structure, caregiving environment, and health or developmental outcomes."
+  },
+  {
+    "term": "baseline exclusive breastfeeding duration",
+    "knowledge card": "Type: clinical/research measurement. Description: 'Baseline exclusive breastfeeding duration' refers to the length of time an infant has been fed only breast milk, measured at the starting point of a study, assessment, or intervention. Exclusive breastfeeding means the infant receives breast milk without other foods or liquids, except standard medical exceptions such as prescribed medicines or oral rehydration solution. This variable is used to describe initial feeding status and to compare groups or evaluate later outcomes."
+  },
+  {
+    "term": "kohs block design test result",
+    "knowledge card": "Type: test result / cognitive assessment finding. Description: 'Kohs block design test result' refers to the score or performance outcome on the Kohs Block Design Test, a nonverbal cognitive test in which a person arranges colored blocks to match specific patterns. The result reflects abilities such as visuospatial organization, problem-solving, and nonverbal reasoning, and may be used in psychological or neurodevelopmental assessment."
+  },
+  {
+    "term": "twin",
+    "knowledge card": "Type: family group / birth status. Description: A 'twin' is either of two offspring born from the same pregnancy to the same mother. Twins develop in the uterus at the same time and may be monozygotic (identical, from one fertilized egg) or dizygotic (fraternal, from two separate fertilized eggs)."
+  },
+  {
+    "term": "baseline youth",
+    "knowledge card": "Type: population descriptor / research term. Description: 'Baseline youth' refers to children or adolescents as they are characterized at the starting point of a study, assessment, or intervention. The term is used to describe the initial status of young participants before follow-up or treatment, including demographic, clinical, behavioral, or social characteristics measured at baseline."
+  },
+  {
+    "term": "Apgar score at 5 minute",
+    "knowledge card": "Type: clinical finding / neonatal assessment result. Description: 'Apgar score at 5 minute' is the newborn's Apgar score measured 5 minutes after birth. It is a standardized assessment of the infant's condition based on five components: heart rate, respiratory effort, muscle tone, reflex response, and color. The score helps evaluate how well the newborn is adapting after delivery and whether additional medical support may be needed."
+  },
+  {
+    "term": "baseline evaluation at birth, 7 to 9 years, and 18 to 19 years",
+    "knowledge card": "Type: research assessment schedule / longitudinal evaluation descriptor. Description: 'Baseline evaluation at birth, 7 to 9 years, and 18 to 19 years' refers to a series of planned assessments performed at specific life stages in a longitudinal study. It indicates that participant data were collected at birth, again during childhood, and later in late adolescence or early adulthood to describe status at those time points and examine developmental or health outcomes over time."
+  },
+  {
+    "term": "baseline parental age",
+    "knowledge card": "Type: demographic characteristic / research variable. Description: 'Baseline parental age' refers to the age of a parent measured at the start of a study, assessment, or observation period. It is used as an initial demographic variable to describe the study population and to examine whether parent age is associated with child, family, or health outcomes."
+  },
+  {
+    "term": "stillbirth",
+    "knowledge card": "Type: clinical finding / pregnancy outcome. Description: Stillbirth is the birth of a fetus without signs of life, typically at or after 20 weeks of gestation. It refers to fetal death occurring before or during delivery and may be classified as early, late, or term depending on gestational age."
+  },
+  {
+    "term": "baseline alcohol use",
+    "knowledge card": "Type: behavioral characteristic / research variable. Description: 'Baseline alcohol use' refers to a person's alcohol consumption status or pattern measured at the start of a study, clinical assessment, or intervention. It may describe whether alcohol is used, how often it is consumed, and sometimes the amount consumed, serving as an initial measure for comparison with later outcomes."
+  },
+  {
+    "term": "baseline diagnosis of hypertension during pregnancy",
+    "knowledge card": "{\n  \"variable\": \"baseline diagnosis of hypertension during pregnancy\",\n  \"knowledge card\": \"Type\": \"clinical history / research variable\",\n  \"knowledge card\": \"Description: 'Baseline diagnosis of hypertension during pregnancy' refers to whether a pregnant person had a documented diagnosis of a hypertensive disorder at the start of a study or assessment. It is used as an initial clinical characteristic and may include chronic hypertension, gestational hypertension, or related pregnancy-associated hypertensive conditions, depending on the study definition.\"\n}"
+  },
+  {
+    "term": "baseline maternal egg intake",
+    "knowledge card": "Type: dietary characteristic / research variable. Description: 'Baseline maternal egg intake' refers to the amount or frequency of egg consumption by a mother measured at the start of a study, pregnancy assessment, or observation period. It is used as an initial dietary exposure variable to describe maternal nutrition and to examine possible associations with pregnancy, birth, or child health outcomes."
+  },
+  {
+    "term": "birth size",
+    "knowledge card": "Type: clinical finding / newborn characteristic. Description: 'Birth size' refers to the physical size of a newborn at delivery, usually described using measurements such as birth weight, length, and head circumference, and sometimes interpreted relative to gestational age. It is used to assess fetal growth and neonatal health status."
+  },
+  {
+    "term": "executive function",
+    "knowledge card": "Type: mental process. Description: Executive function is a set of higher-order cognitive processes that control and manage goal-directed thinking and behavior. It includes abilities such as planning, problem-solving, working memory, inhibition, cognitive flexibility, and using feedback to guide actions."
+  },
+  {
+    "term": "visual-spatial perception",
+    "knowledge card": "Type: cognitive/perceptual function. Description: Visual-spatial perception is the ability to perceive, interpret, and organize the position, orientation, and spatial relationships of objects in space. It supports skills such as recognizing patterns, judging distance or direction, and understanding how objects relate to one another visually."
+  },
+  {
+    "term": "baseline household wealth",
+    "knowledge card": "Type: socioeconomic characteristic / research variable. Description: 'Baseline household wealth' refers to the economic resources or asset level of a household measured at the start of a study, assessment, or observation period. It is used as an initial socioeconomic indicator to describe participants and to examine how financial conditions may relate to health, developmental, or social outcomes."
+  },
+  {
+    "term": "baseline pregnancy intention",
+    "knowledge card": "Type: reproductive/behavioral characteristic / research variable. Description: 'Baseline pregnancy intention' refers to a person's stated intention, desire, or plan regarding pregnancy measured at the start of a study or assessment. It is used as an initial reproductive characteristic to describe whether a pregnancy was intended, mistimed, unwanted, or planned, depending on the study definition."
+  },
+  {
+    "term": "baseline alcohol consumption",
+    "knowledge card": "Type: behavioral characteristic / research variable. Description: 'Baseline alcohol consumption' refers to the amount and pattern of alcohol intake measured at the start of a study, clinical assessment, or intervention. It serves as an initial measure of drinking behavior, such as frequency and quantity of alcohol use, for describing participants and comparing later outcomes."
+  },
+  {
+    "term": "attention",
+    "knowledge card": "Type: mental process. Description: Attention is the cognitive process of focusing on certain aspects of current experience while excluding others. It involves concentration, noticing, and mental readiness to observe or respond to relevant information."
+  },
+  {
+    "term": "baseline diagnosis of cerebral palsy",
+    "knowledge card": "Type: clinical history / research variable. Description: 'Baseline diagnosis of cerebral palsy' refers to whether a participant had a documented diagnosis of cerebral palsy at the start of a study or assessment. Cerebral palsy is a group of permanent disorders of movement and posture caused by nonprogressive disturbances in the developing brain, and this variable is used to describe initial neurologic status."
+  },
+  {
+    "term": "diagnosis of oppositional defiant disorder/conduct disorder",
+    "knowledge card": "Type: psychiatric diagnosis / clinical finding. Description: This term refers to a documented diagnosis of oppositional defiant disorder (ODD), conduct disorder (CD), or both. ODD is characterized by a persistent pattern of angry or irritable mood, argumentative or defiant behavior, and vindictiveness, while conduct disorder involves repetitive behaviors that violate the rights of others or major age-appropriate social rules."
+  },
+  {
+    "term": "size for gestational age",
+    "knowledge card": "Type: classification. Description: 'Size for gestational age' is a category that describes how a fetus or newborn's size compares with a reference population at the same gestational age. It is commonly used to classify growth as small, appropriate, or large for gestational age."
+  },
+  {
+    "term": "baseline maternal mid-upper arm circumference",
+    "knowledge card": "Type: anthropometric measurement / maternal characteristic. Description: 'Baseline maternal mid-upper arm circumference' refers to the circumference of the mother's upper arm measured at the midpoint between the shoulder and elbow at the start of a study or pregnancy assessment. It is used as an initial anthropometric indicator of maternal nutritional status and body reserves."
+  },
+  {
+    "term": "baseline socio-economic status",
+    "knowledge card": "Type: socioeconomic characteristic / research variable. Description: 'Baseline socio-economic status' refers to a person's or household's social and economic position measured at the start of a study, assessment, or observation period. It may include indicators such as income, education, occupation, or assets, and is used to describe participants and examine associations with health or developmental outcomes."
+  },
+  {
+    "term": "verbal fluency test result",
+    "knowledge card": "Type: test result / cognitive assessment finding. Description: 'Verbal fluency test result' refers to the score or performance outcome on a verbal fluency task, in which a person is asked to generate words within a set time according to a rule, such as starting with a certain letter or belonging to a category. The result reflects language production, executive function, and speed of word retrieval."
+  },
+  {
+    "term": "baseline neurological impairment",
+    "knowledge card": "Type: clinical status / research variable. Description: 'Baseline neurological impairment' refers to any documented deficit or dysfunction of the nervous system present at the start of a study, assessment, or observation period. It may include impairments in motor, sensory, cognitive, or other neurologic functions and is used to describe initial neurologic status."
+  },
+  {
+    "term": "baseline breastfeeding at 12 months",
+    "knowledge card": "Type: feeding status / research variable. Description: 'Baseline breastfeeding at 12 months' refers to whether a child is being breastfed at 12 months of age, measured at the start of a study or assessment. It is used as an initial infant feeding characteristic to describe breastfeeding continuation at one year."
+  },
+  {
+    "term": "history of psychosis",
+    "knowledge card": "Type: clinical history / psychiatric finding. Description: 'History of psychosis' refers to a documented past occurrence of psychotic symptoms or a psychotic disorder. Psychosis involves impaired contact with reality and may include symptoms such as hallucinations, delusions, or disorganized thinking."
+  },
+  {
+    "term": "baseline paternal college education",
+    "knowledge card": "Type: educational/demographic characteristic / research variable. Description: 'Baseline paternal college education' refers to whether a father has completed college education, measured at the start of a study or assessment. It is used as an initial parental education variable to describe the study population and examine associations with child, family, or health outcomes."
+  },
+  {
+    "term": "baseline smoking during pregnancy",
+    "knowledge card": "Type: behavioral characteristic / maternal exposure variable. Description: 'Baseline smoking during pregnancy' refers to whether, or how much, a pregnant person smokes at the start of a study, assessment, or observation period. It is used as an initial maternal exposure measure to describe tobacco use during pregnancy and to examine its relationship with pregnancy, birth, or child health outcomes."
+  },
+  {
+    "term": "baseline maternal CD4 cell count",
+    "knowledge card": "Type: laboratory measurement / maternal clinical characteristic. Description: 'Baseline maternal CD4 cell count' refers to the number of CD4-positive T lymphocytes in a mother's blood measured at the start of a study or clinical assessment. It is used as an initial indicator of immune status, especially in the context of HIV infection."
+  },
+  {
+    "term": "baseline availability of data for intrauterine growth and intelligence quotient measurement",
+    "knowledge card": "Type: data availability indicator / research variable. Description: 'Baseline availability of data for intrauterine growth and intelligence quotient measurement' refers to whether information on fetal growth during pregnancy and IQ assessment is present at the start of a study dataset or analysis. It is used to identify participants with the required baseline data for inclusion, comparison, or longitudinal analysis."
+  },
+  {
+    "term": "baseline death before randomisation",
+    "knowledge card": "Type: study status / outcome indicator. Description: 'Baseline death before randomisation' refers to the death of a participant before assignment to a study group in a randomized trial. It is used as a trial flow or eligibility status variable to indicate that the participant died before randomization could occur."
+  },
+  {
+    "term": "history of documented brain infection or injury",
+    "knowledge card": "Type: clinical history / neurologic risk factor. Description: 'History of documented brain infection or injury' refers to a recorded past medical history of infection affecting the brain, such as encephalitis or meningitis with brain involvement, or a prior brain injury such as traumatic brain injury. It is used to identify previous neurologic events that may affect brain function, development, or later clinical outcomes."
+  },
+  {
+    "term": "baseline intelligence test assessor",
+    "knowledge card": "Type: study personnel descriptor / assessment variable. Description: 'Baseline intelligence test assessor' refers to the person who administered or evaluated an intelligence test at the start of a study or assessment period. This variable is used in research to document who performed the baseline cognitive assessment and to support consistency or quality control in measurement."
+  },
+  {
+    "term": "baseline inattention and hyperactivity-impulsivity symptom count",
+    "knowledge card": "Type: symptom measurement / research variable. Description: 'Baseline inattention and hyperactivity-impulsivity symptom count' refers to the number of symptoms of inattention and hyperactivity-impulsivity present at the start of a study or clinical assessment. It is commonly used to quantify initial ADHD-related symptom burden and to compare symptom severity over time or between groups."
+  },
+  {
+    "term": "baseline paternal attention-deficit/hyperactivity disorder rating scale total symptom T-score",
+    "knowledge card": "Type: psychometric score / parental clinical characteristic. Description: 'Baseline paternal attention-deficit/hyperactivity disorder rating scale total symptom T-score' refers to the standardized total ADHD symptom score for a father measured at the start of a study or assessment using an ADHD rating scale. A T-score expresses symptom level relative to a reference population and is used to quantify baseline paternal ADHD symptom severity."
+  },
+  {
+    "term": "baseline major medical impairment",
+    "knowledge card": "Type: clinical status / research variable. Description: 'Baseline major medical impairment' refers to a serious pre-existing medical limitation or health condition present at the start of a study, assessment, or observation period. It is used to describe initial health status and may indicate substantial impairment in physical, organ, or overall medical functioning, depending on the study definition."
+  },
+  {
+    "term": "baseline anthropometry at birth",
+    "knowledge card": "Type: anthropometric measurement / newborn characteristic. Description: 'Baseline anthropometry at birth' refers to body measurements taken at the time of birth as the initial assessment of a newborn. These measurements commonly include birth weight, length, head circumference, and sometimes other size indicators, and are used to describe early growth and nutritional status."
+  },
+  {
+    "term": "British ability scale result",
+    "knowledge card": "Type: test result / cognitive assessment finding. Description: 'British ability scale result' refers to the score or performance outcome on the British Ability Scales, a standardized set of tests used to assess cognitive and educational abilities. The result may reflect areas such as verbal ability, reasoning, memory, or academic skills, depending on the specific subtest used."
+  },
+  {
+    "term": "baseline positive blood culture infection count",
+    "knowledge card": "Type: laboratory/clinical measurement / research variable. Description: 'Baseline positive blood culture infection count' refers to the number of infections confirmed by positive blood culture results at the start of a study, assessment, or observation period. It is used as an initial measure of bloodstream infection burden for describing participants or comparing outcomes over time."
+  },
+  {
+    "term": "baseline residence",
+    "knowledge card": "Type: demographic characteristic / research variable. Description: 'Baseline residence' refers to a participant's place of living or residential setting recorded at the start of a study, assessment, or observation period. It is used as an initial demographic or environmental variable and may describe location, household setting, or urban/rural residence, depending on the study definition."
+  },
+  {
+    "term": "gestational age at birth",
+    "knowledge card": "Type: clinical finding / birth characteristic. Description: 'Gestational age at birth' refers to the duration of pregnancy when the infant is born, usually expressed in completed weeks. It indicates how far the pregnancy had progressed at delivery and is used to classify births such as preterm, term, or post-term."
+  },
+  {
+    "term": "baseline home language",
+    "knowledge card": "Type: demographic/social characteristic / research variable. Description: 'Baseline home language' refers to the primary language spoken in the home, recorded at the start of a study or assessment. It is used as an initial background characteristic to describe participants' linguistic environment and to examine possible associations with communication, education, or health outcomes."
+  },
+  {
+    "term": "small for gestational age",
+    "knowledge card": "Type: clinical finding / growth classification. Description: 'Small for gestational age' describes a newborn whose size is smaller than expected for sex and gestational age, most commonly defined as birth weight below the 10th percentile for gestational age. It is used to identify infants with reduced fetal growth."
+  },
+  {
+    "term": "diagnosis of anxiety disorder",
+    "knowledge card": "Type: psychiatric diagnosis / mental or behavioral disorder. Description: This term refers to a documented diagnosis of an anxiety disorder, a group of mental disorders characterized by persistent, excessive, or disabling anxiety, fear, or dread. These conditions can impair social, occupational, or personal functioning and may include symptoms such as anxious expectations, irritability, panic attacks, or phobias."
+  },
+  {
+    "term": "baseline household asset",
+    "knowledge card": "Type: socioeconomic characteristic / research variable. Description: 'Baseline household asset' refers to the possessions, property, or material resources of a household measured at the start of a study or assessment. It is used as an initial indicator of household economic status and may include items such as housing, land, vehicles, livestock, savings, or durable goods, depending on the study definition."
+  },
+  {
+    "term": "baseline BMI",
+    "knowledge card": "Type: anthropometric measurement / research variable. Description: 'Baseline BMI' refers to body mass index measured at the start of a study, clinical assessment, or intervention. BMI is calculated from height and weight and is used as an initial indicator of body size or weight status."
+  },
+  {
+    "term": "baseline birth weight less than 1850 g",
+    "knowledge card": "Type: clinical measurement/category. Description: 'Baseline birth weight less than 1850 g' refers to an infant whose birth weight at the initial assessment or study baseline is under 1850 grams. It is a weight-based classification used in neonatal and perinatal medicine, often in research involving preterm or low-birth-weight infants, to identify babies at higher risk for complications related to prematurity, growth, and development."
+  },
+  {
+    "term": "baseline maternal occupation",
+    "knowledge card": "Type: demographic/social history variable. Description: 'Baseline maternal occupation' refers to the mother's job, employment type, or work status recorded at the start of a clinical study, pregnancy assessment, or other baseline evaluation. It is used as a background characteristic and may help assess social, economic, or occupational exposures that could influence maternal or infant health outcomes."
+  },
+  {
+    "term": "baseline alcohol during pregnancy",
+    "knowledge card": "Type: exposure/history variable. Description: 'Baseline alcohol during pregnancy' refers to alcohol use by the mother during pregnancy as recorded at the initial assessment or study baseline. It is a prenatal exposure variable used to document whether, and sometimes how much, alcohol was consumed during gestation, because prenatal alcohol exposure is associated with adverse fetal and child health outcomes, including fetal alcohol spectrum disorders."
+  },
+  {
+    "term": "intelligence quotient",
+    "knowledge card": "Type: psychological/cognitive measurement. Description: Intelligence quotient (IQ) is a standardized score used to indicate a person's relative level of intellectual functioning compared with the general population. It is derived from intelligence tests designed to assess abilities such as reasoning, learning, and problem-solving."
+  },
+  {
+    "term": "baseline methyldopa exposure",
+    "knowledge card": "Type: medication exposure variable. Description: 'Baseline methyldopa exposure' refers to whether a patient was using or had been exposed to methyldopa at the start of a clinical assessment or study. Methyldopa is an antihypertensive drug commonly used to treat high blood pressure, including during pregnancy, so this variable is used to document prior or current treatment exposure at baseline."
+  },
+  {
+    "term": "baseline postpartum depression",
+    "knowledge card": "Type: mental health condition/history variable. Description: 'Baseline postpartum depression' refers to the presence or history of postpartum depression recorded at the initial assessment or study baseline. Postpartum depression is a depressive mood disorder that occurs after childbirth and may involve persistent sadness, anxiety, low mood, and difficulty functioning or bonding with the baby."
+  },
+  {
+    "term": "baseline birth year after 2004",
+    "knowledge card": "Type: temporal/demographic variable. Description: 'Baseline birth year after 2004' indicates that the individual was born in a year later than 2004, as recorded at the initial assessment or study baseline. It is a date-based classification variable used to group participants by birth cohort or age period in clinical or research datasets."
+  },
+  {
+    "term": "baseline breastfeeding duration",
+    "knowledge card": "{\n  \"variable\": \"baseline breastfeeding duration\",\n  \"knowledge card\": \"Type\": \"maternal/infant feeding history variable\",\n  \"knowledge card\": \"Description: 'Baseline breastfeeding duration' refers to the length of time an infant was breastfed, as recorded at the initial assessment or study baseline. It is used to capture infant feeding history and may refer to total breastfeeding duration or a breastfeeding duration measure available at baseline for clinical or research analysis.\"\n}"
+  },
+  {
+    "term": "baseline maternal intention for breastfeeding",
+    "knowledge card": "Type: maternal behavioral/intention variable. Description: 'Baseline maternal intention for breastfeeding' refers to the mother's stated plan or expectation about breastfeeding, recorded at the initial assessment or study baseline. It is used to capture intended infant feeding behavior, such as whether the mother plans to breastfeed and sometimes for how long or whether exclusively."
+  },
+  {
+    "term": "baseline BMI-for-age z-score",
+    "knowledge card": "Type: anthropometric measurement. Description: 'Baseline BMI-for-age z-score' is the body mass index of a child or adolescent, standardized for age and sex, and recorded at the initial assessment or study baseline. The z-score shows how far the individual's BMI differs from the reference population mean in standard deviation units, and it is used to assess growth and nutritional status."
+  },
+  {
+    "term": "baseline HIV infection status",
+    "knowledge card": "Type: infectious disease status variable. Description: 'Baseline HIV infection status' refers to whether a person is infected with human immunodeficiency virus (HIV) at the time of the initial assessment or study baseline. It is used to classify participants as HIV-positive, HIV-negative, or sometimes by stage/confirmation status, and is important for clinical management and research because HIV affects the immune system and overall health outcomes."
+  },
+  {
+    "term": "baseline older sibling count",
+    "knowledge card": "Type: family/demographic variable. Description: 'Baseline older sibling count' refers to the number of siblings older than the participant, recorded at the initial assessment or study baseline. It is used as a household or family structure measure and may be relevant in studies of child development, infection exposure, caregiving environment, or social factors."
+  },
+  {
+    "term": "word order test result",
+    "knowledge card": "Type: cognitive/language test measurement. Description: 'Word order test result' refers to the score or outcome from an assessment that evaluates a person's ability to understand, remember, or correctly arrange words in the proper sequence. It is typically used in neuropsychological, language, or developmental testing to measure aspects of language processing, comprehension, and cognitive function."
+  },
+  {
+    "term": "baseline diagnosis of traumatic brain injury",
+    "knowledge card": "Type: diagnosis/history variable. Description: 'Baseline diagnosis of traumatic brain injury' refers to whether a person had a documented diagnosis of traumatic brain injury at the initial assessment or study baseline. Traumatic brain injury is brain damage caused by an external force, such as a blow, jolt, or penetrating injury, and this variable is used to capture pre-existing injury status for clinical care or research."
+  },
+  {
+    "term": "baseline maternal social deprivation",
+    "knowledge card": "Type: social risk/demographic variable. Description: 'Baseline maternal social deprivation' refers to the mother's level of social disadvantage recorded at the initial assessment or study baseline. It may reflect factors such as low income, poor housing, limited education, unemployment, social isolation, or other markers of social vulnerability, and it is used to assess how social conditions may affect maternal and child health outcomes."
+  },
+  {
+    "term": "baseline diagnosis of ADHD",
+    "knowledge card": "Type: diagnosis/history variable. Description: 'Baseline diagnosis of ADHD' refers to whether a person had a documented diagnosis of attention-deficit/hyperactivity disorder at the initial assessment or study baseline. ADHD is a neurodevelopmental disorder characterized by persistent patterns of inattention, hyperactivity, and impulsivity that interfere with functioning or development."
+  },
+  {
+    "term": "verbal function",
+    "knowledge card": "Type: cognitive/communication function. Description: Verbal function refers to a person's ability to use and understand spoken language. It includes skills such as speech production, word use, comprehension, and verbal expression, and it may be assessed in neurological, developmental, or cognitive evaluations."
+  },
+  {
+    "term": "asphyxia at birth",
+    "knowledge card": "Type: neonatal condition. Description: Asphyxia at birth, also called birth or perinatal asphyxia, is a condition in which a newborn does not receive enough oxygen and may have poor blood flow before, during, or immediately after delivery. It is a serious condition that can lead to organ injury, especially brain damage, if not treated promptly."
+  },
+  {
+    "term": "baseline maternal education",
+    "knowledge card": "Type: demographic/social variable. Description: 'Baseline maternal education' refers to the mother's level of educational attainment recorded at the initial assessment or study baseline. It is commonly used as an indicator of socioeconomic background and may help explain differences in maternal behaviors, access to care, and child health or developmental outcomes."
+  },
+  {
+    "term": "baseline ethnicity",
+    "knowledge card": "Type: demographic variable. Description: 'Baseline ethnicity' refers to a person's ethnic background as recorded at the initial assessment or study baseline. It is used to describe population characteristics and to examine possible differences in health risks, healthcare access, or outcomes across ethnic groups."
+  },
+  {
+    "term": "memory",
+    "knowledge card": "Type: mental process/cognitive function. Description: Memory is the mental ability to encode, store, retain, and later recall or recognize information. Clinically, it is often described in phases such as learning, retention, recall, and recognition, and may be assessed as immediate, recent, or remote memory."
+  },
+  {
+    "term": "information processing",
+    "knowledge card": "Type: mental process/cognitive function. Description: Information processing is the ability to acquire, organize, interpret, and use information. In clinical and cognitive contexts, it refers to how efficiently a person takes in information, understands it, and responds, and it is important for learning, attention, memory, and problem-solving."
+  },
+  {
+    "term": "low birth weight",
+    "knowledge card": "Type: neonatal finding/classification. Description: Low birth weight refers to a newborn birth weight of less than 2,500 grams, regardless of gestational age. It is an important clinical classification because infants with low birth weight are at increased risk of health complications, including problems with growth, development, and survival."
+  },
+  {
+    "term": "mental development scale score",
+    "knowledge card": "Type: developmental assessment score. Description: A mental development scale score is a quantitative result from a standardized test used to assess a child's cognitive and developmental functioning. It typically reflects abilities such as learning, problem-solving, language, and early mental performance, and is used in pediatric and neurodevelopmental evaluation."
+  },
+  {
+    "term": "baseline respiration",
+    "knowledge card": "Type: vital sign/physiologic measurement. Description: 'Baseline respiration' refers to a person's breathing status or respiratory rate measured at the initial assessment or under resting, stable conditions. It serves as a reference value for comparing later respiratory changes in clinical care or research."
+  },
+  {
+    "term": "baseline infection",
+    "knowledge card": "Type: clinical status/history variable. Description: 'Baseline infection' refers to the presence or status of an infection at the time of the initial assessment or study baseline, before treatment or follow-up. It is used to document whether a patient already has an infectious condition at study entry or first clinical evaluation."
+  },
+  {
+    "term": "baseline site",
+    "knowledge card": "Type: study/clinical location variable. Description: 'Baseline site' refers to the location, center, clinic, hospital, or study site where a participant's initial assessment or baseline data were collected. It is an administrative and research variable used to identify the setting of enrollment or first evaluation."
+  },
+  {
+    "term": "baseline primary caregiver",
+    "knowledge card": "Type: caregiving/demographic variable. Description: 'Baseline primary caregiver' refers to the main person responsible for a patient's or child's day-to-day care at the time of the initial assessment or study baseline. This variable is used to identify the principal caregiver, such as a parent, guardian, spouse, or other family member, and may be important for understanding support, decision-making, and care environment."
+  },
+  {
+    "term": "baseline maternal educational level",
+    "knowledge card": "Type: demographic/social variable. Description: 'Baseline maternal educational level' refers to the highest level of education attained by the mother, recorded at the initial assessment or study baseline. It is commonly used as an indicator of socioeconomic background and may be associated with maternal health behaviors, access to care, and child health or developmental outcomes."
+  },
+  {
+    "term": "baseline breastfeeding data completeness",
+    "knowledge card": "Type: data quality/metadata variable. Description: 'Baseline breastfeeding data completeness' refers to whether breastfeeding-related information at the initial assessment or study baseline is fully recorded and available. It is a data quality measure used to indicate the presence, absence, or adequacy of baseline breastfeeding data for analysis."
+  },
+  {
+    "term": "sequential processing",
+    "knowledge card": "Type: cognitive function. Description: Sequential processing refers to the ability to take in, organize, and respond to information in a specific order, one step at a time. It is important for tasks such as following instructions, understanding sequences, language processing, and problem-solving."
+  },
+  {
+    "term": "atlantis test result",
+    "knowledge card": "Type: developmental/cognitive test measurement. Description: 'Atlantis test result' refers to the score or outcome from the Atlantis subtest, a developmental or neuropsychological assessment used to measure aspects of learning and memory, especially the ability to learn and recall novel verbal labels or symbols. It is used to evaluate cognitive functioning in children."
+  },
+  {
+    "term": "baseline measurement at cognitive testing",
+    "knowledge card": "Type: assessment/reference measurement. Description: 'Baseline measurement at cognitive testing' refers to the initial score or performance level recorded when cognitive testing is first performed. It serves as a reference point for evaluating later changes in cognitive abilities such as memory, attention, language, or problem-solving."
+  },
+  {
+    "term": "baseline social class",
+    "knowledge card": "Type: socioeconomic/demographic variable. Description: 'Baseline social class' refers to a person's or household's social class recorded at the initial assessment or study baseline. It is commonly based on factors such as occupation, income, education, or living conditions and is used to examine how socioeconomic position may influence health, development, or access to care."
+  },
+  {
+    "term": "baseline standard of living index",
+    "knowledge card": "Type: socioeconomic index variable. Description: 'Baseline standard of living index' refers to a composite measure of a person's or household's living conditions recorded at the initial assessment or study baseline. It typically reflects material and socioeconomic status, such as housing quality, assets, utilities, and other indicators of everyday living conditions, and is used to assess social determinants of health."
+  },
+  {
+    "term": "baseline fetal distress",
+    "knowledge card": "Type: obstetric/fetal status variable. Description: 'Baseline fetal distress' refers to evidence of fetal compromise present at the initial assessment or baseline observation, often identified through fetal monitoring findings such as abnormal heart rate patterns. Fetal distress generally indicates that the fetus may not be receiving adequate oxygen and requires clinical evaluation."
+  },
+  {
+    "term": "baseline occupation",
+    "knowledge card": "Type: demographic/social variable. Description: 'Baseline occupation' refers to a person's job, profession, or employment status recorded at the initial assessment or study baseline. It is used as a background characteristic and may help assess socioeconomic status, work-related exposures, and factors that influence health outcomes."
+  },
+  {
+    "term": "learning",
+    "knowledge card": "Type: mental process/cognitive function. Description: Learning is the process of acquiring knowledge, skills, or behaviors through instruction, study, practice, or experience. It is considered a relatively lasting change in behavior or understanding that results from past experience."
+  },
+  {
+    "term": "baseline time to achieve enteral feeding volume",
+    "knowledge card": "Type: nutrition/clinical course variable. Description: 'Baseline time to achieve enteral feeding volume' refers to the amount of time, measured from the initial assessment or start of feeding, needed for a patient to reach the target enteral feeding volume. It is used in neonatal and clinical nutrition settings to track feeding progression and tolerance."
+  },
+  {
+    "term": "baseline smoking",
+    "knowledge card": "Type: behavioral exposure/history variable. Description: 'Baseline smoking' refers to a person's smoking status or smoking history recorded at the initial assessment or study baseline. It is used to classify participants, such as current, former, or never smokers, and to evaluate the effect of tobacco exposure on health outcomes."
+  },
+  {
+    "term": "baseline urbanicity",
+    "knowledge card": "Type: environmental/demographic variable. Description: 'Baseline urbanicity' refers to the degree to which a participant’s residence or living environment is urban, suburban, or rural at the initial assessment or study baseline. It is used to characterize environmental and social context, which may influence healthcare access, exposures, and health outcomes."
+  },
+  {
+    "term": "preterm birth",
+    "knowledge card": "Type: obstetric/neonatal condition. Description: Preterm birth, also called premature birth, is the birth of a baby before 37 completed weeks of pregnancy. It is an important clinical condition because babies born preterm are at increased risk of breathing problems, feeding difficulties, infection, developmental complications, and other health issues."
+  },
+  {
+    "term": "baseline weight-for-age z score",
+    "knowledge card": "Type: anthropometric measurement. Description: 'Baseline weight-for-age z score' is a child's weight standardized for age, and typically sex, recorded at the initial assessment or study baseline. The z score shows how far the child's weight differs from the reference population mean in standard deviation units and is used to assess growth and nutritional status."
+  },
+  {
+    "term": "baseline long-acting psychoactive medication exposure",
+    "knowledge card": "Type: medication exposure variable. Description: 'Baseline long-acting psychoactive medication exposure' refers to whether a person was using or had been exposed to a long-acting medication that affects brain function, mood, behavior, or cognition at the initial assessment or study baseline. This may include extended-release or depot psychoactive drugs, and the variable is used to document pre-existing treatment exposure that could influence clinical or cognitive outcomes."
+  },
+  {
+    "term": "baseline IQ",
+    "knowledge card": "Type: cognitive assessment score. Description: 'Baseline IQ' refers to a person's intelligence quotient measured at the initial assessment or study baseline. It is a standardized score used to estimate relative intellectual functioning and serves as a reference point for evaluating later cognitive status or change."
+  },
+  {
+    "term": "baseline diagnosis of seizure",
+    "knowledge card": "Type: diagnosis/history variable. Description: 'Baseline diagnosis of seizure' refers to whether a person had a documented seizure disorder or prior seizure diagnosis at the initial assessment or study baseline. A seizure is a transient episode caused by abnormal excessive or synchronous electrical activity in the brain, and this variable is used to capture pre-existing neurologic status."
+  },
+  {
+    "term": "visual reception",
+    "knowledge card": "Type: cognitive/perceptual function. Description: Visual reception refers to the ability to take in, interpret, and make meaning from visual information. In developmental and neuropsychological assessment, it is used to evaluate how well a person perceives and processes what they see, including visual discrimination and visual-spatial understanding."
+  },
+  {
+    "term": "baseline participant knowledge of trial arm",
+    "knowledge card": "Type: trial methodology/participant awareness variable. Description: 'Baseline participant knowledge of trial arm' refers to whether a study participant knows, at the initial assessment or before intervention, which treatment group or study arm they are assigned to or expect to receive. It is used in clinical trials to assess blinding, expectation effects, and potential sources of bias."
+  },
+  {
+    "term": "education",
+    "knowledge card": "Type: educational activity. Description: Education is the process of providing knowledge, instruction, explanation, or training to increase understanding and skills. In healthcare, education may also aim to change behaviors, improve coping, and support adherence to treatment."
+  },
+  {
+    "term": "baseline blood pressure",
+    "knowledge card": "Type: finding. Baseline blood pressure refers to a person’s initial or usual blood pressure measurement used as a reference point for comparison over time or before and after an intervention. Blood pressure is expressed as systolic pressure over diastolic pressure, representing the pressure in the arteries during heart contraction and relaxation. In clinical practice, baseline blood pressure helps assess change from a starting value and supports monitoring of treatment effects or disease progression."
+  },
+  {
+    "term": "baseline urban-rural residence",
+    "knowledge card": "Type: demographic or residence characteristic. Baseline urban-rural residence refers to a person’s place of residence at the start of a study or clinical observation, classified according to whether it is urban or rural. It is used as a reference variable in research and public health to compare populations, interpret outcomes, and assess how location-related factors may influence health."
+  },
+  {
+    "term": "mode of delivery",
+    "knowledge card": "Type: obstetric concept. In clinical use, mode of delivery refers to the method by which a baby is delivered during childbirth. Common modes of delivery include vaginal delivery, assisted vaginal delivery, and cesarean delivery. This term is used in obstetrics to describe and document how birth occurred, since the delivery method can affect maternal and neonatal outcomes."
+  },
+  {
+    "term": "baseline bathing frequency",
+    "knowledge card": "Type: behavioral or hygiene characteristic. Baseline bathing frequency refers to how often a person bathes or showers at the start of a study, assessment, or clinical observation. It serves as a reference measure for personal hygiene habits and can be used to compare changes over time or examine associations with health, lifestyle, or environmental factors."
+  },
+  {
+    "term": "baseline maternal college education",
+    "knowledge card": "Type: sociodemographic characteristic. Baseline maternal college education refers to whether a mother has completed college education at the start of a study or assessment. It is used as a baseline reference variable in clinical and public health research to describe maternal educational status and to examine its relationship with child, maternal, or family health outcomes."
+  },
+  {
+    "term": "baseline current age",
+    "knowledge card": "Type: demographic characteristic. Baseline current age refers to a person’s age at the time of the initial study visit, enrollment, or first assessment. It is used as a reference variable in clinical and research settings to describe the population and to evaluate how age may relate to health status, risk factors, or outcomes."
+  },
+  {
+    "term": "sex",
+    "knowledge card": "Type: organism attribute. Sex refers to the biological classification of an individual based on reproductive anatomy, physiology, phenotype, and genotype. In medical and research contexts, sex is commonly categorized as male or female and may be determined using physical characteristics, chromosomes, hormones, and reproductive history. It is an important variable because it can influence disease risk, presentation, treatment response, and health outcomes."
+  },
+  {
+    "term": "coding test result",
+    "knowledge card": "Type: coded data element or test result descriptor. Coding test result refers to a character, code, or short string used to represent the result or name of a test or assessment in a standardized format. In medical data systems, it supports consistent recording, exchange, and interpretation of test-related information across records and studies."
+  },
+  {
+    "term": "baseline sex and age matching",
+    "knowledge card": "Type: study design characteristic. Baseline sex and age matching refers to the process of selecting or comparing study groups so that they have similar distributions of sex and age at the start of a study. This is used to reduce confounding and improve the fairness of comparisons between groups when evaluating exposures, treatments, or outcomes."
+  },
+  {
+    "term": "intrauterine growth restriction",
+    "knowledge card": "Type: pathologic fetal condition. Intrauterine growth restriction refers to poor growth of a fetus during pregnancy, meaning the fetus does not reach the expected size or weight for its gestational age. It is commonly defined as fetal weight below the 10th percentile for gestational age. This condition is clinically important because it is associated with increased risks for perinatal complications and adverse health outcomes."
+  },
+  {
+    "term": "Mullen Scales of Early Learning cognitive performance score",
+    "knowledge card": "Type: developmental assessment score. The Mullen Scales of Early Learning cognitive performance score refers to a score derived from the Mullen Scales of Early Learning, a standardized test used to assess early childhood development and cognitive functioning. It reflects performance across cognitive domains measured by the scale and is used in clinical and research settings to evaluate developmental status, compare children with age-based expectations, and monitor progress over time."
+  },
+  {
+    "term": "child genetic variant",
+    "knowledge card": "Type: genetic finding. A child genetic variant refers to a difference in a child’s DNA sequence compared with a reference sequence. Genetic variants may be inherited or arise newly, and they can be benign, associated with disease risk, or directly related to a genetic disorder. In clinical and research settings, this term is used to describe a child’s identified genomic change and its possible relevance to health or development."
+  },
+  {
+    "term": "child HIV result",
+    "knowledge card": "Type: laboratory or diagnostic test result. Child HIV result refers to the outcome of HIV testing performed in a child, indicating whether evidence of human immunodeficiency virus infection was detected. Depending on the test used, the result may be reported as positive, negative, indeterminate, or based on measures such as viral load. It is used to determine HIV infection status and guide clinical care and follow-up."
+  },
+  {
+    "term": "appropriate for gestational age",
+    "knowledge card": "Type: clinical finding. Appropriate for gestational age refers to a fetus or newborn whose growth and size are within the expected normal range for its gestational age. It is used to assess whether birth weight or fetal growth is consistent with the length of the pregnancy and helps distinguish normal growth from growth restriction or excessive growth."
+  },
+  {
+    "term": "baseline informal housing",
+    "knowledge card": "Type: housing or socioeconomic characteristic. Baseline informal housing refers to a person’s housing status at the start of a study or assessment, specifically indicating residence in nonformal or nonstandard housing such as informal settlements or structures not fully recognized by formal housing systems. It is used as a baseline social determinant variable to describe living conditions and examine their relationship with health and other outcomes."
+  },
+  {
+    "term": "baseline breastfeeding",
+    "knowledge card": "Type: feeding or behavioral characteristic. Baseline breastfeeding refers to breastfeeding status or practice at the start of a study, clinical assessment, or observation period. It may indicate whether an infant is being breastfed and sometimes how breastfeeding is being provided, such as exclusive or partial breastfeeding. This measure is used as a reference point for evaluating feeding patterns and related health outcomes over time."
+  },
+  {
+    "term": "baseline primary caregiver employment",
+    "knowledge card": "Type: sociodemographic characteristic. Baseline primary caregiver employment refers to the employment status of the person mainly responsible for a child or dependent at the start of a study or assessment. It is used as a baseline reference variable in clinical, social, and public health research to describe household circumstances and to examine how caregiver employment may relate to care, access to resources, and health outcomes."
+  },
+  {
+    "term": "baseline diagnosis of congenital abnormality",
+    "knowledge card": "Type: clinical history or diagnostic characteristic. Baseline diagnosis of congenital abnormality refers to the presence or documentation of a congenital abnormality at the start of a study, clinical assessment, or observation period. A congenital abnormality is a structural or functional condition present at birth. This baseline variable is used to describe preexisting conditions and to assess their relationship with later health outcomes."
+  },
+  {
+    "term": "preterm delivery",
+    "knowledge card": "Type: obstetric condition or outcome. Preterm delivery refers to childbirth that occurs before 37 completed weeks of pregnancy. It is an important clinical outcome because babies born preterm are at increased risk of complications related to immature organ development, including breathing, feeding, and infection-related problems."
+  },
+  {
+    "term": "CITO-elementary test result",
+    "knowledge card": "Type: educational assessment result. CITO-elementary test result refers to the outcome or score from a CITO test used in elementary education to assess a child’s academic performance or learning level. In research or health-related datasets, it may be used as a standardized measure of cognitive or school performance and as an outcome or background characteristic."
+  },
+  {
+    "term": "baseline birth weight z-score standardized for sex and gestational age",
+    "knowledge card": "Type: neonatal growth measurement. Baseline birth weight z-score standardized for sex and gestational age is a statistical measure showing how a newborn’s birth weight compares with a reference population of infants of the same sex and gestational age. A z-score of 0 indicates average weight, while positive or negative values show weight above or below the reference mean. It is used at baseline to assess fetal growth and identify infants who are smaller or larger than expected for their developmental stage."
+  },
+  {
+    "term": "baseline paternal occupation",
+    "knowledge card": "Type: sociodemographic characteristic. Baseline paternal occupation refers to the father’s job or employment category at the start of a study or assessment. It is used as a baseline reference variable in research to describe family socioeconomic circumstances and to examine how occupational factors may relate to environmental exposures, access to resources, and health or developmental outcomes."
+  },
+  {
+    "term": "pattern reasoning test result",
+    "knowledge card": "Type: cognitive or educational assessment result. Pattern reasoning test result refers to the score or outcome from a test that measures a person’s ability to identify patterns, relationships, and logical sequences. It is used to assess aspects of nonverbal reasoning, problem-solving, and cognitive performance in educational, psychological, or research settings."
+  },
+  {
+    "term": "baseline no breast milk exposure",
+    "knowledge card": "Type: feeding exposure characteristic. Baseline no breast milk exposure refers to the status, at the start of a study or assessment, of an infant or child not receiving any breast milk. It is used as a baseline reference variable to describe feeding history and to compare health, nutritional, or developmental outcomes with those of children who were exposed to breast milk."
+  },
+  {
+    "term": "personal-social development quotient",
+    "knowledge card": "Type: developmental assessment score. Personal-social development quotient refers to a standardized score used to measure a child’s development in personal and social functioning, such as interaction with others, self-help abilities, and adaptive social behaviors. It is used in developmental assessment to compare a child’s performance with age-based expectations and to help identify delays or strengths in social development."
+  },
+  {
+    "term": "baseline current socio-economic status",
+    "knowledge card": "Type: sociodemographic characteristic. Baseline current socio-economic status refers to a person’s social and economic position at the start of a study or assessment, often based on factors such as income, education, occupation, or living conditions. It is used as a baseline reference variable in clinical and public health research because socioeconomic status can strongly influence health risks, access to care, and outcomes."
+  },
+  {
+    "term": "cognitive score",
+    "knowledge card": "Type: assessment finding or test score. Cognitive score refers to the numerical result from a test that measures cognitive abilities such as memory, attention, language, reasoning, or problem-solving. Its meaning depends on the specific assessment and scoring system used. In clinical and research settings, cognitive scores help evaluate cognitive functioning, compare performance with reference groups, and monitor change over time."
+  },
+  {
+    "term": "baseline feeding",
+    "knowledge card": "Type: feeding characteristic. Baseline feeding refers to a person’s feeding status, pattern, or method at the start of a study, clinical assessment, or observation period. In infants and children, it may describe how the child is fed, such as breastfeeding, formula feeding, mixed feeding, or other feeding practices. It is used as a reference point for evaluating nutritional status, feeding changes, and related health outcomes over time."
+  },
+  {
+    "term": "baseline breastfeeding exposure",
+    "knowledge card": "Type: feeding exposure characteristic. Baseline breastfeeding exposure refers to whether, and sometimes to what extent, an infant or child has been exposed to breastfeeding at the start of a study or assessment. It is used as a baseline reference variable to describe early feeding history and to examine associations with nutritional, developmental, and health outcomes over time."
+  },
+  {
+    "term": "baseline maternal marital status",
+    "knowledge card": "Type: sociodemographic characteristic. Baseline maternal marital status refers to a mother’s marital status at the start of a study or assessment, such as married, single, divorced, or widowed. It is used as a baseline reference variable in clinical and public health research to describe family context and to examine how social circumstances may relate to maternal or child health outcomes."
+  },
+  {
+    "term": "baseline randomized treatment arm",
+    "knowledge card": "Type: study design characteristic. Baseline randomized treatment arm refers to the treatment group to which a participant is assigned at the start of a randomized study. This variable identifies the participant’s initial allocation, such as intervention or control, and is used to compare outcomes between groups while reducing bias through randomization."
+  },
+  {
+    "term": "baseline maternal age",
+    "knowledge card": "Type: demographic characteristic. Baseline maternal age refers to the mother’s age at the start of a study, pregnancy assessment, or clinical observation period. It is used as a baseline reference variable in maternal and child health research because maternal age can influence pregnancy risks, birth outcomes, and child health."
+  },
+  {
+    "term": "baseline caregiver age",
+    "knowledge card": "Type: demographic characteristic. Baseline caregiver age refers to the age of the person providing care at the start of a study, assessment, or observation period. It is used as a baseline reference variable in clinical, social, and public health research to describe caregiver characteristics and to examine how caregiver age may relate to caregiving capacity, resources, and health outcomes."
+  },
+  {
+    "term": "baseline singleton birth health status",
+    "knowledge card": "Type: birth or neonatal health characteristic. Baseline singleton birth health status refers to the health condition of an infant from a single birth, assessed at the start of a study or observation period. It is used as a baseline reference variable to describe the newborn’s initial health and to support comparisons of later outcomes while distinguishing singleton births from multiple births."
+  },
+  {
+    "term": "diagnosis of maternal HIV",
+    "knowledge card": "Type: maternal infectious disease diagnosis. Diagnosis of maternal HIV refers to the identification of human immunodeficiency virus infection in a mother, usually through laboratory testing. In clinical and research settings, this term indicates maternal HIV status and is important because it affects maternal care, pregnancy management, and the risk of HIV transmission to the infant."
+  },
+  {
+    "term": "baseline household gas stove use",
+    "knowledge card": "Type: household environmental exposure characteristic. Baseline household gas stove use refers to whether a gas stove is used in the home at the start of a study or assessment. It is recorded as a baseline exposure variable because gas stove use can affect indoor air quality and may be associated with respiratory and other health outcomes."
+  },
+  {
+    "term": "baseline younger sibling count",
+    "knowledge card": "Type: family structure characteristic. Baseline younger sibling count refers to the number of younger siblings a person has at the start of a study or assessment. It is used as a baseline demographic or household variable to describe family composition and to examine how sibling structure may relate to social, developmental, or health outcomes."
+  },
+  {
+    "term": "baseline paternal intellectual disability",
+    "knowledge card": "Type: family medical or developmental history characteristic. Baseline paternal intellectual disability refers to the presence or history of intellectual disability in the father at the start of a study or assessment. Intellectual disability involves significant limitations in intellectual functioning and adaptive behavior. This baseline variable is used to describe family background and to examine possible associations with genetic, developmental, social, or health outcomes."
+  },
+  {
+    "term": "baseline maternal schooling",
+    "knowledge card": "Type: sociodemographic characteristic. Baseline maternal schooling refers to the mother’s level or years of formal education at the start of a study or assessment. It is used as a baseline reference variable in clinical and public health research to describe maternal educational background and to examine how education may relate to health behaviors, access to resources, and maternal or child outcomes."
+  },
+  {
+    "term": "cognitive performance",
+    "knowledge card": "Type: functional or assessment concept. Cognitive performance refers to how well a person carries out mental processes such as attention, memory, language, reasoning, learning, and problem-solving. In clinical and research settings, it is used to describe overall cognitive functioning and may be measured through standardized tests or task performance."
+  },
+  {
+    "term": "baseline long-chain polyunsaturated fatty acid level",
+    "knowledge card": "Type: laboratory or biomarker measurement. Baseline long-chain polyunsaturated fatty acid level refers to the measured amount of long-chain polyunsaturated fatty acids in a biological sample at the start of a study or assessment. These fatty acids have more than 18 carbon atoms and include nutritionally important compounds involved in growth, brain development, and cell function. This baseline measure is used as a reference for nutritional status and for studying associations with health outcomes."
+  },
+  {
+    "term": "preexisting serious chronic condition",
+    "knowledge card": "Type: medical history characteristic. Preexisting serious chronic condition refers to a long-lasting and clinically significant health condition that was already present before the start of a study, treatment, pregnancy, or other observation period. Examples may include diseases such as diabetes, cancer, or chronic heart or lung disease. This term is used to identify important prior health problems that may affect risk, treatment decisions, and outcomes."
+  },
+  {
+    "term": "mental processing index",
+    "knowledge card": "Type: cognitive assessment finding or index score. Mental processing index refers to a summary score used to represent aspects of cognitive processing, such as reasoning, attention, memory, or speed of mental operations, depending on the assessment tool used. In clinical and research settings, it helps describe overall cognitive functioning and compare performance across individuals or over time."
+  },
+  {
+    "term": "singleton live birth",
+    "knowledge card": "Type: birth outcome finding. Singleton live birth refers to the live birth of one infant from a pregnancy, as opposed to a multiple birth such as twins or triplets. In clinical and research settings, this term is used to classify pregnancy and birth outcomes because singleton and multiple births can differ in risk and health outcomes."
+  },
+  {
+    "term": "verbal IQ",
+    "knowledge card": "Type: cognitive assessment attribute or score. Verbal IQ refers to a measure of verbal cognitive ability derived from standardized intelligence testing. It reflects skills such as understanding language, reasoning with words, vocabulary, and verbal comprehension. In clinical, educational, and research settings, verbal IQ is used to assess aspects of intellectual functioning and compare performance with age-based norms."
+  },
+  {
+    "term": "baseline environmental hygiene score",
+    "knowledge card": "Type: environmental or public health assessment measure. Baseline environmental hygiene score refers to a numerical rating of hygiene conditions in a home, facility, or surrounding environment at the start of a study or assessment. It summarizes factors related to cleanliness and sanitation and is used as a baseline reference measure to examine associations with infection risk, health status, or intervention effects."
+  },
+  {
+    "term": "breastfeeding duration",
+    "knowledge card": "Type: feeding characteristic. Breastfeeding duration refers to the length of time an infant is breastfed. It may describe the total period of any breastfeeding or, in some contexts, the duration of exclusive breastfeeding. In clinical and research settings, it is used to assess infant feeding patterns and study associations with nutritional, developmental, and health outcomes."
+  },
+  {
+    "term": "baseline relationship status",
+    "knowledge card": "Type: sociodemographic characteristic. Baseline relationship status refers to a person’s partnership status at the start of a study or assessment, such as single, married, cohabiting, separated, or divorced. It is used as a baseline reference variable in research to describe social context and to examine how relationship circumstances may relate to health, behavior, or family outcomes."
+  },
+  {
+    "term": "baseline exclusive breastfeeding",
+    "knowledge card": "Type: feeding characteristic. Baseline exclusive breastfeeding refers to the infant feeding status at the start of a study or assessment in which the infant receives only breast milk, without formula, other liquids, or solid foods, except for medically indicated supplements or medicines. It is used as a baseline reference variable to study feeding patterns and related health outcomes."
+  },
+  {
+    "term": "baseline housing status",
+    "knowledge card": "Type: social/clinical assessment term. Baseline housing status refers to a person’s housing situation at the starting point of care, screening, or a study. It is used to document whether the person is stably housed, unstably housed, or experiencing homelessness before an intervention or over a defined reference period. This term helps clinicians and researchers understand social determinants of health and compare later changes in housing circumstances."
+  },
+  {
+    "term": "baseline parental current socio-economic status",
+    "knowledge card": "Type: social/demographic assessment term. Baseline parental current socio-economic status refers to the parent or guardian’s present social and economic position measured at the start of a clinical assessment, study, or data collection period. It generally reflects factors such as income, education, occupation, or related indicators of social standing. This term is used to describe family context at baseline and to help interpret health, developmental, or research outcomes in relation to social determinants."
+  },
+  {
+    "term": "baseline paternal education",
+    "knowledge card": "Type: social/demographic assessment term. Baseline paternal education refers to the father’s highest level of education recorded at the start of a study, clinical assessment, or data collection period. It is used as a background characteristic to describe family educational context and to examine how social determinants may relate to health, developmental, or research outcomes."
+  },
+  {
+    "term": "baseline occupation of the head of household",
+    "knowledge card": "Type: social/demographic assessment term. Baseline occupation of the head of household refers to the job or primary work role of the person identified as the head of the household, recorded at the start of a study, clinical assessment, or data collection period. It is used to describe household socioeconomic context and may help interpret health, developmental, or research outcomes related to social determinants of health."
+  },
+  {
+    "term": "baseline birth size",
+    "knowledge card": "Type: birth/perinatal assessment term. Baseline birth size refers to the infant’s size at birth as recorded at the start of a study, clinical record, or assessment. It generally describes measurements such as birth weight, length, head circumference, or an overall classification such as small, average, or large for gestational age. This term is used as an initial reference point for evaluating growth, development, and perinatal health outcomes."
+  },
+  {
+    "term": "history of neurological impairment",
+    "knowledge card": "Type: clinical history term. History of neurological impairment refers to a documented past or ongoing record of reduced nervous system function affecting the brain, spinal cord, or peripheral nerves. It may include prior problems with movement, sensation, cognition, speech, coordination, or other neurologic abilities. This term is used in medical assessment to identify relevant preexisting neurologic deficits that may influence diagnosis, treatment, and outcomes."
+  },
+  {
+    "term": "baseline dietary variety",
+    "knowledge card": "Type: nutrition assessment term. Baseline dietary variety refers to the range of different foods or food groups a person regularly consumes at the start of a study, clinical assessment, or intervention. It is used to describe usual diet quality and diversity before any change in treatment or behavior. This term can help evaluate nutritional adequacy and serve as a reference point for later comparisons in health or nutrition outcomes."
+  },
+  {
+    "term": "baseline school type",
+    "knowledge card": "Type: social/educational assessment term. Baseline school type refers to the category of school a person attends, recorded at the start of a study, assessment, or intervention. Examples may include public, private, community, or other educational settings. This term is used to describe the participant’s educational environment at baseline and may help interpret social, developmental, or health-related outcomes."
+  },
+  {
+    "term": "baseline cognitive outcome completeness",
+    "knowledge card": "Type: research/assessment data quality term. Baseline cognitive outcome completeness refers to how fully cognitive outcome data are collected and recorded at the start of a study or assessment period. It indicates whether baseline measures of cognition are available, sufficiently documented, and usable for analysis. This term is important for judging data quality, comparability between participants, and the reliability of later outcome evaluations."
+  },
+  {
+    "term": "baseline any breastfeeding",
+    "knowledge card": "Type: infant feeding assessment term. Baseline any breastfeeding refers to whether an infant is receiving any breast milk at the start of a study, clinical assessment, or intervention period. It includes breastfeeding alone or in combination with formula, other milk, or complementary foods. This term is used to document initial feeding status and to compare later feeding or health outcomes."
+  },
+  {
+    "term": "prior diagnosis of ADHD",
+    "knowledge card": "Type: clinical history term. Prior diagnosis of ADHD refers to a documented previous medical diagnosis of attention-deficit/hyperactivity disorder before the current assessment, study, or treatment period. ADHD is a neurodevelopmental disorder characterized by persistent patterns of inattention, hyperactivity, and impulsivity. This term is used to identify preexisting ADHD history that may affect current evaluation, management, or research outcomes."
+  },
+  {
+    "term": "neonatal problem",
+    "knowledge card": "Type: clinical finding term. Neonatal problem refers to a medical issue, abnormal condition, or complication occurring in a newborn during the neonatal period, usually the first 28 days of life. It may include problems such as infection, breathing difficulty, feeding difficulty, jaundice, or birth-related complications. This term is used broadly to document health concerns affecting a newborn."
+  },
+  {
+    "term": "adaptive development quotient",
+    "knowledge card": "Type: developmental assessment measure. Adaptive development quotient refers to a score used to estimate a child’s level of adaptive development, especially skills needed for everyday functioning such as self-care, communication, and social participation. It is typically derived from developmental testing by comparing observed adaptive abilities with age-expected performance. This term helps describe developmental status and identify possible delays or impairments in adaptive functioning."
+  },
+  {
+    "term": "baseline maternal height",
+    "knowledge card": "Type: anthropometric assessment term. Baseline maternal height refers to the mother’s measured or recorded height at the start of a study, pregnancy assessment, clinical evaluation, or data collection period. It is used as a baseline physical characteristic and may help interpret maternal, fetal, birth, or growth-related outcomes."
+  },
+  {
+    "term": "baseline age",
+    "knowledge card": "Type: demographic assessment term. Baseline age refers to a person’s age at the start of a study, clinical assessment, or observation period. It is used as an initial descriptive characteristic and as a reference point for analyzing outcomes, risk factors, or changes over time."
+  },
+  {
+    "term": "baseline major congenital anomaly",
+    "knowledge card": "Type: clinical history/birth condition term. Baseline major congenital anomaly refers to the presence of a significant structural or functional abnormality that developed before birth and is recorded at the start of a study, clinical assessment, or follow-up period. Major congenital anomalies are birth defects that can affect health, development, or survival and often require medical evaluation or treatment. This term is used to document preexisting congenital conditions at baseline."
+  },
+  {
+    "term": "baseline twin zygosity",
+    "knowledge card": "Type: genetic/reproductive assessment term. Baseline twin zygosity refers to whether twins are monozygotic (identical, from one fertilized egg) or dizygotic (fraternal, from two separate fertilized eggs), recorded at the start of a study or assessment. It is used as a baseline characteristic in clinical and research settings because zygosity affects genetic similarity and can influence the interpretation of developmental, health, and hereditary outcomes."
+  },
+  {
+    "term": "baseline inattention symptom count",
+    "knowledge card": "Type: psychiatric/behavioral assessment measure. Baseline inattention symptom count refers to the number of inattention symptoms present at the start of a clinical assessment, study, or treatment period. It is commonly used in the evaluation of attention-deficit/hyperactivity disorder and related conditions, based on symptoms such as distractibility, difficulty sustaining attention, forgetfulness, or disorganization. This term provides an initial measure of symptom burden for comparison over time."
+  },
+  {
+    "term": "baseline two-parent household",
+    "knowledge card": "Type: social/demographic assessment term. Baseline two-parent household refers to whether a child or participant lives in a household with two parents at the start of a study, clinical assessment, or observation period. It is used as a baseline family structure characteristic to describe the home environment and to help interpret social, developmental, or health-related outcomes."
+  },
+  {
+    "term": "baseline paternal presence in home",
+    "knowledge card": "Type: social/family assessment term. Baseline paternal presence in home refers to whether the father is living in or regularly present in the household at the start of a study, clinical assessment, or observation period. It is used to describe family structure and home environment at baseline and may help interpret child, family, developmental, or health-related outcomes."
+  },
+  {
+    "term": "baseline hospitalisation duration",
+    "knowledge card": "Type: clinical/utilization assessment term. Baseline hospitalisation duration refers to the length of a hospital stay recorded at the start of a study, episode of care, or assessment period, often measured in days. It is used as an initial measure of healthcare use and illness severity and may serve as a reference for comparing later outcomes or treatment effects."
+  },
+  {
+    "term": "cognitive delay",
+    "knowledge card": "Type: clinical finding/developmental condition. Cognitive delay refers to slower-than-expected development of thinking-related abilities, such as learning, memory, reasoning, language, and problem-solving. In UMLS, it is described as a delay in achieving developmental milestones in children, including cognitive skills, and is used particularly for children younger than five years of age. This term indicates that cognitive development is not progressing at the expected rate for age."
+  },
+  {
+    "term": "birth measurement",
+    "knowledge card": "Type: perinatal assessment term. Birth measurement refers to the physical measurements recorded for a newborn at or soon after birth. These commonly include birth weight, length, and head circumference. This term is used to assess newborn size and growth status and to provide a baseline for monitoring early health and development."
+  },
+  {
+    "term": "baseline household income",
+    "knowledge card": "Type: socioeconomic assessment term. Baseline household income refers to the total income of a household measured or reported at the start of a study, clinical assessment, or observation period. It is used as a baseline indicator of socioeconomic status and may help interpret health, developmental, or research outcomes related to social determinants of health."
+  },
+  {
+    "term": "maternal lifetime diagnosis of major depressive disorder",
+    "knowledge card": "Type: maternal psychiatric history term. Maternal lifetime diagnosis of major depressive disorder refers to a history that the mother has been diagnosed with major depressive disorder at any time in her life before or during the current assessment period. Major depressive disorder is a mood disorder characterized by persistent depressed mood and related symptoms that impair daily functioning. This term is used to document maternal mental health history because it may influence maternal wellbeing, pregnancy, parenting, and child outcomes."
+  },
+  {
+    "term": "baseline maternal social class",
+    "knowledge card": "Type: socioeconomic assessment term. Baseline maternal social class refers to the mother’s social and economic position recorded at the start of a study, clinical assessment, or observation period. It is typically based on indicators such as occupation, education, income, or related measures of social standing. This term is used to describe maternal socioeconomic context and to help interpret health, developmental, or research outcomes."
+  },
+  {
+    "term": "baseline diagnosis of mood disorder",
+    "knowledge card": "Type: psychiatric history term. Baseline diagnosis of mood disorder refers to the presence of a diagnosed mood disorder at the start of a study, clinical assessment, or treatment period. Mood disorders are mental health conditions primarily affecting emotional state, such as depression or bipolar disorder. This term is used to document preexisting psychiatric status at baseline and may influence symptom interpretation, treatment planning, and outcome analysis."
+  },
+  {
+    "term": "baseline diagnosis of pre-eclampsia",
+    "knowledge card": "Type: obstetric clinical history term. Baseline diagnosis of pre-eclampsia refers to the presence of a diagnosis of pre-eclampsia at the start of a study, pregnancy assessment, or observation period. Pre-eclampsia is a pregnancy-related hypertensive disorder characterized by new-onset high blood pressure, often with proteinuria or other signs of organ involvement. This term is used to document preexisting disease status at baseline because it can strongly affect maternal and fetal outcomes."
+  },
+  {
+    "term": "baseline parity",
+    "knowledge card": "Type: obstetric history term. Baseline parity refers to the number of previous pregnancies in which a woman has carried a fetus to a viable gestational age, recorded at the start of a study, pregnancy assessment, or clinical observation period. It is used as a baseline reproductive characteristic because prior births can influence maternal and fetal health outcomes."
+  },
+  {
+    "term": "major congenital abnormality",
+    "knowledge card": "Type: congenital condition/birth defect. Major congenital abnormality refers to a significant structural or functional abnormality that is present at birth and originates during prenatal development. These abnormalities can affect health, development, or survival and often require medical evaluation or treatment. The term is commonly used for major birth defects with important clinical consequences."
+  },
+  {
+    "term": "baseline intimate partner violence",
+    "knowledge card": "Type: social/clinical history term. Baseline intimate partner violence refers to the presence or history of violence, abuse, or coercive behavior by a current or former intimate partner at the start of a study, clinical assessment, or observation period. Intimate partner violence may include physical, sexual, psychological, or emotional abuse. This term is used to document an important social and health risk factor that can affect safety, mental health, pregnancy, and overall wellbeing."
+  },
+  {
+    "term": "baseline diagnosis of congenital disease",
+    "knowledge card": "Type: clinical history term. Baseline diagnosis of congenital disease refers to the presence of a diagnosed disease or disorder that was present at birth and is recorded at the start of a study, clinical assessment, or follow-up period. Congenital diseases may involve structural, functional, genetic, or metabolic abnormalities arising during prenatal development. This term is used to document preexisting congenital conditions at baseline because they may influence health outcomes and treatment needs."
+  },
+  {
+    "term": "gestational age",
+    "knowledge card": "Type: obstetric/fetal age measure. Gestational age refers to how far a pregnancy has progressed. It is usually measured in weeks from the first day of the last menstrual period, although biologically it relates to the age of the conceptus from fertilization. This term is used in obstetrics to assess fetal development, estimate the due date, and guide pregnancy and newborn care."
+  },
+  {
+    "term": "baseline maternal attention-deficit/hyperactivity disorder rating scale total symptom T-score",
+    "knowledge card": "Type: psychiatric assessment measure. Baseline maternal attention-deficit/hyperactivity disorder rating scale total symptom T-score refers to the mother’s standardized total score on an ADHD symptom rating scale at the start of a study or clinical assessment. A T-score expresses symptom severity relative to a reference population using a standardized scale. This term is used to quantify baseline maternal ADHD symptom burden for comparison across individuals or over time."
+  },
+  {
+    "term": "baseline maternal fish intake",
+    "knowledge card": "Type: maternal nutrition assessment term. Baseline maternal fish intake refers to the amount or frequency of fish consumption by the mother recorded at the start of a study, pregnancy assessment, or observation period. It is used as a baseline dietary exposure because fish intake may relate to nutrient intake, such as omega-3 fatty acids, and to maternal or child health outcomes."
+  },
+  {
+    "term": "receptive language",
+    "knowledge card": "Type: language/cognitive function term. Receptive language refers to the ability to understand spoken, written, or otherwise communicated language. It includes comprehension of words, sentences, and meaning. In clinical and developmental assessment, this term is used to evaluate language understanding and to identify possible communication or neurodevelopmental difficulties."
+  },
+  {
+    "term": "baseline neurological status at 18 month",
+    "knowledge card": "Type: neurologic/developmental assessment term. Baseline neurological status at 18 month refers to the child’s neurologic condition and function as assessed at 18 months of age, serving as the starting reference point for follow-up or comparison. It may include findings related to muscle tone, movement, reflexes, coordination, sensory function, and overall neurodevelopment. This term is used to document neurologic status at that age for clinical or research evaluation."
+  },
+  {
+    "term": "maternal gestational weight gain",
+    "knowledge card": "Type: maternal obstetric finding. Maternal gestational weight gain refers to the amount of weight a mother gains during pregnancy. It is an important clinical measure because it is associated with maternal health, fetal growth, and birth outcomes. This term is used in obstetric care and research to assess whether weight gain during pregnancy is within expected or recommended ranges."
+  },
+  {
+    "term": "expressive language",
+    "knowledge card": "Type: language/cognitive function term. Expressive language refers to the ability to communicate thoughts, needs, or ideas through spoken, written, or other forms of language. In clinical use, it may also refer to impairment in the development of expressive language, especially when expressive ability is below expected levels relative to nonverbal intellect and receptive language. This term is important in developmental, neurologic, and speech-language assessment."
+  },
+  {
+    "term": "baseline housing",
+    "knowledge card": "Type: social/demographic assessment term. Baseline housing refers to a person’s housing situation recorded at the start of a study, clinical assessment, or observation period. It may describe whether the person is stably housed, unstably housed, homeless, or living in a particular type of residence. This term is used to document an important social determinant of health and to compare later changes in living circumstances."
+  },
+  {
+    "term": "baseline employment",
+    "knowledge card": "Type: social/demographic assessment term. Baseline employment refers to a person’s work or job status at the start of a study, clinical assessment, or observation period. It may indicate whether the person is employed, unemployed, retired, disabled, or in another work-related category. This term is used to describe socioeconomic context at baseline and may help interpret health, functional, or research outcomes."
+  },
+  {
+    "term": "fine motor development quotient",
+    "knowledge card": "Type: developmental assessment measure. Fine motor development quotient refers to a standardized score that estimates a child’s level of fine motor development. It is based on performance in tasks involving small muscle control, such as grasping, hand use, object manipulation, and eye-hand coordination. This term is used to assess developmental status and identify possible delays in fine motor skills."
+  },
+  {
+    "term": "baseline parental education",
+    "knowledge card": "Type: social/demographic assessment term. Baseline parental education refers to the educational attainment of a parent or parents recorded at the start of a study, clinical assessment, or observation period. It usually reflects the highest level of schooling completed. This term is used to describe family socioeconomic and educational context and may help interpret child, developmental, or health-related outcomes."
+  },
+  {
+    "term": "baseline any breastfeeding exposure",
+    "knowledge card": "Type: infant feeding exposure term. Baseline any breastfeeding exposure refers to whether an infant has been exposed to any breast milk at the start of a study, clinical assessment, or observation period. It includes exclusive breastfeeding as well as partial breastfeeding combined with formula, other milk, or complementary foods. This term is used to document initial feeding exposure for comparison with later health or developmental outcomes."
+  },
+  {
+    "term": "baseline social deprivation",
+    "knowledge card": "Type: social determinant assessment term. Baseline social deprivation refers to the level of social disadvantage or unmet social needs present at the start of a study, clinical assessment, or observation period. It may reflect factors such as poverty, poor housing, limited education, unemployment, or social exclusion. This term is used to describe baseline social context and to help interpret health, developmental, or research outcomes."
+  },
+  {
+    "term": "baseline diagnosis of pervasive developmental disorder",
+    "knowledge card": "Type: neurodevelopmental history term. Baseline diagnosis of pervasive developmental disorder refers to the presence of a diagnosis of pervasive developmental disorder at the start of a study, clinical assessment, or treatment period. Pervasive developmental disorder is a historical diagnostic category used for developmental conditions marked by impairments in socialization, communication, and related areas of development. This term is used to document preexisting neurodevelopmental status at baseline."
+  },
+  {
+    "term": "baseline height",
+    "knowledge card": "Type: anthropometric assessment term. Baseline height refers to a person’s measured height at the start of a study, clinical assessment, or treatment period. It serves as an initial physical measurement for describing the individual and for comparing later growth, nutritional status, or treatment-related changes over time."
+  },
+  {
+    "term": "birth order",
+    "knowledge card": "Type: family/demographic characteristic. Birth order refers to the sequence in which a child is born within a family, such as first-born, second-born, or later-born. It is used as a descriptive family characteristic in clinical and research settings and may be examined in relation to developmental, behavioral, or health outcomes."
+  },
+  {
+    "term": "baseline neurological status",
+    "knowledge card": "Type: neurologic assessment term. Baseline neurological status refers to a person’s neurologic condition and function at the start of a clinical assessment, study, or treatment period. It may include level of consciousness, motor and sensory function, reflexes, coordination, speech, and cognition. This term provides a reference point for detecting neurologic change over time."
+  },
+  {
+    "term": "birth weight for gestational age",
+    "knowledge card": "Type: clinical attribute. Birth weight for gestational age refers to the assessment of a newborn's birth weight in relation to the length of the pregnancy at delivery (gestational age). It is used to determine whether an infant's weight is appropriate, low, or high for that gestational age, often by comparing the weight with population-based percentiles. Clinically, this measure helps identify categories such as small for gestational age, where birth weight is less than the expected range for the gestational age."
+  },
+  {
+    "term": "baseline micronutrient supplementation exposure",
+    "knowledge card": "Type: clinical/research exposure variable. Baseline micronutrient supplementation exposure refers to whether a person was already receiving vitamins or trace element supplements at the start of a study, clinical assessment, or observation period. It describes prior or existing exposure to micronutrient supplementation at baseline and is used to account for nutritional status or treatment history when interpreting outcomes."
+  },
+  {
+    "term": "baseline substance use",
+    "knowledge card": "Type: clinical/research behavioral variable. Baseline substance use refers to a person's use of substances such as alcohol, tobacco, or drugs at the beginning of a study, treatment period, or clinical assessment. It captures the initial level or pattern of use before an intervention or follow-up and is important for interpreting outcomes and comparing changes over time."
+  },
+  {
+    "term": "baseline psychologist",
+    "knowledge card": "Type: ambiguous clinical/research term. \"Baseline psychologist\" most likely refers to the psychologist involved at baseline, meaning at the initial assessment point of a study or clinical evaluation. In this context, baseline indicates the starting measurement before treatment or follow-up, and psychologist refers to the mental health professional conducting or contributing to that assessment. The term is not a standard medical diagnosis or established biomedical concept on its own."
+  },
+  {
+    "term": "baseline maternal bleeding during pregnancy",
+    "knowledge card": "Type: clinical/research maternal history variable. Baseline maternal bleeding during pregnancy refers to whether a pregnant person had vaginal or obstetrical bleeding reported at the start of a study, clinical evaluation, or observation period. It captures bleeding during pregnancy as an initial maternal condition or history variable and is used to describe baseline risk factors and interpret pregnancy-related outcomes."
+  },
+  {
+    "term": "baseline exclusive breastfeeding exposure",
+    "knowledge card": "Type: clinical/research exposure variable. Baseline exclusive breastfeeding exposure refers to whether an infant was exclusively breastfed at the start of a study, clinical assessment, or observation period. Exclusive breastfeeding means the infant receives only breast milk, without other foods or liquids except prescribed medicines or supplements if allowed by study or clinical definitions. This variable is used to describe initial feeding status and to help interpret later health or developmental outcomes."
+  },
+  {
+    "term": "baseline malnutrition",
+    "knowledge card": "Type: clinical/research nutritional status variable. Baseline malnutrition refers to the presence of malnutrition at the start of a study, clinical assessment, or treatment period. Malnutrition is a state of inadequate or imbalanced nutrition that can affect body weight, growth, body composition, and function. This variable is used to describe initial nutritional status and to help interpret subsequent clinical or research outcomes."
+  },
+  {
+    "term": "general cognitive index",
+    "knowledge card": "Type: psychological or neurocognitive assessment measure. General cognitive index refers to a summary score derived from multiple cognitive test results to represent overall cognitive ability or functioning. It is used to compare an individual's performance with expected norms, often within the same age group, and helps describe broad cognitive status in clinical or research settings."
+  },
+  {
+    "term": "maternal HIV result",
+    "knowledge card": "Type: laboratory/clinical status variable. Maternal HIV result refers to the outcome of HIV testing in the mother during pregnancy, delivery, or the perinatal period. It indicates whether the mother tested positive, negative, or had an indeterminate HIV result, and it is clinically important for assessing the infant’s risk of perinatal HIV exposure and guiding maternal and newborn care."
+  },
+  {
+    "term": "baseline geographic region",
+    "knowledge card": "Type: demographic/research variable. Baseline geographic region refers to the location or regional category assigned to a participant at the start of a study or clinical observation period. It is used to describe where a person lives or was enrolled at baseline and helps analyze regional differences in characteristics, exposures, access to care, or outcomes."
+  },
+  {
+    "term": "full-scale intelligence quotient",
+    "knowledge card": "Type: cognitive assessment finding/score. Full-scale intelligence quotient (FSIQ) is a composite score derived from standardized intelligence testing, commonly Wechsler scales, that summarizes overall cognitive ability across multiple domains. It is norm-referenced, typically with a mean of 100, and is used to describe general intellectual functioning in clinical, educational, and research settings."
+  },
+  {
+    "term": "full-scale IQ",
+    "knowledge card": "Type: cognitive assessment finding/score. Full-scale IQ is a composite score from a standardized intelligence test, commonly the Wechsler scales, that reflects overall intellectual functioning. It is calculated from performance across multiple cognitive domains, such as verbal comprehension, reasoning, working memory, and processing speed, and is typically interpreted relative to population norms with an average score of about 100."
+  },
+  {
+    "term": "ethnicity",
+    "knowledge card": "Type: population group/demographic characteristic. Ethnicity refers to a person's membership in a social or cultural group that shares a common heritage, history, origin, traditions, and sense of identity. In clinical and research settings, it is used as a demographic variable to help describe populations and understand differences in health experiences, risks, and outcomes."
+  },
+  {
+    "term": "baseline infant feeding",
+    "knowledge card": "Type: clinical/research feeding status variable. Baseline infant feeding refers to the infant's feeding pattern at the start of a study, clinical assessment, or observation period. It may describe whether the infant is breastfed, formula-fed, mixed-fed, or receiving complementary foods. This variable is used to document initial nutritional exposure and to help interpret later growth, health, or developmental outcomes."
+  },
+  {
+    "term": "baseline maternal employment",
+    "knowledge card": "Type: demographic/social research variable. Baseline maternal employment refers to the mother's work or labor force status at the start of a study, clinical assessment, or observation period. It may include whether the mother is employed full-time, part-time, self-employed, unemployed, or not in the labor force. This variable is used to describe baseline socioeconomic context and may help interpret health or developmental outcomes."
+  },
+  {
+    "term": "multiple birth",
+    "knowledge card": "Type: obstetric finding. Multiple birth refers to the delivery of more than one fetus from a single pregnancy, such as twins, triplets, or higher-order multiples. It includes fetuses born live or dead, regardless of gestational age or whether delivery occurred on different dates. This term is used to describe the outcome of a multiple pregnancy."
+  },
+  {
+    "term": "baseline home score",
+    "knowledge card": "Type: clinical/research assessment variable. Baseline home score refers to a score measuring home environment characteristics at the start of a study or assessment period. It usually summarizes factors such as stimulation, support, resources, or caregiving conditions in the home. This variable is used to describe the initial home setting and to help interpret later developmental, behavioral, or health outcomes."
+  },
+  {
+    "term": "baseline school trimester at testing",
+    "knowledge card": "Type: educational/research timing variable. Baseline school trimester at testing refers to the school term or trimester during which a participant completed the baseline assessment or test. It identifies the timing of testing within the academic year and is used to account for possible effects of school calendar, instruction exposure, or seasonal timing on study results."
+  },
+  {
+    "term": "baseline major medical problem",
+    "knowledge card": "Type: clinical/research medical history variable. Baseline major medical problem refers to the presence of a significant health condition at the start of a study, clinical assessment, or treatment period. It captures important pre-existing medical problems that may affect a person's health status, risk profile, or response to treatment, and is used to describe baseline clinical characteristics."
+  },
+  {
+    "term": "baseline maternal hearing loss",
+    "knowledge card": "Type: clinical/research maternal health variable. Baseline maternal hearing loss refers to hearing impairment present in the mother at the start of a study, clinical assessment, or observation period. It records maternal hearing status as an initial characteristic and may be used to describe baseline health, communication needs, or factors that could influence care and study outcomes."
+  },
+  {
+    "term": "birth weight",
+    "knowledge card": "Type: organism attribute/clinical measurement. Birth weight is the first recorded weight of a newborn at the time of birth, usually measured in grams or kilograms. It is an important indicator of newborn health and is commonly used to assess growth, maturity, and risk for neonatal complications."
+  },
+  {
+    "term": "baseline family income",
+    "knowledge card": "Type: socioeconomic/demographic research variable. Baseline family income refers to the total income of a participant's family at the start of a study, clinical assessment, or observation period. It is used to describe the family's initial socioeconomic status and may help explain differences in health, access to care, nutrition, education, or developmental outcomes."
+  },
+  {
+    "term": "baseline colostrum n-3 to n-6 ratio",
+    "knowledge card": "Type: laboratory/nutritional biomarker variable. Baseline colostrum n-3 to n-6 ratio refers to the ratio of omega-3 (n-3) to omega-6 (n-6) fatty acids measured in colostrum at the start of a study or observation period. Colostrum is the first milk produced after birth. This variable is used to describe the initial fatty acid composition of early breast milk and may be relevant to maternal nutrition and infant health outcomes."
+  },
+  {
+    "term": "5-minute Apgar score",
+    "knowledge card": "Type: neonatal clinical finding/assessment score. The 5-minute Apgar score is a standardized score used to assess a newborn’s condition five minutes after birth. It evaluates heart rate, breathing, muscle tone, reflex response, and skin color, with the total score helping clinicians judge the infant’s overall status and response to any initial resuscitation."
+  },
+  {
+    "term": "baseline education",
+    "knowledge card": "Type: demographic/research variable. Baseline education refers to a person's level of educational attainment at the start of a study, clinical assessment, or observation period. It may include years of schooling, highest grade completed, or highest degree earned. This variable is used to describe baseline socioeconomic and cognitive context and may help interpret health, behavioral, or developmental outcomes."
+  },
+  {
+    "term": "Apgar score at five minute",
+    "knowledge card": "Type: neonatal clinical attribute/assessment score. Apgar score at five minute is the total score, from 0 to 10, assigned to a newborn five minutes after birth based on breathing, muscle tone, pulse rate, reflex irritability, and skin color. It is used to assess the infant’s condition after delivery and response to any initial resuscitation."
+  },
+  {
+    "term": "baseline maternal viral load",
+    "knowledge card": "Type: laboratory/clinical maternal health variable. Baseline maternal viral load refers to the amount of virus measured in the mother's blood at the start of a study, treatment period, or clinical assessment. It is commonly used in infections such as HIV to describe initial disease burden and to help assess transmission risk, treatment response, and prognosis."
+  },
+  {
+    "term": "baseline diagnosis of conduct disorder",
+    "knowledge card": "Type: psychiatric/clinical history variable. Baseline diagnosis of conduct disorder refers to whether a person had a diagnosis of conduct disorder at the start of a study, clinical assessment, or treatment period. Conduct disorder is characterized by a persistent pattern of behavior that violates the rights of others or major age-appropriate social rules. This variable is used to document initial mental health status and to help interpret later behavioral or clinical outcomes."
+  },
+  {
+    "term": "baseline mechanical ventilation duration",
+    "knowledge card": "Type: clinical/research treatment exposure variable. Baseline mechanical ventilation duration refers to the length of time a patient had already been receiving mechanical ventilatory support at the start of a study, assessment, or observation period. It is used to describe initial illness severity and treatment exposure and may influence later respiratory, intensive care, or survival outcomes."
+  },
+  {
+    "term": "baseline child nursery attendance",
+    "knowledge card": "Type: demographic/social research variable. Baseline child nursery attendance refers to whether a child was attending nursery or early childhood care at the start of a study, assessment, or observation period. It records the child's initial childcare or preschool participation and may be used to examine associations with development, social environment, infection exposure, or later educational outcomes."
+  },
+  {
+    "term": "baseline birth and infant characteristic",
+    "knowledge card": "Type: clinical/research variable category. Baseline birth and infant characteristic refers to a newborn or infant attribute recorded at the start of a study or observation period. This may include factors such as sex, gestational age, birth weight, delivery details, or early health status. It is used to describe the infant's initial characteristics and to help interpret later clinical or developmental outcomes."
+  },
+  {
+    "term": "baseline maternal reading",
+    "knowledge card": "Type: demographic/cognitive research variable. Baseline maternal reading refers to the mother's reading ability, reading level, or reading-related activity measured at the start of a study, clinical assessment, or observation period. It is used to describe initial maternal literacy or educational context and may be relevant to caregiving, communication, and child developmental outcomes."
+  },
+  {
+    "term": "zygosity",
+    "knowledge card": "Type: genetic/organism attribute. Zygosity refers to the genetic status of an individual or zygote with respect to whether the two alleles at a gene locus are the same or different. It is used to describe states such as homozygosity and heterozygosity and is important in genetics, inheritance, and twin studies."
+  },
+  {
+    "term": "baseline indoor nitrogen dioxide level",
+    "knowledge card": "Type: environmental exposure variable. Baseline indoor nitrogen dioxide level refers to the concentration of nitrogen dioxide (NO2) measured inside a home or building at the start of a study, assessment, or observation period. It is used to characterize initial indoor air quality and potential exposure to a respiratory irritant, often from sources such as gas stoves or combustion."
+  },
+  {
+    "term": "baseline maternal breast milk percentage of total enteral intake",
+    "knowledge card": "Type: nutritional/clinical feeding exposure variable. Baseline maternal breast milk percentage of total enteral intake refers to the proportion of an infant's total enteral feeding volume that comes from the mother's own breast milk at the start of a study or observation period. It is usually expressed as a percentage and is used to describe initial feeding exposure and nutritional support."
+  },
+  {
+    "term": "baseline residence location",
+    "knowledge card": "Type: demographic/geographic research variable. Baseline residence location refers to the place where a participant lives at the start of a study, clinical assessment, or observation period. It may describe a home address, community, rural or urban setting, or geographic area, and is used to characterize environmental, social, and access-to-care context at baseline."
+  },
+  {
+    "term": "baseline ventilation duration",
+    "knowledge card": "Type: clinical/research treatment exposure variable. Baseline ventilation duration refers to the amount of time a patient had already been receiving ventilatory support at the start of a study, clinical assessment, or observation period. It is used to describe initial treatment exposure and illness severity and may affect later respiratory or intensive care outcomes."
+  },
+  {
+    "term": "baseline caregiver education",
+    "knowledge card": "Type: demographic/social research variable. Baseline caregiver education refers to the educational attainment of a child's or patient's caregiver at the start of a study, clinical assessment, or observation period. It may include years of schooling or highest degree completed. This variable is used to describe baseline socioeconomic and caregiving context and may influence health, developmental, or treatment outcomes."
+  },
+  {
+    "term": "baseline maternal seafood intake",
+    "knowledge card": "Type: nutritional/research exposure variable. Baseline maternal seafood intake refers to the amount or frequency of seafood consumed by the mother at the start of a study, pregnancy assessment, or observation period. It is used to describe initial maternal dietary exposure, including nutrients such as omega-3 fatty acids, and may be relevant to maternal and infant health outcomes."
+  },
+  {
+    "term": "fine motor skill",
+    "knowledge card": "Type: motor function. Fine motor skill refers to the ability to control and coordinate small muscles, especially in the hands and fingers, often together with visual guidance. It is important for precise tasks such as grasping, writing, buttoning, and manipulating small objects, and is commonly assessed in child development and neurologic evaluation."
+  },
+  {
+    "term": "baseline breastfeeding at 24 months",
+    "knowledge card": "Type: clinical/research feeding status variable. Baseline breastfeeding at 24 months refers to whether a child was still receiving breast milk at 24 months of age at the start of a study assessment or observation point. It is used to document feeding status at baseline and may help evaluate associations with nutrition, growth, development, or health outcomes."
+  },
+  {
+    "term": "reading quotient",
+    "knowledge card": "Type: educational or neuropsychological assessment score. Reading quotient refers to a standardized score intended to summarize an individual's reading ability or reading performance relative to expected norms. Depending on the test used, it may reflect skills such as word recognition, decoding, comprehension, or overall reading achievement, and it is used in clinical, educational, or research assessment."
+  },
+  {
+    "term": "baseline household electricity",
+    "knowledge card": "Type: household infrastructure/social determinant variable. Baseline household electricity refers to whether a household has access to electricity at the start of a study, clinical assessment, or observation period. It is used to describe baseline living conditions and socioeconomic context, which may influence health, safety, food storage, communication, and access to care."
+  },
+  {
+    "term": "language development quotient",
+    "knowledge card": "Type: developmental assessment score. Language development quotient refers to a standardized score used to summarize a child's language development relative to age-based expectations. It may reflect receptive and expressive language abilities and is used in clinical or research settings to assess developmental progress and identify possible language delay."
+  },
+  {
+    "term": "performance IQ",
+    "knowledge card": "Type: cognitive assessment score. Performance IQ refers to a component of intelligence testing that reflects nonverbal cognitive abilities, including fluid reasoning, spatial processing, attention to visual detail, and visual-motor integration. It is used to assess aspects of intellectual functioning that rely less on language than verbal IQ."
+  },
+  {
+    "term": "gross motor development quotient",
+    "knowledge card": "Type: developmental assessment score. Gross motor development quotient refers to a standardized score used to summarize a child's gross motor development relative to age expectations. It reflects abilities involving large muscle movements, such as sitting, standing, walking, running, and balance, and is used to assess developmental progress or possible motor delay."
+  },
+  {
+    "term": "baseline maternal smoking",
+    "knowledge card": "Type: maternal behavioral exposure variable. Baseline maternal smoking refers to the mother's smoking status at the start of a study, pregnancy assessment, or observation period. It records whether the mother smoked, and sometimes the amount or frequency of smoking, as an initial exposure that may influence maternal, fetal, infant, or child health outcomes."
+  },
+  {
+    "term": "baseline length-for-age z score",
+    "knowledge card": "Type: anthropometric assessment variable. Baseline length-for-age z score refers to an infant's or child's body length compared with the expected length for children of the same age in a reference population, expressed as a z score at the start of a study or assessment. It is used to evaluate baseline linear growth and identify growth faltering or stunting."
+  },
+  {
+    "term": "baseline breastfeeding status",
+    "knowledge card": "Type: clinical/research feeding status variable. Baseline breastfeeding status refers to whether an infant or child is being breastfed at the start of a study, clinical assessment, or observation period. It may distinguish exclusive breastfeeding, partial breastfeeding, or no breastfeeding, and is used to describe initial feeding exposure when evaluating later health, growth, or developmental outcomes."
+  },
+  {
+    "term": "baseline any breastfeeding duration",
+    "knowledge card": "Type: clinical/research feeding exposure variable. Baseline any breastfeeding duration refers to the length of time an infant or child has received any breast milk up to the start of a study, assessment, or observation period. It includes any breastfeeding, whether exclusive or partial, and is used to describe prior feeding exposure at baseline."
+  },
+  {
+    "term": "baseline maternal meat intake",
+    "knowledge card": "Type: nutritional/research exposure variable. Baseline maternal meat intake refers to the amount or frequency of meat consumed by the mother at the start of a study, pregnancy assessment, or observation period. It is used to describe initial maternal dietary exposure and may be relevant to nutrient intake, such as protein, iron, and vitamin B12, and to maternal or child health outcomes."
+  },
+  {
+    "term": "simultaneous processing",
+    "knowledge card": "Type: cognitive function or neuropsychological processing ability. Simultaneous processing refers to the mental ability to integrate multiple pieces of information at the same time into a coherent whole. It is important for tasks such as understanding spatial relationships, recognizing patterns, and interpreting complex visual or conceptual information, and it may be assessed in cognitive or educational testing."
+  },
+  {
+    "term": "baseline neuropsychological test quality",
+    "knowledge card": "Type: assessment quality variable. Baseline neuropsychological test quality refers to the adequacy, validity, or reliability of neuropsychological test data collected at the start of a study or clinical evaluation. It is used to judge whether baseline cognitive test results are interpretable and suitable for comparison with later assessments."
+  }
+]

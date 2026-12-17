@@ -1,0 +1,184 @@
+[
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Woman's age before initiation of prophylactic antibiotic use or corresponding index date",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Age affects prescribing of prophylactic antibiotics and risk of resistant infection."
+  },
+  {
+    "variable": "Sex",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Patient sex, restricting the target population to women",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Defines the target population as women."
+  },
+  {
+    "variable": "History of recurrent UTI",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Evidence before index date that the woman has recurrent urinary tract infections, based on recorded prior UTI diagnoses or repeated UTI-treated episodes before exposure",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Defines the target population with recurrent UTIs."
+  },
+  {
+    "variable": "Number of prior UTI episodes",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of the woman's UTI episodes before prophylactic antibiotic initiation or corresponding index date",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Baseline recurrent UTI severity"
+    ],
+    "rationale": "Captures underlying recurrence severity that drives both prophylaxis prescribing and future resistance risk."
+  },
+  {
+    "variable": "Time since most recent prior UTI episode",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Elapsed time from the most recent pre-exposure UTI episode to prophylactic antibiotic initiation or corresponding index date",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Baseline recurrent UTI severity"
+    ],
+    "rationale": "Adds recency information on recurrent UTI severity and activity."
+  },
+  {
+    "variable": "Number of prior antibiotic prescriptions",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Count of systemic antibiotic prescriptions before prophylactic antibiotic initiation or corresponding index date",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior antibiotic exposure"
+    ],
+    "rationale": "Prior antibiotic exposure is a major cause of resistance and influences decision to prescribe prophylaxis."
+  },
+  {
+    "variable": "Cumulative duration of prior antibiotic treatment",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Total days of systemic antibiotic treatment before prophylactic antibiotic initiation or corresponding index date",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior antibiotic exposure"
+    ],
+    "rationale": "Captures intensity of prior antibiotic selection pressure relevant to resistance."
+  },
+  {
+    "variable": "Time since most recent antibiotic prescription",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Elapsed time from the most recent systemic antibiotic prescription before prophylactic antibiotic initiation or corresponding index date",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Prior antibiotic exposure"
+    ],
+    "rationale": "Recency of antibiotic exposure affects both current prescribing and resistance risk."
+  },
+  {
+    "variable": "Diabetes mellitus",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded diagnosis of diabetes mellitus before prophylactic antibiotic initiation or corresponding index date",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden affecting both prescribing and resistance risk"
+    ],
+    "rationale": "Diabetes increases UTI risk, may influence prophylaxis prescribing, and is associated with resistant infection."
+  },
+  {
+    "variable": "Chronic kidney disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded diagnosis of chronic kidney disease before prophylactic antibiotic initiation or corresponding index date",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden affecting both prescribing and resistance risk"
+    ],
+    "rationale": "Kidney disease affects antibiotic choice and prophylaxis decisions and is associated with complicated infection and resistance."
+  },
+  {
+    "variable": "Immunosuppression",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Recorded immunosuppressive condition or immunosuppressive medication use before prophylactic antibiotic initiation or corresponding index date",
+    "children": [
+      "Immunosuppressive diagnosis",
+      "Immunosuppressive medication use"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Comorbidity burden affecting both prescribing and resistance risk"
+    ],
+    "rationale": "Immunosuppression influences prophylaxis prescribing and susceptibility to resistant infection."
+  },
+  {
+    "variable": "Primary care consultation count",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of primary care consultations before prophylactic antibiotic initiation or corresponding index date",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Care-seeking or healthcare contact intensity"
+    ],
+    "rationale": "Healthcare contact intensity affects opportunity to receive prophylaxis and to have resistant infection detected."
+  },
+  {
+    "variable": "Urine culture testing history",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether and how often the woman had urine culture tests before prophylactic antibiotic initiation or corresponding index date",
+    "children": [
+      "Any prior urine culture",
+      "Number of prior urine cultures"
+    ],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "Care-seeking or healthcare contact intensity"
+    ],
+    "rationale": "Captures infection workup intensity and detection opportunity related to both treatment decisions and measured resistance."
+  }
+]

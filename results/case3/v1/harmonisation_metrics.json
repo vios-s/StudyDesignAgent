@@ -1,0 +1,554 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 9,
+  "reference_total": 14,
+  "method_total": 12,
+  "method_harmonised_total": 10,
+  "recall": 0.643,
+  "precision": 0.9,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Ethnicity",
+    "Diagnosis of cardiovascular disease",
+    "Severity of cardiovascular disease",
+    "ICU admission diagnosis",
+    "Operation urgency",
+    "SOFA score",
+    "Baseline haemoglobin concentration"
+  ],
+  "reference_only": [
+    "Deprivation",
+    "Frailty",
+    "Comorbidity",
+    "Prior hospital admission",
+    "Year of treatment"
+  ],
+  "method_only": [
+    "baseline hematocrit"
+  ],
+  "rows_for_review": 1,
+  "pair_votes": [
+    {
+      "method_variable": "age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline ICU admission diagnosis",
+      "reference_variable": "ICU admission diagnosis",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline hemoglobin concentration",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline left ventricular function",
+      "reference_variable": "Severity of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "baseline operative urgency",
+      "reference_variable": "Operation urgency",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline renal function",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "coagulation measurement",
+      "reference_variable": "SOFA score",
+      "votes": 3,
+      "rules": {
+        "child": 3
+      }
+    },
+    {
+      "method_variable": "diagnosis of cardiovascular disease",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "ethnicity",
+      "reference_variable": "Ethnicity",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "illness severity score",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "exact": 2
+      }
+    },
+    {
+      "method_variable": "sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "coagulation measurement",
+      "reference_variable": "SOFA score",
+      "runs": 1
+    }
+  ],
+  "judgements": [
+    {
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "'sex' is the same construct as reference 'Sex' after normalisation of capitalisation and the definition matches biological sex."
+      },
+      "baseline hemoglobin concentration": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as 'Baseline haemoglobin concentration' after normalising US/UK spelling and both definitions describe baseline/pre-treatment haemoglobin."
+      },
+      "coagulation measurement": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "The candidate includes baseline platelet count, which is explicitly a constituent of the composite reference variable 'SOFA score', so the candidate is a constituent of that composite."
+      },
+      "baseline renal function": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Renal function is explicitly listed as a constituent domain of the composite reference variable 'SOFA score', so the candidate is a constituent of that composite."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as 'ICU admission diagnosis' after normalising the extra baseline wording, and both definitions refer to the primary reason for ICU admission."
+      },
+      "baseline left ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Left ventricular function is explicitly listed as a constituent of the composite reference variable 'Severity of cardiovascular disease'."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "'ethnicity' is identical to reference 'Ethnicity' apart from capitalisation, and the definitions align."
+      },
+      "baseline hematocrit": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline hematocrit is related to but not the same construct as any reference variable and is not an explicit child or parent of any listed composite reference variable."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name exactly matches the reference variable after normalisation and both definitions describe the cardiovascular disease diagnosis construct."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "'age' is identical to reference 'Age' apart from capitalisation, and both definitions refer to age at baseline/ICU admission."
+      },
+      "illness severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition explicitly states that another ICU illness severity score such as APACHE II counts as the same variable, so this candidate matches 'SOFA score' as the same construct for baseline ICU severity."
+      },
+      "baseline operative urgency": {
+        "matches": {
+          "Operation urgency": "exact"
+        },
+        "unclear": [],
+        "reason": "Operative urgency is the same construct as operation urgency after normalising wording, and both definitions describe urgency classification of the surgery preceding ICU admission."
+      }
+    },
+    {
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as ICU admission diagnosis, with only added baseline wording and equivalent phrasing of the primary reason for ICU admission."
+      },
+      "baseline hematocrit": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hematocrit is a different laboratory measure from haemoglobin concentration and does not match any listed reference variable under the allowed rules."
+      },
+      "baseline operative urgency": {
+        "matches": {
+          "Operation urgency": "exact"
+        },
+        "unclear": [],
+        "reason": "Operative urgency is the same construct as operation urgency, differing only by baseline wording and synonymous phrasing."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and construct as the reference variable Ethnicity."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference Sex after normalisation of capitalisation."
+      },
+      "baseline hemoglobin concentration": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as the reference after normalising American versus British spelling."
+      },
+      "coagulation measurement": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Coagulation measurement includes platelet count, which is explicitly a constituent of the composite SOFA score reference variable."
+      },
+      "baseline left ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Left ventricular function is explicitly listed as a constituent of the composite reference variable Severity of cardiovascular disease."
+      },
+      "baseline renal function": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Renal function is explicitly a constituent of the composite SOFA score reference variable."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and construct as the reference variable Diagnosis of cardiovascular disease."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference Age."
+      },
+      "illness severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference defines SOFA score as the ICU illness severity score construct and explicitly states that another ICU illness severity score such as APACHE II counts as the same variable."
+      }
+    },
+    {
+      "illness severity score": {
+        "matches": {
+          "SOFA score": "exact"
+        },
+        "unclear": [],
+        "reason": "'Illness severity score' is an alias-like normalised name for the ICU admission severity construct defined for SOFA/APACHE-type scores, so it matches SOFA score by exact rule."
+      },
+      "baseline operative urgency": {
+        "matches": {
+          "Operation urgency": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline operative urgency is the same construct as urgency of the preceding operation, differing only by wording and baseline modifier."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference use the same variable name for the same recorded ethnic group construct."
+      },
+      "coagulation measurement": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This is a broader composite of clotting-related measures and does not exactly match, synonymise with, or explicitly specify any reference variable."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same primary reason-for-ICU-admission construct as the reference, with only a baseline modifier added."
+      },
+      "baseline left ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Left ventricular function is explicitly listed as a constituent of the composite reference variable Severity of cardiovascular disease."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and construct as the reference cardiovascular disease diagnosis variable."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same age-at-ICU-admission demographic variable as the reference."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same recorded biological sex variable as the reference."
+      },
+      "baseline renal function": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Renal function is explicitly included as a constituent domain within the composite SOFA score reference variable."
+      },
+      "baseline hematocrit": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hematocrit is related to but not the same as haemoglobin concentration, and it is not a listed constituent of any reference variable."
+      },
+      "baseline hemoglobin concentration": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same baseline/pre-transfusion haemoglobin construct as the reference, differing only in spelling and phrasing."
+      }
+    },
+    {
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "'age' is the same variable as reference 'Age' after normalisation of capitalisation."
+      },
+      "baseline hemoglobin concentration": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as 'Baseline haemoglobin concentration' after normalising US/UK spelling and baseline/pre-treatment phrasing."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "'sex' is the same variable as reference 'Sex' after capitalisation normalisation."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate names and defines the same primary reason for ICU admission as reference 'ICU admission diagnosis'."
+      },
+      "baseline hematocrit": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hematocrit is a different laboratory construct from haemoglobin concentration and does not satisfy any match rule with the reference variables."
+      },
+      "baseline operative urgency": {
+        "matches": {
+          "Operation urgency": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same surgery-urgency variable as reference 'Operation urgency', with only baseline/operative wording differences."
+      },
+      "illness severity score": {
+        "matches": {
+          "SOFA score": "exact"
+        },
+        "unclear": [],
+        "reason": "The reference explicitly treats 'illness severity score' and alternative ICU scores such as APACHE II as the same variable construct at ICU admission."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "'ethnicity' is the same variable as reference 'Ethnicity' after capitalisation normalisation."
+      },
+      "coagulation measurement": {
+        "matches": {},
+        "unclear": [
+          "SOFA score"
+        ],
+        "reason": "This is related to the coagulation component of SOFA via platelet count, but the candidate is vague and broader than the specific SOFA constituent so only that pair is unclear."
+      },
+      "baseline left ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Left ventricular function is explicitly listed as a constituent of the composite reference variable 'Severity of cardiovascular disease'."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and construct as the reference variable 'Diagnosis of cardiovascular disease'."
+      },
+      "baseline renal function": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Renal function is explicitly listed as a constituent of the composite reference variable 'SOFA score'."
+      }
+    },
+    {
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same construct as the reference variable Sex after normalisation and has the same definition."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnicity": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable Ethnicity by name and definition after normalisation."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable Age after normalisation and refers to the same construct at ICU admission."
+      },
+      "baseline left ventricular function": {
+        "matches": {
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Baseline left ventricular function is explicitly a constituent of the composite reference variable Severity of cardiovascular disease."
+      },
+      "baseline operative urgency": {
+        "matches": {
+          "Operation urgency": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline operative urgency matches Operation urgency after normalisation of wording and both refer to urgency classification of the preceding operation."
+      },
+      "diagnosis of cardiovascular disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and construct as the reference variable Diagnosis of cardiovascular disease after normalisation."
+      },
+      "coagulation measurement": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "The candidate includes baseline platelet count, which is explicitly a constituent of the composite reference variable SOFA score."
+      },
+      "baseline ICU admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches ICU admission diagnosis after normalisation and has the same definition."
+      },
+      "baseline renal function": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Renal function is explicitly listed as a constituent domain of the composite reference variable SOFA score."
+      },
+      "illness severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition states that ICU illness severity scores such as SOFA or APACHE II count as the same variable, so this candidate is a synonym of SOFA score."
+      },
+      "baseline hemoglobin concentration": {
+        "matches": {
+          "Baseline haemoglobin concentration": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches Baseline haemoglobin concentration after normalising spelling and wording."
+      },
+      "baseline hematocrit": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline hematocrit is a different laboratory construct from all reference variables and is not defined as a constituent of any composite reference variable."
+      }
+    }
+  ]
+}

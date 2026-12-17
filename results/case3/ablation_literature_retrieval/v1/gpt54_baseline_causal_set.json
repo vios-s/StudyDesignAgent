@@ -1,0 +1,151 @@
+[
+  {
+    "variable": "Cardiovascular disease diagnosis",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the patient has cardiovascular disease, corresponding to the population named in the question, assessed for the ICU episode under study",
+    "children": [],
+    "supporting_papers": [
+      "23708168.0",
+      "34782683.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Scotland residence or treatment in Scotland",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the patient belongs to the Scotland population of interest, operationalized through residence or care delivered in Scotland for the indexed ICU episode",
+    "children": [],
+    "supporting_papers": []
+  },
+  {
+    "variable": "ICU admission",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the patient is admitted to an intensive care unit for the indexed episode",
+    "children": [],
+    "supporting_papers": [
+      "9971864.0"
+    ]
+  },
+  {
+    "variable": "Age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at the start of early ICU care, before the liberal versus restrictive RBC transfusion strategy is implemented",
+    "children": [],
+    "supporting_papers": [
+      "9971864.0",
+      "23708168.0",
+      "34782683.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient sex recorded before the start of early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "34782683.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Baseline hemoglobin concentration",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Hemoglobin concentration measured before the transfusion strategy is applied in early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "9971864.0",
+      "23708168.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Severity of acute illness",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Overall physiologic severity at or just before the start of early ICU care, before exposure assignment",
+    "children": [],
+    "supporting_papers": [
+      "9971864.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Type of cardiovascular disease at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Primary cardiovascular diagnosis leading to the ICU episode, measured before the transfusion strategy is applied",
+    "children": [],
+    "supporting_papers": [
+      "9971864.0",
+      "23708168.0",
+      "34782683.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Heart failure status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence and severity of heart failure before the start of early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "23708168.0",
+      "34782683.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Renal function",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Kidney impairment status before the transfusion strategy is applied in early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "34782683.0",
+      "20940381.0"
+    ]
+  },
+  {
+    "variable": "Active bleeding or recent blood loss severity",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Evidence of ongoing bleeding or magnitude of recent blood loss before or at the start of early ICU care",
+    "children": [],
+    "supporting_papers": [
+      "23708168.0",
+      "34782683.0"
+    ]
+  },
+  {
+    "variable": "Pre-ICU surgical status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the ICU episode follows cardiac surgery or another cardiovascular admission pathway, measured before exposure",
+    "children": [],
+    "supporting_papers": [
+      "9971864.0",
+      "23708168.0",
+      "34782683.0",
+      "20940381.0"
+    ]
+  }
+]

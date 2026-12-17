@@ -1,0 +1,131 @@
+{
+  "case": "II",
+  "research_question": "Assess the association between breastfeeding duration and cognitive performance among youths in China.",
+  "reference_study": "Tang X, et al. Breastfeeding Duration and Cognitive Performance Among Youths. JAMA Netw Open 2026;9(4):e268725. doi:10.1001/jamanetworkopen.2026.8725",
+  "notes": [
+    "Derived only from the reference study: the covariates of its fully adjusted (SES-adjusted) model, selected with the DAG in its eFigure 3.",
+    "Population: CFPS youths aged 10-15 years assessed in 2010, 2014 or 2018, born 1995-2009. Child and parental variables describe birth or pre-birth characteristics; residence, cooking fuel and household income were measured at the cognitive assessment.",
+    "The study has no composite SES score: parental education and household income per capita are its SES indicators. Parental cognitive ability and birth weight were added only in sensitivity analyses and are not part of the reference set.",
+    "Age is included as a selection variable: the study restricts its population to youths aged 10-15 years, and a variable the cohort is restricted on counts as controlled for (as the eligibility variables in case I).",
+    "Definitions state the construct (what is measured, for whom, and when relative to study entry) in the reference study's words; how the study measured or coded it (look-back window, data source, codes, categories, instrument) is in 'measurement', which is a record only and is not shown to the harmonisation judge. Aliases are other names for the construct, from the reference study's wording or the variable's own name, and carry no measurement detail."
+  ],
+  "variables": [
+    {
+      "name": "Age",
+      "aliases": ["child age", "age at assessment", "age of youth"],
+      "role": "eligibility",
+      "definition": "Age of the youth at the cognitive assessment.",
+      "measurement": "Inclusion criterion (10-15 years at the 2010, 2014 or 2018 assessment).",
+      "constituents": [],
+      "source": "Methods (study population)"
+    },
+    {
+      "name": "Child sex",
+      "aliases": ["sex of child", "offspring sex"],
+      "role": "confounder",
+      "definition": "Sex of the youth.",
+      "measurement": "Female or male.",
+      "constituents": [],
+      "source": "Methods (covariates)"
+    },
+    {
+      "name": "Child ethnicity",
+      "aliases": ["ethnicity of child", "offspring ethnicity"],
+      "role": "confounder",
+      "definition": "Ethnicity of the youth, reported by parents or guardians.",
+      "measurement": "Han or ethnic minority.",
+      "constituents": [],
+      "source": "Methods (covariates)"
+    },
+    {
+      "name": "Gestational age",
+      "aliases": ["gestation length", "weeks of gestation"],
+      "role": "confounder",
+      "definition": "Gestational age at birth.",
+      "measurement": "Recorded in months: 9 months or less, or more than 9 months.",
+      "constituents": [],
+      "source": "Methods (covariates)"
+    },
+    {
+      "name": "Birth order",
+      "aliases": ["parity order", "child birth order"],
+      "role": "confounder",
+      "definition": "Birth order of the youth among the mother's children.",
+      "measurement": "First, or second or later.",
+      "constituents": [],
+      "source": "Methods (covariates)"
+    },
+    {
+      "name": "Birth year",
+      "aliases": ["year of birth", "child birth year"],
+      "role": "confounder",
+      "definition": "Year of birth of the youth (birth cohort).",
+      "measurement": "1995-1998, 1999-2002, 2003-2006 or 2007-2009.",
+      "constituents": [],
+      "source": "Methods (covariates)"
+    },
+    {
+      "name": "Maternal age",
+      "aliases": ["mother age", "mother's age"],
+      "role": "confounder",
+      "definition": "Mother's age at the youth's birth.",
+      "measurement": "Younger than 30 years, or 30 years or older.",
+      "constituents": [],
+      "source": "Methods (covariates: parental age at birth)"
+    },
+    {
+      "name": "Paternal age",
+      "aliases": ["father age", "father's age"],
+      "role": "confounder",
+      "definition": "Father's age at the youth's birth.",
+      "measurement": "Younger than 30 years, or 30 years or older.",
+      "constituents": [],
+      "source": "Methods (covariates: parental age at birth)"
+    },
+    {
+      "name": "Maternal education",
+      "aliases": ["mother education", "mother's educational attainment"],
+      "role": "confounder (SES indicator)",
+      "definition": "Mother's educational attainment.",
+      "measurement": "Years of schooling: less than 6, 6-9, or more than 9 years.",
+      "constituents": [],
+      "source": "Methods (covariates: parental educational attainment)"
+    },
+    {
+      "name": "Paternal education",
+      "aliases": ["father education", "father's educational attainment"],
+      "role": "confounder (SES indicator)",
+      "definition": "Father's educational attainment.",
+      "measurement": "Years of schooling: less than 6, 6-9, or more than 9 years.",
+      "constituents": [],
+      "source": "Methods (covariates: parental educational attainment)"
+    },
+    {
+      "name": "Household income",
+      "aliases": ["family income", "income of household"],
+      "role": "confounder (SES indicator)",
+      "definition": "Annual household income per capita, measured at the cognitive assessment.",
+      "measurement": "Low (2700 yuan or less), middle (more than 2700 to 10548 yuan) or high (more than 10548 yuan); cut-offs at the 25th and 75th percentiles.",
+      "constituents": [],
+      "source": "Methods (covariates)"
+    },
+    {
+      "name": "Residence",
+      "aliases": ["place of residence", "urban rural residence", "residential location"],
+      "role": "confounder",
+      "definition": "Urban or rural residence of the household, measured at the cognitive assessment.",
+      "measurement": "Urban or rural.",
+      "constituents": [],
+      "source": "Methods (covariates)"
+    },
+    {
+      "name": "Cooking fuel",
+      "aliases": ["household cooking fuel", "type of cooking fuel"],
+      "role": "confounder",
+      "definition": "Primary cooking fuel of the household, an indicator of the household living environment and energy infrastructure, measured at the cognitive assessment.",
+      "measurement": "Clean (gas, electricity, solar or methane) or unclean (wood, straw or coal).",
+      "constituents": [],
+      "source": "Methods (covariates)"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "adjustment_set": [
+    "baseline father education",
+    "parity",
+    "baseline residence",
+    "baseline household income",
+    "sex",
+    "baseline household size",
+    "baseline social class",
+    "birth order",
+    "baseline maternal education",
+    "birth weight",
+    "baseline employment status",
+    "baseline parental age",
+    "ethnicity",
+    "gestational age at birth"
+  ],
+  "eligibility_variables": [
+    "baseline age"
+  ],
+  "hidden_variables": [],
+  "assumptions": [
+    {
+      "variable": "baseline pre-pregnancy BMI",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline pre-pregnancy BMI' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline pre-pregnancy BMI' is negligible."
+    },
+    {
+      "variable": "baseline maternal antenatal anxiety score",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline maternal antenatal anxiety score' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline maternal antenatal anxiety score' is negligible."
+    },
+    {
+      "variable": "baseline maternal IQ",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline maternal IQ' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline maternal IQ' is negligible."
+    },
+    {
+      "variable": "baseline social deprivation",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline social deprivation' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline social deprivation' is negligible."
+    },
+    {
+      "variable": "Apgar score at 5 minute",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'Apgar score at 5 minute' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'Apgar score at 5 minute' is negligible."
+    },
+    {
+      "variable": "baseline maternal mid-upper arm circumference",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline maternal mid-upper arm circumference' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline maternal mid-upper arm circumference' is negligible."
+    },
+    {
+      "variable": "baseline maternal viral load",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline maternal viral load' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline maternal viral load' is negligible."
+    },
+    {
+      "variable": "baseline food insecurity",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline food insecurity' is needed to block confounding between 'breastfeeding duration' and 'cognitive performance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline food insecurity' is negligible."
+    }
+  ],
+  "refinement_log": [
+    {
+      "variable": "baseline pre-pregnancy BMI",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline maternal antenatal anxiety score",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline maternal IQ",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline social deprivation",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "Apgar score at 5 minute",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline maternal mid-upper arm circumference",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline maternal viral load",
+      "action": "assumed_not_found"
+    },
+    {
+      "variable": "baseline food insecurity",
+      "action": "assumed_not_found"
+    }
+  ],
+  "match_status": {
+    "baseline father education": "direct_match",
+    "baseline pre-pregnancy BMI": "not_found",
+    "parity": "direct_match",
+    "baseline residence": "direct_match",
+    "baseline household income": "direct_match",
+    "sex": "direct_match",
+    "baseline household size": "direct_match",
+    "baseline social class": "derivable",
+    "baseline maternal antenatal anxiety score": "not_found",
+    "birth order": "direct_match",
+    "baseline maternal IQ": "not_found",
+    "baseline social deprivation": "not_found",
+    "Apgar score at 5 minute": "not_found",
+    "baseline maternal education": "direct_match",
+    "birth weight": "direct_match",
+    "baseline maternal mid-upper arm circumference": "not_found",
+    "baseline employment status": "direct_match",
+    "baseline maternal viral load": "not_found",
+    "baseline parental age": "direct_match",
+    "ethnicity": "direct_match",
+    "baseline food insecurity": "not_found",
+    "gestational age at birth": "direct_match",
+    "baseline age": "derivable"
+  }
+}

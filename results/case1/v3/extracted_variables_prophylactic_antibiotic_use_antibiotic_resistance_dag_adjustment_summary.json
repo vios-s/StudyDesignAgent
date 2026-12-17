@@ -1,0 +1,261 @@
+{
+  "adjustment_set": [
+    "diagnosis of diabetes mellitus",
+    "baseline age",
+    "frailty",
+    "baseline antibiotic resistance",
+    "baseline social deprivation",
+    "baseline cefalexin exposure",
+    "baseline trimethoprim exposure",
+    "sex",
+    "baseline immunocompromised state",
+    "baseline urinary tract structural or functional abnormality",
+    "baseline urinary catheter",
+    "baseline TMP-SMX prophylaxis exposure",
+    "baseline UTI frequency",
+    "baseline nitrofurantoin exposure",
+    "diagnosis of pyelonephritis",
+    "baseline age leaving full time education",
+    "ethnicity",
+    "baseline antibiotic exposure"
+  ],
+  "eligibility_variables": [
+    "baseline age",
+    "diagnosis of recurrent UTI",
+    "sex"
+  ],
+  "hidden_variables": [],
+  "assumptions": [
+    {
+      "variable": "baseline medical problem count",
+      "type": "adjustment_variable_not_found",
+      "assumption": "Variable not found: 'baseline medical problem count' is needed to block confounding between 'prophylactic antibiotic exposure' and 'antibiotic resistance' but is not in the metadata database, and no valid adjustment set exists without it. The analysis assumes the confounding through 'baseline medical problem count' is negligible."
+    }
+  ],
+  "refinement_log": [
+    {
+      "variable": "baseline medical problem count",
+      "action": "assumed_not_found"
+    }
+  ],
+  "column_duplicates": {},
+  "match_status": {
+    "diagnosis of diabetes mellitus": "direct_match",
+    "baseline age": "derivable",
+    "frailty": "direct_match",
+    "baseline antibiotic resistance": "direct_match",
+    "baseline social deprivation": "direct_match",
+    "baseline cefalexin exposure": "derivable",
+    "baseline trimethoprim exposure": "direct_match",
+    "sex": "direct_match",
+    "baseline immunocompromised state": "derivable",
+    "baseline urinary tract structural or functional abnormality": "direct_match",
+    "baseline urinary catheter": "direct_match",
+    "baseline medical problem count": "not_found",
+    "baseline TMP-SMX prophylaxis exposure": "direct_match",
+    "baseline UTI frequency": "derivable",
+    "baseline nitrofurantoin exposure": "direct_match",
+    "diagnosis of pyelonephritis": "direct_match",
+    "baseline age leaving full time education": "direct_match",
+    "ethnicity": "direct_match",
+    "baseline antibiotic exposure": "direct_match",
+    "diagnosis of recurrent UTI": "direct_match"
+  },
+  "metadata_columns": {
+    "diagnosis of diabetes mellitus": [
+      {
+        "dataset_name": "National Survey for Wales Dataset (NSWD)",
+        "table_name": "NSW_2018_19_PT03",
+        "column_name": "DVILLNESS2",
+        "column_description": "Derived variable - Individual has Diabetes incl. Hyperglycaemia"
+      }
+    ],
+    "baseline age": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_AR_PERS",
+        "column_name": "WOB",
+        "column_description": "The date of the Monday that occurs prior, or on, the actual date of birth. Access to this data item is limited, however, as it can be used to calculate age at specific events. Possible errors in extract may include patients with events and event dates before WOB."
+      }
+    ],
+    "frailty": [
+      {
+        "dataset_name": "Intensive Care National Audit and Research Centre (ICNC)",
+        "table_name": "ICNARC_LINKAGE",
+        "column_name": "CFS",
+        "column_description": "Clinical frailty scale"
+      },
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      },
+      {
+        "dataset_name": "Outpatient Referral (OPRD)",
+        "table_name": "REFERRAL",
+        "column_name": "REASON_FOR_REF",
+        "column_description": "The reason(s) for the patient requiring involvement with care professionals. These may include any problem, issue or event affecting the patient&amp;amp;#039;s health and/ or well being.\n\nThe information held within this data item must be a valid clinical code or term."
+      }
+    ],
+    "baseline antibiotic resistance": [
+      {
+        "dataset_name": "Welsh Results Reports Service (WRRS)",
+        "table_name": "OBSERVATION_REQUEST",
+        "column_name": "SENSITIVITY_STS_CD",
+        "column_description": "Sensitivity status code"
+      }
+    ],
+    "baseline social deprivation": [
+      {
+        "dataset_name": "ONS 2021 Census (CENS)",
+        "table_name": "HOUSEHOLD_20230330",
+        "column_name": "HH_DEPRIVATION",
+        "column_description": "Classification of household deprivation"
+      }
+    ],
+    "baseline cefalexin exposure": [
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "DMDCODE_PRESCRIBED",
+        "column_description": "Lists the NHS Dictionary of Medicines and Devices Code for the prescribed product."
+      },
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline trimethoprim exposure": [
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "DMDCODE_PRESCRIBED",
+        "column_description": "Lists the NHS Dictionary of Medicines and Devices Code for the prescribed product."
+      }
+    ],
+    "sex": [
+      {
+        "dataset_name": "Welsh Demographic Service Dataset (WDSD)",
+        "table_name": "WDSD_SINGLE_CLEAN_AR_PERS",
+        "column_name": "GNDR_CD",
+        "column_description": "This is the sex (gender) of person, employee or patient. Can potentially assist in correct identification of gender-specific primary cancer sites. Can potentially be different from gender identity as stated/assigned at birth. 5 possible status-levels"
+      }
+    ],
+    "baseline immunocompromised state": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      },
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "DMDCODE_PRESCRIBED",
+        "column_description": "Lists the NHS Dictionary of Medicines and Devices Code for the prescribed product."
+      }
+    ],
+    "baseline urinary tract structural or functional abnormality": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline urinary catheter": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline medical problem count": [],
+    "baseline TMP-SMX prophylaxis exposure": [
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "DMDCODE_PRESCRIBED",
+        "column_description": "Lists the NHS Dictionary of Medicines and Devices Code for the prescribed product."
+      }
+    ],
+    "baseline UTI frequency": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline nitrofurantoin exposure": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "diagnosis of pyelonephritis": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ],
+    "baseline age leaving full time education": [
+      {
+        "dataset_name": "Annual Population Survey - Welsh Records (APSW)",
+        "table_name": "APSH_JD20_CLIENT_PHHWTA22_1_20230802",
+        "column_name": "EDAGE",
+        "column_description": "Age when completed full time education"
+      }
+    ],
+    "ethnicity": [
+      {
+        "dataset_name": "National Survey for Wales Dataset (NSWD)",
+        "table_name": "NSW_2018_19_PT01",
+        "column_name": "ETHNICITY",
+        "column_description": "Ethnic group"
+      },
+      {
+        "dataset_name": "ONS 2011 Census Wales (CENW)",
+        "table_name": "CENSUS_PER_HH_FAM_WALES_2011",
+        "column_name": "AETHPUK11",
+        "column_description": "Alternative Ethnicity Ethnic group (Alternative)"
+      },
+      {
+        "dataset_name": "Patient Episode Dataset for Wales (PEDW)",
+        "table_name": "SPELL",
+        "column_name": "ETH_GRP_DERIVED_CD",
+        "column_description": "Derived Ethnicity Group"
+      },
+      {
+        "dataset_name": "Annual Population Survey - Welsh Records (APSW)",
+        "table_name": "APSH_JD20_CLIENT_PHHWTA22_1_20230802",
+        "column_name": "ETH11EW",
+        "column_description": "Ethnic group (England / Wales)"
+      }
+    ],
+    "baseline antibiotic exposure": [
+      {
+        "dataset_name": "Welsh Dispensing Dataset (WDDS) - Legacy",
+        "table_name": "DISPENSING_WDDS",
+        "column_name": "DMDCODE_PRESCRIBED",
+        "column_description": "Lists the NHS Dictionary of Medicines and Devices Code for the prescribed product."
+      }
+    ],
+    "diagnosis of recurrent UTI": [
+      {
+        "dataset_name": "Welsh Longitudinal General Practice Dataset (WLGP) - Welsh Primary Care",
+        "table_name": "GP_EVENT_CLEANSED",
+        "column_name": "EVENT_CD",
+        "column_description": "This code documents clinical information recorded during the event. In the majority of practices this will be a read code which can be linked to text description denoting a sign, symptom, diagnosis, prescription, referral etc."
+      }
+    ]
+  }
+}

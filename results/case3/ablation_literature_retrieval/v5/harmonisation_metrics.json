@@ -1,0 +1,635 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 8,
+  "reference_total": 14,
+  "method_total": 13,
+  "method_harmonised_total": 11,
+  "recall": 0.571,
+  "precision": 0.727,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Comorbidity",
+    "Diagnosis of cardiovascular disease",
+    "Severity of cardiovascular disease",
+    "ICU admission diagnosis",
+    "SOFA score",
+    "Baseline haemoglobin concentration"
+  ],
+  "reference_only": [
+    "Ethnicity",
+    "Deprivation",
+    "Frailty",
+    "Prior hospital admission",
+    "Operation urgency",
+    "Year of treatment"
+  ],
+  "method_only": [
+    "Active bleeding complication at or before ICU admission",
+    "Residence in Scotland",
+    "Treatment in a Scottish hospital"
+  ],
+  "rows_for_review": 6,
+  "pair_votes": [
+    {
+      "method_variable": "Age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Chronic kidney disease",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "child": 4,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "Hemoglobin concentration at ICU admission",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "History of heart failure",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 3,
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "History of heart failure",
+      "reference_variable": "Severity of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "History of ischemic heart disease",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 3,
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "History of ischemic heart disease",
+      "reference_variable": "Severity of cardiovascular disease",
+      "votes": 1,
+      "rules": {
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "Hypertension",
+      "reference_variable": "Comorbidity",
+      "votes": 4,
+      "rules": {
+        "child": 3,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "Hypertension",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 1,
+      "rules": {
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "ICU admission severity score",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Primary cardiovascular admission diagnosis",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 4,
+      "rules": {
+        "synonym": 4
+      }
+    },
+    {
+      "method_variable": "Primary cardiovascular admission diagnosis",
+      "reference_variable": "ICU admission diagnosis",
+      "votes": 4,
+      "rules": {
+        "child": 3,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "Sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Use of invasive mechanical circulatory or respiratory support at ICU admission",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "Hemoglobin concentration at ICU admission",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "runs": 2
+    },
+    {
+      "method_variable": "Primary cardiovascular admission diagnosis",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 1
+    },
+    {
+      "method_variable": "Primary cardiovascular admission diagnosis",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 1
+    },
+    {
+      "method_variable": "Residence in Scotland",
+      "reference_variable": "Deprivation",
+      "runs": 3
+    }
+  ],
+  "judgements": [
+    {
+      "Hypertension": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Hypertension is a specific cardiovascular disease diagnosis, so it is a constituent of the broader cardiovascular disease diagnosis construct."
+      },
+      "Primary cardiovascular admission diagnosis": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "ICU admission diagnosis": "child"
+        },
+        "unclear": [],
+        "reason": "It denotes the type of cardiovascular disease present at admission, matching cardiovascular disease diagnosis, and as a cardiovascular-specific reason for ICU admission it is a constituent of the broader ICU admission diagnosis."
+      },
+      "ICU admission severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same acute illness severity construct at ICU admission summarized as a single score, regardless of the exact scoring system used."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Severity of cardiovascular disease": "child",
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure is both a cardiovascular disease diagnosis and one of the constituent domains used to characterize severity of cardiovascular disease."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "Use of invasive mechanical circulatory or respiratory support at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation and circulatory support are organ-support components included within ICU illness severity scoring rather than separate constructs here."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both refer to pre-transfusion haemoglobin measured before early ICU transfusion decisions, differing only in timing phrasing and measurement instance."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a specific non-cardiovascular chronic condition and therefore a constituent of comorbidity."
+      },
+      "Treatment in a Scottish hospital": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hospital location in Scotland does not match year, deprivation, or any other reference construct under the allowed rules."
+      },
+      "History of ischemic heart disease": {
+        "matches": {
+          "Severity of cardiovascular disease": "child",
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Ischemic heart disease is a specific cardiovascular disease diagnosis and relates to coronary artery disease, a constituent domain of cardiovascular disease severity."
+      },
+      "Residence in Scotland": {
+        "matches": {},
+        "unclear": [
+          "Deprivation"
+        ],
+        "reason": "Residence in Scotland is not itself a listed reference variable, but it is too vague to determine whether it is being used as an area-level socioeconomic deprivation proxy."
+      },
+      "Active bleeding complication at or before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Bleeding complication is not the same as any listed reference construct and is not an explicit constituent of them."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-ICU-admission variable after normalisation."
+      }
+    },
+    {
+      "Primary cardiovascular admission diagnosis": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "ICU admission diagnosis": "child"
+        },
+        "unclear": [],
+        "reason": "This is the acute cardiovascular diagnosis at ICU admission, so it is the cardiovascular-disease diagnosis construct and also a constituent subset of the broader ICU admission diagnosis."
+      },
+      "History of ischemic heart disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Ischemic heart disease is one specific cardiovascular diagnosis, making it a constituent of the broader diagnosis of cardiovascular disease variable rather than the whole construct."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same sex variable after trivial wording differences are normalised."
+      },
+      "Residence in Scotland": {
+        "matches": {},
+        "unclear": [
+          "Deprivation"
+        ],
+        "reason": "Residence in Scotland is a geographic residence indicator and does not itself equal any reference variable, while its relation to area-level deprivation is too vague to determine as a match."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same age-at-ICU-admission construct with only minor timing wording differences."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {},
+        "unclear": [
+          "Baseline haemoglobin concentration"
+        ],
+        "reason": "This is a haemoglobin measure near ICU admission, but it is unclear whether it is specifically the pre-first-transfusion haemoglobin used to define cohort entry."
+      },
+      "ICU admission severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "A single ICU admission illness-severity score is treated as the same construct as SOFA because the reference explicitly includes alternative scores such as APACHE II."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a specific non-cardiovascular chronic condition present before ICU admission and therefore a constituent of comorbidity."
+      },
+      "Use of invasive mechanical circulatory or respiratory support at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation and circulatory support at admission are organ-support components covered within the broader ICU illness-severity score construct."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child",
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure is a specific cardiovascular diagnosis and, because the severity reference explicitly includes heart failure severity, a pre-existing heart-failure history is also a constituent within that broader severity domain."
+      },
+      "Treatment in a Scottish hospital": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hospital location in Scotland does not match any reference variable under the allowed rules."
+      },
+      "Hypertension": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Hypertension is a specific chronic condition before ICU admission and so is a constituent of the broader comorbidity variable."
+      },
+      "Active bleeding complication at or before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Bleeding complication is not the same construct as any listed reference variable and is not an explicit constituent of one."
+      }
+    },
+    {
+      "Active bleeding complication at or before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding is not the same construct as any reference variable and is not explicitly a constituent or composite of any of them."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference Age after normalisation."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {},
+        "unclear": [
+          "Baseline haemoglobin concentration"
+        ],
+        "reason": "This appears related to baseline haemoglobin, but it is unclear whether the ICU-admission measurement is specifically the pre-first-transfusion haemoglobin required by the reference definition."
+      },
+      "ICU admission severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "A single ICU admission illness severity score before transfusion decisions is the same construct as the reference SOFA score, which explicitly includes other ICU severity scores such as APACHE II as equivalent."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference Sex after normalisation."
+      },
+      "Use of invasive mechanical circulatory or respiratory support at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation and vasoactive or circulatory support are constituents of the composite ICU severity construct captured by the reference SOFA score."
+      },
+      "Treatment in a Scottish hospital": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hospital location is not the same as year of treatment, deprivation, ethnicity, or any other reference variable, and it is not listed as a constituent of a composite reference variable."
+      },
+      "Hypertension": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Hypertension is a specific pre-existing chronic condition and therefore a constituent of the broader non-cardiovascular comorbidity reference variable."
+      },
+      "History of ischemic heart disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Ischemic heart disease is a cardiovascular disease diagnosis recorded before ICU admission, matching the reference construct of cardiovascular disease diagnosis/type."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "A pre-existing heart failure diagnosis is a cardiovascular disease diagnosis and heart failure severity is explicitly listed as a constituent of cardiovascular disease severity."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a specific chronic non-cardiovascular condition and therefore a constituent of the broader comorbidity reference variable."
+      },
+      "Residence in Scotland": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Residence in Scotland does not match any reference variable by definition and is not an explicit constituent of any composite reference variable."
+      },
+      "Primary cardiovascular admission diagnosis": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "ICU admission diagnosis": "synonym"
+        },
+        "unclear": [],
+        "reason": "An acute cardiovascular diagnosis at ICU admission is both a cardiovascular disease diagnosis/type and the primary reason for ICU admission when stated as the admission diagnosis."
+      }
+    },
+    {
+      "Primary cardiovascular admission diagnosis": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "This clearly matches cardiovascular disease diagnosis/type, but it is unclear whether it should also be treated as the general ICU admission diagnosis because it is restricted to cardiovascular causes."
+      },
+      "History of ischemic heart disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing ischemic heart disease is a type of cardiovascular disease diagnosis in the study population."
+      },
+      "Hypertension": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Hypertension is a non-cardiovascular chronic condition present before ICU admission and therefore fits the comorbidity construct as defined."
+      },
+      "Active bleeding complication at or before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Bleeding at or before ICU admission is not any listed reference variable and is not defined as a constituent of one."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same age-at-ICU-admission construct after trivial wording differences."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a pre-existing non-cardiovascular chronic condition and therefore matches comorbidity as defined."
+      },
+      "Residence in Scotland": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Residence in Scotland is not the same as deprivation, ethnicity, year, or any other reference variable."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same sex construct with only minor wording differences."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both refer to the pre-transfusion haemoglobin value before early ICU transfusion decisions, despite slightly different timing phrasing."
+      },
+      "ICU admission severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "A single ICU admission illness severity score is the same construct as the reference, which explicitly allows alternative scores such as APACHE II."
+      },
+      "Use of invasive mechanical circulatory or respiratory support at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation and circulatory support are constituent measures within the ICU illness severity score construct."
+      },
+      "Treatment in a Scottish hospital": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hospital location in Scotland does not match any listed reference variable."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure is a cardiovascular disease diagnosis, and it is also explicitly included within the cardiovascular disease severity construct through heart failure severity."
+      }
+    },
+    {
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as pre-transfusion haemoglobin before early ICU transfusion decisions, despite being described by ICU-admission timing rather than first-transfusion timing."
+      },
+      "Hypertension": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Hypertension is a specific non-cardiovascular chronic condition and therefore a constituent of the broader comorbidity construct."
+      },
+      "ICU admission severity score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "This denotes the same acute illness severity construct at ICU admission summarized as a score, which the reference explicitly allows to be measured by SOFA or another ICU severity score."
+      },
+      "Treatment in a Scottish hospital": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Hospital location in Scotland is not the same as ethnicity, deprivation, year, prior admission, diagnosis, severity, comorbidity, frailty, or any other reference variable."
+      },
+      "History of ischemic heart disease": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Ischemic heart disease is a specific cardiovascular disease diagnosis and thus a constituent of the broader cardiovascular disease diagnosis/type variable."
+      },
+      "Use of invasive mechanical circulatory or respiratory support at ICU admission": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation and circulatory support indicators are constituents of the ICU illness severity construct captured within the SOFA-type score."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-ICU-admission variable."
+      },
+      "Residence in Scotland": {
+        "matches": {},
+        "unclear": [
+          "Deprivation"
+        ],
+        "reason": "Residence in Scotland is not itself any listed reference variable, but without finer definition it is unclear whether it is being used merely as residence location or as a proxy for area-level deprivation."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same recorded sex variable."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child",
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure is both a specific cardiovascular disease diagnosis and an explicitly listed constituent domain of cardiovascular disease severity."
+      },
+      "Active bleeding complication at or before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Bleeding complications are not any listed reference variable nor an explicit constituent of one."
+      },
+      "Primary cardiovascular admission diagnosis": {
+        "matches": {
+          "ICU admission diagnosis": "child"
+        },
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "A cardiovascular diagnosis at ICU admission is a specific subtype of the broader ICU admission diagnosis, but it is unclear whether this variable captures the patient's underlying cardiovascular disease diagnosis/type that defines the study population or only the acute admission reason."
+      },
+      "Chronic kidney disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a specific pre-existing non-cardiovascular chronic condition and therefore a constituent of comorbidity."
+      }
+    }
+  ]
+}

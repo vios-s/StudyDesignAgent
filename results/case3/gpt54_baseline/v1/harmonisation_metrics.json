@@ -1,0 +1,996 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 9,
+  "reference_total": 14,
+  "method_total": 22,
+  "method_harmonised_total": 16,
+  "recall": 0.643,
+  "precision": 0.562,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Deprivation",
+    "Comorbidity",
+    "Diagnosis of cardiovascular disease",
+    "Severity of cardiovascular disease",
+    "Operation urgency",
+    "SOFA score",
+    "Baseline haemoglobin concentration"
+  ],
+  "reference_only": [
+    "Ethnicity",
+    "Frailty",
+    "Prior hospital admission",
+    "ICU admission diagnosis",
+    "Year of treatment"
+  ],
+  "method_only": [
+    "Pre-admission anticoagulant use",
+    "Pre-admission antiplatelet use",
+    "Admission source",
+    "Cardiac surgery before ICU admission",
+    "Diagnosis of gastrointestinal hemorrhage or other major bleeding before ICU admission",
+    "Red cell distribution width at ICU admission",
+    "Residence in Scotland"
+  ],
+  "rows_for_review": 7,
+  "pair_votes": [
+    {
+      "method_variable": "APACHE II score",
+      "reference_variable": "Age",
+      "votes": 2,
+      "rules": {
+        "parent": 2
+      }
+    },
+    {
+      "method_variable": "APACHE II score",
+      "reference_variable": "Comorbidity",
+      "votes": 2,
+      "rules": {
+        "parent": 2
+      }
+    },
+    {
+      "method_variable": "APACHE II score",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Diagnosis of gastrointestinal hemorrhage or other major bleeding before ICU admission",
+      "reference_variable": "ICU admission diagnosis",
+      "votes": 1,
+      "rules": {
+        "child": 1
+      }
+    },
+    {
+      "method_variable": "Emergency surgery before ICU admission",
+      "reference_variable": "Operation urgency",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Hemoglobin concentration at ICU admission",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "votes": 4,
+      "rules": {
+        "synonym": 4
+      }
+    },
+    {
+      "method_variable": "History of chronic kidney disease",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "child": 3,
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "History of chronic lung disease",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "child": 3,
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "History of diabetes mellitus",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "child": 3,
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "History of heart failure",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 2,
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "History of heart failure",
+      "reference_variable": "Severity of cardiovascular disease",
+      "votes": 4,
+      "rules": {
+        "child": 4
+      }
+    },
+    {
+      "method_variable": "History of ischemic heart disease or prior myocardial infarction",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "child": 2,
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "History of malignancy",
+      "reference_variable": "Comorbidity",
+      "votes": 5,
+      "rules": {
+        "child": 3,
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "Pre-admission anticoagulant use",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 1,
+      "rules": {
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "Pre-admission antiplatelet use",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 2,
+      "rules": {
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "Primary cardiovascular diagnosis category",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Scottish Index of Multiple Deprivation quintile",
+      "reference_variable": "Deprivation",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "Sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Use of invasive mechanical ventilation in the first ICU day",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    },
+    {
+      "method_variable": "Use of vasopressor or inotrope support in the first ICU day",
+      "reference_variable": "SOFA score",
+      "votes": 5,
+      "rules": {
+        "child": 5
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "Cardiac surgery before ICU admission",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 2
+    },
+    {
+      "method_variable": "Cardiac surgery before ICU admission",
+      "reference_variable": "Operation urgency",
+      "runs": 1
+    },
+    {
+      "method_variable": "Diagnosis of gastrointestinal hemorrhage or other major bleeding before ICU admission",
+      "reference_variable": "ICU admission diagnosis",
+      "runs": 1
+    },
+    {
+      "method_variable": "Hemoglobin concentration at ICU admission",
+      "reference_variable": "Baseline haemoglobin concentration",
+      "runs": 1
+    },
+    {
+      "method_variable": "Pre-admission anticoagulant use",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 3
+    },
+    {
+      "method_variable": "Pre-admission antiplatelet use",
+      "reference_variable": "Diagnosis of cardiovascular disease",
+      "runs": 2
+    }
+  ],
+  "judgements": [
+    {
+      "APACHE II score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "APACHE II is explicitly treated in the reference definition as the same ICU admission illness severity score construct as SOFA despite being a different scoring system."
+      },
+      "Pre-admission antiplatelet use": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Antiplatelet use could fall under the reference definition's note that cardiac drug exposure is part of cardiovascular disease diagnosis, but the candidate is too vague to know whether it is being used specifically as part of defining cardiovascular disease."
+      },
+      "Scottish Index of Multiple Deprivation quintile": {
+        "matches": {
+          "Deprivation": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is an area-level socioeconomic deprivation measure for residence, which is the same construct as the reference deprivation variable despite different coding."
+      },
+      "Use of vasopressor or inotrope support in the first ICU day": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Vasoactive drug use is a constituent of the cardiovascular component of the composite ICU illness severity score in the reference."
+      },
+      "Diagnosis of gastrointestinal hemorrhage or other major bleeding before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding before ICU admission is not the same construct as any listed reference variable and is not an explicit constituent of one."
+      },
+      "Red cell distribution width at ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Red cell distribution width is distinct from all reference variables and is not an explicit component of any listed composite reference variable."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "Admission hemoglobin measured before the early ICU transfusion decision is the same pre-transfusion hemoglobin construct as the reference despite possible timing differences."
+      },
+      "Emergency surgery before ICU admission": {
+        "matches": {
+          "Operation urgency": "synonym"
+        },
+        "unclear": [],
+        "reason": "Emergency surgery status captures the urgency of the operation preceding ICU admission, which is the same construct as operation urgency."
+      },
+      "Admission source": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Location from which the patient came to ICU does not match any reference variable by definition or explicit constituency."
+      },
+      "History of chronic kidney disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is one non-cardiovascular chronic condition and therefore a constituent of the broader comorbidity construct."
+      },
+      "History of chronic lung disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic lung disease is one non-cardiovascular chronic condition and therefore a constituent of the broader comorbidity construct."
+      },
+      "Cardiac surgery before ICU admission": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Prior cardiac surgery may indicate the reason for ICU admission in some patients, but it is too vague to determine whether it is being used as the primary ICU admission diagnosis rather than preceding treatment history."
+      },
+      "Use of invasive mechanical ventilation in the first ICU day": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly listed within the respiratory component of the composite illness severity score in the reference."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "History of ischemic heart disease or prior myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Ischemic heart disease or prior myocardial infarction is a specific cardiovascular disease diagnosis and thus a constituent of the broader cardiovascular diagnosis variable."
+      },
+      "Primary cardiovascular diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "A category of underlying cardiovascular disease present before ICU admission is the same construct as the type/diagnosis of cardiovascular disease in the reference."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Severity of cardiovascular disease": "child",
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure is both a specific cardiovascular diagnosis and an explicit constituent domain of cardiovascular disease severity in the reference."
+      },
+      "Pre-admission anticoagulant use": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Anticoagulant use might be part of the reference variable's included cardiac drug exposure, but the candidate alone is too vague to determine that equivalence."
+      },
+      "Residence in Scotland": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Residence in Scotland is not the same as deprivation, ethnicity, or any other listed reference construct."
+      },
+      "History of malignancy": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Malignancy is a non-cardiovascular chronic condition and therefore a constituent of the broader comorbidity construct."
+      },
+      "History of diabetes mellitus": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus is a non-cardiovascular chronic condition and therefore a constituent of the broader comorbidity construct."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age-at-ICU-admission variable after normalisation."
+      }
+    },
+    {
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "Admission hemoglobin measured before the early ICU transfusion decision is the same construct as pre-transfusion baseline haemoglobin despite a slightly different timing description."
+      },
+      "Scottish Index of Multiple Deprivation quintile": {
+        "matches": {
+          "Deprivation": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is a specific coding of area-level socioeconomic deprivation, which is the same construct as the reference deprivation variable."
+      },
+      "Diagnosis of gastrointestinal hemorrhage or other major bleeding before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding before ICU admission is not the same as any listed reference variable and is not a constituent or composite of one."
+      },
+      "History of ischemic heart disease or prior myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "A pre-existing ischemic heart disease or prior myocardial infarction diagnosis is a type/category of the cardiovascular disease diagnosis used to define the study population."
+      },
+      "History of chronic kidney disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a non-cardiovascular chronic condition present before ICU admission and therefore a constituent of comorbidity."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference after normalisation."
+      },
+      "APACHE II score": {
+        "matches": {
+          "SOFA score": "synonym",
+          "Age": "parent",
+          "Comorbidity": "parent"
+        },
+        "unclear": [],
+        "reason": "APACHE II is explicitly treated as the same ICU illness severity score construct as SOFA, and its stated components include age and chronic health."
+      },
+      "Pre-admission antiplatelet use": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Medication use may be part of the cardiovascular disease definition, but this candidate alone is too vague to determine whether it matches that reference construct."
+      },
+      "Use of vasopressor or inotrope support in the first ICU day": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Vasoactive drug use is explicitly a constituent of the cardiovascular function component of the SOFA score."
+      },
+      "Emergency surgery before ICU admission": {
+        "matches": {
+          "Operation urgency": "synonym"
+        },
+        "unclear": [],
+        "reason": "Emergency surgery is a coding of the urgency of the operation preceding ICU admission."
+      },
+      "Primary cardiovascular diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Cardiovascular diagnosis category is the same construct as diagnosis/type of cardiovascular disease before ICU admission."
+      },
+      "Use of invasive mechanical ventilation in the first ICU day": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly a constituent of the respiratory function component of the SOFA score."
+      },
+      "Residence in Scotland": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Residence in Scotland is not the same construct as any reference variable and is not a constituent or composite of one."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference after normalisation."
+      },
+      "Cardiac surgery before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Cardiac surgery before ICU admission is not the same as any listed reference variable and does not explicitly specify one as a constituent."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure is a type of cardiovascular disease diagnosis and also an explicitly named constituent domain of cardiovascular disease severity via heart failure severity."
+      },
+      "Pre-admission anticoagulant use": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Anticoagulant use may relate to cardiovascular disease but the reference only says cardiac drug exposure is part of its definition, so this candidate alone is too vague to classify as a match."
+      },
+      "History of chronic lung disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic lung disease is a non-cardiovascular chronic condition present before ICU admission and therefore a constituent of comorbidity."
+      },
+      "Admission source": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Admission source is distinct from ICU admission diagnosis and from all other reference variables."
+      },
+      "History of diabetes mellitus": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes is a non-cardiovascular chronic condition present before ICU admission and therefore a constituent of comorbidity."
+      },
+      "Red cell distribution width at ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Red cell distribution width is a different laboratory construct from baseline haemoglobin and from all other reference variables."
+      },
+      "History of malignancy": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Malignancy is a non-cardiovascular chronic condition present before ICU admission and therefore a constituent of comorbidity."
+      }
+    },
+    {
+      "Pre-admission anticoagulant use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pre-admission anticoagulant use is related to cardiovascular disease but is not the same construct as any reference variable and is not listed as a constituent of any composite reference variable."
+      },
+      "History of chronic lung disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic lung disease is a non-cardiovascular chronic condition present before ICU admission, so it is a constituent of the composite comorbidity variable."
+      },
+      "Use of invasive mechanical ventilation in the first ICU day": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly part of the respiratory component of the SOFA score, so this candidate is a constituent of that composite reference variable."
+      },
+      "Primary cardiovascular diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "A cardiovascular diagnosis category present before ICU admission is the same construct as the diagnosis or type of cardiovascular disease used to define the study population."
+      },
+      "History of ischemic heart disease or prior myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Ischemic heart disease and prior myocardial infarction are specific constituent diagnoses within the broader cardiovascular disease diagnosis variable."
+      },
+      "Cardiac surgery before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Cardiac surgery before ICU admission is not the same construct as operation urgency or ICU admission diagnosis and is not a stated constituent of any reference variable."
+      },
+      "History of malignancy": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Malignancy is a non-cardiovascular chronic condition present before ICU admission, so it is a constituent of the composite comorbidity variable."
+      },
+      "Admission source": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Admission source is a different construct from ICU admission diagnosis, prior hospital admission, and the other reference variables."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference variable are the same variable after normalisation."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference variable are the same variable after normalisation."
+      },
+      "Residence in Scotland": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Residence in Scotland is not the same construct as deprivation or ethnicity and does not match any reference variable under the allowed rules."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "child",
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure is a specific cardiovascular disease diagnosis and heart failure severity is explicitly listed as a constituent of cardiovascular disease severity, so a heart-failure history matches both broader reference variables as a constituent."
+      },
+      "Scottish Index of Multiple Deprivation quintile": {
+        "matches": {
+          "Deprivation": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is an area-level deprivation measure of socioeconomic status, which is the same construct as the reference deprivation variable despite different coding."
+      },
+      "History of chronic kidney disease": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a non-cardiovascular chronic condition present before ICU admission, so it is a constituent of the composite comorbidity variable."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {},
+        "unclear": [
+          "Baseline haemoglobin concentration"
+        ],
+        "reason": "This is clearly a haemoglobin measure near ICU admission, but the definition does not say whether it is specifically the pre-first-transfusion value required for the reference variable."
+      },
+      "APACHE II score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition explicitly states that APACHE II counts as the same ICU admission illness severity variable as SOFA score."
+      },
+      "History of diabetes mellitus": {
+        "matches": {
+          "Comorbidity": "child"
+        },
+        "unclear": [],
+        "reason": "Diabetes mellitus is a non-cardiovascular chronic condition present before ICU admission, so it is a constituent of the composite comorbidity variable."
+      },
+      "Red cell distribution width at ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Red cell distribution width is a different laboratory construct from baseline haemoglobin concentration and does not match any reference variable."
+      },
+      "Diagnosis of gastrointestinal hemorrhage or other major bleeding before ICU admission": {
+        "matches": {
+          "ICU admission diagnosis": "child"
+        },
+        "unclear": [],
+        "reason": "A diagnosis of gastrointestinal hemorrhage or other major bleeding before ICU admission can serve as the primary reason for ICU admission, making it a specific constituent diagnosis within the broader ICU admission diagnosis variable."
+      },
+      "Emergency surgery before ICU admission": {
+        "matches": {
+          "Operation urgency": "synonym"
+        },
+        "unclear": [],
+        "reason": "Emergency surgery before ICU admission expresses the urgency category of the preceding operation, which is the same construct as operation urgency."
+      },
+      "Pre-admission antiplatelet use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pre-admission antiplatelet use may be related to cardiovascular disease but is not itself any reference variable and is not an explicit constituent of one."
+      },
+      "Use of vasopressor or inotrope support in the first ICU day": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Vasoactive drug use is explicitly part of the cardiovascular component of the SOFA score, so this candidate is a constituent of that composite reference variable."
+      }
+    },
+    {
+      "History of ischemic heart disease or prior myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is a specific type of cardiovascular disease present before ICU admission, so it matches the cardiovascular disease diagnosis construct as a different coding of the same underlying condition."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference after normalisation."
+      },
+      "Primary cardiovascular diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the type or category of cardiovascular disease before ICU admission, which is the same construct as the reference diagnosis of cardiovascular disease."
+      },
+      "History of malignancy": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "A pre-existing malignancy is a non-cardiovascular chronic condition before ICU admission and therefore falls under the same comorbidity construct."
+      },
+      "Use of vasopressor or inotrope support in the first ICU day": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Vasoactive drug use is explicitly part of the cardiovascular function component of the SOFA score."
+      },
+      "Red cell distribution width at ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Red cell distribution width is not the same construct as any listed reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "Pre-admission antiplatelet use": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition explicitly states that cardiac drug exposure is part of diagnosis of cardiovascular disease, and antiplatelet use is one such exposure."
+      },
+      "History of diabetes mellitus": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Diabetes is a pre-existing non-cardiovascular chronic condition and therefore matches the comorbidity construct."
+      },
+      "Scottish Index of Multiple Deprivation quintile": {
+        "matches": {
+          "Deprivation": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is a specific area-level deprivation measure for residence, which is the same socioeconomic deprivation construct as the reference."
+      },
+      "Pre-admission anticoagulant use": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "The reference definition includes cardiac drug exposure as part of cardiovascular disease diagnosis, and anticoagulant use is such exposure in this context."
+      },
+      "Diagnosis of gastrointestinal hemorrhage or other major bleeding before ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Active bleeding before ICU admission is not the same construct as any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "APACHE II score": {
+        "matches": {
+          "SOFA score": "synonym"
+        },
+        "unclear": [],
+        "reason": "The SOFA reference explicitly states that another ICU illness severity score such as APACHE II counts as the same variable."
+      },
+      "History of chronic kidney disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Chronic kidney disease is a pre-existing non-cardiovascular chronic condition and therefore matches the comorbidity construct."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference after normalisation."
+      },
+      "Residence in Scotland": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Residence in Scotland is not the same construct as any reference variable and is not an explicit constituent of any composite reference variable."
+      },
+      "Cardiac surgery before ICU admission": {
+        "matches": {},
+        "unclear": [
+          "Operation urgency"
+        ],
+        "reason": "Cardiac surgery itself is not the same as operation urgency, but its definition suggests a preceding operation without specifying urgency so only that reference pair is unclear."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "Both refer to haemoglobin measured before the early ICU transfusion decision, differing only in the exact timing label rather than the underlying construct."
+      },
+      "Use of invasive mechanical ventilation in the first ICU day": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly part of the respiratory function component of the SOFA score."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym",
+          "Severity of cardiovascular disease": "child"
+        },
+        "unclear": [],
+        "reason": "Heart failure is a type of cardiovascular disease and also an explicit constituent domain within the reference composite for severity of cardiovascular disease."
+      },
+      "History of chronic lung disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Chronic lung disease is a pre-existing non-cardiovascular chronic condition and therefore matches the comorbidity construct."
+      },
+      "Emergency surgery before ICU admission": {
+        "matches": {
+          "Operation urgency": "synonym"
+        },
+        "unclear": [],
+        "reason": "Emergency surgery is a coding of the urgency of the preceding operation, which is the same underlying construct as operation urgency."
+      },
+      "Admission source": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Admission source is not the same construct as any listed reference variable and is not an explicit constituent of any composite reference variable."
+      }
+    },
+    {
+      "History of ischemic heart disease or prior myocardial infarction": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "A prior diagnosis of ischemic heart disease or myocardial infarction is a cardiovascular disease diagnosis/type, matching the study-population cardiovascular diagnosis construct."
+      },
+      "History of heart failure": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "A pre-existing heart failure diagnosis is a type of cardiovascular disease diagnosis for the patient and therefore matches that construct."
+      },
+      "Residence in Scotland": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence is not the same construct as ethnicity, deprivation, or any other reference variable and is not a stated component of any composite reference variable."
+      },
+      "History of malignancy": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing malignancy is a non-cardiovascular chronic condition before ICU admission and therefore matches comorbidity."
+      },
+      "Use of invasive mechanical ventilation in the first ICU day": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Mechanical ventilation is explicitly part of the respiratory component of the SOFA score composite."
+      },
+      "Pre-admission anticoagulant use": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of cardiovascular disease"
+        ],
+        "reason": "Anticoagulant use may reflect cardiovascular disease definition in some patients, but the candidate does not specify an indication or explicit link to the cardiovascular disease construct."
+      },
+      "Admission source": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Source of ICU admission is a different construct from ICU admission diagnosis, operation urgency, and the other reference variables."
+      },
+      "Sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "History of chronic kidney disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing chronic kidney disease is a non-cardiovascular comorbidity present before ICU admission."
+      },
+      "Diagnosis of gastrointestinal hemorrhage or other major bleeding before ICU admission": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Bleeding before ICU admission could be the reason for ICU admission, but the candidate does not state that it is the primary ICU admission diagnosis."
+      },
+      "Scottish Index of Multiple Deprivation quintile": {
+        "matches": {
+          "Deprivation": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is an area-level socioeconomic deprivation measure for residence, differing only in coding into quintiles."
+      },
+      "APACHE II score": {
+        "matches": {
+          "SOFA score": "synonym",
+          "Age": "parent",
+          "Comorbidity": "parent"
+        },
+        "unclear": [],
+        "reason": "APACHE II is explicitly included as the same ICU illness severity construct as SOFA, and its stated age and chronic health components explicitly include the age and comorbidity reference variables."
+      },
+      "Use of vasopressor or inotrope support in the first ICU day": {
+        "matches": {
+          "SOFA score": "child"
+        },
+        "unclear": [],
+        "reason": "Vasoactive drug use is explicitly part of the cardiovascular component of the SOFA score composite."
+      },
+      "Cardiac surgery before ICU admission": {
+        "matches": {},
+        "unclear": [
+          "ICU admission diagnosis"
+        ],
+        "reason": "Prior cardiac surgery may explain ICU admission or relate to operation urgency, but surgery itself is not the same construct and the candidate does not specify the ICU admission reason or urgency."
+      },
+      "History of chronic lung disease": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing chronic lung disease is a non-cardiovascular comorbidity before ICU admission."
+      },
+      "Age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same variable after normalisation."
+      },
+      "Red cell distribution width at ICU admission": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Red cell distribution width is a different haematologic measurement from baseline haemoglobin concentration and is not a constituent of any reference composite."
+      },
+      "Hemoglobin concentration at ICU admission": {
+        "matches": {
+          "Baseline haemoglobin concentration": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the patient's pre-transfusion haemoglobin around ICU admission, differing only in timing detail from the baseline haemoglobin construct used for cohort entry."
+      },
+      "Emergency surgery before ICU admission": {
+        "matches": {
+          "Operation urgency": "synonym"
+        },
+        "unclear": [],
+        "reason": "Emergency surgery directly indicates the urgency of the preceding operation for surgical patients."
+      },
+      "History of diabetes mellitus": {
+        "matches": {
+          "Comorbidity": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pre-existing diabetes is a non-cardiovascular comorbidity present before ICU admission."
+      },
+      "Primary cardiovascular diagnosis category": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "A cardiovascular diagnosis category is the type of cardiovascular disease present before ICU admission, which is explicitly part of the reference definition."
+      },
+      "Pre-admission antiplatelet use": {
+        "matches": {
+          "Diagnosis of cardiovascular disease": "synonym"
+        },
+        "unclear": [],
+        "reason": "Cardiac drug exposure is explicitly part of the reference definition of cardiovascular disease diagnosis, and antiplatelet use is such exposure."
+      }
+    }
+  ]
+}

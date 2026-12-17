@@ -1,0 +1,2133 @@
+[
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "The primary outcome in this analysis was bacterial resistance of uropathogens in children with spina bifida on clean intermittent catheterization to commonly used antibiotics.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "The primary outcome in this analysis was bacterial resistance of uropathogens in children with spina bifida on clean intermittent catheterization to commonly used antibiotics.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "diagnosis of spina bifida",
+    "role": "selection_variable",
+    "source": "All patients with a meningomyelocele (spina bifida) known at the outpatient clinics of Wilhelmina’s Children’s Hospital in Utrecht, the Netherlands and Gasthuisberg University Hospital in Leuven, Belgium were eligible for inclusion in the study, provided they had been on CIC and AP during the last 6 months.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "baseline clean intermittent catheterization",
+    "role": "selection_variable",
+    "source": "All patients with a meningomyelocele (spina bifida) known at the outpatient clinics of Wilhelmina’s Children’s Hospital in Utrecht, the Netherlands and Gasthuisberg University Hospital in Leuven, Belgium were eligible for inclusion in the study, provided they had been on CIC and AP during the last 6 months.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "baseline prophylactic antibiotic exposure",
+    "role": "selection_variable",
+    "source": "All patients with a meningomyelocele (spina bifida) known at the outpatient clinics of Wilhelmina’s Children’s Hospital in Utrecht, the Netherlands and Gasthuisberg University Hospital in Leuven, Belgium were eligible for inclusion in the study, provided they had been on CIC and AP during the last 6 months.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "baseline prophylactic antibiotic exposure",
+    "role": "treatment_definition",
+    "source": "As primary predictor of interest we included AP use (yes/no) at the time of SBU/UTI to explore the effect of AP use on the risk of resistance against non-AP antibiotics.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "baseline prophylactic antibiotic type",
+    "role": "treatment_definition",
+    "source": "Results were stratified for actual AP use (yes/no) and type of AP used.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "uropathogen",
+    "role": "outcome_definition",
+    "source": "The primary outcome in this analysis was bacterial resistance of uropathogens in children with spina bifida on clean intermittent catheterization to commonly used antibiotics.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "antibiotic exposure",
+    "role": "outcome_definition",
+    "source": "The primary outcome in this analysis was bacterial resistance of uropathogens in children with spina bifida on clean intermittent catheterization to commonly used antibiotics.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "baseline asymptomatic bacteriuria",
+    "role": "selection_variable",
+    "source": "The present analysis represents a secondary analysis of bacterial resistance patterns observed in incubated cultures of urine samples of children with spina bifida and SBU or UTI and the influence of AP.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "baseline diagnosis of UTI",
+    "role": "selection_variable",
+    "source": "The present analysis represents a secondary analysis of bacterial resistance patterns observed in incubated cultures of urine samples of children with spina bifida and SBU or UTI and the influence of AP.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "baseline asymptomatic bacteriuria",
+    "role": "covariate",
+    "source": "In addition we explored the effect of country (the Netherlands vs. Belgium), SBU or UTI and gender as potential confounders by adding these variables to the model with AP.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "baseline diagnosis of UTI",
+    "role": "covariate",
+    "source": "In addition we explored the effect of country (the Netherlands vs. Belgium), SBU or UTI and gender as potential confounders by adding these variables to the model with AP.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "The presence of resistance was not associated with age or gender.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "diagnosis of vesicoureteral reflux",
+    "role": "covariate",
+    "source": "Randomization was stratified for ages under and over 3 years, presence of vesico-ureteral reflux, gender and participating centre.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "In addition we explored the effect of country (the Netherlands vs. Belgium), SBU or UTI and gender as potential confounders by adding these variables to the model with AP.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "baseline country",
+    "role": "covariate",
+    "source": "In addition we explored the effect of country (the Netherlands vs. Belgium), SBU or UTI and gender as potential confounders by adding these variables to the model with AP.",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "baseline bacterial species",
+    "role": "covariate",
+    "source": "The present analysis represents a secondary analysis of bacterial resistance patterns observed in incubated cultures of urine samples of children with spina bifida and SBU or UTI and the influence of AP. Bacterial species, type of AP used and antibiotic susceptibility (both AP and non-AP antibiotic) were described according to the randomization group (intention-to-treat) and according to the actual use of antibiotics (per protocol).",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "baseline uropathogen",
+    "role": "covariate",
+    "source": "Frequency of positive cultures and percentages of uropathogens in 176 children with spina bifida on clean intermittent catheterization on and off antibiotic prophylaxis\n\nUropathogens in positive cultures (% of positive cultures)\nE.coli\nNon E.coli\nGram negative\nEnterobacteriaceae\nAmpC negative\nE.coli\nKlebsiella pneumoniae\nProteus mirabilis\nKlebsiella oxytoca\nAmpC positive\nEnterobacter cloacae\nCitrobacter freundii\nNon fermenting bacilli\nPseudomonas auroginosa\nOther\nGram positive\nEnterococcal species\nStaphylococcus aureus\nOther gram positive",
+    "paper_id": "28081719"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "To test and compare the efficacy of methenamine hippurate for prevention of recurrent urinary tract infections with the current standard prophylaxis of daily low dose antibiotics.",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "Secondary outcomes were the incidence of symptomatic, antibiotic treated UTI in the six months after treatment; microbiologically confirmed UTIs; antibiotic resistance profiles in Escherichia coli isolated from urine and perineal swabs; asymptomatic bacteriuria; total antibiotic use; and hospital admissions due to UTI.",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "Adult women aged 18 years and over with recurrent UTI who had decided, in conjunction with their responsible clinician, that prophylaxis was appropriate, were eligible for inclusion.",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline diagnosis of recurrent UTI",
+    "role": "selection_variable",
+    "source": "Adult women aged 18 years and over with recurrent UTI who had decided, in conjunction with their responsible clinician, that prophylaxis was appropriate, were eligible for inclusion. Recurrent UTI was defined as at least three episodes of symptomatic UTI in the previous 12 months or at least two episodes in the past six months.",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline appropriateness for prophylaxis",
+    "role": "selection_variable",
+    "source": "Adult women aged 18 years and over with recurrent UTI who had decided, in conjunction with their responsible clinician, that prophylaxis was appropriate, were eligible for inclusion.",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline urinary tract abnormality",
+    "role": "selection_variable",
+    "source": "We excluded women with correctable urinary tract abnormalities contributory to recurrent UTI (eg, urinary tract calculi) and those with neurogenic dysfunction of the lower urinary tract.",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline diagnosis of neurogenic dysfunction of the lower urinary tract",
+    "role": "selection_variable",
+    "source": "We excluded women with correctable urinary tract abnormalities contributory to recurrent UTI (eg, urinary tract calculi) and those with neurogenic dysfunction of the lower urinary tract.",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline antibiotic prophylaxis or methenamine hippurate exposure",
+    "role": "selection_variable",
+    "source": "Women already taking antibiotic prophylaxis or methenamine hippurate were allowed to take part, but a washout period of three months without preventive treatment was required before randomisation.",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "perineal swab Escherichia coli antibiotic resistance",
+    "role": "outcome_definition",
+    "source": "The proportion of participants demonstrating resistance to at least one antibiotic in E coli isolated from perineal swabs was similar between randomised groups at baseline. At six or 12 month follow-up, this proportion was higher in the antibiotic prophylaxis group than in the methenamine hippurate group (46/64 (72%) v 39/70 (56%); χ2 test, P=0.05, fig 2, top left panel).",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "perineal swab Escherichia coli multidrug resistance",
+    "role": "outcome_definition",
+    "source": "However, at month 18, multidrug resistance in E coli isolated from perineal swabs was higher in the methenamine hippurate group than in the antibiotic prophylaxis group (9/45 (20%) v 2/39 (5%), Fisher’s exact test, P=0.06, fig 2, top right panel). Multidrug resistance in E coli was defined as resistance to at least one antibiotic drug in at least three antimicrobial categories (supplementary material, page 1).",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "symptomatic urine Escherichia coli antibiotic resistance",
+    "role": "outcome_definition",
+    "source": "The proportion of participants showing resistance to at least one of the antimicrobial drugs tested in E coli isolated from symptomatic urine samples was similar between randomised treatment groups (supplementary fig S2A), as were the rates of multidrug resistance (supplementary fig S2B).",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "Escherichia coli multidrug resistance",
+    "role": "outcome_definition",
+    "source": "The proportion of participants showing resistance to at least one of the antimicrobial drugs tested in E coli isolated from symptomatic urine samples was similar between randomised treatment groups (supplementary fig S2A), as were the rates of multidrug resistance (supplementary fig S2B). Multidrug resistance in E coli was defined as resistance to at least one antibiotic drug in at least three antimicrobial categories (supplementary material, page 1).",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nMean (standard deviation) age (years)\t50.3 (18.1)\t49.9 (19.1)\t\t51.1 (17.7)\t51.1 (18.9)",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline weight",
+    "role": "covariate",
+    "source": "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nMean (standard deviation) weight (kg)\t70.1 (15.3)\t75.1 (18.5)\t\t69.4 (14.6)\t75.5 (18.5)",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline menopausal status",
+    "role": "covariate",
+    "source": "Participants were randomly assigned (1:1) to receive antibiotic prophylaxis or methenamine hippurate. Permuted blocks of variable length (2/4/6/8) were used, stratified by menopausal status (pre-menopausal v peri-menopausal/post-menopausal) and UTI frequency in the preceding year (<4 v ≥4). We estimated relative treatment differences using a negative binomial model with follow-up time included as an exposure variable, recruiting centre as a random effect, and baseline stratification factors (menopausal status and prior UTI frequency) as fixed effects.\nMenopausal status",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline self-reported urinary tract infection frequency",
+    "role": "covariate",
+    "source": "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nNo (%) of self-reported urinary tract infections in previous 12 months before trial entry",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline positive urine culture report count",
+    "role": "covariate",
+    "source": "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nNo of positive urine culture reports in previous 12 months before trial entry*",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "previous antibiotic prophylaxis exposure",
+    "role": "covariate",
+    "source": "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nPrevious use of antibiotic prophylaxis",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline washout period",
+    "role": "covariate",
+    "source": "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nThree month washout period required before randomisation",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "previous methenamine hippurate exposure",
+    "role": "covariate",
+    "source": "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nPreviously taken methenamine hippurate",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline urine culture result",
+    "role": "covariate",
+    "source": "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nResults of central laboratory urine culture at baseline",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline urine culture isolate",
+    "role": "covariate",
+    "source": "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nIsolates identified from central laboratory urine culture at baseline",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline urine culture isolate antibiotic resistance",
+    "role": "covariate",
+    "source": "Baseline characteristics. Data are number (%) of participants unless stated otherwise\nResistance in any isolate identified from central laboratory urine culture at baseline",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "baseline UTI frequency",
+    "role": "covariate",
+    "source": "Participants were randomly assigned (1:1) to receive antibiotic prophylaxis or methenamine hippurate. Permuted blocks of variable length (2/4/6/8) were used, stratified by menopausal status (pre-menopausal v peri-menopausal/post-menopausal) and UTI frequency in the preceding year (<4 v ≥4). We estimated relative treatment differences using a negative binomial model with follow-up time included as an exposure variable, recruiting centre as a random effect, and baseline stratification factors (menopausal status and prior UTI frequency) as fixed effects.",
+    "paper_id": "35264408"
+  },
+  {
+    "variable": "methenamine hippurate exposure",
+    "role": "treatment",
+    "source": "The objective was to find an alternative treatment to a low-dose antibiotic for the prevention of recurrent urinary tract infections (UTI) and to evaluate the difference in rates of reinfection within 1 year when treated with methenamine hippurate for prophylaxis compared with trimethoprim.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "diagnosis of recurrent UTI",
+    "role": "outcome",
+    "source": "The primary outcome of this study was culture-proven UTI recurrence by 12 months after initiating prophylaxis.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "sex",
+    "role": "selection_variable",
+    "source": "Women over 18 who had at least two culture-positive UTI in the prior 6 months or three in the prior year were included.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline recurrent UTI frequency",
+    "role": "selection_variable",
+    "source": "Women over 18 who had at least two culture-positive UTI in the prior 6 months or three in the prior year were included.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline english speaking",
+    "role": "selection_variable",
+    "source": "Eligibility criteria included English-speaking women aged 18 to 99 with a diagnosis of recurrent UTI, having had at least two UTIs in the past 6 months or 3 in the past year that were proven culture-positive of a minimum of 10,000 colony-forming units per milliliter (CFU/ml) [14, 15].",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "age",
+    "role": "selection_variable",
+    "source": "Eligibility criteria included English-speaking women aged 18 to 99 with a diagnosis of recurrent UTI, having had at least two UTIs in the past 6 months or 3 in the past year that were proven culture-positive of a minimum of 10,000 colony-forming units per milliliter (CFU/ml) [14, 15].",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline diagnosis of recurrent UTI",
+    "role": "selection_variable",
+    "source": "Eligibility criteria included English-speaking women aged 18 to 99 with a diagnosis of recurrent UTI, having had at least two UTIs in the past 6 months or 3 in the past year that were proven culture-positive of a minimum of 10,000 colony-forming units per milliliter (CFU/ml) [14, 15].",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline recurrent UTI frequency",
+    "role": "selection_variable",
+    "source": "Eligibility criteria included English-speaking women aged 18 to 99 with a diagnosis of recurrent UTI, having had at least two UTIs in the past 6 months or 3 in the past year that were proven culture-positive of a minimum of 10,000 colony-forming units per milliliter (CFU/ml) [14, 15].",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline UTI symptom",
+    "role": "selection_variable",
+    "source": "The patients must have had symptoms, in addition to a documented positive urine culture, with any UTI episodes, including acute dysuria, suprapubic pain, fever, worsening urinary urgency, frequency, and urinary incontinence.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline urine bacterial growth",
+    "role": "selection_variable",
+    "source": "The patients must have had symptoms, in addition to a documented positive urine culture, with any UTI episodes, including acute dysuria, suprapubic pain, fever, worsening urinary urgency, frequency, and urinary incontinence.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline recurrent UTI-related prophylaxis exposure",
+    "role": "selection_variable",
+    "source": "Women who had received previous prophylaxis for recurrent UTI but had not taken it for a minimum of 30 days were eligible for enrollment.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline pregnancy",
+    "role": "selection_variable",
+    "source": "Patients were excluded if pregnant or if they had any urinary tract abnormalities, acute pyelonephritis, or renal insufficiency or failure.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline urinary tract abnormality",
+    "role": "selection_variable",
+    "source": "Patients were excluded if pregnant or if they had any urinary tract abnormalities, acute pyelonephritis, or renal insufficiency or failure.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline diagnosis of acute pyelonephritis",
+    "role": "selection_variable",
+    "source": "Patients were excluded if pregnant or if they had any urinary tract abnormalities, acute pyelonephritis, or renal insufficiency or failure.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline renal insufficiency",
+    "role": "selection_variable",
+    "source": "Patients were excluded if pregnant or if they had any urinary tract abnormalities, acute pyelonephritis, or renal insufficiency or failure.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline medication allergy",
+    "role": "selection_variable",
+    "source": "Further exclusion criteria included known allergy to medications or if a patient was on prophylaxis for post-coital recurrent UTI.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline post-coital recurrent UTI-related prophylaxis exposure",
+    "role": "selection_variable",
+    "source": "Further exclusion criteria included known allergy to medications or if a patient was on prophylaxis for post-coital recurrent UTI.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "diagnosis of symptomatic UTI",
+    "role": "outcome_definition",
+    "source": "Regarding our primary outcome, in the intent-to-treat analysis, 65.1% (28 out of 43) in the trimethoprim group compared with 65.1% (28 out of 43) in the methenamine hippurate group had a symptomatic UTI episode during the follow-up period (p = 1.00).",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "urine culture",
+    "role": "outcome_definition",
+    "source": "The primary outcome of this study was culture-proven UTI recurrence by 12 months after initiating prophylaxis.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "There was no significant difference between groups with regard to age, BMI, parity, reportedly being sexually active, vaginal estrogen use, post-menopausal status, the number of UTIs prior to enrollment, or smoking status.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "BMI",
+    "role": "covariate",
+    "source": "There was no significant difference between groups with regard to age, BMI, parity, reportedly being sexually active, vaginal estrogen use, post-menopausal status, the number of UTIs prior to enrollment, or smoking status.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline parity",
+    "role": "covariate",
+    "source": "There was no significant difference between groups with regard to age, BMI, parity, reportedly being sexually active, vaginal estrogen use, post-menopausal status, the number of UTIs prior to enrollment, or smoking status.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline sexual activity",
+    "role": "covariate",
+    "source": "There was no significant difference between groups with regard to age, BMI, parity, reportedly being sexually active, vaginal estrogen use, post-menopausal status, the number of UTIs prior to enrollment, or smoking status.",
+    "source_2": "Our baseline UTI risk factors included age, the number of UTIs in the prior year, sexual activity, menopausal status, smoking history, duration of treatment prophylaxis, and use of estrogen vaginal cream, which is a known prophylaxis medication used in prevention of recurrent UTI.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline vaginal estrogen exposure",
+    "role": "covariate",
+    "source": "There was no significant difference between groups with regard to age, BMI, parity, reportedly being sexually active, vaginal estrogen use, post-menopausal status, the number of UTIs prior to enrollment, or smoking status.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline menopausal status",
+    "role": "covariate",
+    "source": "There was no significant difference between groups with regard to age, BMI, parity, reportedly being sexually active, vaginal estrogen use, post-menopausal status, the number of UTIs prior to enrollment, or smoking status.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline recurrent UTI frequency",
+    "role": "covariate",
+    "source": "There was no significant difference between groups with regard to age, BMI, parity, reportedly being sexually active, vaginal estrogen use, post-menopausal status, the number of UTIs prior to enrollment, or smoking status.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline smoking",
+    "role": "covariate",
+    "source": "There was no significant difference between groups with regard to age, BMI, parity, reportedly being sexually active, vaginal estrogen use, post-menopausal status, the number of UTIs prior to enrollment, or smoking status.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline recurrent UTI frequency",
+    "role": "covariate",
+    "source": "Our baseline UTI risk factors included age, the number of UTIs in the prior year, sexual activity, menopausal status, smoking history, duration of treatment prophylaxis, and use of estrogen vaginal cream, which is a known prophylaxis medication used in prevention of recurrent UTI.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline sexual activity",
+    "role": "covariate",
+    "source": "Our baseline UTI risk factors included age, the number of UTIs in the prior year, sexual activity, menopausal status, smoking history, duration of treatment prophylaxis, and use of estrogen vaginal cream, which is a known prophylaxis medication used in prevention of recurrent UTI.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline menopausal status",
+    "role": "covariate",
+    "source": "Our baseline UTI risk factors included age, the number of UTIs in the prior year, sexual activity, menopausal status, smoking history, duration of treatment prophylaxis, and use of estrogen vaginal cream, which is a known prophylaxis medication used in prevention of recurrent UTI.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline smoking",
+    "role": "covariate",
+    "source": "Our baseline UTI risk factors included age, the number of UTIs in the prior year, sexual activity, menopausal status, smoking history, duration of treatment prophylaxis, and use of estrogen vaginal cream, which is a known prophylaxis medication used in prevention of recurrent UTI.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline prophylaxis duration",
+    "role": "covariate",
+    "source": "Our baseline UTI risk factors included age, the number of UTIs in the prior year, sexual activity, menopausal status, smoking history, duration of treatment prophylaxis, and use of estrogen vaginal cream, which is a known prophylaxis medication used in prevention of recurrent UTI.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "baseline vaginal estrogen exposure",
+    "role": "covariate",
+    "source": "Our baseline UTI risk factors included age, the number of UTIs in the prior year, sexual activity, menopausal status, smoking history, duration of treatment prophylaxis, and use of estrogen vaginal cream, which is a known prophylaxis medication used in prevention of recurrent UTI.",
+    "paper_id": "34115162"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "For premenopausal women with more than 2 UTIs per year, low-dose antibiotic prophylaxis is commonly recommended.[2] However, this may lead to drug resistance not only of the causative microorganisms but also of the indigenous flora.[3]",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "Primary end points were the mean number of symptomatic UTIs over 12 months, the proportion of patients with at least 1 symptomatic UTI, the median time to first UTI, and development of antibiotic resistance in indigenous Escherichia coli.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline premenopausal status",
+    "role": "selection_variable",
+    "source": "Premenopausal women, 18 years of age or older, with a medical history of at least 3 symptomatic UTIs in the year preceding enrollment were eligible.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "Premenopausal women, 18 years of age or older, with a medical history of at least 3 symptomatic UTIs in the year preceding enrollment were eligible.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline symptomatic UTI count",
+    "role": "selection_variable",
+    "source": "Premenopausal women, 18 years of age or older, with a medical history of at least 3 symptomatic UTIs in the year preceding enrollment were eligible.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline UTI symptom",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were symptoms of a UTI at inclusion, use of antibiotics or cranberries in the previous 2 weeks, relevant interactions with existing medication or contraindications for TMP-SMX (eg, known allergy) or cranberries (oral anticoagulants[10] or renal stones[11]), pregnancy (or desire for pregnancy), breastfeeding, and a history of renal transplantation.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline antibiotic or cranberry exposure",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were symptoms of a UTI at inclusion, use of antibiotics or cranberries in the previous 2 weeks, relevant interactions with existing medication or contraindications for TMP-SMX (eg, known allergy) or cranberries (oral anticoagulants[10] or renal stones[11]), pregnancy (or desire for pregnancy), breastfeeding, and a history of renal transplantation.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline medication interaction",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were symptoms of a UTI at inclusion, use of antibiotics or cranberries in the previous 2 weeks, relevant interactions with existing medication or contraindications for TMP-SMX (eg, known allergy) or cranberries (oral anticoagulants[10] or renal stones[11]), pregnancy (or desire for pregnancy), breastfeeding, and a history of renal transplantation.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline trimethoprim-sulfamethoxazole contraindication",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were symptoms of a UTI at inclusion, use of antibiotics or cranberries in the previous 2 weeks, relevant interactions with existing medication or contraindications for TMP-SMX (eg, known allergy) or cranberries (oral anticoagulants[10] or renal stones[11]), pregnancy (or desire for pregnancy), breastfeeding, and a history of renal transplantation.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline cranberry contraindication",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were symptoms of a UTI at inclusion, use of antibiotics or cranberries in the previous 2 weeks, relevant interactions with existing medication or contraindications for TMP-SMX (eg, known allergy) or cranberries (oral anticoagulants[10] or renal stones[11]), pregnancy (or desire for pregnancy), breastfeeding, and a history of renal transplantation.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline pregnancy",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were symptoms of a UTI at inclusion, use of antibiotics or cranberries in the previous 2 weeks, relevant interactions with existing medication or contraindications for TMP-SMX (eg, known allergy) or cranberries (oral anticoagulants[10] or renal stones[11]), pregnancy (or desire for pregnancy), breastfeeding, and a history of renal transplantation.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline breastfeeding",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were symptoms of a UTI at inclusion, use of antibiotics or cranberries in the previous 2 weeks, relevant interactions with existing medication or contraindications for TMP-SMX (eg, known allergy) or cranberries (oral anticoagulants[10] or renal stones[11]), pregnancy (or desire for pregnancy), breastfeeding, and a history of renal transplantation.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "history of renal transplantation",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were symptoms of a UTI at inclusion, use of antibiotics or cranberries in the previous 2 weeks, relevant interactions with existing medication or contraindications for TMP-SMX (eg, known allergy) or cranberries (oral anticoagulants[10] or renal stones[11]), pregnancy (or desire for pregnancy), breastfeeding, and a history of renal transplantation.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "fecal Escherichia coli isolate",
+    "role": "outcome_definition",
+    "source": "The primary outcome measure evaluating development of resistance was the percentage of E coli isolates from feces and urine of asymptomatic women that was resistant to TMP-SMX at 1 and 12 months.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "urine Escherichia coli isolate",
+    "role": "outcome_definition",
+    "source": "The primary outcome measure evaluating development of resistance was the percentage of E coli isolates from feces and urine of asymptomatic women that was resistant to TMP-SMX at 1 and 12 months.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "trimethoprim-sulfamethoxazole resistance",
+    "role": "outcome_definition",
+    "source": "The primary outcome measure evaluating development of resistance was the percentage of E coli isolates from feces and urine of asymptomatic women that was resistant to TMP-SMX at 1 and 12 months.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline UTI count",
+    "role": "covariate",
+    "source": "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline complicated UTI",
+    "role": "covariate",
+    "source": "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)\n\nUrinary tract infections in patients with complicating host factors, defined as functional or structural abnormalities of the urinary tract, metabolic and/or hormonal abnormalities, or impaired host responses.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline urinary tract abnormality",
+    "role": "covariate",
+    "source": "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline history of urologic surgery",
+    "role": "covariate",
+    "source": "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline urinary catheter",
+    "role": "covariate",
+    "source": "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)\n\nAt the protocol phase, we decided to include women with a urinary catheter in this study because rUTIs are a prevalent problem in this patient group.\n\nTo avoid confounding and generalization of our findings to patients with a urinary catheter, we decided to exclude this small group of patients from the analyses of CRs, MRs, and asymptomatic bacteriuria.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "diagnosis of diabetes mellitus",
+    "role": "covariate",
+    "source": "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline sexual activity",
+    "role": "covariate",
+    "source": "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline incontinence material use",
+    "role": "covariate",
+    "source": "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline antibiotic exposure",
+    "role": "covariate",
+    "source": "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "baseline asymptomatic bacteriuria",
+    "role": "covariate",
+    "source": "Table 1. Baseline Characteristics of the ParticipantsaCharacteristicTMP-SMX(n=110)Cranberry(n=111)Age, median (IQR), y36.1 (26.9-46.3)34.8 (22.8-44.4)No. of UTIs in preceding year, median (IQR)6 (4-8)7 (4-11)Complicated UTIsb15 (13.6)15 (13.5)Anatomic/functional abnormalities of urinary tract10 (9.1)11 (9.9)Medical history with urologic surgery7 (6.4)7 (6.3)Catheter3 (2.7)5 (4.5) Intermittent35 Indwelling00Diabetes mellitus1 (0.9)3 (2.7) Type 110 Type 203Sexually active104 (94.5)99 (89.2)Use of incontinence material13 (11.8)15 (13.5)Use of antibiotic 3 mo before inclusion Any antibiotic86 (78.2)85 (76.6) TMP9 (8.2)9 (8.1) TMP-SMX8 (7.3)8 (7.2) Nitrofurantoin39 (35.5)37 (33.3) Quinolones17 (15.5)14 (12.6) Amoxicillin-clavulanic acid9 (8.2)10 (9.0) Other20 (18.2)28 (25.2)Asymptomatic bacteriuria24/95 (25.3)38/104 (36.5)\n\nTo avoid confounding and generalization of our findings to patients with a urinary catheter, we decided to exclude this small group of patients from the analyses of CRs, MRs, and asymptomatic bacteriuria.",
+    "paper_id": "21788542"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "Objective To assess the natural course and the important predictors of severe symptoms in urinary tract infection and the effect of antibiotics and antibiotic resistance.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "Objective To assess the natural course and the important predictors of severe symptoms in urinary tract infection and the effect of antibiotics and antibiotic resistance.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline non-pregnant status",
+    "role": "selection_variable",
+    "source": "Between January 2002 and February 2005, 117 general practitioners and nurses in 67 practices in the south of England recruited non-pregnant women (aged 18-75) presenting with a suspected uncomplicated urinary tract infection.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "Between January 2002 and February 2005, 117 general practitioners and nurses in 67 practices in the south of England recruited non-pregnant women (aged 18-75) presenting with a suspected uncomplicated urinary tract infection.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline diagnosis of uncomplicated urinary tract infection",
+    "role": "selection_variable",
+    "source": "Between January 2002 and February 2005, 117 general practitioners and nurses in 67 practices in the south of England recruited non-pregnant women (aged 18-75) presenting with a suspected uncomplicated urinary tract infection.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline child status",
+    "role": "selection_variable",
+    "source": "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "sex",
+    "role": "selection_variable",
+    "source": "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline pregnancy",
+    "role": "selection_variable",
+    "source": "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline diagnosis of pyelonephritis",
+    "role": "selection_variable",
+    "source": "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline nausea",
+    "role": "selection_variable",
+    "source": "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline vomiting",
+    "role": "selection_variable",
+    "source": "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline systemic symptom severity",
+    "role": "selection_variable",
+    "source": "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "We excluded those in whom antibiotic treatment is more definitely indicated (children, men, pregnant women, patients with pyelonephritis), those with nausea, vomiting, or other severe systemic symptoms, and women aged over 75 (in this age group there is a different pattern of symptom reporting ).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline diagnosis of psychotic illness",
+    "role": "selection_variable",
+    "source": "We also excluded patients with psychotic illnesses or dementia or who needed terminal care as they might be unable to complete the diary.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "diagnosis of dementia",
+    "role": "selection_variable",
+    "source": "We also excluded patients with psychotic illnesses or dementia or who needed terminal care as they might be unable to complete the diary.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline terminal care",
+    "role": "selection_variable",
+    "source": "We also excluded patients with psychotic illnesses or dementia or who needed terminal care as they might be unable to complete the diary.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline antibiotic exposure",
+    "role": "treatment_definition",
+    "source": "The practitioner recorded baseline symptoms, clinical information, and age, sex, and postcode, and noted whether antibiotics were prescribed.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome_definition",
+    "source": "Sensitivity*\tUnivariate analysis†\t\tMultivariate analysis‡ \t\tIRR (95% CI)\tP value\tIRR (95% CI)\tP value \t\tSensitive (mean 3.32 days)\t1.00\t—\t\t1.00\t— \t\tUnknown\t1.00 (0.79 to 1.27)\t0.996\t\t1.03 (0.81 to 1.30)\t0.833 \t\tResistant\t1.42 (1.12 to 1.81)\t0.004\t\t1.56 (1.22 to 1.99)\t<0.001 \t\tNo antibiotic\t1.49 (1.06 to 2.10)\t0.023\t\t1.62 (1.13 to 2.31)\t0.008 \t\tUrethral syndrome\t1.29 (1.12 to 1.49)\t<0.001\t\t1.33 (1.14 to 1.56)\t<0.001",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline age leaving full-time education",
+    "role": "covariate",
+    "source": "‡All variables that significantly relate to outcome are included in this table and table 3. Other variables assessed in every model were: age leaving full time education, marital status, number of medical problems, previous duration of symptoms, and perception of doctor communication (communication and partnership approach, health promotion, interest in effect on life) and health anxiety (Whitely index).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline marital status",
+    "role": "covariate",
+    "source": "‡All variables that significantly relate to outcome are included in this table and table 3. Other variables assessed in every model were: age leaving full time education, marital status, number of medical problems, previous duration of symptoms, and perception of doctor communication (communication and partnership approach, health promotion, interest in effect on life) and health anxiety (Whitely index).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline medical problem count",
+    "role": "covariate",
+    "source": "‡All variables that significantly relate to outcome are included in this table and table 3. Other variables assessed in every model were: age leaving full time education, marital status, number of medical problems, previous duration of symptoms, and perception of doctor communication (communication and partnership approach, health promotion, interest in effect on life) and health anxiety (Whitely index).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "previous symptom duration",
+    "role": "covariate",
+    "source": "Previous duration neither predicted duration of symptom after the consultation nor altered the estimates of antibiotic resistance.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline doctor communication partnership approach",
+    "role": "covariate",
+    "source": "‡All variables that significantly relate to outcome are included in this table and table 3. Other variables assessed in every model were: age leaving full time education, marital status, number of medical problems, previous duration of symptoms, and perception of doctor communication (communication and partnership approach, health promotion, interest in effect on life) and health anxiety (Whitely index).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline doctor health promotion communication",
+    "role": "covariate",
+    "source": "‡All variables that significantly relate to outcome are included in this table and table 3. Other variables assessed in every model were: age leaving full time education, marital status, number of medical problems, previous duration of symptoms, and perception of doctor communication (communication and partnership approach, health promotion, interest in effect on life) and health anxiety (Whitely index).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline doctor interest in effect on life",
+    "role": "covariate",
+    "source": "‡All variables that significantly relate to outcome are included in this table and table 3. Other variables assessed in every model were: age leaving full time education, marital status, number of medical problems, previous duration of symptoms, and perception of doctor communication (communication and partnership approach, health promotion, interest in effect on life) and health anxiety (Whitely index).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline health anxiety",
+    "role": "covariate",
+    "source": "‡All variables that significantly relate to outcome are included in this table and table 3. Other variables assessed in every model were: age leaving full time education, marital status, number of medical problems, previous duration of symptoms, and perception of doctor communication (communication and partnership approach, health promotion, interest in effect on life) and health anxiety (Whitely index).",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline positive approach to natural course",
+    "role": "covariate",
+    "source": "The duration of symptoms was shorter if the doctor was perceived to be positive about diagnosis and prognosis (continuous 7 point scale: 0.91, 0.84 to 0.99; P=0.021) and longer when the woman had frequent somatic symptoms (1.03, 1.01 to 1.05, P=0.002; for each symptom), a history of cystitis, urinary frequency, and more severe symptoms at baseline.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline perceived personal relationship",
+    "role": "covariate",
+    "source": "Sensitivity*\tUnivariate analysis†\t\tMultivariate analysis‡ \t\tIRR (95% CI)\tP value\tIRR (95% CI)\tP value \t\tSensitive (mean 3.32 days)\t1.00\t—\t\t1.00\t— \t\tUnknown\t1.00 (0.79 to 1.27)\t0.996\t\t1.03 (0.81 to 1.30)\t0.833 \t\tResistant\t1.42 (1.12 to 1.81)\t0.004\t\t1.56 (1.22 to 1.99)\t<0.001 \t\tNo antibiotic\t1.49 (1.06 to 2.10)\t0.023\t\t1.62 (1.13 to 2.31)\t0.008 \t\tUrethral syndrome\t1.29 (1.12 to 1.49)\t<0.001\t\t1.33 (1.14 to 1.56)\t<0.001 \t\tOther predictors:\t \t Positive approach to natural course\t0.93 (0.87 to 0.99)\t0.020\t\t0.91 (0.84 to 0.99)\t0.021 \t\t Perceived personal relationship\t1.04 (1.00 to 1.07)\t0.043\t\t1.05 (1.01 to 1.10)\t0.016",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "history of cystitis",
+    "role": "covariate",
+    "source": "The duration of symptoms was shorter if the doctor was perceived to be positive about diagnosis and prognosis (continuous 7 point scale: 0.91, 0.84 to 0.99; P=0.021) and longer when the woman had frequent somatic symptoms (1.03, 1.01 to 1.05, P=0.002; for each symptom), a history of cystitis, urinary frequency, and more severe symptoms at baseline.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline somatic symptom count",
+    "role": "covariate",
+    "source": "The duration of symptoms was shorter if the doctor was perceived to be positive about diagnosis and prognosis (continuous 7 point scale: 0.91, 0.84 to 0.99; P=0.021) and longer when the woman had frequent somatic symptoms (1.03, 1.01 to 1.05, P=0.002; for each symptom), a history of cystitis, urinary frequency, and more severe symptoms at baseline.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline unwell symptom severity",
+    "role": "covariate",
+    "source": "The duration of symptoms was shorter if the doctor was perceived to be positive about diagnosis and prognosis (continuous 7 point scale: 0.91, 0.84 to 0.99; P=0.021) and longer when the woman had frequent somatic symptoms (1.03, 1.01 to 1.05, P=0.002; for each symptom), a history of cystitis, urinary frequency, and more severe symptoms at baseline.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline daytime urinary frequency",
+    "role": "covariate",
+    "source": "The duration of symptoms was shorter if the doctor was perceived to be positive about diagnosis and prognosis (continuous 7 point scale: 0.91, 0.84 to 0.99; P=0.021) and longer when the woman had frequent somatic symptoms (1.03, 1.01 to 1.05, P=0.002; for each symptom), a history of cystitis, urinary frequency, and more severe symptoms at baseline.",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "baseline urinary frequency symptom severity",
+    "role": "covariate",
+    "source": "Univariate analysis\t\tMultivariate analysis \t\tMean (SD) severity†\tMean difference (95% CI)\tP value\tMean (SD) severity†\tDifference (95%CI)\tP value \t\tSensitivity‡\t \t\tSensitive (n=224)\t1.52 (1.04)\t—\t— \t\t1.47 (0.88)\t—\t— \t\tUnknown (n=47)\t1.69 (0.98)\t0.16 (−0.32 to 0.46)\t0.342\t\t1.65 (0.88)\t0.18 (−0.11 to 0.47)\t0.229 \t\tResistant (n=40)\t2.11 (1.16)\t0.58 (0.22 to 0.95)\t0.002\t\t2.01 (0.89)\t0.54 (0.22 to 0.87)\t<0.001 \t\tNo antibiotic (n=17)\t1.54 (1.23)\t0.02 (−0.51 to 0.56)\t0.938\t\t2.07 (0.90)\t0.60 (0.14 to 1.05)\t0.011 \t\tUrethral syndrome (n=183)\t1.70 (1.12)\t0.18 (−0.03 to 0.39)\t0.092\t\t1.83 (0.88)\t0.36 (0.17 to 0.56)\t<0.001 \t\tβ coefficients§\t \t\tPositive approach to natural course\t—\t−0.04 (−0.14 to 0.06)\t0.417\t\t—\t−0.18 (−0.28 to −0.08)\t0.001 \t\tPerceived personal relationship\t—\t0.06 (0.01 to 0.11)\t0.030\t\t—\t0.10 (0.05 to 0.15)\t<0.001 \t\tSomatic symptom inventory\t—\t0.07 (0.04 to 0.09)\t<0.001\t\t—\t0.03 (0.001 to 0.05)\t0.017 \t\tPrevious cystitis\t—\t0.27 (0.05 to 0.48)\t0.016\t\t—\t0.19 (0.00 to 0.37)\t0.047 \t\tSeverity of baseline unwell group of symptoms* \t—\t0.22 (0.17 to 0.28)\t<0.001\t\t—\t0.08 (0.02 to 0.14)\t0.014 \t\tSeverity of baseline frequency group of symptoms*\t—\t0.39 (0.33 to 0.44)\t<0.001\t\t—\t0.40 (0.33 to 0.46)\t<0.001",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "diagnosis of urethral syndrome",
+    "role": "covariate",
+    "source": "Sensitivity*\tUnivariate analysis†\t\tMultivariate analysis‡ \t\tIRR (95% CI)\tP value\tIRR (95% CI)\tP value \t\tSensitive (mean 3.32 days)\t1.00\t—\t\t1.00\t— \t\tUnknown\t1.00 (0.79 to 1.27)\t0.996\t\t1.03 (0.81 to 1.30)\t0.833 \t\tResistant\t1.42 (1.12 to 1.81)\t0.004\t\t1.56 (1.22 to 1.99)\t<0.001 \t\tNo antibiotic\t1.49 (1.06 to 2.10)\t0.023\t\t1.62 (1.13 to 2.31)\t0.008 \t\tUrethral syndrome\t1.29 (1.12 to 1.49)\t<0.001\t\t1.33 (1.14 to 1.56)\t<0.001",
+    "paper_id": "20139213"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "Background: Daily, low-dose antibiotic prophylaxis is the current standard care for women with recurrent urinary tract infection.",
+    "paper_id": "35535708"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "Secondary outcomes included post-treatment urinary tract infections, total antibiotic use, microbiologically proven urinary tract infections, antimicrobial resistance, bacteriuria, hospitalisations and treatment satisfaction.",
+    "paper_id": "35535708"
+  },
+  {
+    "variable": "baseline adult woman",
+    "role": "selection_variable",
+    "source": "Objective: To assess the clinical effectiveness and cost-effectiveness of methenamine hippurate (Hiprex®; Mylan NV, Canonsburg, PA, USA) compared with current standard care (antibiotic prophylaxis) for recurrent urinary tract infection prevention in adult women.",
+    "paper_id": "35535708"
+  },
+  {
+    "variable": "baseline diagnosis of recurrent urinary tract infection",
+    "role": "selection_variable",
+    "source": "Participants: A total of 240 adult women with recurrent urinary tract infection requiring preventative treatment participated in the trial.",
+    "paper_id": "35535708"
+  },
+  {
+    "variable": "baseline need for preventative treatment",
+    "role": "selection_variable",
+    "source": "Participants: A total of 240 adult women with recurrent urinary tract infection requiring preventative treatment participated in the trial.",
+    "paper_id": "35535708"
+  },
+  {
+    "variable": "baseline low-dose antibiotic exposure",
+    "role": "treatment_definition",
+    "source": "Interventions: A central randomisation system allocated participants 1 : 1 to the experimental (methenamine hippurate: 1 g twice daily) or control (once-daily low-dose antibiotics: 50/100 mg of nitrofurantoin, 100 mg of trimethoprim or 250 mg of cefalexin) arm.",
+    "paper_id": "35535708"
+  },
+  {
+    "variable": "Escherichia coli antibiotic resistance in perineal swab",
+    "role": "outcome_definition",
+    "source": "During treatment, 52% of urine samples taken during symptomatic urinary tract infections were microbiologically confirmed and higher proportions of participants taking daily antibiotics (46/64; 72%) demonstrated antibiotic resistance in Escherichia coli cultured from perineal swabs than participants in the methenamine hippurate arm (39/70; 56%) (p-value = 0.05).",
+    "paper_id": "35535708"
+  },
+  {
+    "variable": "trimethoprim or co-trimoxazole-resistant Escherichia coli",
+    "role": "outcome_definition",
+    "source": "Urine cultures revealed that during treatment higher proportions of participants and samples from the antibiotic arm grew E. coli resistant to trimethoprim/co-trimoxazole and cephalosporins, respectively.",
+    "paper_id": "35535708"
+  },
+  {
+    "variable": "cephalosporin-resistant Escherichia coli",
+    "role": "outcome_definition",
+    "source": "Urine cultures revealed that during treatment higher proportions of participants and samples from the antibiotic arm grew E. coli resistant to trimethoprim/co-trimoxazole and cephalosporins, respectively.",
+    "paper_id": "35535708"
+  },
+  {
+    "variable": "multidrug-resistant Escherichia coli in perineal swab",
+    "role": "outcome_definition",
+    "source": "Conversely, post treatment, higher proportions of participants in the methenamine hippurate arm (9/45; 20%) demonstrated multidrug resistance in E. coli isolated from perineal swabs than participants in the antibiotic arm (2/39; 5%) (p = 0.06).",
+    "paper_id": "35535708"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "Definition of prophylactic antibiotics\n\nProphylactic antibiotic use was defined as ≥3 consecutive prescriptions for the same UTI-specific antibiotic (trimethoprim, nitrofurantoin, or cefalexin) with 21–56 days between prescriptions (Supplementary Box S5 and Supplementary Figure S2).",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "For women in both cohorts, the number of urine cultures before cohort entry, organisms cultured, and antibiotic susceptibility with subgroup analyses for Escherichia coli and coliforms are reported.",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "sex",
+    "role": "selection_variable",
+    "source": "Inclusion criteria\tSufficient data linkage quality (Supplementary Box S1)Sex recorded as female using the WDSDAged ≥18 years and alive during the study period (1 January 2010 to 31 December 2020)Registered with a SAIL-providing general practice during the study periodRegistered for ≥12 months before cohort entry for women with rUTIs or registered for ≥18 months before cohort entry for women taking prophylactic antibiotics (to capture comorbidity and urine microbiology data)Met the definition of an rUTI or prophylactic antibiotic use",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "Inclusion criteria\tSufficient data linkage quality (Supplementary Box S1)Sex recorded as female using the WDSDAged ≥18 years and alive during the study period (1 January 2010 to 31 December 2020)Registered with a SAIL-providing general practice during the study periodRegistered for ≥12 months before cohort entry for women with rUTIs or registered for ≥18 months before cohort entry for women taking prophylactic antibiotics (to capture comorbidity and urine microbiology data)Met the definition of an rUTI or prophylactic antibiotic use",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline vital status",
+    "role": "selection_variable",
+    "source": "Inclusion criteria\tSufficient data linkage quality (Supplementary Box S1)Sex recorded as female using the WDSDAged ≥18 years and alive during the study period (1 January 2010 to 31 December 2020)Registered with a SAIL-providing general practice during the study periodRegistered for ≥12 months before cohort entry for women with rUTIs or registered for ≥18 months before cohort entry for women taking prophylactic antibiotics (to capture comorbidity and urine microbiology data)Met the definition of an rUTI or prophylactic antibiotic use",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline diagnosis of recurrent UTI",
+    "role": "selection_variable",
+    "source": "Two cohorts were created. Cohort 1 included women who met the clinical definition of rUTIs (clinical cohort). Cohort 2 included women prescribed prophylactic antibiotics consistent with rUTI prevention (prophylaxis cohort; for definitions, see below). Eligibility criteria for the two cohorts are described in Box 1.\n\nInclusion criteria\tSufficient data linkage quality (Supplementary Box S1)Sex recorded as female using the WDSDAged ≥18 years and alive during the study period (1 January 2010 to 31 December 2020)Registered with a SAIL-providing general practice during the study periodRegistered for ≥12 months before cohort entry for women with rUTIs or registered for ≥18 months before cohort entry for women taking prophylactic antibiotics (to capture comorbidity and urine microbiology data)Met the definition of an rUTI or prophylactic antibiotic use",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline catheter exposure",
+    "role": "selection_variable",
+    "source": "Exclusion criteria\tCatheter use was recorded at any point before cohort entryPregnancy was recorded in the 40 weeks before the cohort entry date to ensure women were not pregnant at cohort entry.",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline pregnancy",
+    "role": "selection_variable",
+    "source": "Exclusion criteria\tCatheter use was recorded at any point before cohort entryPregnancy was recorded in the 40 weeks before the cohort entry date to ensure women were not pregnant at cohort entry.",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline trimethoprim exposure",
+    "role": "treatment_definition",
+    "source": "Prophylactic antibiotic use was defined as ≥3 consecutive prescriptions for the same UTI-specific antibiotic (trimethoprim, nitrofurantoin, or cefalexin) with 21–56 days between prescriptions (Supplementary Box S5 and Supplementary Figure S2).",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline nitrofurantoin exposure",
+    "role": "treatment_definition",
+    "source": "Prophylactic antibiotic use was defined as ≥3 consecutive prescriptions for the same UTI-specific antibiotic (trimethoprim, nitrofurantoin, or cefalexin) with 21–56 days between prescriptions (Supplementary Box S5 and Supplementary Figure S2).",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline cefalexin exposure",
+    "role": "treatment_definition",
+    "source": "Prophylactic antibiotic use was defined as ≥3 consecutive prescriptions for the same UTI-specific antibiotic (trimethoprim, nitrofurantoin, or cefalexin) with 21–56 days between prescriptions (Supplementary Box S5 and Supplementary Figure S2).",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "antibiotic susceptibility",
+    "role": "outcome_definition",
+    "source": "Antibiotic susceptibility was categorised using the European Committee on Antimicrobial Susceptibility Testing guidelines 2019, where intermediate is described as susceptible at increased exposure.\n\nFor women in both cohorts, the number of urine cultures before cohort entry, organisms cultured, and antibiotic susceptibility with subgroup analyses for Escherichia coli and coliforms are reported.",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "Rates were calculated according to 10-year age bands using all women in SAIL aged ≥18 years and their person-time over the study period (2010–2020) as the denominator.\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "ethnicity",
+    "role": "covariate",
+    "source": "The two cohorts were similar in terms of ethnic group and deprivation (Table 1).\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline social deprivation",
+    "role": "covariate",
+    "source": "The two cohorts were similar in terms of ethnic group and deprivation (Table 1).\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline BMI",
+    "role": "covariate",
+    "source": "Cohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline smoking",
+    "role": "covariate",
+    "source": "Cohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)\t \t \t\tSmoking status, n (%)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline alcohol use",
+    "role": "covariate",
+    "source": "Cohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)\t \t \t\tSmoking status, n (%)\t \t\t \tNever smoked\t37 786 (41.0)\t10 905 (40.6)\t \tEx-smoker\t34 042 (36.9)\t10 992 (40.9)\t \tCurrent smoker\t14 882 (16.1)\t3423 (12.7)\t \tMissing\t5503 (6.0)\t1542 (5.7)\t \t \t\tAlcohol status, n (%)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline recurrent UTI diagnosis location",
+    "role": "covariate",
+    "source": "Cohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)\t \t \t\tSmoking status, n (%)\t \t\t \tNever smoked\t37 786 (41.0)\t10 905 (40.6)\t \tEx-smoker\t34 042 (36.9)\t10 992 (40.9)\t \tCurrent smoker\t14 882 (16.1)\t3423 (12.7)\t \tMissing\t5503 (6.0)\t1542 (5.7)\t \t \t\tAlcohol status, n (%)\t \t\t \tNon-drinker\t32 996 (35.8)\t11 485 (42.8)\t \tCurrent drinker\t43 611 (47.3)\t12 118 (45.1)\t \tExcess drinker\t2419 (2.6)\t604 (2.2)\t \tMissing\t13 187 (14.3)\t2655 (9.9)\t \t \t\tDiagnosis location of UTIs contributing to recurrent UTI diagnosis, n (%)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "frailty",
+    "role": "covariate",
+    "source": "Most women with rUTIs were fit or had mild frailty according to the electronic frailty index, whereas for prophylactic antibiotic users all levels of frailty were higher (Table 1).\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)\t \t \t\tSmoking status, n (%)\t \t\t \tNever smoked\t37 786 (41.0)\t10 905 (40.6)\t \tEx-smoker\t34 042 (36.9)\t10 992 (40.9)\t \tCurrent smoker\t14 882 (16.1)\t3423 (12.7)\t \tMissing\t5503 (6.0)\t1542 (5.7)\t \t \t\tAlcohol status, n (%)\t \t\t \tNon-drinker\t32 996 (35.8)\t11 485 (42.8)\t \tCurrent drinker\t43 611 (47.3)\t12 118 (45.1)\t \tExcess drinker\t2419 (2.6)\t604 (2.2)\t \tMissing\t13 187 (14.3)\t2655 (9.9)\t \t \t\tDiagnosis location of UTIs contributing to recurrent UTI diagnosis, n (%)\t \t\t \tGeneral practice\t76 233 (82.7)\tN/A\t \tHospital\t5490 (6.0)\tN/A\t \tBoth\t10 490 (11.4)\tN/A\t \t \t\tFrailty score via electronic frailty index, n (%)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "diagnosis of diabetes",
+    "role": "covariate",
+    "source": "Relevant comorbidities that either increase the risk of UTIs or potentially influence antibiotic prescribing were identified using Read codes and/or ICD-10 codes in the WLGP and PEDW data sources, respectively.\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)\t \t \t\tSmoking status, n (%)\t \t\t \tNever smoked\t37 786 (41.0)\t10 905 (40.6)\t \tEx-smoker\t34 042 (36.9)\t10 992 (40.9)\t \tCurrent smoker\t14 882 (16.1)\t3423 (12.7)\t \tMissing\t5503 (6.0)\t1542 (5.7)\t \t \t\tAlcohol status, n (%)\t \t\t \tNon-drinker\t32 996 (35.8)\t11 485 (42.8)\t \tCurrent drinker\t43 611 (47.3)\t12 118 (45.1)\t \tExcess drinker\t2419 (2.6)\t604 (2.2)\t \tMissing\t13 187 (14.3)\t2655 (9.9)\t \t \t\tDiagnosis location of UTIs contributing to recurrent UTI diagnosis, n (%)\t \t\t \tGeneral practice\t76 233 (82.7)\tN/A\t \tHospital\t5490 (6.0)\tN/A\t \tBoth\t10 490 (11.4)\tN/A\t \t \t\tFrailty score via electronic frailty index, n (%)\t \t\t \tFit\t40 300 (43.7)\t7070 (26.3)\t \tMild frailty\t30 793 (33.4)\t10 372 (38.6)\t \tModerate frailty\t14 742 (16.0)\t6495 (24.2)\t \tSevere frailty\t6378 (6.9)\t2925 (10.9)\t \t \t\tDiabetes, n (%)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "diagnosis of CKD stage",
+    "role": "covariate",
+    "source": "Relevant comorbidities that either increase the risk of UTIs or potentially influence antibiotic prescribing were identified using Read codes and/or ICD-10 codes in the WLGP and PEDW data sources, respectively.\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)\t \t \t\tSmoking status, n (%)\t \t\t \tNever smoked\t37 786 (41.0)\t10 905 (40.6)\t \tEx-smoker\t34 042 (36.9)\t10 992 (40.9)\t \tCurrent smoker\t14 882 (16.1)\t3423 (12.7)\t \tMissing\t5503 (6.0)\t1542 (5.7)\t \t \t\tAlcohol status, n (%)\t \t\t \tNon-drinker\t32 996 (35.8)\t11 485 (42.8)\t \tCurrent drinker\t43 611 (47.3)\t12 118 (45.1)\t \tExcess drinker\t2419 (2.6)\t604 (2.2)\t \tMissing\t13 187 (14.3)\t2655 (9.9)\t \t \t\tDiagnosis location of UTIs contributing to recurrent UTI diagnosis, n (%)\t \t\t \tGeneral practice\t76 233 (82.7)\tN/A\t \tHospital\t5490 (6.0)\tN/A\t \tBoth\t10 490 (11.4)\tN/A\t \t \t\tFrailty score via electronic frailty index, n (%)\t \t\t \tFit\t40 300 (43.7)\t7070 (26.3)\t \tMild frailty\t30 793 (33.4)\t10 372 (38.6)\t \tModerate frailty\t14 742 (16.0)\t6495 (24.2)\t \tSevere frailty\t6378 (6.9)\t2925 (10.9)\t \t \t\tDiabetes, n (%)\t20 410 (22.1)\t7676 (28.6)\t \t \t\tChronic kidney disease stage 3–5, n (%)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline immunosuppression",
+    "role": "covariate",
+    "source": "Relevant comorbidities that either increase the risk of UTIs or potentially influence antibiotic prescribing were identified using Read codes and/or ICD-10 codes in the WLGP and PEDW data sources, respectively.\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)\t \t \t\tSmoking status, n (%)\t \t\t \tNever smoked\t37 786 (41.0)\t10 905 (40.6)\t \tEx-smoker\t34 042 (36.9)\t10 992 (40.9)\t \tCurrent smoker\t14 882 (16.1)\t3423 (12.7)\t \tMissing\t5503 (6.0)\t1542 (5.7)\t \t \t\tAlcohol status, n (%)\t \t\t \tNon-drinker\t32 996 (35.8)\t11 485 (42.8)\t \tCurrent drinker\t43 611 (47.3)\t12 118 (45.1)\t \tExcess drinker\t2419 (2.6)\t604 (2.2)\t \tMissing\t13 187 (14.3)\t2655 (9.9)\t \t \t\tDiagnosis location of UTIs contributing to recurrent UTI diagnosis, n (%)\t \t\t \tGeneral practice\t76 233 (82.7)\tN/A\t \tHospital\t5490 (6.0)\tN/A\t \tBoth\t10 490 (11.4)\tN/A\t \t \t\tFrailty score via electronic frailty index, n (%)\t \t\t \tFit\t40 300 (43.7)\t7070 (26.3)\t \tMild frailty\t30 793 (33.4)\t10 372 (38.6)\t \tModerate frailty\t14 742 (16.0)\t6495 (24.2)\t \tSevere frailty\t6378 (6.9)\t2925 (10.9)\t \t \t\tDiabetes, n (%)\t20 410 (22.1)\t7676 (28.6)\t \t \t\tChronic kidney disease stage 3–5, n (%)\t12 827 (13.9)\t5348 (19.9)\t \t \t\tImmunosuppression, n (%)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline diagnosis of urinary tract stone",
+    "role": "covariate",
+    "source": "Relevant comorbidities that either increase the risk of UTIs or potentially influence antibiotic prescribing were identified using Read codes and/or ICD-10 codes in the WLGP and PEDW data sources, respectively.\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)\t \t \t\tSmoking status, n (%)\t \t\t \tNever smoked\t37 786 (41.0)\t10 905 (40.6)\t \tEx-smoker\t34 042 (36.9)\t10 992 (40.9)\t \tCurrent smoker\t14 882 (16.1)\t3423 (12.7)\t \tMissing\t5503 (6.0)\t1542 (5.7)\t \t \t\tAlcohol status, n (%)\t \t\t \tNon-drinker\t32 996 (35.8)\t11 485 (42.8)\t \tCurrent drinker\t43 611 (47.3)\t12 118 (45.1)\t \tExcess drinker\t2419 (2.6)\t604 (2.2)\t \tMissing\t13 187 (14.3)\t2655 (9.9)\t \t \t\tDiagnosis location of UTIs contributing to recurrent UTI diagnosis, n (%)\t \t\t \tGeneral practice\t76 233 (82.7)\tN/A\t \tHospital\t5490 (6.0)\tN/A\t \tBoth\t10 490 (11.4)\tN/A\t \t \t\tFrailty score via electronic frailty index, n (%)\t \t\t \tFit\t40 300 (43.7)\t7070 (26.3)\t \tMild frailty\t30 793 (33.4)\t10 372 (38.6)\t \tModerate frailty\t14 742 (16.0)\t6495 (24.2)\t \tSevere frailty\t6378 (6.9)\t2925 (10.9)\t \t \t\tDiabetes, n (%)\t20 410 (22.1)\t7676 (28.6)\t \t \t\tChronic kidney disease stage 3–5, n (%)\t12 827 (13.9)\t5348 (19.9)\t \t \t\tImmunosuppression, n (%)\t4991 (5.4)\t2060 (7.7)\t \t \t\tUrinary tract stones, n (%)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline urinary tract structural abnormality",
+    "role": "covariate",
+    "source": "Relevant comorbidities that either increase the risk of UTIs or potentially influence antibiotic prescribing were identified using Read codes and/or ICD-10 codes in the WLGP and PEDW data sources, respectively.\n\nCohort characteristic and level\tWomen with recurrent UTIs (clinical cohort)\tProphylactic antibiotic users (prophylaxis cohort)\t \tTotal cohort population, n\t92 213\t26 862\t \tAge, years, median (IQR)\t60.0 (38.0–76.0)\t70.6 (55.1–81.6)\t \t \t\tEthnic group, n (%)\t \t\t \tWhite\t51 446 (55.8)\t15 526 (57.8)\t \tAll other ethnic groups combined\t1368 (1.5)\t241 (0.9)\t \tMissing\t39 399 (42.7)\t11 095 (41.3)\t \t \t\tDeprivation quintile, WIMD, n (%)\t \t\t \t1 (most deprived)\t18 069 (19.6)\t5064 (18.9)\t \t2\t17 790 (19.3)\t5386 (20.1)\t \t3\t17 751 (19.2)\t5133 (19.1)\t \t4\t16 896 (18.3)\t4893 (18.2)\t \t5 (least deprived)\t18 339 (19.9)\t5352 (19.9)\t \tMissing\t3368 (3.7)\t1034 (3.8)\t \t \t\tBMI, median (IQR)a\t26.0 (23.0–31.0)\t27.0 (23.0–31.0)\t \t \t\tSmoking status, n (%)\t \t\t \tNever smoked\t37 786 (41.0)\t10 905 (40.6)\t \tEx-smoker\t34 042 (36.9)\t10 992 (40.9)\t \tCurrent smoker\t14 882 (16.1)\t3423 (12.7)\t \tMissing\t5503 (6.0)\t1542 (5.7)\t \t \t\tAlcohol status, n (%)\t \t\t \tNon-drinker\t32 996 (35.8)\t11 485 (42.8)\t \tCurrent drinker\t43 611 (47.3)\t12 118 (45.1)\t \tExcess drinker\t2419 (2.6)\t604 (2.2)\t \tMissing\t13 187 (14.3)\t2655 (9.9)\t \t \t\tDiagnosis location of UTIs contributing to recurrent UTI diagnosis, n (%)\t \t\t \tGeneral practice\t76 233 (82.7)\tN/A\t \tHospital\t5490 (6.0)\tN/A\t \tBoth\t10 490 (11.4)\tN/A\t \t \t\tFrailty score via electronic frailty index, n (%)\t \t\t \tFit\t40 300 (43.7)\t7070 (26.3)\t \tMild frailty\t30 793 (33.4)\t10 372 (38.6)\t \tModerate frailty\t14 742 (16.0)\t6495 (24.2)\t \tSevere frailty\t6378 (6.9)\t2925 (10.9)\t \t \t\tDiabetes, n (%)\t20 410 (22.1)\t7676 (28.6)\t \t \t\tChronic kidney disease stage 3–5, n (%)\t12 827 (13.9)\t5348 (19.9)\t \t \t\tImmunosuppression, n (%)\t4991 (5.4)\t2060 (7.7)\t \t \t\tUrinary tract stones, n (%)\t412 (0.4)\t258 (1.0)\t \t \t\tUrinary tract structural abnormality, n (%)",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline urine organism cultured",
+    "role": "covariate",
+    "source": "For women in both cohorts, the number of urine cultures before cohort entry, organisms cultured, and antibiotic susceptibility with subgroup analyses for Escherichia coli and coliforms are reported.",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline Escherichia coli",
+    "role": "covariate",
+    "source": "For women in both cohorts, the number of urine cultures before cohort entry, organisms cultured, and antibiotic susceptibility with subgroup analyses for Escherichia coli and coliforms are reported.",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline coliform",
+    "role": "covariate",
+    "source": "For women in both cohorts, the number of urine cultures before cohort entry, organisms cultured, and antibiotic susceptibility with subgroup analyses for Escherichia coli and coliforms are reported.",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline antibiotic type",
+    "role": "covariate",
+    "source": "For women in the prophylaxis cohort, antibiotic type and dose are also reported and how many met the definition of rUTIs was calculated.",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline antibiotic dose",
+    "role": "covariate",
+    "source": "For women in the prophylaxis cohort, antibiotic type and dose are also reported and how many met the definition of rUTIs was calculated.\n\nSensitivity analyses were conducted first restricting prophylactic antibiotic use to women on a consistent dose of antibiotics over consecutive prescriptions and secondly the definition used in this study for acute UTIs was adjusted to describe the proportion of women with rUTIs before starting prophylaxis to assess their impact on the estimates.",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline antibiotic dose consistency",
+    "role": "covariate",
+    "source": "Sensitivity analyses were conducted first restricting prophylactic antibiotic use to women on a consistent dose of antibiotics over consecutive prescriptions and secondly the definition used in this study for acute UTIs was adjusted to describe the proportion of women with rUTIs before starting prophylaxis to assess their impact on the estimates.\n\nSensitivity analyses only defining prophylactic antibiotic use if the dose prescribed was consistent across consecutive prescriptions did not meaningfully affect the estimates (Supplementary Table S2).",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "baseline diagnosis of acute UTI",
+    "role": "covariate",
+    "source": "Sensitivity analyses were conducted first restricting prophylactic antibiotic use to women on a consistent dose of antibiotics over consecutive prescriptions and secondly the definition used in this study for acute UTIs was adjusted to describe the proportion of women with rUTIs before starting prophylaxis to assess their impact on the estimates.\n\nChanging the minimum time between acute UTIs and changing the definition of an acute UTI to include Read codes only did not meaningfully have an impact on the estimate of women with rUTIs before starting prophylaxis (Supplementary Table S3).",
+    "paper_id": "38950943"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "Retrospective multicenter study of 855 women with RUTI receiving suppressive antibiotic treatment or bacterial vaccine between 2009 and 2013.",
+    "paper_id": "32595091"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "The influence of tobacco on the microbiological spectrum, resistance-sensitivity pattern and evolution in patients with recurrent urinary tract infections (RUTI) is analyzed.",
+    "paper_id": "32595091"
+  },
+  {
+    "variable": "sex",
+    "role": "selection_variable",
+    "source": "Retrospective multicenter study of 855 women with RUTI receiving suppressive antibiotic treatment or bacterial vaccine between 2009 and 2013.",
+    "paper_id": "32595091"
+  },
+  {
+    "variable": "baseline diagnosis of recurrent urinary tract infection",
+    "role": "selection_variable",
+    "source": "Retrospective multicenter study of 855 women with RUTI receiving suppressive antibiotic treatment or bacterial vaccine between 2009 and 2013.",
+    "paper_id": "32595091"
+  },
+  {
+    "variable": "baseline recurrent urinary tract infection frequency",
+    "role": "selection_variable",
+    "source": "Se revisaron historiales clínicos de 845 mujeres con ITUR, en número de más de 2 infecciones en los últimos 6 meses o más de 3 infecciones al año que precisan consulta médica, estudio y tratamiento.",
+    "paper_id": "32595091"
+  },
+  {
+    "variable": "baseline recurrent urinary tract infection frequency",
+    "role": "selection_variable",
+    "source": "Se revisaron historiales clínicos de 845 mujeres con ITUR, en número de más de 2 infecciones en los últimos 6 meses o más de 3 infecciones al año que precisan consulta médica, estudio y tratamiento.",
+    "paper_id": "32595091"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "Variables: Age, pre-treatment UTI, disease-free time (DFT), microbial species, sensitivity and resistance.",
+    "paper_id": "32595091"
+  },
+  {
+    "variable": "baseline urinary tract infection frequency",
+    "role": "covariate",
+    "source": "Variables: Age, pre-treatment UTI, disease-free time (DFT), microbial species, sensitivity and resistance.",
+    "paper_id": "32595091"
+  },
+  {
+    "variable": "baseline disease-free duration",
+    "role": "covariate",
+    "source": "Variables: Age, pre-treatment UTI, disease-free time (DFT), microbial species, sensitivity and resistance.",
+    "paper_id": "32595091"
+  },
+  {
+    "variable": "baseline microbial species",
+    "role": "covariate",
+    "source": "Variables: Age, pre-treatment UTI, disease-free time (DFT), microbial species, sensitivity and resistance.",
+    "paper_id": "32595091"
+  },
+  {
+    "variable": "baseline antibiotic sensitivity",
+    "role": "covariate",
+    "source": "Variables: Age, pre-treatment UTI, disease-free time (DFT), microbial species, sensitivity and resistance.",
+    "paper_id": "32595091"
+  },
+  {
+    "variable": "smoking",
+    "role": "covariate",
+    "source": "Evaluation of the effect of polyvalent bacterial vaccine on the prevention of RUTI and smoking status.",
+    "paper_id": "32595091"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "We aimed to determine the clinical effectiveness and cost-effectiveness of continuous low-dose antibiotic prophylaxis in reducing the frequency of UTIs over 12 months in adult users of CISC.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "Change in antimicrobial resistance of urinary and faecal bacteria was monitored as a secondary outcome.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline clean intermittent self-catheterisation use",
+    "role": "selection_variable",
+    "source": "Local research staff at sites screened established adult users of CISC who were anticipated to continue CISC use for at least 12 months for participation in the trial.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline recurrent UTI",
+    "role": "selection_variable",
+    "source": "For study inclusion, participants had to have had either at least two episodes of symptomatic UTIs that were related to CISC within the past 12 months or at least one episode of UTI requiring hospital admission.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline UTI-related hospitalisation",
+    "role": "selection_variable",
+    "source": "For study inclusion, participants had to have had either at least two episodes of symptomatic UTIs that were related to CISC within the past 12 months or at least one episode of UTI requiring hospital admission.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline pregnancy",
+    "role": "selection_variable",
+    "source": "Participants were excluded if they were unable to tolerate all three of the agents used for UTI prophylaxis in the trial and, if they were women, if they were intending to become pregnant or were pregnant or breastfeeding.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline breastfeeding",
+    "role": "selection_variable",
+    "source": "Participants were excluded if they were unable to tolerate all three of the agents used for UTI prophylaxis in the trial and, if they were women, if they were intending to become pregnant or were pregnant or breastfeeding.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "urine bacterial isolate",
+    "role": "outcome_definition",
+    "source": "Secondary microbiological outcomes were the incidence of microbiologically confirmed symptomatic antibiotic-treated UTIs; incidence of asymptomatic bacteriuria; and change in the frequency of antimicrobial resistance of bacteria that were isolated from urine samples during UTIs and during asymptomatic periods and of Escherichia coli isolated from perianal swabs.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "perianal Escherichia coli isolate",
+    "role": "outcome_definition",
+    "source": "Secondary microbiological outcomes were the incidence of microbiologically confirmed symptomatic antibiotic-treated UTIs; incidence of asymptomatic bacteriuria; and change in the frequency of antimicrobial resistance of bacteria that were isolated from urine samples during UTIs and during asymptomatic periods and of Escherichia coli isolated from perianal swabs.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline previous UTI frequency",
+    "role": "covariate",
+    "source": "Randomisation was done centrally by an internet-based system that used permuted random blocks of variable length (two, four, and six). A statistician that was not otherwise involved with the study produced the final allocation schedule, including stratification by three variables: previous frequency of UTIs (less than four episodes per year vs at least four episodes per year), a diagnosis of neurological dysfunction of the lower urinary tract, and sex.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline diagnosis of neurological dysfunction of the lower urinary tract",
+    "role": "covariate",
+    "source": "Randomisation was done centrally by an internet-based system that used permuted random blocks of variable length (two, four, and six). A statistician that was not otherwise involved with the study produced the final allocation schedule, including stratification by three variables: previous frequency of UTIs (less than four episodes per year vs at least four episodes per year), a diagnosis of neurological dysfunction of the lower urinary tract, and sex.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "sex",
+    "role": "covariate",
+    "source": "Randomisation was done centrally by an internet-based system that used permuted random blocks of variable length (two, four, and six). A statistician that was not otherwise involved with the study produced the final allocation schedule, including stratification by three variables: previous frequency of UTIs (less than four episodes per year vs at least four episodes per year), a diagnosis of neurological dysfunction of the lower urinary tract, and sex.\nProphylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tAge, years\t59Â·1 (17Â·0)\t60Â·1 (15Â·6)\t \tWeight, kg\t78Â·9 (17Â·4)\t81Â·3 (16Â·2)\t \tSex \t\tMale\t115 (57%)\t114 (57%) \t\tFemale\t88 (43%)\t87 (43%)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "Additional modelling of the primary analysis adjusted the IRR for the effects of covariates, including stratification factors and other possible risk factors for UTIs (age, functional cause of poor bladder emptying, type of catheter, daily frequency of CISC use, use of prophylaxis in previous 12 months, kidney dysfunction, and presence of asymptomatic bacteriuria at baseline), in a manner analogous to the primary analysis.\nProphylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tAge, years\t59Â·1 (17Â·0)\t60Â·1 (15Â·6)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline functional cause of poor bladder emptying",
+    "role": "covariate",
+    "source": "Additional modelling of the primary analysis adjusted the IRR for the effects of covariates, including stratification factors and other possible risk factors for UTIs (age, functional cause of poor bladder emptying, type of catheter, daily frequency of CISC use, use of prophylaxis in previous 12 months, kidney dysfunction, and presence of asymptomatic bacteriuria at baseline), in a manner analogous to the primary analysis.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline catheter type",
+    "role": "covariate",
+    "source": "Additional modelling of the primary analysis adjusted the IRR for the effects of covariates, including stratification factors and other possible risk factors for UTIs (age, functional cause of poor bladder emptying, type of catheter, daily frequency of CISC use, use of prophylaxis in previous 12 months, kidney dysfunction, and presence of asymptomatic bacteriuria at baseline), in a manner analogous to the primary analysis.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline clean intermittent self-catheterisation frequency",
+    "role": "covariate",
+    "source": "Additional modelling of the primary analysis adjusted the IRR for the effects of covariates, including stratification factors and other possible risk factors for UTIs (age, functional cause of poor bladder emptying, type of catheter, daily frequency of CISC use, use of prophylaxis in previous 12 months, kidney dysfunction, and presence of asymptomatic bacteriuria at baseline), in a manner analogous to the primary analysis.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline previous prophylactic antibiotic exposure",
+    "role": "covariate",
+    "source": "Additional modelling of the primary analysis adjusted the IRR for the effects of covariates, including stratification factors and other possible risk factors for UTIs (age, functional cause of poor bladder emptying, type of catheter, daily frequency of CISC use, use of prophylaxis in previous 12 months, kidney dysfunction, and presence of asymptomatic bacteriuria at baseline), in a manner analogous to the primary analysis.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "kidney dysfunction",
+    "role": "covariate",
+    "source": "Additional modelling of the primary analysis adjusted the IRR for the effects of covariates, including stratification factors and other possible risk factors for UTIs (age, functional cause of poor bladder emptying, type of catheter, daily frequency of CISC use, use of prophylaxis in previous 12 months, kidney dysfunction, and presence of asymptomatic bacteriuria at baseline), in a manner analogous to the primary analysis.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline asymptomatic bacteriuria",
+    "role": "covariate",
+    "source": "Additional modelling of the primary analysis adjusted the IRR for the effects of covariates, including stratification factors and other possible risk factors for UTIs (age, functional cause of poor bladder emptying, type of catheter, daily frequency of CISC use, use of prophylaxis in previous 12 months, kidney dysfunction, and presence of asymptomatic bacteriuria at baseline), in a manner analogous to the primary analysis.",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline weight",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tAge, years\t59Â·1 (17Â·0)\t60Â·1 (15Â·6)\t \tWeight, kg\t78Â·9 (17Â·4)\t81Â·3 (16Â·2)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline UTI count",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tNumber of urinary tract infections in 12 months before randomisation \t\t<4\t71 (35%)\t78 (39%) \t\tâ¥4\t132 (65%)\t123 (61%)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline bladder dysfunction cause",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tCause of bladder dysfunction \t\tNeurological\t80 (39%)\t78 (39%) \t\tNon-neurological\t123 (61%)\t123 (61%)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline creatinine clearance",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tCreatinine clearance, mL/min\t89Â·8 (68Â·6â121Â·4)\t99Â·1 (71Â·9â124Â·2)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline clean intermittent catheterisation type",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tType of clean intermittent catheterisation \t\tBy self\t201 (99%)\t198 (99%) \t\tBy spouse or carer\t1 (<1%)\t2 (1%) \t\tMissing data\t1 (<1%)\t1 (<1%)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline planned duration of need for clean intermittent catheterisation",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tPlanned future duration of need for clean intermittent catheterisation \t\tBetween 1 and 2 years\t0\t4 (2%) \t\tBetween 2 and 5 years\t0\t1 (<1%) \t\tIndefinite\t182 (90%)\t181 (90%) \t\tNot known\t20 (10%)\t14 (7%) \t\tMissing data\t1 (<1%)\t1 (<1%)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline clean intermittent catheterisation route",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tRoute of clean intermittent catheterisation \t\tUrethra\t196 (97%)\t195 (97%) \t\tMitrofanoff catheterisable stoma\t6 (3%)\t5 (2%) \t\tMissing data\t1 (<1%)\t1 (<1%)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline catheter type",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tType of catheter used \t\tSingle use\t200 (99%)\t199 (99%) \t\tReusable\t2 (1%)\t2 (1%) \t\tMissing data\t1 (<1%)\t0",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline hydrophilic-coated catheter use",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tHydrophilic-coated catheter used? \t\tYes\t189 (93%)\t192 (96%) \t\tNo\t9 (4%)\t8 (4%) \t\tMissing data\t5 (2%)\t1 (<1%)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline clean intermittent self-catheterisation frequency",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tFrequency of clean intermittent self-catheterisation over 24 h\t3Â·8 (2Â·2)\t4Â·1 (2Â·9)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline functional reason for clean intermittent catheterisation",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tMain functional reason for requiring clean intermittent catheterisation \t\tBladder failure (or underactivity)\t139 (68%)\t128 (64%) \t\tBladder outlet obstruction\t49 (24%)\t56 (28%) \t\tBladder augmentation or replacement\t13 (6%)\t16 (8%) \t\tMissing data\t2 (1%)\t1 (<1%)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline UTI detail",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tUrinary tract infection details \t\tNumber of infections in the 12 months before randomisation reported by the patient\t4Â·0 (3Â·0â6Â·0)\t4Â·0 (3Â·0â7Â·0) \t\tPositive urine culture reports in the 12 months before randomisation\t2Â·0 (1Â·0â4Â·0)\t2Â·0 (1Â·0â4Â·0) \t\tNumber of months of antibiotic prophylaxis for urinary tract infections in 12 months before randomisation\t0Â·0 (0Â·0â1Â·0)\t0Â·0 (0Â·0â1Â·0)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "baseline urine culture result",
+    "role": "covariate",
+    "source": "Prophylaxis group (n=203)\tNo prophylaxis group (n=201)\t \tResults of central laboratory culture of urine at baseline \t\tNegative\t93 (46%)\t84 (42%) \t\tPositive\t76 (37%)\t77 (38%) \t\tMissing data\t34 (17%)\t40 (20%)",
+    "paper_id": "30037647"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "For postmenopausal women with at least 3 urinary tract infections (UTIs) per year, vaginal application of estrogens or low-dose oral antibiotic prophylaxis can be recommended.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "The primary outcome measure evaluating the development of resistance was the percentage of trimethoprim-sulfamethoxazole–resistant E coli isolates from feces and urine of asymptomatic women at 1 and 12 months.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline postmenopausal status",
+    "role": "selection_variable",
+    "source": "Postmenopausal women with a history of at least 3 self-reported symptomatic UTIs in the year preceding randomization were eligible for participation.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline history of symptomatic UTI recurrence",
+    "role": "selection_variable",
+    "source": "Postmenopausal women with a history of at least 3 self-reported symptomatic UTIs in the year preceding randomization were eligible for participation.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline UTI symptom",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were UTI symptoms at inclusion, antibiotic use in the previous 2 weeks, relevant interactions of trimethoprim-sulfamethoxazole with concurrent medication or contraindications for trimethoprim-sulfamethoxazole (eg, allergy), renal failure, and renal transplant.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline antibiotic exposure",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were UTI symptoms at inclusion, antibiotic use in the previous 2 weeks, relevant interactions of trimethoprim-sulfamethoxazole with concurrent medication or contraindications for trimethoprim-sulfamethoxazole (eg, allergy), renal failure, and renal transplant.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline trimethoprim-sulfamethoxazole-related drug interaction",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were UTI symptoms at inclusion, antibiotic use in the previous 2 weeks, relevant interactions of trimethoprim-sulfamethoxazole with concurrent medication or contraindications for trimethoprim-sulfamethoxazole (eg, allergy), renal failure, and renal transplant.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline trimethoprim-sulfamethoxazole contraindication",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were UTI symptoms at inclusion, antibiotic use in the previous 2 weeks, relevant interactions of trimethoprim-sulfamethoxazole with concurrent medication or contraindications for trimethoprim-sulfamethoxazole (eg, allergy), renal failure, and renal transplant.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline diagnosis of renal failure",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were UTI symptoms at inclusion, antibiotic use in the previous 2 weeks, relevant interactions of trimethoprim-sulfamethoxazole with concurrent medication or contraindications for trimethoprim-sulfamethoxazole (eg, allergy), renal failure, and renal transplant.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline renal transplant",
+    "role": "selection_variable",
+    "source": "Exclusion criteria were UTI symptoms at inclusion, antibiotic use in the previous 2 weeks, relevant interactions of trimethoprim-sulfamethoxazole with concurrent medication or contraindications for trimethoprim-sulfamethoxazole (eg, allergy), renal failure, and renal transplant.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline probiotic exposure",
+    "role": "selection_variable",
+    "source": "Prophylactic treatment with probiotics, cranberries, or estrogens had to be stopped at least 2 weeks before the study and avoided during the study period.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline cranberry exposure",
+    "role": "selection_variable",
+    "source": "Prophylactic treatment with probiotics, cranberries, or estrogens had to be stopped at least 2 weeks before the study and avoided during the study period.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline estrogen exposure",
+    "role": "selection_variable",
+    "source": "Prophylactic treatment with probiotics, cranberries, or estrogens had to be stopped at least 2 weeks before the study and avoided during the study period.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline trimethoprim-sulfamethoxazole exposure",
+    "role": "treatment_definition",
+    "source": "Women were randomized to 12 months' use of (1) trimethoprim-sulfamethoxazole, 480 mg, 1 tablet at night and 1 placebo capsule twice daily or (2) 1 capsule containing at least 109 colony-forming units (CFU) of L rhamnosus GR-1 and L reuteri RC-14 twice daily and 1 placebo tablet at night.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "fecal Escherichia coli isolate",
+    "role": "outcome_definition",
+    "source": "The primary outcome measure evaluating the development of resistance was the percentage of trimethoprim-sulfamethoxazole–resistant E coli isolates from feces and urine of asymptomatic women at 1 and 12 months.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "urine Escherichia coli isolate",
+    "role": "outcome_definition",
+    "source": "The primary outcome measure evaluating the development of resistance was the percentage of trimethoprim-sulfamethoxazole–resistant E coli isolates from feces and urine of asymptomatic women at 1 and 12 months.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "trimethoprim-sulfamethoxazole-resistant Escherichia coli isolate",
+    "role": "outcome_definition",
+    "source": "The primary outcome measure evaluating the development of resistance was the percentage of trimethoprim-sulfamethoxazole–resistant E coli isolates from feces and urine of asymptomatic women at 1 and 12 months.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Age, mean (SD), y65.4 (8.3)63.2 (8.6)2.1 (0.1 to 4.2)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline UTI recurrence",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)UTIs in preceding year, mean (SD)c7.0 (4.9)6.8 (3.4)0.3 (–0.8 to 1.3)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline history of pyelonephritis",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Women with pyelonephritis in the past year10 (7.9)17 (13.6)1.8 (0.8 to 4.2)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline diagnosis of complicated UTI",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Women with complicated UTIsd54 (42.5)54 (43.2)1.0 (0.6 to 1.7)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline urinary tract anatomic or functional abnormality",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Urinary tract anatomic/functional abnormalities27 (21.3)22 (17.6)1.3 (0.7 to 2.4)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "history of urologic surgery",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)History of urologic surgery55 (43.3)42 (33.6)1.5 (0.9 to 2.5)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline urinary catheter",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Catheter12 (9.4)5 (4.0)2.5 (0.9 to 7.3)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "diagnosis of diabetes mellitus",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Diabetes mellitus12 (9.4)14 (11.2)0.8 (0.4 to 1.9)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline immunosuppressive medication exposure",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Immunosuppressive medication1 (0.8)3 (2.4)0.3 (0.0 to 3.1)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline sexual activity",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Sexually active65 (51.2)63 (50.4)1.0 (0.6 to 1.7)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline incontinence product use",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Use of incontinence products48 (37.8)44 (35.2)1.1 (0.7 to 1.9)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline antibiotic exposure",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Use of antibiotic 3 mo before inclusion  Any antibiotic101 (79.5)100 (80.0)1.0 (0.5 to 1.8)  Trimethoprim9 (7.1)15 (12.0)0.6 (0.2 to 1.3)  TMP-SMX9 (7.1)14 (11.2)0.6 (0.3 to 1.5)  Nitrofurantoin42 (33.1)47 (37.6)0.8 (0.5 to 1.4)  Fluoroquinolone29 (22.8)24 (19.2)1.2 (0.7 to 2.3)  Amoxicillin/clavulanic acid12 (9.4)12 (9.6)1.0 (0.4 to 2.3)  Other22 (17.3)19 (15.2)1.2 (0.6 to 2.3)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline estrogen exposure",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Estrogen use in the past38 (29.9)49 (39.2)0.7 (0.4 to 1.1)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline asymptomatic bacteriuria",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Asymptomatic bacteriuria56/115 (48.7)57/120 (47.5)1.0 (0.6 to 1.8)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline Nugent score",
+    "role": "covariate",
+    "source": "At baseline, demographic variables and clinical characteristics were collected (Table 1). Table 1. Baseline Characteristics of the ParticipantsCharacteristicNo. (%)aDifference in Means or OR (95% CI)bTMP-SMX(n = 127)Lactobacilli(n = 125)Nugent score, mean (SD)6.1 (2.1)5.8 (2.2)0.3 (–0.3 to 1.0)",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "baseline diagnosis of complicated UTI",
+    "role": "covariate",
+    "source": "Concealed randomization was ensured using computer-aided block randomization (block size remained masked), with prestratification by center and presence (yes/no) of complicating host factors.",
+    "paper_id": "22782199"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "The present study is a retrospective analysis of the characteristics of these strategies for the management of recurrent cystitis in a tertiary university centre in Greece.",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "The study was required because of the need to provide answers to two crucial questions: (a) what is the driving force leading to recurrence of cystitis in women; and (b) what might be the impact of antimicrobial resistance for the advent of these recurrences.",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "baseline adult woman age",
+    "role": "selection_variable",
+    "source": "This retrospective study enrolled all adult women >18 years of age who were followed-up over the period September 1998 to September 2000 for lower UTIs at the outpatient clinic of Infectious Diseases of the 4th Department of Internal Medicine.",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "baseline diagnosis of lower UTI",
+    "role": "selection_variable",
+    "source": "This retrospective study enrolled all adult women >18 years of age who were followed-up over the period September 1998 to September 2000 for lower UTIs at the outpatient clinic of Infectious Diseases of the 4th Department of Internal Medicine.",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "baseline diagnosis of recurrent cystitis",
+    "role": "selection_variable",
+    "source": "The present study is retrospective, reviewing 1010 records of patients and analysing 181 women with recurrent episodes of cystitis (three or more episodes per year).",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "baseline continuous prophylaxis",
+    "role": "treatment_definition",
+    "source": "All 181 women had more than three episodes of cystitis per year; 129 were under continuous prophylaxis and 52 were under postcoital prophylaxis.",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "baseline postcoital prophylaxis",
+    "role": "treatment_definition",
+    "source": "All 181 women had more than three episodes of cystitis per year; 129 were under continuous prophylaxis and 52 were under postcoital prophylaxis.",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "resistance to administered agent",
+    "role": "outcome_definition",
+    "source": "Failure of chemoprophylaxis was observed in 51 women in total; in 26 of them resistance to the administered agent had developed.",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "baseline demographic characteristic",
+    "role": "covariate",
+    "source": "From the files reviewed, 181 met the inclusion criteria and were analysed. Their demographic characteristics are shown in Table 1.",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "From these women, 129 were under continuous prophylaxis and 52 were under postcoital prophylaxis, with mean (± standard deviation) ages of 49.82±17.64 and 31.58±11.48 years, respectively ( P <0.0001).",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "baseline patient adherence",
+    "role": "covariate",
+    "source": "Among these women, definite answers to the question of compliance were given by 117 women. Analysis of these patients revealed that the most important factor affecting successful outcome of chemoprophylaxis was the compliance of patients (odds ratio 0.074; P <0.0001).",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "baseline nitrofurantoin exposure",
+    "role": "covariate",
+    "source": "Among women treated for ≥6 months, the most effective regimen was nitrofurantoin, with a success rate of 96.8% compared with 82.8% for trimethoprim/sulphamethoxazole and 72.3% for norfloxacin ( P =0.046 between agents).",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "baseline trimethoprim-sulfamethoxazole exposure",
+    "role": "covariate",
+    "source": "Among women treated for ≥6 months, the most effective regimen was nitrofurantoin, with a success rate of 96.8% compared with 82.8% for trimethoprim/sulphamethoxazole and 72.3% for norfloxacin ( P =0.046 between agents).",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "baseline norfloxacin exposure",
+    "role": "covariate",
+    "source": "Among women treated for ≥6 months, the most effective regimen was nitrofurantoin, with a success rate of 96.8% compared with 82.3% for trimethoprim/sulphamethoxazole and 72.3% for norfloxacin ( P =0.046 between agents).",
+    "paper_id": "17459663"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "Within the context of the ‘Non-antibiotic prophylaxis for recurrent urinary tract infections’ (NAPRUTI) study, the present study assessed determinants of antimicrobial resistance in E. coli isolated from urinary and faecal samples of women with rUTIs collected at baseline.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "Within the context of the ‘Non-antibiotic prophylaxis for recurrent urinary tract infections’ (NAPRUTI) study, the present study assessed determinants of antimicrobial resistance in E. coli isolated from urinary and faecal samples of women with rUTIs collected at baseline.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline diagnosis of recurrent UTI",
+    "role": "selection_variable",
+    "source": "Eligible for inclusion were non-hospitalized (both primary care and out-patient clinic) women over 18 years who had experienced three or more symptomatic UTIs in the year preceding enrolment.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "Eligible for inclusion were non-hospitalized (both primary care and out-patient clinic) women over 18 years who had experienced three or more symptomatic UTIs in the year preceding enrolment.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline UTI symptom",
+    "role": "selection_variable",
+    "source": "Patients were excluded when symptoms of UTI were noted at baseline and when any antibiotic had been taken in the previous two weeks.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline antibiotic exposure",
+    "role": "selection_variable",
+    "source": "Patients were excluded when symptoms of UTI were noted at baseline and when any antibiotic had been taken in the previous two weeks.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline urine sample availability",
+    "role": "selection_variable",
+    "source": "For the present analysis, women were eligible with a urine and/or faecal sample available at NAPRUTI baseline.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline faecal sample availability",
+    "role": "selection_variable",
+    "source": "For the present analysis, women were eligible with a urine and/or faecal sample available at NAPRUTI baseline.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline antibiotic exposure",
+    "role": "covariate",
+    "source": "A baseline questionnaire was completed by all subjects (n = 434), including information on the following potential determinants of antimicrobial resistance: the number of UTI episodes in the previous 12 months, antibiotic use in the previous three months (yes/no and if yes subdivided into 4 groups: trimethoprim or SXT; amoxicillin or amoxicillin-clavulanic acid; nitrofurantoin; quinolones), age (in years), and the presence or absence of complicating host factors. For the calculation of the adjusted ORs, all determinants were included in a logistic regression model. Adjusted for age, UTI history, antibiotic use in the previous three months and presence or absence of complicating host factors.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline trimethoprim-sulfamethoxazole exposure",
+    "role": "covariate",
+    "source": "A baseline questionnaire was completed by all subjects (n = 434), including information on the following potential determinants of antimicrobial resistance: the number of UTI episodes in the previous 12 months, antibiotic use in the previous three months (yes/no and if yes subdivided into 4 groups: trimethoprim or SXT; amoxicillin or amoxicillin-clavulanic acid; nitrofurantoin; quinolones), age (in years), and the presence or absence of complicating host factors. The significant associations between E. coli resistance and included potential determinants are given in Table 2. The use of trimethoprim or SXT in the previous three months was associated with increased urinary E. coli resistance to amoxicillin, amoxicillin-clavulanic acid, trimethoprim and SXT.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline amoxicillin or amoxicillin-clavulanic acid exposure",
+    "role": "covariate",
+    "source": "A baseline questionnaire was completed by all subjects (n = 434), including information on the following potential determinants of antimicrobial resistance: the number of UTI episodes in the previous 12 months, antibiotic use in the previous three months (yes/no and if yes subdivided into 4 groups: trimethoprim or SXT; amoxicillin or amoxicillin-clavulanic acid; nitrofurantoin; quinolones), age (in years), and the presence or absence of complicating host factors.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline nitrofurantoin exposure",
+    "role": "covariate",
+    "source": "A baseline questionnaire was completed by all subjects (n = 434), including information on the following potential determinants of antimicrobial resistance: the number of UTI episodes in the previous 12 months, antibiotic use in the previous three months (yes/no and if yes subdivided into 4 groups: trimethoprim or SXT; amoxicillin or amoxicillin-clavulanic acid; nitrofurantoin; quinolones), age (in years), and the presence or absence of complicating host factors.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline quinolone exposure",
+    "role": "covariate",
+    "source": "A baseline questionnaire was completed by all subjects (n = 434), including information on the following potential determinants of antimicrobial resistance: the number of UTI episodes in the previous 12 months, antibiotic use in the previous three months (yes/no and if yes subdivided into 4 groups: trimethoprim or SXT; amoxicillin or amoxicillin-clavulanic acid; nitrofurantoin; quinolones), age (in years), and the presence or absence of complicating host factors.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline UTI episode count",
+    "role": "covariate",
+    "source": "A baseline questionnaire was completed by all subjects (n = 434), including information on the following potential determinants of antimicrobial resistance: the number of UTI episodes in the previous 12 months, antibiotic use in the previous three months (yes/no and if yes subdivided into 4 groups: trimethoprim or SXT; amoxicillin or amoxicillin-clavulanic acid; nitrofurantoin; quinolones), age (in years), and the presence or absence of complicating host factors. For the calculation of the adjusted ORs, all determinants were included in a logistic regression model. The number of UTIs in the preceding year was correlated with urine E. coli resistance to amoxicillin-clavulanic acid (OR 1.11, 1.01–1.22), trimethoprim (OR 1.13, 1.03–1.23) and SXT (OR 1.10, 1.01–1.19).",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "A baseline questionnaire was completed by all subjects (n = 434), including information on the following potential determinants of antimicrobial resistance: the number of UTI episodes in the previous 12 months, antibiotic use in the previous three months (yes/no and if yes subdivided into 4 groups: trimethoprim or SXT; amoxicillin or amoxicillin-clavulanic acid; nitrofurantoin; quinolones), age (in years), and the presence or absence of complicating host factors. Age was considered as a continuous variable. Age was predictive for faecal E. coli resistance to amoxicillin (OR 1.02, 1.00–1.03), norfloxacin and ciprofloxacin (both OR 1.03, 1.01–1.06).",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline complicating host factor",
+    "role": "covariate",
+    "source": "A baseline questionnaire was completed by all subjects (n = 434), including information on the following potential determinants of antimicrobial resistance: the number of UTI episodes in the previous 12 months, antibiotic use in the previous three months (yes/no and if yes subdivided into 4 groups: trimethoprim or SXT; amoxicillin or amoxicillin-clavulanic acid; nitrofurantoin; quinolones), age (in years), and the presence or absence of complicating host factors. For the calculation of the adjusted ORs, all determinants were included in a logistic regression model. The significant associations between E. coli resistance and included potential determinants are given in Table 2. The use of trimethoprim or SXT in the previous three months was associated with increased urinary E. coli resistance to amoxicillin, amoxicillin-clavulanic acid, trimethoprim and SXT. Urinary E. coli resistance to the latter three agents was also related to the number of UTIs in the year preceding enrolment, and the presence of complicating host factors was predictive for amoxicillin-clavulanic acid resistance.",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "history of urinary tract structural or functional abnormality",
+    "role": "covariate",
+    "source": "These factors were defined as having a history of functional or structural abnormalities of the urinary tract (yes/no); diabetes mellitus (yes/no); the use of a urinary catheter (yes/no); or of immunosuppressive medication (yes/no).",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "diagnosis of diabetes mellitus",
+    "role": "covariate",
+    "source": "These factors were defined as having a history of functional or structural abnormalities of the urinary tract (yes/no); diabetes mellitus (yes/no); the use of a urinary catheter (yes/no); or of immunosuppressive medication (yes/no).",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline urinary catheter use",
+    "role": "covariate",
+    "source": "These factors were defined as having a history of functional or structural abnormalities of the urinary tract (yes/no); diabetes mellitus (yes/no); the use of a urinary catheter (yes/no); or of immunosuppressive medication (yes/no).",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline immunosuppressive medication exposure",
+    "role": "covariate",
+    "source": "These factors were defined as having a history of functional or structural abnormalities of the urinary tract (yes/no); diabetes mellitus (yes/no); the use of a urinary catheter (yes/no); or of immunosuppressive medication (yes/no).",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "baseline postmenopausal status",
+    "role": "covariate",
+    "source": "Baseline characteristics of women from whom an Escherichia coli strain was isolated, stratified for the origin of the sample. Sample in which E. coli strain was isolated\tTotal study population \t\t\tUrine (n = 146)\tFaeces (n = 336)\t(n = 434)\t \tAge, mean (SD)\t52.2 (17.1)\t49.9 (17.4)\t50.8 (17.4)\t \tNumber of UTIs in year preceding enrolment,mean (SD)\t7.0 (4.5)\t6.8 (3.8)\t6.8 (3.9)\t \tPresence of complicating host factors\t49 (33.6)\t91 (27.2)\t126 (29.0)\t \tPostmenopausal\t82 (56.2)\t172 (51.3)\t233 (53.7)\t \tAntibiotics used in previous three months:\t\t\t\t \t- Any\t115 (78.8)\t255 (76.1)\t339 (78.1)\t \t- Amoxicillin or amoxicillin-clavulanic acid\t18 (12.3)\t32 (9.6)\t38 (8.8)\t \t- Trimethoprim or SXT\t22 (15.1)\t56 (16.7)\t70 (16.1)\t \t- Nitrofurantoin\t55 (37.7)\t117 (34.9)\t151 (34.8)\t \t- Quinolones\t22 (15.1)\t53 (15.8)\t78 (18.0)",
+    "paper_id": "23166796"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "Patients in group B received a daily dose of SMX/TMP (200/40 mg/day) or nitrofurantoin (100 mg/day) orally as a prophylactic treatment for a period of 6 months (Nicolle and Ronald,; Hooton,; Grabe et al.,).",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "Regarding antimicrobial resistances following prophylaxis, the total number of resistant bacteria decreased in group A because the decrease in new UTIs. However, the statistical analysis showed that there were no differences between groups in the increase of antibiotic-resistant bacteria after the prophylactic treatment (Table 5).",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "baseline diagnosis of recurrent UTI",
+    "role": "selection_variable",
+    "source": "It was a cohort to estimate the absolute risks in subjects with rUTIs, in order to determine whether the prophylactic treatment with Uromune is associated with a lower risk of new UTI. Recurrent UTI was defined as 3 or more culture-documented infections in a year, or 2 or more in 6 months (Rahn,).",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "sex",
+    "role": "selection_variable",
+    "source": "Finally, we reviewed the data from the medical records that had enough information regarding the description of the infection, the result of the uroculture, data of antibiogram and antibiotic resistance, etc. The medical records were of 360 women who were treated with Uromune® for a period of 3 months (group A) and the data of 339 who were treated with SMX/TMP (n = 271), or Nitrofurantoin (n = 68) for a period of 6 months (Group B) (Figure 1).",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "diagnosis of chronic kidney insufficiency",
+    "role": "selection_variable",
+    "source": "Patients with chronic kidney insufficiency and/or under treatment with immunosuppressors were not included.",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "baseline immunosuppressor exposure",
+    "role": "selection_variable",
+    "source": "Patients with chronic kidney insufficiency and/or under treatment with immunosuppressors were not included.",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "baseline SMX/TMP-resistant infective bacteria",
+    "role": "treatment_definition",
+    "source": "Nitrofurantoin was chosen when the infective bacteria were resistant to SMX/TMP (57 Escherichia coli, 10 Proteus mirabilis and 1 Klebsiella pneumoniae).",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "antibiotic susceptibility test result",
+    "role": "outcome_definition",
+    "source": "The following data was collected from the medical records: (1) the number of years that patients had rUTIs before initiating prophylaxis; (2) number of UTIs with the corresponding urocultures (UC) in the previous 3 months and causative bacteria with the corresponding antibiogram; (3) the elapsed time from the last day of the prophylactic treatment since the first episode of UTI confirmed by UC and the identification of the causative bacteria, establishing as limit of review 12 months after the end of the prophylactic treatment.",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "Demographic data of the patients.\n\nA (n = 360)\tB = 339\tP \t \tAge#\t60 (44–70)\t59 (49–69)\t0.3384 \t \tAge range\t17–85\t19–91",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "baseline recurrent UTI duration",
+    "role": "covariate",
+    "source": "Demographic data of the patients.\n\nA (n = 360)\tB = 339\tP \t \tAge#\t60 (44–70)\t59 (49–69)\t0.3384 \t \tAge range\t17–85\t19–91 \t \tYears of evolution before prohylactic treatment#\t6 (4–8)\t7 (4–9)\t0.7523",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "baseline clinical variable",
+    "role": "covariate",
+    "source": "Demographic data of the patients.\n\nA (n = 360)\tB = 339\tP \t \tAge#\t60 (44–70)\t59 (49–69)\t0.3384 \t \tAge range\t17–85\t19–91 \t \tYears of evolution before prohylactic treatment#\t6 (4–8)\t7 (4–9)\t0.7523 \t \tClinical variables* \t \t\t\tRegular sexual activity\t276\t270\t0.3609\t \tMenopause\t170\t136\t0.7572\t \tMiltiparous\t163\t139\t0.2849\t \tNulliparous\t91\t87\t0.9309\t \tDiabetes mellitus\t66\t51\t0.2655\t \tDrug allergy\t66\t68\t0.5658\t \tArterial hypertension\t118\t92\t0.1168\t \tEutocic childbirth\t197\t191\t0.7035\t \tDystocic childbirth\t75\t59\t0.2903\t \tBreathing disorders\t66\t47\t0.1232\t \tStomach disorders\t102\t83\t0.2653\t \tSurgical correction of urinary incontinence\t70\t81\t0.1681\t \tSurgical correction of cystocele\t34\t38\t0.4576\t \tHysterectomy\t127\t106\t0.2967\t \tDouble oophorectomy\t111\t89\t0.2091\t \tSmoking habit\t113\t91\t0.2118\t \tObesity\t102\t75\t0.0676\t \tAntidepresant/anxiolytic drugs\t138\t123\t0.5848",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "baseline positive urine culture",
+    "role": "covariate",
+    "source": "UTIs with the corresponding positive urocultures and bacteria responsible in the 3 months previous to the initiation of the prophyactic treatment.\n\nA (n = 360)\t%\tB (n = 339)\t%\tP \t \tPositive urocultures*\t515\t100\t503\t100",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "baseline antibiotic resistance",
+    "role": "covariate",
+    "source": "Number of bacteria producing infections and number of bacteria resistant to different antibiotics, before and after the prohylactic treatment.\n\nGroup A\tGroup B\tP* \t \t\tIsolated bacteria\tResistant\tIsolated bacteria\tResistant \t \tBefore prophylaxis\t515\t199 (39%)\t503\t219 (44%)\t0.1262",
+    "paper_id": "26090341"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "In both US and UTI groups, in approximately 60% of cases a prophylactic antibiotic treatment was prescribed after discharge. Three agents: amoxicillin with clavulanic acid, TMP/SMX and ciprofloxacin were used for post-discharge antibiotic therapy. Prophylactic antibiotic therapy after discharge appeared to have no significant effect on UTI rehospitalization rate.",
+    "paper_id": "40489015"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "Further objectives included an evaluation of (i) the etiology of US and UTI, (ii) the frequency of multidrug-resistant bacterial strains, and (iii) local antibiotic practices. A local antibiotic resistance map was created, and antibiotic practices were correlated with patient- and kidney graft related outcomes.",
+    "paper_id": "40489015"
+  },
+  {
+    "variable": "baseline kidney transplant recipient",
+    "role": "selection_variable",
+    "source": "It was performed on the whole population of kidney transplant recipients who are under the care of the Transplantation Clinic of Wroclaw Medical University. To provide data on the etiology of investigated infections, all first-time cases of urosepsis in KTRs were included. As a control group, 100 cases of KTRs hospitalized for UTI were included as described in the primary study.",
+    "paper_id": "40489015"
+  },
+  {
+    "variable": "baseline diagnosis of urosepsis",
+    "role": "selection_variable",
+    "source": "To provide data on the etiology of investigated infections, all first-time cases of urosepsis in KTRs were included. As a control group, 100 cases of KTRs hospitalized for UTI were included as described in the primary study. In the total of 139 US cases, only patients with primary US episodes were included. Therefore only 101 cases of urosepsis were analyzed, which comprise the US group.",
+    "paper_id": "40489015"
+  },
+  {
+    "variable": "baseline diagnosis of urinary tract infection",
+    "role": "selection_variable",
+    "source": "As a control group, 100 cases of KTRs hospitalized for UTI were included as described in the primary study. In the total of 139 US cases, only patients with primary US episodes were included. Therefore only 101 cases of urosepsis were analyzed, which comprise the US group. Of the 715 UTI cases, 100 patients were randomly chosen as a control group (UTI - group).",
+    "paper_id": "40489015"
+  },
+  {
+    "variable": "baseline primary urosepsis episode",
+    "role": "selection_variable",
+    "source": "In the total of 139 US cases, only patients with primary US episodes were included. Therefore only 101 cases of urosepsis were analyzed, which comprise the US group.",
+    "paper_id": "40489015"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "covariate",
+    "source": "In both US and UTI groups, in approximately 60% of cases a prophylactic antibiotic treatment was prescribed after discharge. Prophylactic antibiotic therapy after discharge appeared to have no significant effect on UTI rehospitalization rate. Four key factors that were independently associated with re-hospitalization for UTI within one year were: (i) the development of urosepsis, (ii) urine outflow obstruction, (iii) UTI caused by MDR strain, and (iv) prior history of recurrent UTI.",
+    "paper_id": "40489015"
+  },
+  {
+    "variable": "diagnosis of urosepsis",
+    "role": "covariate",
+    "source": "Figure 2 presents a Kaplan-Meier curve for readmission due to UTI in both study groups during the one year follow-up. Four key factors that were independently associated with re-hospitalization for UTI within one year were: (i) the development of urosepsis, (ii) urine outflow obstruction, (iii) UTI caused by MDR strain, and (iv) prior history of recurrent UTI.",
+    "paper_id": "40489015"
+  },
+  {
+    "variable": "baseline urinary outflow obstruction",
+    "role": "covariate",
+    "source": "Figure 2 presents a Kaplan-Meier curve for readmission due to UTI in both study groups during the one year follow-up. Four key factors that were independently associated with re-hospitalization for UTI within one year were: (i) the development of urosepsis, (ii) urine outflow obstruction, (iii) UTI caused by MDR strain, and (iv) prior history of recurrent UTI. In a multivariable analysis, the only modifiable risk factor contributing to the recurrence of UTI was the presence of urine outflow obstruction (both at the lower- and upper urinary tract level).",
+    "paper_id": "40489015"
+  },
+  {
+    "variable": "baseline multidrug-resistant urinary tract infection",
+    "role": "covariate",
+    "source": "Figure 2 presents a Kaplan-Meier curve for readmission due to UTI in both study groups during the one year follow-up. Four key factors that were independently associated with re-hospitalization for UTI within one year were: (i) the development of urosepsis, (ii) urine outflow obstruction, (iii) UTI caused by MDR strain, and (iv) prior history of recurrent UTI.",
+    "paper_id": "40489015"
+  },
+  {
+    "variable": "history of recurrent urinary tract infection",
+    "role": "covariate",
+    "source": "Figure 2 presents a Kaplan-Meier curve for readmission due to UTI in both study groups during the one year follow-up. Four key factors that were independently associated with re-hospitalization for UTI within one year were: (i) the development of urosepsis, (ii) urine outflow obstruction, (iii) UTI caused by MDR strain, and (iv) prior history of recurrent UTI.",
+    "paper_id": "40489015"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "[]",
+    "paper_id": "37432136"
+  },
+  {
+    "variable": "antibiotic resistance",
+    "role": "outcome",
+    "source": "As shown in Table 2, there was among UPEC isolates an overall low rate of resistance (<5%) to fosfomycin, nitrofurantoin, pivmecillinam, amoxicillin-clavulanic acid, and third-generation cephalosporin (3GC). In contrast, resistance was common and significantly higher among RC than SC patients for amoxicillin, trimethoprim-sulfamethoxazole, and quinolones.",
+    "paper_id": "37432136"
+  },
+  {
+    "variable": "baseline diagnosis of community-acquired cystitis",
+    "role": "selection_variable",
+    "source": "Adolescent and adult women with community-acquired cystitis were prospectively included over a 17-month period (September 2015 to January 2017) by a dedicated staff in a laboratory serving outpatients that analyzes around 4,000 urine samples per year (Laboratoire d’Analyses de Biologie Médicale, Elbeuf, Normandy, France).",
+    "paper_id": "37432136"
+  },
+  {
+    "variable": "baseline urine culture result",
+    "role": "selection_variable",
+    "source": "Cases with negative urine culture or catheter-related infections were excluded.",
+    "paper_id": "37432136"
+  },
+  {
+    "variable": "baseline diagnosis of catheter-related infection",
+    "role": "selection_variable",
+    "source": "Cases with negative urine culture or catheter-related infections were excluded.",
+    "paper_id": "37432136"
+  },
+  {
+    "variable": "baseline recurrent cystitis",
+    "role": "selection_variable",
+    "source": "RC was defined as at least 2 episodes of cystitis within 6 months.",
+    "paper_id": "37432136"
+  },
+  {
+    "variable": "diagnosis of complicated cystitis",
+    "role": "covariate",
+    "source": "Patients from the SC group were younger (mean age of 54.3 versus 58.6 years for RC group, P = 0.048) and had a lower prevalence (29.5% versus 65.3%, P < 0.001) of complicated cystitis (cystitis associated with urological abnormality, chronic renal failure, or immunodeficiency according to current French guidelines) (see Table S1 in the supplemental material).",
+    "paper_id": "37432136"
+  },
+  {
+    "variable": "age",
+    "role": "covariate",
+    "source": "Patients from the SC group were younger (mean age of 54.3 versus 58.6 years for RC group, P = 0.048) and had a lower prevalence (29.5% versus 65.3%, P < 0.001) of complicated cystitis (cystitis associated with urological abnormality, chronic renal failure, or immunodeficiency according to current French guidelines) (see Table S1 in the supplemental material).",
+    "paper_id": "37432136"
+  },
+  {
+    "variable": "baseline bacterial species",
+    "role": "covariate",
+    "source": "Bacterial species identified for the 445 isolates collected from the 323 women with recurrent cystitis (RC) or sporadic cystitis (SC)a\nBacterial species\tn (%) by group:\t \tAll isolates (n = 445)\tSC isolates (n = 265)\tRC isolates (n = 180)\t \tEscherichia coli\t347 (78%)\t216 (81.5%)\t131 (72.8%)\t \t A\t47 (13.5%)\t26 (12%)\t21 (16%)\t \t B1\t34 (9.8%)\t18 (8.3%)\t16 (12.2%)\t \t B2\t182 (52.4%)\t119 (55.1%)\t63 (48.1%)\t \t C\t16 (4.6%)\t6 (2.8%)\t10 (7.6%)\t \t D\t49 (14.1%)\t40 (18.5%)\t9 (6.9%)\t \t E\t3 (0.9%)\t1 (0.5%)\t2 (1.5%)\t \t F\t16 (4.6%)\t6 (2.8%)\t10 (7.6%)\t \t \tKlebsiella pneumoniae\t19 (4.3%)\t6 (2.3%)\t13 (7.2%)\t \tProteus mirabilis\t14 (3.1%)\t6 (2.3%)\t8 (4.4%)\t \tCitrobacter koseri\t9 (2%)\t7 (2.6%)\t2 (1.1%)\t \tOther Enterobacterales species\t7 (1.6%)\t5 (1.9%)\t2 (1.1 %)\t \tNon-Enterobacterales species\t49 (11%)\t25 (9.4%)\t24 (13.3 %)",
+    "paper_id": "37432136"
+  },
+  {
+    "variable": "baseline phylogroup assignment",
+    "role": "covariate",
+    "source": "Phylogroup assignment (A, B1, B2, C, D, E, and F) was performed using the revised Clermont method with minor modifications concerning primer amounts as recommended by the GoTaq manufacturer (see Tables S3 and S4 in the supplemental material).\nUPEC phylotyping revealed that more than half of the 347 isolates belonged to group B2 (182/347, 52.4%) followed by group D (49/347, 14.1%) (Table 1). There was no significant difference between SC and RC when phylogroups were considered separately, except for group D (18.5% versus 6.9%, respectively; P = 0.004).",
+    "paper_id": "37432136"
+  },
+  {
+    "variable": "baseline antibiotic susceptibility profile",
+    "role": "covariate",
+    "source": "ASP were determined using the Vitek 2 automated system (AST-N372 card).\nAs shown in Table 4, ASP matched CH typing for 104 (71.7%) of the 145 UPEC pairs.",
+    "paper_id": "37432136"
+  },
+  {
+    "variable": "baseline fumC fimH typing result",
+    "role": "covariate",
+    "source": "CH (fumC_fimH) typing was performed as described by Weissman et al. with minor modifications.\nAs shown in Table 4, ASP matched CH typing for 104 (71.7%) of the 145 UPEC pairs.",
+    "paper_id": "37432136"
+  },
+  {
+    "variable": "prophylactic antibiotic exposure",
+    "role": "treatment",
+    "source": "To compare the effectiveness of cranberry extract with low-dose trimethoprim in the prevention of recurrent urinary tract infections (UTIs) in older women.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "antimicrobial resistance",
+    "role": "outcome",
+    "source": "Trimethoprim had a very limited advantage over cranberry extract in the prevention of recurrent UTIs in older women and had more adverse effects. Our findings will allow older women with recurrent UTIs to weigh up with their clinicians the inherent attractions of a cheap, natural product like cranberry extract whose use does not carry the risk of antimicrobial resistance or super-infection with Clostridium difficile or fungi.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline age",
+    "role": "selection_variable",
+    "source": "Inclusions: community dwelling women aged ≥45 years with at least two antibiotic-treated UTIs or episodes of cystitis in the previous 12 months confirmed by their general practitioner (GP) but not necessarily confirmed by microbiological culture.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline antibiotic-treated UTI count",
+    "role": "selection_variable",
+    "source": "Inclusions: community dwelling women aged ≥45 years with at least two antibiotic-treated UTIs or episodes of cystitis in the previous 12 months confirmed by their general practitioner (GP) but not necessarily confirmed by microbiological culture.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline cystitis episode count",
+    "role": "selection_variable",
+    "source": "Inclusions: community dwelling women aged ≥45 years with at least two antibiotic-treated UTIs or episodes of cystitis in the previous 12 months confirmed by their general practitioner (GP) but not necessarily confirmed by microbiological culture.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "previous urological surgery",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline urinary stone",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline urinary tract anatomical abnormality",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline urinary catheter",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline diagnosis of diabetes mellitus",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline immunocompromised state",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline diagnosis of pyelonephritis",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline renal impairment",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline blood dyscrasia",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline symptomatic UTI",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline cognitive impairment",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline institutional care residence",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline long-term antibiotic exposure",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline warfarin exposure",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline cranberry exposure",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline childbearing potential",
+    "role": "selection_variable",
+    "source": "Exclusions: previous urological surgery, stones or anatomical abnormalities of the urinary tract; urinary catheter; diabetes mellitus; immunocompromised; pyelonephritis; severe renal impairment; blood dyscrasias; symptomatic UTI at baseline; cognitive impairment precluding informed consent; resident in institutional care; on long-term antibiotic therapy; on warfarin therapy; regular cranberry consumers; child bearing potential; unwilling to participate.",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline age",
+    "role": "covariate",
+    "source": "There were no significant differences between the groups at baseline (Table 1).\nVariables Cranberry (n = 69) Trimethoprim (n = 68)  Age (years)  mean (SD) 62.6 (10.8) 63.3 (10.1)  range 45–93 46–88",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline living circumstance",
+    "role": "covariate",
+    "source": "There were no significant differences between the groups at baseline (Table 1).\nVariables Cranberry (n = 69) Trimethoprim (n = 68)  Living circumstances  living alone 12 18  sheltered housing 1 7",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline medication count",
+    "role": "covariate",
+    "source": "There were no significant differences between the groups at baseline (Table 1).\nVariables Cranberry (n = 69) Trimethoprim (n = 68)  Number of medications  median (range) 3 (0–13) 4 (0–11)",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline UTI history duration",
+    "role": "covariate",
+    "source": "There were no significant differences between the groups at baseline (Table 1).\nVariables Cranberry (n = 69) Trimethoprim (n = 68)  Length of history of UTIs (years)  median (range) 11 (1–50) 18 (1–53)",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline self-reported UTI count",
+    "role": "covariate",
+    "source": "There were no significant differences between the groups at baseline (Table 1).\nVariables Cranberry (n = 69) Trimethoprim (n = 68)  Number of self-reported UTIs in past 12 months  median (range) 3 (2–15) 3 (2–8)",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline antibiotic-treated UTI count",
+    "role": "covariate",
+    "source": "There were no significant differences between the groups at baseline (Table 1).\nVariables Cranberry (n = 69) Trimethoprim (n = 68)  Number of antibiotic-treated UTIs in past 12 monthsa  median (range) 3 (2–15) 2 (2–8)",
+    "paper_id": "19042940"
+  },
+  {
+    "variable": "baseline bacteriuria",
+    "role": "covariate",
+    "source": "There were no significant differences between the groups at baseline (Table 1).\nVariables Cranberry (n = 69) Trimethoprim (n = 68)  Bacteriuria at baseline 5/69 (7.2%) 7/68 (10.3%)  E. coli 2 6  K. pneumoniae 1 0  Streptococcus B 1 1  E. faecalis 1 0",
+    "paper_id": "19042940"
+  }
+]

@@ -1,0 +1,828 @@
+[
+  {
+    "from": "fluid administration",
+    "to": "tissue perfusion measurement",
+    "score": 1.0,
+    "reason": "Intravenous fluids can raise preload and cardiac output, improving measured tissue perfusion when hypovolemia is present.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of cardiovascular disease",
+    "to": "prior percutaneous coronary intervention",
+    "score": 1.0,
+    "reason": "cardiovascular disease precedes revascularization history",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of cardiovascular disease",
+    "to": "beta-blocker exposure",
+    "score": 1.0,
+    "reason": "cardiovascular disease indicates beta-blocker use",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of cardiovascular disease",
+    "to": "baseline warfarin exposure",
+    "score": 1.0,
+    "reason": "some cardiovascular conditions require warfarin",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline warfarin exposure",
+    "to": "coagulation measurement",
+    "score": 1.0,
+    "reason": "warfarin alters clotting function",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline systolic blood pressure",
+    "to": "tissue perfusion measurement",
+    "score": 1.0,
+    "reason": "Low pressure reduces organ perfusion pressure.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline smoking",
+    "to": "diagnosis of cardiovascular disease",
+    "score": 1.0,
+    "reason": "smoking causes atherosclerotic cardiovascular disease",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline malnutrition",
+    "to": "diagnosis of anemia",
+    "score": 1.0,
+    "reason": "nutrient deficiency impairs erythropoiesis",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline nursing home residence",
+    "to": "baseline malnutrition",
+    "score": 1.0,
+    "reason": "Institutional residence can reflect frailty and reduced oral intake, contributing to malnutrition.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline leukocyte count",
+    "to": "illness severity score",
+    "score": 1.0,
+    "reason": "leukocyte abnormalities enter severity assessment",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline smoking",
+    "to": "baseline leukocyte count",
+    "score": 1.0,
+    "reason": "tobacco exposure induces chronic inflammation",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline left ventricular function",
+    "to": "tissue perfusion measurement",
+    "score": 1.0,
+    "reason": "reduced ventricular function lowers cardiac output and systemic oxygen delivery",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of cardiovascular disease",
+    "to": "baseline left ventricular function",
+    "score": 1.0,
+    "reason": "ischemic disease impairs ventricular function",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline number of coronary vessel obstruction",
+    "to": "baseline left ventricular function",
+    "score": 1.0,
+    "reason": "Extensive coronary obstruction can cause chronic ischemic myocardial damage and reduced ventricular contractility.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline heparin exposure",
+    "to": "coagulation measurement",
+    "score": 1.0,
+    "reason": "heparin potentiates antithrombin and prolongs clotting times",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline hemoglobin concentration",
+    "to": "tissue perfusion measurement",
+    "score": 1.0,
+    "reason": "lower hemoglobin reduces arterial oxygen content",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline coronary artery bypass grafting",
+    "to": "baseline surgical procedure",
+    "score": 1.0,
+    "reason": "CABG is itself a specific procedure",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline number of coronary vessel obstruction",
+    "to": "baseline coronary artery bypass grafting",
+    "score": 1.0,
+    "reason": "multivessel disease indicates CABG",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline comorbid condition",
+    "to": "baseline renal function",
+    "score": 1.0,
+    "reason": "chronic diseases such as diabetes or hypertension can damage kidneys",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of cardiovascular disease",
+    "to": "baseline clopidogrel exposure",
+    "score": 1.0,
+    "reason": "cardiovascular disease indicates clopidogrel use",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline clopidogrel exposure",
+    "to": "coagulation measurement",
+    "score": 1.0,
+    "reason": "clopidogrel blocks P2Y12-mediated platelet activation",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of cardiovascular disease",
+    "to": "baseline cardiac drug exposure",
+    "score": 1.0,
+    "reason": "cardiovascular disease indicates cardiac medication use",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "diagnosis of cardiovascular disease",
+    "to": "baseline aspirin exposure",
+    "score": 1.0,
+    "reason": "cardiovascular disease indicates aspirin use",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline aspirin exposure",
+    "to": "coagulation measurement",
+    "score": 1.0,
+    "reason": "Aspirin inhibits platelet cyclooxygenase, impairing platelet aggregation and altering hemostatic testing or bleeding tendency assessment.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline ICU admission diagnosis",
+    "to": "illness severity score",
+    "score": 1.0,
+    "reason": "Admission syndrome determines acute physiologic derangement.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of cardiovascular disease",
+    "to": "angiogram within past year",
+    "score": 1.0,
+    "reason": "Cardiovascular disease prompts coronary or vascular angiographic evaluation.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "tissue perfusion measurement",
+    "to": "ICU mortality",
+    "score": 1.0,
+    "reason": "Persistent oxygen debt and hypoperfusion can progress to fatal organ failure.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "ICU mortality",
+    "score": 1.0,
+    "reason": "sex may independently affect cardiovascular and immune responses",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "organ dysfunction score",
+    "to": "ICU mortality",
+    "score": 1.0,
+    "reason": "organ failure directly leads to death",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "illness severity score",
+    "to": "ICU mortality",
+    "score": 1.0,
+    "reason": "severity score summarizes acute physiologic threat to survival",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "ICU mortality",
+    "score": 1.0,
+    "reason": "baseline demographic cause of outcome by convention",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline renal function",
+    "to": "ICU mortality",
+    "score": 1.0,
+    "reason": "renal dysfunction causes metabolic and fluid complications",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline nursing home residence",
+    "to": "ICU mortality",
+    "score": 1.0,
+    "reason": "Nursing home residence reflects frailty and dependence that directly reduce recovery capacity during critical illness.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline malnutrition",
+    "to": "ICU mortality",
+    "score": 1.0,
+    "reason": "Malnutrition reduces immune and physiologic reserve.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline left ventricular function",
+    "to": "ICU mortality",
+    "score": 1.0,
+    "reason": "ventricular dysfunction can cause low-output failure",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline ICU admission diagnosis",
+    "to": "ICU mortality",
+    "score": 1.0,
+    "reason": "Admission syndrome carries specific lethal mechanisms.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "age",
+    "to": "ICU mortality",
+    "score": 1.0,
+    "reason": "reduced physiologic reserve directly worsens survival",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "liberal red blood cell transfusion strategy exposure",
+    "to": "tissue perfusion measurement",
+    "score": 0.8,
+    "reason": "Transfusion changes oxygen-carrying capacity and perfusion markers.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "sex",
+    "to": "liberal red blood cell transfusion strategy exposure",
+    "score": 0.8,
+    "reason": "sex affects interpretation of red-cell indices and transfusion thresholds",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "illness severity score",
+    "to": "liberal red blood cell transfusion strategy exposure",
+    "score": 0.8,
+    "reason": "higher overall severity can lead clinicians to use higher hemoglobin targets",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "coagulation measurement",
+    "to": "liberal red blood cell transfusion strategy exposure",
+    "score": 0.8,
+    "reason": "Coagulopathy signals bleeding risk and prompts more liberal transfusion.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "beta-blocker exposure",
+    "to": "baseline systolic blood pressure",
+    "score": 0.8,
+    "reason": "Beta-blockade lowers heart rate and contractility.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline renal function",
+    "to": "organ dysfunction score",
+    "score": 0.8,
+    "reason": "renal impairment is itself an organ dysfunction domain",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline surgery type",
+    "to": "baseline operation duration",
+    "score": 0.8,
+    "reason": "operation category determines technical complexity and duration",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of cardiovascular disease",
+    "to": "baseline number of coronary vessel obstruction",
+    "score": 0.8,
+    "reason": "Atherosclerotic cardiovascular disease causes progressive coronary luminal narrowing, increasing the number of obstructed vessels.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline mechanical ventilation",
+    "to": "organ dysfunction score",
+    "score": 0.8,
+    "reason": "mechanical ventilation indicates respiratory dysfunction within organ failure scoring",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline mechanical ventilation",
+    "to": "illness severity score",
+    "score": 0.8,
+    "reason": "ventilation need contributes to severity scoring",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline hemoglobin concentration",
+    "to": "liberal red blood cell transfusion strategy exposure",
+    "score": 0.8,
+    "reason": "Measured hemoglobin is a direct trigger for transfusion-threshold decisions; lower values make liberal-strategy transfusion more likely within the first 24 hours.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline hematocrit",
+    "to": "tissue perfusion measurement",
+    "score": 0.8,
+    "reason": "lower hematocrit lowers oxygen-carrying capacity",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline diagnosis",
+    "to": "baseline diagnostic category",
+    "score": 0.8,
+    "reason": "specific diagnosis determines broader category",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline coronary artery bypass grafting",
+    "to": "baseline surgery type",
+    "score": 0.8,
+    "reason": "CABG determines the surgery category",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline nursing home residence",
+    "to": "baseline comorbid condition",
+    "score": 0.8,
+    "reason": "residence status often follows accumulated chronic disease burden",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "prior percutaneous coronary intervention",
+    "to": "baseline clopidogrel exposure",
+    "score": 0.8,
+    "reason": "PCI necessitates P2Y12 therapy",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline cardiopulmonary bypass duration",
+    "to": "organ dysfunction score",
+    "score": 0.8,
+    "reason": "prolonged bypass increases ischemia-reperfusion injury",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline surgery type",
+    "to": "baseline cardiopulmonary bypass duration",
+    "score": 0.8,
+    "reason": "Operation category determines whether and how long cardiopulmonary bypass is needed.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline cardiac drug exposure",
+    "to": "baseline systolic blood pressure",
+    "score": 0.8,
+    "reason": "many cardiac drugs lower arterial pressure",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "prior percutaneous coronary intervention",
+    "to": "baseline aspirin exposure",
+    "score": 0.8,
+    "reason": "PCI routinely leads to aspirin therapy.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline aortic cross-clamp duration",
+    "to": "organ dysfunction score",
+    "score": 0.8,
+    "reason": "Longer cross-clamp time increases ischemia-reperfusion injury to heart and other organs, worsening organ dysfunction.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline surgery type",
+    "to": "baseline aortic cross-clamp duration",
+    "score": 0.8,
+    "reason": "surgery category determines clamp use and duration",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline ICU admission diagnosis",
+    "to": "organ dysfunction score",
+    "score": 0.8,
+    "reason": "Admission syndrome determines which organs are failing.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline diagnosis",
+    "to": "baseline ICU admission diagnosis",
+    "score": 0.8,
+    "reason": "underlying diagnosis often determines ICU admission reason",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of stable angina",
+    "to": "angiogram within past year",
+    "score": 0.8,
+    "reason": "angina prompts coronary evaluation",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "age",
+    "to": "liberal red blood cell transfusion strategy exposure",
+    "score": 0.8,
+    "reason": "Older patients are more likely to be managed with higher transfusion thresholds because clinicians anticipate lower tolerance of anemia and myocardial oxygen supply-demand imbalance.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "liberal red blood cell transfusion strategy exposure",
+    "to": "ICU mortality",
+    "score": 0.8,
+    "reason": "treatment anchor direct effect of interest",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of cardiovascular disease",
+    "to": "ICU mortality",
+    "score": 0.8,
+    "reason": "cardiovascular disease can cause fatal ischemic complications",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of anemia",
+    "to": "ICU mortality",
+    "score": 0.8,
+    "reason": "anemia can impair oxygen delivery and survival",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "coagulation measurement",
+    "to": "ICU mortality",
+    "score": 0.8,
+    "reason": "coagulopathy can cause fatal bleeding or thrombosis",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline smoking",
+    "to": "ICU mortality",
+    "score": 0.8,
+    "reason": "smoking-related cardiopulmonary injury reduces reserve",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline operative urgency",
+    "to": "ICU mortality",
+    "score": 0.8,
+    "reason": "urgent status worsens peri-ICU prognosis",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline mechanical ventilation",
+    "to": "ICU mortality",
+    "score": 0.8,
+    "reason": "ventilatory failure and its complications worsen survival",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline leukocyte count",
+    "to": "ICU mortality",
+    "score": 0.8,
+    "reason": "severe inflammatory activation can drive shock and organ failure",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline comorbid condition",
+    "to": "ICU mortality",
+    "score": 0.8,
+    "reason": "comorbidity reduces resilience to critical illness",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "organ dysfunction score",
+    "to": "liberal red blood cell transfusion strategy exposure",
+    "score": 0.6,
+    "reason": "organ failure lowers tolerance of anemia",
+    "votes": "A→B:1, B→A:3, None:1"
+  },
+  {
+    "from": "fluid administration",
+    "to": "organ dysfunction score",
+    "score": 0.6,
+    "reason": "Fluids can improve perfusion or worsen edema-related dysfunction.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "ethnicity",
+    "to": "liberal red blood cell transfusion strategy exposure",
+    "score": 0.6,
+    "reason": "Included as a conventional baseline demographic confounder for treatment assignment.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of stable angina",
+    "to": "beta-blocker exposure",
+    "score": 0.6,
+    "reason": "stable angina commonly leads to beta-blocker therapy",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline systolic blood pressure",
+    "to": "organ dysfunction score",
+    "score": 0.6,
+    "reason": "Sustained hypotension impairs organ function.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline systolic blood pressure",
+    "to": "illness severity score",
+    "score": 0.6,
+    "reason": "Hypotension is captured in severity scoring.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline renal function",
+    "to": "liberal red blood cell transfusion strategy exposure",
+    "score": 0.6,
+    "reason": "kidney dysfunction reduces erythropoietin production and anemia tolerance",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline renal function",
+    "to": "diagnosis of anemia",
+    "score": 0.6,
+    "reason": "Reduced kidney function lowers erythropoietin production, causing anemia.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline operative urgency",
+    "to": "liberal red blood cell transfusion strategy exposure",
+    "score": 0.6,
+    "reason": "urgent cases lower tolerance for anemia",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline operation duration",
+    "to": "organ dysfunction score",
+    "score": 0.6,
+    "reason": "Prolonged surgery increases ischemia-reperfusion and inflammatory stress, worsening postoperative organ dysfunction.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline surgical procedure",
+    "to": "baseline operation duration",
+    "score": 0.6,
+    "reason": "the specific procedure determines operative steps and total time",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline operative urgency",
+    "to": "baseline operation duration",
+    "score": 0.6,
+    "reason": "Emergency or salvage operations often proceed under more complex unstable conditions that prolong operative time.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline number of coronary vessel obstruction",
+    "to": "prior percutaneous coronary intervention",
+    "score": 0.6,
+    "reason": "Obstructive coronary lesions can lead to prior catheter-based revascularization.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline number of coronary vessel obstruction",
+    "to": "diagnosis of stable angina",
+    "score": 0.6,
+    "reason": "obstructive burden can cause exertional ischemia",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline left ventricular function",
+    "to": "liberal red blood cell transfusion strategy exposure",
+    "score": 0.6,
+    "reason": "poor cardiac function lowers tolerance of anemia",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline smoking",
+    "to": "baseline left ventricular function",
+    "score": 0.6,
+    "reason": "smoking contributes to ischemic myocardial damage and remodeling",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "sex",
+    "to": "baseline hemoglobin concentration",
+    "score": 0.6,
+    "reason": "biologic sex affects normal hemoglobin set points",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline hemoglobin concentration",
+    "score": 0.6,
+    "reason": "ethnicity can influence baseline hemoglobin distributions through inherited hematologic traits and chronic disease burden",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of anemia",
+    "to": "baseline hemoglobin concentration",
+    "score": 0.6,
+    "reason": "anemia directly lowers hemoglobin",
+    "votes": "A→B:1, B→A:3, None:1"
+  },
+  {
+    "from": "baseline malnutrition",
+    "to": "baseline hemoglobin concentration",
+    "score": 0.6,
+    "reason": "reduced red-cell production lowers hemoglobin",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline hematocrit",
+    "to": "liberal red blood cell transfusion strategy exposure",
+    "score": 0.6,
+    "reason": "Direct laboratory trigger used in transfusion decisions.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline coronary artery bypass grafting",
+    "to": "baseline operation duration",
+    "score": 0.6,
+    "reason": "CABG contributes to operative duration",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline comorbid condition",
+    "to": "diagnosis of anemia",
+    "score": 0.6,
+    "reason": "chronic inflammation and kidney disease suppress erythropoiesis",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline comorbid condition",
+    "to": "baseline malnutrition",
+    "score": 0.6,
+    "reason": "chronic disease can reduce intake absorption or increase catabolism",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline comorbid condition",
+    "to": "baseline left ventricular function",
+    "score": 0.6,
+    "reason": "comorbidity can impair cardiac function",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline cardiopulmonary bypass duration",
+    "to": "tissue perfusion measurement",
+    "score": 0.6,
+    "reason": "extended bypass can impair microcirculatory flow and oxygen delivery",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline cardiopulmonary bypass duration",
+    "to": "coagulation measurement",
+    "score": 0.6,
+    "reason": "prolonged bypass activates and consumes coagulation factors and platelets",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline cardiopulmonary bypass duration",
+    "to": "baseline hematocrit",
+    "score": 0.6,
+    "reason": "Longer bypass causes hemodilution and blood loss.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline coronary artery bypass grafting",
+    "to": "baseline cardiopulmonary bypass duration",
+    "score": 0.6,
+    "reason": "CABG generates bypass exposure",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of stable angina",
+    "to": "baseline aspirin exposure",
+    "score": 0.6,
+    "reason": "stable angina indicates aspirin therapy",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline aortic cross-clamp duration",
+    "to": "tissue perfusion measurement",
+    "score": 0.6,
+    "reason": "Myocardial ischemia can reduce cardiac output and perfusion.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline aortic cross-clamp duration",
+    "to": "baseline left ventricular function",
+    "score": 0.6,
+    "reason": "Longer ischemic clamp time can impair myocardial performance.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline coronary artery bypass grafting",
+    "to": "baseline aortic cross-clamp duration",
+    "score": 0.6,
+    "reason": "CABG determines whether and how long the aorta is clamped",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline anesthetic drug exposure",
+    "to": "baseline systolic blood pressure",
+    "score": 0.6,
+    "reason": "Anesthetic agents can lower blood pressure via vasodilation and myocardial depression.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline ICU admission diagnosis",
+    "to": "liberal red blood cell transfusion strategy exposure",
+    "score": 0.6,
+    "reason": "diagnoses involving ischemia bleeding or shock can lead clinicians to target higher hemoglobin levels",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of cardiovascular disease",
+    "to": "baseline ICU admission diagnosis",
+    "score": 0.6,
+    "reason": "Underlying cardiovascular disease can precipitate the acute cardiovascular condition leading to ICU admission.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "angiogram within past year",
+    "to": "prior percutaneous coronary intervention",
+    "score": 0.6,
+    "reason": "angiography enables PCI",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "fluid administration",
+    "to": "ICU mortality",
+    "score": 0.6,
+    "reason": "fluid therapy can directly help or harm survival",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline systolic blood pressure",
+    "to": "ICU mortality",
+    "score": 0.6,
+    "reason": "hypotension reflects shock causing death risk",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline surgery type",
+    "to": "ICU mortality",
+    "score": 0.6,
+    "reason": "surgery type carries direct operative risk beyond duration variables",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline operation duration",
+    "to": "ICU mortality",
+    "score": 0.6,
+    "reason": "prolonged surgery increases inflammatory and bleeding burden",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline number of coronary vessel obstruction",
+    "to": "ICU mortality",
+    "score": 0.6,
+    "reason": "extensive obstruction limits myocardial perfusion reserve",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline diagnostic category",
+    "to": "ICU mortality",
+    "score": 0.6,
+    "reason": "diagnostic grouping carries direct prognostic information",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline cardiopulmonary bypass duration",
+    "to": "ICU mortality",
+    "score": 0.6,
+    "reason": "prolonged bypass intensifies inflammatory and ischemia-reperfusion injury",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline aortic cross-clamp duration",
+    "to": "ICU mortality",
+    "score": 0.6,
+    "reason": "myocardial injury and low-output failure worsen survival",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "ICU mortality",
+    "score": 0.6,
+    "reason": "extreme BMI worsens respiratory and metabolic resilience",
+    "votes": "A→B:0, B→A:3, None:2"
+  }
+]

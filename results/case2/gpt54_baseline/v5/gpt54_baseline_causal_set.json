@@ -1,0 +1,146 @@
+[
+  {
+    "variable": "Youth age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Age of the person whose cognitive performance is assessed, at the time of outcome measurement",
+    "children": []
+  },
+  {
+    "variable": "Country",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Country of residence of the youth at the time of CFPS sampling",
+    "children": []
+  },
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Sex of the youth, measured before breastfeeding duration is determined",
+    "children": []
+  },
+  {
+    "variable": "Birth year",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Calendar year in which the youth was born, measured before breastfeeding duration is determined",
+    "children": []
+  },
+  {
+    "variable": "Birth order",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Order of the child among the mother's live births, measured at birth",
+    "children": []
+  },
+  {
+    "variable": "Multiple birth status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the youth was part of a multiple birth pregnancy, measured at birth",
+    "children": []
+  },
+  {
+    "variable": "Gestational age at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Duration of pregnancy for the youth, measured at birth",
+    "children": []
+  },
+  {
+    "variable": "Birthweight",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Weight of the youth at birth",
+    "children": []
+  },
+  {
+    "variable": "Maternal age at delivery",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's age when the youth was born",
+    "children": []
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's educational attainment before the youth's birth",
+    "children": []
+  },
+  {
+    "variable": "Paternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Father's educational attainment before the youth's birth",
+    "children": []
+  },
+  {
+    "variable": "Household socioeconomic status at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Material and social resources of the youth's household at the time of birth, before breastfeeding duration is determined",
+    "children": []
+  },
+  {
+    "variable": "Urban or rural residence at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the youth's household resided in an urban or rural area at the time of birth",
+    "children": []
+  },
+  {
+    "variable": "Maternal smoking during pregnancy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's tobacco use while pregnant with the youth",
+    "children": []
+  },
+  {
+    "variable": "Maternal alcohol use during pregnancy",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's alcohol use while pregnant with the youth",
+    "children": []
+  },
+  {
+    "variable": "Maternal cognitive ability",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's underlying cognitive ability prior to the youth's birth",
+    "children": []
+  },
+  {
+    "variable": "Paternal cognitive ability",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Father's underlying cognitive ability prior to the youth's birth",
+    "children": []
+  },
+  {
+    "variable": "Maternal mental health around childbirth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's mental health status during pregnancy or the early postpartum period, before breastfeeding duration is completed",
+    "children": []
+  }
+]

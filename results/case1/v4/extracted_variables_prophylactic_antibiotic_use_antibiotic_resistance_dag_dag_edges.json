@@ -1,0 +1,520 @@
+[
+  {
+    "from": "sex",
+    "to": "prophylactic antibiotic exposure",
+    "score": 1.0,
+    "reason": "Sex affects UTI management pathways and prophylaxis prescribing decisions.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "kidney dysfunction",
+    "to": "prophylactic antibiotic exposure",
+    "score": 1.0,
+    "reason": "Renal disease changes recurrence risk and antibiotic choice, affecting prophylaxis prescribing.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "prophylactic antibiotic exposure",
+    "score": 1.0,
+    "reason": "Ethnicity is included as a default demographic confounder because healthcare inequities and cultural barriers can affect access and prescribing.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of urinary tract abnormality",
+    "to": "diagnosis of voiding dysfunction",
+    "score": 1.0,
+    "reason": "Structural or functional urinary tract abnormalities can impair bladder emptying.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of diabetes mellitus",
+    "to": "prophylactic antibiotic exposure",
+    "score": 1.0,
+    "reason": "Recurrent or complicated infections in diabetes make clinicians more likely to prescribe prophylaxis.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of diabetes mellitus",
+    "to": "kidney dysfunction",
+    "score": 1.0,
+    "reason": "Diabetes can cause chronic renal impairment through diabetic nephropathy.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of complicated UTI",
+    "to": "prophylactic antibiotic exposure",
+    "score": 1.0,
+    "reason": "Complicated infection history increases perceived recurrence severity and leads clinicians to use prophylaxis.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "diagnosis of voiding dysfunction",
+    "to": "baseline urinary catheter",
+    "score": 1.0,
+    "reason": "Impaired bladder emptying can lead to catheterization for drainage.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline social deprivation",
+    "to": "prophylactic antibiotic exposure",
+    "score": 1.0,
+    "reason": "Deprivation affects healthcare access, prescribing patterns, and ability to use non-antibiotic prevention, altering prophylactic antibiotic use.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social deprivation",
+    "to": "baseline smoking",
+    "score": 1.0,
+    "reason": "Social deprivation increases tobacco uptake and persistence through stress and environmental exposure.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline immunosuppression",
+    "to": "prophylactic antibiotic exposure",
+    "score": 1.0,
+    "reason": "Reduced immune defense increases concern about recurrent infection, prompting prophylaxis.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline estrogen exposure",
+    "to": "prophylactic antibiotic exposure",
+    "score": 1.0,
+    "reason": "Women already using estrogen for prevention may be less likely to be escalated to antibiotic prophylaxis.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline menopausal status",
+    "to": "baseline estrogen exposure",
+    "score": 1.0,
+    "reason": "Postmenopausal status prompts vaginal or systemic estrogen prescribing.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline antibiotic exposure",
+    "to": "prophylactic antibiotic exposure",
+    "score": 1.0,
+    "reason": "Prior antibiotic use signals ongoing infection burden and prior response, influencing prophylaxis decisions.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social deprivation",
+    "to": "baseline alcohol use",
+    "score": 1.0,
+    "reason": "Deprivation shapes alcohol use through stress and environment.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline age leaving full-time education",
+    "to": "prophylactic antibiotic exposure",
+    "score": 1.0,
+    "reason": "Educational attainment affects health literacy, healthcare navigation, and consultation patterns that influence receipt of prophylaxis.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline age",
+    "to": "baseline menopausal status",
+    "score": 1.0,
+    "reason": "Increasing age causes ovarian follicle depletion and transition to menopause.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline UTI frequency",
+    "to": "prophylactic antibiotic exposure",
+    "score": 1.0,
+    "reason": "Frequent prior recurrences are a direct clinical indication for starting prophylaxis.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "diagnosis of diabetes mellitus",
+    "score": 1.0,
+    "reason": "Excess adiposity causes insulin resistance and increases diabetes risk.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "antibiotic resistance",
+    "score": 1.0,
+    "reason": "Sex-related urinary tract anatomy and care patterns alter exposure to resistant urinary pathogens.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "prophylactic antibiotic exposure",
+    "to": "antibiotic resistance",
+    "score": 1.0,
+    "reason": "Ongoing prophylactic antibiotic pressure directly selects resistant urinary bacteria.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "antibiotic resistance",
+    "score": 1.0,
+    "reason": "Ethnicity can affect exposure to healthcare, antibiotics, and resistant organisms through social and care-access mechanisms.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline social deprivation",
+    "to": "antibiotic resistance",
+    "score": 1.0,
+    "reason": "Deprivation affects cumulative antibiotic exposure, healthcare contact, and transmission risk of resistant organisms.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline antibiotic resistance",
+    "to": "antibiotic resistance",
+    "score": 1.0,
+    "reason": "Pre-existing resistant urinary flora persist or recur, directly increasing later resistant isolates.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline age leaving full-time education",
+    "to": "antibiotic resistance",
+    "score": 1.0,
+    "reason": "Educational attainment shapes antibiotic use behaviors and health literacy that influence resistance selection and persistence.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "frailty",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.8,
+    "reason": "Frail patients are more vulnerable to consequences of recurrent infection, influencing clinicians toward prevention.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of voiding dysfunction",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.8,
+    "reason": "Poor bladder emptying increases recurrence risk and prompts prophylactic treatment.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of urinary tract abnormality",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.8,
+    "reason": "Structural abnormalities increase recurrence severity and complexity, prompting clinicians to use prophylaxis.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "diagnosis of bacteriuria",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.8,
+    "reason": "Documented bacteriuria can prompt preventive antibiotic prescribing in patients with recurrent UTI.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline urinary catheter",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.8,
+    "reason": "Catheter-associated recurrent infection risk can prompt prophylactic antibiotic use.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline urinary catheter",
+    "to": "diagnosis of complicated UTI",
+    "score": 0.8,
+    "reason": "Catheter-associated infection is classified as complicated UTI.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline urinary catheter",
+    "to": "diagnosis of bacteriuria",
+    "score": 0.8,
+    "reason": "Catheters promote bacteriuria through biofilm formation and bypass of host defenses.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline social deprivation",
+    "to": "frailty",
+    "score": 0.8,
+    "reason": "Deprivation reduces nutrition, support, and healthcare access, accelerating physiologic vulnerability.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "sex",
+    "to": "baseline menopausal status",
+    "score": 0.8,
+    "reason": "Menopause is a female reproductive state determined by biological sex.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline menopausal status",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.8,
+    "reason": "Menopausal state changes rUTI mechanism and choice of prevention, influencing antibiotic prophylaxis use.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline pyelonephritis in the previous year",
+    "to": "baseline antibiotic exposure",
+    "score": 0.8,
+    "reason": "Pyelonephritis usually requires antibiotic treatment.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline age",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.8,
+    "reason": "Age changes clinician risk assessment and tolerance for recurrent UTI, affecting prophylaxis prescribing.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline age",
+    "to": "kidney dysfunction",
+    "score": 0.8,
+    "reason": "Aging causes nephron loss and vascular sclerosis, which reduce renal function.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline age",
+    "to": "diagnosis of voiding dysfunction",
+    "score": 0.8,
+    "reason": "Age-related detrusor underactivity and pelvic floor dysfunction impair bladder emptying.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline age",
+    "to": "baseline weight",
+    "score": 0.8,
+    "reason": "Aging changes body composition and often lowers body weight in older adults.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline UTI prevention strategy",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.8,
+    "reason": "An existing prevention plan can include or transition to daily antibiotic prophylaxis.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline weight",
+    "to": "baseline BMI",
+    "score": 0.8,
+    "reason": "BMI rises with higher body weight for a given height.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "frailty",
+    "to": "antibiotic resistance",
+    "score": 0.8,
+    "reason": "Frailty is associated with frequent healthcare contact and cumulative antibiotic exposure, increasing resistant organism carriage.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline antibiotic exposure",
+    "to": "antibiotic resistance",
+    "score": 0.8,
+    "reason": "Prior antibiotics select for resistant urinary and gut bacterial strains.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline age",
+    "to": "antibiotic resistance",
+    "score": 0.8,
+    "reason": "Older age is associated with greater cumulative healthcare and antibiotic exposure, favoring resistant colonization.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "diagnosis of recurrent UTI",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.6,
+    "reason": "Recurrent UTI is the clinical indication for prophylactic antibiotics.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "kidney dysfunction",
+    "to": "diagnosis of complicated UTI",
+    "score": 0.6,
+    "reason": "Renal impairment is a host factor that makes UTI clinically complicated.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline urine culture result",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.6,
+    "reason": "Documented bacteriuria or culture-confirmed infection supports clinician decision to start prophylaxis.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "diagnosis of bacteriuria",
+    "to": "baseline urine culture result",
+    "score": 0.6,
+    "reason": "Bacteria present in urine cause culture positivity.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "frailty",
+    "to": "baseline urinary catheter",
+    "score": 0.6,
+    "reason": "Frailty can necessitate catheterization because of immobility or dependence.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline social deprivation",
+    "score": 0.6,
+    "reason": "Structural racism and social stratification can place ethnic groups at different levels of deprivation.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline sexual activity",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.6,
+    "reason": "Sexually triggered recurrences can lead clinicians to prescribe prophylaxis, including post-coital or continuous antibiotics.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline recurrent UTI duration",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.6,
+    "reason": "Longer-standing recurrent UTI indicates persistent burden that prompts prophylaxis.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline pyelonephritis in the previous year",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.6,
+    "reason": "Prior severe upper UTI increases motivation to prevent recurrence with prophylactic antibiotics.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "kidney dysfunction",
+    "to": "baseline pyelonephritis in the previous year",
+    "score": 0.6,
+    "reason": "Renal disease increases susceptibility to upper tract infection.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of urinary tract abnormality",
+    "to": "baseline pyelonephritis in the previous year",
+    "score": 0.6,
+    "reason": "Obstruction or reflux from urinary tract abnormalities promotes ascending infection to the kidney.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline immunosuppressive medication exposure",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.6,
+    "reason": "Patients receiving immunosuppressive drugs are perceived as higher risk for infection and may be given prophylaxis.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline antibiotic resistance",
+    "to": "prophylactic antibiotic exposure",
+    "score": 0.6,
+    "reason": "Known baseline resistance influences whether prophylaxis is prescribed and which agent is chosen.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline recurrent UTI duration",
+    "to": "baseline antibiotic exposure",
+    "score": 0.6,
+    "reason": "Longer duration of recurrent disease leads to more cumulative prior antibiotic courses.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline age leaving full-time education",
+    "to": "baseline social deprivation",
+    "score": 0.6,
+    "reason": "Leaving education earlier tends to reduce educational attainment and later socioeconomic opportunities, increasing deprivation.",
+    "votes": "A→B:3, B→A:2, None:0"
+  },
+  {
+    "from": "baseline age leaving full-time education",
+    "to": "baseline smoking",
+    "score": 0.6,
+    "reason": "Lower educational attainment reduces health literacy and increases smoking uptake.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline age leaving full-time education",
+    "to": "baseline alcohol use",
+    "score": 0.6,
+    "reason": "Educational attainment influences drinking patterns through social and behavioral pathways.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline sexual activity",
+    "to": "baseline UTI frequency",
+    "score": 0.6,
+    "reason": "Intercourse promotes periurethral bacterial transfer and triggers recurrent cystitis episodes.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline menopausal status",
+    "to": "baseline UTI frequency",
+    "score": 0.6,
+    "reason": "Postmenopausal estrogen deficiency reduces mucosal defenses and lactobacilli, increasing recurrence.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline BMI",
+    "to": "frailty",
+    "score": 0.6,
+    "reason": "Low muscle mass or sarcopenic obesity can reduce strength and physiologic reserve, contributing to frailty.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline social deprivation",
+    "to": "baseline BMI",
+    "score": 0.6,
+    "reason": "Deprivation affects diet quality and physical activity opportunities, changing adiposity.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline age",
+    "to": "baseline BMI",
+    "score": 0.6,
+    "reason": "Age changes body composition and adiposity distribution, affecting BMI.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "kidney dysfunction",
+    "to": "antibiotic resistance",
+    "score": 0.6,
+    "reason": "Kidney disease increases healthcare exposure and recurrent antibiotic use, promoting resistant organisms.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of voiding dysfunction",
+    "to": "antibiotic resistance",
+    "score": 0.6,
+    "reason": "Urinary stasis causes recurrent infections and repeated antibiotic courses, selecting resistant organisms.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "diagnosis of diabetes mellitus",
+    "to": "antibiotic resistance",
+    "score": 0.6,
+    "reason": "Diabetes predisposes to recurrent and persistent UTI requiring repeated antibiotics, selecting resistance.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline urinary catheter",
+    "to": "antibiotic resistance",
+    "score": 0.6,
+    "reason": "Catheter biofilm supports persistence of resistant organisms and repeated antibiotic exposure.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline pyelonephritis in the previous year",
+    "to": "antibiotic resistance",
+    "score": 0.6,
+    "reason": "Prior pyelonephritis usually entails systemic antibiotic treatment, selecting resistant urinary bacteria.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline immunosuppressive medication exposure",
+    "to": "antibiotic resistance",
+    "score": 0.6,
+    "reason": "Immunosuppressive drugs can impair clearance during repeated antimicrobial exposure, favoring resistant colonization.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline immunosuppression",
+    "to": "antibiotic resistance",
+    "score": 0.6,
+    "reason": "Immunosuppression increases infection burden and repeated antimicrobial exposure, selecting resistance.",
+    "votes": "A→B:0, B→A:3, None:2"
+  }
+]

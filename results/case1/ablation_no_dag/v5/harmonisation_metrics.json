@@ -1,0 +1,1681 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 12,
+  "reference_total": 14,
+  "method_total": 42,
+  "method_harmonised_total": 33,
+  "recall": 0.857,
+  "precision": 0.364,
+  "matched_reference_variables": [
+    "Age",
+    "Sex",
+    "Diagnosis of rUTIs",
+    "Urinary tract catheterisation",
+    "Ethnic group",
+    "Frailty",
+    "Immunosuppression",
+    "Co-morbidities",
+    "Social deprivation",
+    "UTI antibiotic exposure / UTIs (at baseline)",
+    "Urine growth at study entry",
+    "Evidence of urine antibiotic resistance at study entry"
+  ],
+  "reference_only": [
+    "General Practice antibiotic prescribing rate",
+    "UTI-related hospitalisation (at baseline)"
+  ],
+  "method_only": [
+    "baseline antibiotic exposure",
+    "baseline estrogen exposure",
+    "baseline antibiotic type",
+    "previous diagnosis of cystitis",
+    "baseline pyelonephritis",
+    "baseline recurrent UTI-related urology consultation",
+    "baseline BMI",
+    "baseline menopausal status",
+    "baseline daytime urinary frequency",
+    "baseline sexual activity",
+    "baseline smoking",
+    "baseline parity",
+    "baseline previous hospitalisation",
+    "baseline voiding dysfunction",
+    "baseline urological reconstruction",
+    "baseline weight",
+    "baseline alcohol use",
+    "baseline pregnancy",
+    "baseline urine pH",
+    "baseline incontinence product use",
+    "baseline living circumstance"
+  ],
+  "rows_for_review": 17,
+  "pair_votes": [
+    {
+      "method_variable": "age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline UTI",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "baseline UTI history duration",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "baseline antibiotic resistance and sensitivity",
+      "reference_variable": "Evidence of urine antibiotic resistance at study entry",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "parent": 1
+      }
+    },
+    {
+      "method_variable": "baseline antibiotic susceptibility",
+      "reference_variable": "Evidence of urine antibiotic resistance at study entry",
+      "votes": 5,
+      "rules": {
+        "parent": 4,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "baseline antimicrobial susceptibility",
+      "reference_variable": "Evidence of urine antibiotic resistance at study entry",
+      "votes": 4,
+      "rules": {
+        "synonym": 4
+      }
+    },
+    {
+      "method_variable": "baseline asymptomatic bacteriuria",
+      "reference_variable": "Urine growth at study entry",
+      "votes": 4,
+      "rules": {
+        "synonym": 4
+      }
+    },
+    {
+      "method_variable": "baseline bacteriuria",
+      "reference_variable": "Urine growth at study entry",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "baseline comorbidity",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "exact": 4,
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "baseline comorbidity",
+      "reference_variable": "Immunosuppression",
+      "votes": 4,
+      "rules": {
+        "parent": 4
+      }
+    },
+    {
+      "method_variable": "baseline diagnosis of complicated UTI",
+      "reference_variable": "Co-morbidities",
+      "votes": 1,
+      "rules": {
+        "parent": 1
+      }
+    },
+    {
+      "method_variable": "baseline diagnosis of complicated UTI",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "baseline diagnosis of complicated UTI",
+      "reference_variable": "Urinary tract catheterisation",
+      "votes": 1,
+      "rules": {
+        "parent": 1
+      }
+    },
+    {
+      "method_variable": "baseline diagnosis of recurrent UTI",
+      "reference_variable": "Diagnosis of rUTIs",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "exact": 2
+      }
+    },
+    {
+      "method_variable": "baseline diagnosis of recurrent UTI",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 1,
+      "rules": {
+        "synonym": 1
+      }
+    },
+    {
+      "method_variable": "baseline history of UTI",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 5,
+      "rules": {
+        "synonym": 3,
+        "exact": 2
+      }
+    },
+    {
+      "method_variable": "baseline immunosuppressive medication exposure",
+      "reference_variable": "Immunosuppression",
+      "votes": 4,
+      "rules": {
+        "synonym": 4
+      }
+    },
+    {
+      "method_variable": "baseline medical problem count",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "synonym": 5
+      }
+    },
+    {
+      "method_variable": "baseline pyelonephritis",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 2,
+      "rules": {
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "baseline renal function",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "parent": 5
+      }
+    },
+    {
+      "method_variable": "baseline social deprivation",
+      "reference_variable": "Social deprivation",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "baseline urinary catheter",
+      "reference_variable": "Urinary tract catheterisation",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "exact": 1
+      }
+    },
+    {
+      "method_variable": "baseline urinary tract abnormality",
+      "reference_variable": "Co-morbidities",
+      "votes": 5,
+      "rules": {
+        "parent": 5
+      }
+    },
+    {
+      "method_variable": "ethnicity",
+      "reference_variable": "Ethnic group",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "frailty",
+      "reference_variable": "Frailty",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "previous diagnosis of cystitis",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "votes": 2,
+      "rules": {
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "sex",
+      "reference_variable": "Sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "baseline UTI",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline antibiotic exposure",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "runs": 4
+    },
+    {
+      "method_variable": "baseline antibiotic type",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "runs": 2
+    },
+    {
+      "method_variable": "baseline antimicrobial susceptibility",
+      "reference_variable": "Evidence of urine antibiotic resistance at study entry",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline diagnosis of complicated UTI",
+      "reference_variable": "Co-morbidities",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline diagnosis of complicated UTI",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline diagnosis of complicated UTI",
+      "reference_variable": "Urinary tract catheterisation",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline immunosuppressive medication exposure",
+      "reference_variable": "Immunosuppression",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline living circumstance",
+      "reference_variable": "Frailty",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline living circumstance",
+      "reference_variable": "Social deprivation",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline previous hospitalisation",
+      "reference_variable": "UTI-related hospitalisation (at baseline)",
+      "runs": 5
+    },
+    {
+      "method_variable": "baseline recurrent UTI-related urology consultation",
+      "reference_variable": "Diagnosis of rUTIs",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline urological reconstruction",
+      "reference_variable": "Co-morbidities",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline urological reconstruction",
+      "reference_variable": "Urinary tract catheterisation",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline voiding dysfunction",
+      "reference_variable": "Co-morbidities",
+      "runs": 1
+    },
+    {
+      "method_variable": "baseline voiding dysfunction",
+      "reference_variable": "Urinary tract catheterisation",
+      "runs": 1
+    },
+    {
+      "method_variable": "previous diagnosis of cystitis",
+      "reference_variable": "UTI antibiotic exposure / UTIs (at baseline)",
+      "runs": 1
+    }
+  ],
+  "judgements": [
+    {
+      "baseline alcohol use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Alcohol use is not the same construct as any reference variable and is not a stated constituent of any composite reference variable."
+      },
+      "baseline UTI history duration": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Duration of prior UTI history is a different construct from the referenced presence/count of baseline UTIs or diagnosis of recurrent UTI and is not an explicit constituent of any reference variable."
+      },
+      "baseline voiding dysfunction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Voiding dysfunction is not the same as any listed reference variable and does not explicitly specify any reference constituent."
+      },
+      "baseline UTI": {
+        "matches": {},
+        "unclear": [
+          "UTI antibiotic exposure / UTIs (at baseline)"
+        ],
+        "reason": "Baseline UTI could refer either to current infection status or prior UTI history, so it is too vague to determine whether it matches the reference variable for UTIs before the index date."
+      },
+      "baseline antibiotic exposure": {
+        "matches": {},
+        "unclear": [
+          "UTI antibiotic exposure / UTIs (at baseline)"
+        ],
+        "reason": "The candidate indicates prior antibiotic use but does not specify that the exposure was for UTI treatment, so its relation to the baseline UTI antibiotic exposure reference is unclear."
+      },
+      "baseline antibiotic susceptibility": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite explicitly includes baseline antibiotic resistance as a child, which matches the reference resistance construct."
+      },
+      "baseline antibiotic resistance and sensitivity": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Despite including sensitivity as well, the definition states the baseline resistance/susceptibility profile of the microorganism, which is the same baseline resistance construct however measured or coded."
+      },
+      "baseline urine pH": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Urine pH is not the same construct as any reference variable and is not an explicit component of one."
+      },
+      "baseline urological reconstruction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "History of urological reconstruction or surgery does not exactly match any listed reference variable nor explicitly specify a reference constituent."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Candidate and reference denote the same demographic variable after normalisation."
+      },
+      "baseline antibiotic type": {
+        "matches": {},
+        "unclear": [
+          "UTI antibiotic exposure / UTIs (at baseline)"
+        ],
+        "reason": "Antibiotic type implies some antibiotic exposure but does not specify that it is UTI-related, making a match to the baseline UTI antibiotic exposure reference unclear."
+      },
+      "baseline comorbidity": {
+        "matches": {
+          "Co-morbidities": "exact",
+          "Immunosuppression": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline comorbidity matches the comorbidities construct, and its child variable diagnosis of immunosuppression explicitly specifies the immunosuppression reference variable."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status is not the same construct as any reference variable and is not an explicit constituent of one."
+      },
+      "baseline pyelonephritis": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pyelonephritis is a specific UTI subtype, but the candidate is not the same construct as any reference variable and no reference composite lists it explicitly as a constituent."
+      },
+      "baseline estrogen exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Estrogen exposure is not the same construct as any reference variable and is not an explicit constituent of one."
+      },
+      "baseline diagnosis of complicated UTI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Complicated UTI diagnosis is distinct from the listed baseline UTI history and recurrent UTI diagnosis variables and is not an explicit constituent of a reference composite."
+      },
+      "baseline parity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parity does not match any reference variable and is not a stated component of one."
+      },
+      "baseline menopausal status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Menopausal status is not the same construct as any reference variable and is not explicitly included within one."
+      },
+      "baseline living circumstance": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Living circumstance is distinct from area-level social deprivation and from the other reference variables."
+      },
+      "previous diagnosis of cystitis": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Past cystitis is a specific prior bladder infection diagnosis, not the same construct as any listed reference variable and not an explicit constituent of one."
+      },
+      "baseline daytime urinary frequency": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Urinary frequency symptom burden does not match any reference variable and is not an explicit constituent of one."
+      },
+      "baseline pregnancy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pregnancy status is not represented among the reference variables and is not an explicit component of any of them."
+      },
+      "baseline recurrent UTI-related urology consultation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "A urology consultation for recurrent UTI is healthcare utilization, not the same construct as any listed reference variable."
+      },
+      "baseline urinary catheter": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Presence of a urinary catheter at baseline is the same construct as evidence of urinary catheter use before study entry."
+      },
+      "baseline urinary tract abnormality": {
+        "matches": {
+          "Co-morbidities": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite explicitly includes diagnosis of urinary tract stone and diagnosis of urinary tract structural abnormality, both constituents of the reference comorbidities variable."
+      },
+      "baseline history of UTI": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A prior history of UTI at baseline is the same underlying construct as UTIs before the index date, however counted or ascertained."
+      },
+      "baseline asymptomatic bacteriuria": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Asymptomatic bacteriuria is not the same as the listed urine growth or resistance variables because it adds a symptom-status restriction not present in the reference definitions."
+      },
+      "baseline medical problem count": {
+        "matches": {
+          "Co-morbidities": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of baseline medical problems is another measurement/coding of the same comorbidity burden construct."
+      },
+      "baseline incontinence product use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Use of incontinence products is not the same construct as any reference variable and is not an explicit constituent of one."
+      },
+      "baseline bacteriuria": {
+        "matches": {
+          "Urine growth at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Presence of bacteria in the urine at baseline is the same construct as baseline bacterial growth on urine culture, however detected or coded."
+      },
+      "frailty": {
+        "matches": {
+          "Frailty": "exact"
+        },
+        "unclear": [],
+        "reason": "Candidate and reference are the same variable after normalisation."
+      },
+      "baseline diagnosis of recurrent UTI": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "A baseline diagnosis of recurrent UTI is the same construct as diagnosis of recurrent urinary tract infections before the index date."
+      },
+      "baseline previous hospitalisation": {
+        "matches": {},
+        "unclear": [
+          "UTI-related hospitalisation (at baseline)"
+        ],
+        "reason": "The candidate indicates prior hospitalisation but does not specify that it was UTI-related, so the match to the UTI-related hospitalisation reference is unclear."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Candidate and reference denote the same demographic variable after normalisation."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI is not the same construct as any listed reference variable and is not an explicit constituent of one."
+      },
+      "baseline sexual activity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Sexual activity does not match the reference variable sex and is not any other listed construct."
+      },
+      "baseline immunosuppressive medication exposure": {
+        "matches": {},
+        "unclear": [
+          "Immunosuppression"
+        ],
+        "reason": "Exposure to immunosuppressive drugs may imply but does not necessarily establish immunosuppressed status, so equivalence to the reference variable is unclear."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnic group": "exact"
+        },
+        "unclear": [],
+        "reason": "Ethnicity is an alias-equivalent name for the same demographic construct as ethnic group."
+      },
+      "baseline antimicrobial susceptibility": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline antimicrobial susceptibility/resistance profile is the same microbiologic construct as evidence of urine antibiotic resistance at study entry, however coded."
+      },
+      "baseline renal function": {
+        "matches": {
+          "Co-morbidities": "parent"
+        },
+        "unclear": [],
+        "reason": "The composite explicitly includes diagnosis of CKD, which is a constituent of the reference comorbidities variable."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Weight is not the same construct as any reference variable and is not an explicit constituent of one."
+      },
+      "baseline social deprivation": {
+        "matches": {
+          "Social deprivation": "exact"
+        },
+        "unclear": [],
+        "reason": "Candidate and reference denote the same deprivation construct at baseline after normalisation."
+      }
+    },
+    {
+      "baseline parity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline parity is an obstetric history variable and does not match any reference variable by exact name, synonym, child, or parent."
+      },
+      "baseline urine pH": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline urine pH is a laboratory acidity measure and does not match any reference variable by exact name, synonym, child, or parent."
+      },
+      "baseline diagnosis of recurrent UTI": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline diagnosis of recurrent UTI is the same construct as diagnosis of recurrent urinary tract infections at study entry, so it matches Diagnosis of rUTIs by synonym."
+      },
+      "baseline UTI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline UTI indicates presence of a urinary tract infection at baseline, which is not the same as recurrent UTI diagnosis, prior UTI count/history, or any other reference variable."
+      },
+      "baseline menopausal status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline menopausal status is not represented among the reference variables."
+      },
+      "baseline estrogen exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline estrogen exposure does not match any reference variable by exact name, synonym, child, or parent."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "Age matches the reference variable Age by exact normalised name."
+      },
+      "baseline previous hospitalisation": {
+        "matches": {},
+        "unclear": [
+          "UTI-related hospitalisation (at baseline)"
+        ],
+        "reason": "The candidate refers to prior hospitalisation in general, and it is unclear whether this includes the specific UTI-related hospitalisations required by the reference variable."
+      },
+      "baseline comorbidity": {
+        "matches": {
+          "Immunosuppression": "parent",
+          "Co-morbidities": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline comorbidity is the same overall construct as Co-morbidities and explicitly includes diagnosis of immunosuppression as a constituent, making it a parent of Immunosuppression."
+      },
+      "baseline bacteriuria": {
+        "matches": {
+          "Urine growth at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline bacteriuria denotes bacterial presence/growth in urine at baseline, which is the same construct as Urine growth at study entry despite possible differences in measurement method."
+      },
+      "frailty": {
+        "matches": {
+          "Frailty": "exact"
+        },
+        "unclear": [],
+        "reason": "Frailty matches the reference variable Frailty by exact normalised name."
+      },
+      "baseline pregnancy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline pregnancy does not match any reference variable."
+      },
+      "baseline antibiotic resistance and sensitivity": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline antibiotic resistance and sensitivity includes the same baseline antimicrobial resistance construct as the reference variable, with added susceptibility coding."
+      },
+      "baseline asymptomatic bacteriuria": {
+        "matches": {
+          "Urine growth at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Asymptomatic bacteriuria still indicates bacterial growth in urine at baseline, matching Urine growth at study entry as the same construct for the same person."
+      },
+      "baseline UTI history duration": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline UTI history duration is another way of measuring prior UTIs before baseline, which matches the reference construct of baseline UTIs by synonym."
+      },
+      "baseline antibiotic type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline antibiotic type is prior antimicrobial treatment detail and does not match any reference variable exactly or by synonym, child, or parent."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline smoking is not represented among the reference variables."
+      },
+      "baseline medical problem count": {
+        "matches": {
+          "Co-morbidities": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline medical problem count is another coding of the patient's comorbid condition burden and therefore matches Co-morbidities by synonym."
+      },
+      "baseline voiding dysfunction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline voiding dysfunction does not match any reference variable by the specified rules."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnic group": "exact"
+        },
+        "unclear": [],
+        "reason": "Ethnicity matches Ethnic group by exact normalised name via the reference alias."
+      },
+      "baseline urinary tract abnormality": {
+        "matches": {
+          "Co-morbidities": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline urinary tract abnormality explicitly includes urinary tract stone and urinary tract structural abnormality as constituents, and because those are constituents of Co-morbidities it also matches Co-morbidities as a parent composite."
+      },
+      "previous diagnosis of cystitis": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Previous diagnosis of cystitis is a prior lower urinary tract infection and thus represents baseline UTI history, matching the reference UTI history construct by synonym."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline weight does not match any reference variable."
+      },
+      "baseline urinary catheter": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline urinary catheter indicates urinary catheter use before or at study entry, matching Urinary tract catheterisation by synonym."
+      },
+      "baseline antibiotic susceptibility": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline antibiotic susceptibility is the same baseline urine antimicrobial response construct and includes resistance status, so it matches the reference variable by synonym."
+      },
+      "baseline daytime urinary frequency": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline daytime urinary frequency is a urinary symptom measure not present among the reference variables."
+      },
+      "baseline recurrent UTI-related urology consultation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline recurrent UTI-related urology consultation is prior specialist care use and does not match any reference variable by the allowed rules."
+      },
+      "baseline history of UTI": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline history of UTI is the same construct as urinary tract infections before the index date, so it matches the baseline UTI history reference by synonym."
+      },
+      "baseline pyelonephritis": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline pyelonephritis is a prior upper urinary tract infection and therefore matches the reference construct of UTIs at baseline by synonym."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline BMI does not match any reference variable."
+      },
+      "baseline diagnosis of complicated UTI": {
+        "matches": {
+          "Urinary tract catheterisation": "parent",
+          "Co-morbidities": "parent",
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline diagnosis of complicated UTI is a baseline UTI construct and its definition explicitly includes catheters and significant comorbid conditions, but the mention of structural abnormalities, obstruction, and kidney involvement is too vague to assign specific additional reference-variable matches with confidence."
+      },
+      "baseline social deprivation": {
+        "matches": {
+          "Social deprivation": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline social deprivation matches Social deprivation by exact normalised name."
+      },
+      "baseline antibiotic exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline antibiotic exposure is broader antimicrobial use history and does not itself match the reference variable for UTIs before baseline or any other reference variable."
+      },
+      "baseline sexual activity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline sexual activity does not match any reference variable."
+      },
+      "baseline antimicrobial susceptibility": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline antimicrobial susceptibility is another measurement/coding of the same baseline antimicrobial resistance construct captured by the reference variable."
+      },
+      "baseline immunosuppressive medication exposure": {
+        "matches": {
+          "Immunosuppression": "synonym"
+        },
+        "unclear": [],
+        "reason": "Exposure to immunosuppressive medication is evidence of immunosuppression before baseline, matching the reference construct by synonym."
+      },
+      "baseline living circumstance": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline living circumstance does not match any reference variable by the specified rules."
+      },
+      "baseline urological reconstruction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline urological reconstruction is prior surgery history and does not exactly or synonymously match any reference variable, nor does it explicitly specify one as a constituent."
+      },
+      "baseline incontinence product use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline incontinence product use is not represented among the reference variables."
+      },
+      "baseline alcohol use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Baseline alcohol use does not match any reference variable."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "Sex matches the reference variable Sex by exact normalised name."
+      },
+      "baseline renal function": {
+        "matches": {
+          "Co-morbidities": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline renal function explicitly includes diagnosis of CKD as a constituent, making it a parent of Chronic kidney disease and therefore also of the composite Co-morbidities that contains CKD."
+      }
+    },
+    {
+      "baseline pyelonephritis": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pyelonephritis is a specific upper UTI history and does not exactly match, synonymise with, or explicitly specify any reference variable."
+      },
+      "baseline antibiotic type": {
+        "matches": {},
+        "unclear": [
+          "UTI antibiotic exposure / UTIs (at baseline)"
+        ],
+        "reason": "Antibiotic type may reflect baseline antibiotic exposure but the definition does not say the antibiotics were for UTI, so a match to the UTI-specific exposure variable is unclear."
+      },
+      "baseline diagnosis of complicated UTI": {
+        "matches": {},
+        "unclear": [
+          "UTI antibiotic exposure / UTIs (at baseline)",
+          "Co-morbidities",
+          "Urinary tract catheterisation"
+        ],
+        "reason": "Complicated UTI is related to baseline UTI history and may involve comorbidities or catheterisation, but it does not explicitly equal or specify those reference variables."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same demographic construct as the reference Age variable after normalisation."
+      },
+      "frailty": {
+        "matches": {
+          "Frailty": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same construct as the reference Frailty variable."
+      },
+      "baseline daytime urinary frequency": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Urinary frequency is a symptom and does not match any listed reference variable."
+      },
+      "baseline urological reconstruction": {
+        "matches": {},
+        "unclear": [
+          "Co-morbidities",
+          "Urinary tract catheterisation"
+        ],
+        "reason": "Prior urological reconstruction may imply structural urinary abnormalities or catheter use in some patients, but neither is explicitly stated as the same construct or constituent."
+      },
+      "baseline estrogen exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Estrogen exposure does not match any reference variable."
+      },
+      "previous diagnosis of cystitis": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Prior cystitis is a prior lower urinary tract infection and therefore the same baseline UTI-history construct as the reference variable."
+      },
+      "baseline sexual activity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Sexual activity is distinct from all reference variables."
+      },
+      "baseline voiding dysfunction": {
+        "matches": {},
+        "unclear": [
+          "Co-morbidities",
+          "Urinary tract catheterisation"
+        ],
+        "reason": "Voiding dysfunction may coexist with urinary tract abnormalities or catheter use, but it is not explicitly the same construct or a stated constituent of either reference variable."
+      },
+      "baseline pregnancy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pregnancy does not match any reference variable."
+      },
+      "baseline renal function": {
+        "matches": {
+          "Co-morbidities": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite explicitly includes diagnosis of CKD, which is a constituent of the reference composite Co-morbidities."
+      },
+      "baseline immunosuppressive medication exposure": {
+        "matches": {
+          "Immunosuppression": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline exposure to immunosuppressive medication is evidence of immunosuppression before the index date and thus the same construct."
+      },
+      "baseline previous hospitalisation": {
+        "matches": {},
+        "unclear": [
+          "UTI-related hospitalisation (at baseline)"
+        ],
+        "reason": "Previous hospitalisation could include UTI-related hospitalisation, but the candidate is not specific enough to determine that match."
+      },
+      "baseline antibiotic resistance and sensitivity": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline antibiotic resistance/sensitivity is the same susceptibility-resistance construct as baseline urine antibiotic resistance, despite including susceptible results too."
+      },
+      "baseline comorbidity": {
+        "matches": {
+          "Co-morbidities": "exact",
+          "Immunosuppression": "parent"
+        },
+        "unclear": [],
+        "reason": "It is the same comorbidity composite as the reference and explicitly includes diagnosis of immunosuppression as a constituent."
+      },
+      "baseline recurrent UTI-related urology consultation": {
+        "matches": {},
+        "unclear": [
+          "Diagnosis of rUTIs"
+        ],
+        "reason": "A urology consultation for recurrent UTI suggests recurrent UTI history but does not explicitly establish the diagnosis variable itself."
+      },
+      "baseline diagnosis of recurrent UTI": {
+        "matches": {
+          "Diagnosis of rUTIs": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same recurrent UTI diagnosis construct as the reference after normalisation."
+      },
+      "baseline parity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parity does not match any reference variable."
+      },
+      "baseline menopausal status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Menopausal status does not match any reference variable."
+      },
+      "baseline UTI history duration": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Duration of prior UTI history is another measurement of the same baseline UTI-history construct."
+      },
+      "baseline urine pH": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Urine pH does not match any reference variable."
+      },
+      "baseline urinary catheter": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Presence of a urinary catheter at baseline is the same construct as evidence of urinary tract catheter use before study entry."
+      },
+      "baseline social deprivation": {
+        "matches": {
+          "Social deprivation": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same social deprivation construct as the reference variable."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking does not match any reference variable."
+      },
+      "baseline asymptomatic bacteriuria": {
+        "matches": {
+          "Urine growth at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Asymptomatic bacteriuria is bacterial growth in urine before the index date, matching the baseline urine growth construct."
+      },
+      "baseline antibiotic susceptibility": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite explicitly includes baseline antibiotic resistance as a constituent, which specifies the reference resistance variable."
+      },
+      "baseline antibiotic exposure": {
+        "matches": {},
+        "unclear": [
+          "UTI antibiotic exposure / UTIs (at baseline)"
+        ],
+        "reason": "Baseline antibiotic exposure may correspond to the reference only if the antibiotics were UTI-related, which the candidate does not specify."
+      },
+      "baseline incontinence product use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Incontinence product use does not match any reference variable."
+      },
+      "baseline urinary tract abnormality": {
+        "matches": {
+          "Co-morbidities": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite explicitly includes urinary tract stone and urinary tract structural abnormality, both constituents of the reference composite Co-morbidities."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnic group": "exact"
+        },
+        "unclear": [],
+        "reason": "Ethnicity is an alias-equivalent of the reference Ethnic group variable."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Weight does not match any reference variable."
+      },
+      "baseline antimicrobial susceptibility": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline antimicrobial susceptibility is the same susceptibility-resistance construct as baseline urine antibiotic resistance."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI does not match any reference variable."
+      },
+      "baseline UTI": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A baseline UTI is the same underlying construct as urinary tract infection before the index date."
+      },
+      "baseline alcohol use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Alcohol use does not match any reference variable."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same biological sex construct as the reference variable."
+      },
+      "baseline medical problem count": {
+        "matches": {
+          "Co-morbidities": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of baseline medical problems is another coding of the same comorbidity burden construct."
+      },
+      "baseline living circumstance": {
+        "matches": {},
+        "unclear": [
+          "Frailty",
+          "Social deprivation"
+        ],
+        "reason": "Living circumstance may correlate with frailty or deprivation but is too vague to determine either as the same construct."
+      },
+      "baseline bacteriuria": {
+        "matches": {
+          "Urine growth at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Bacteriuria denotes bacteria present in urine and matches the baseline urine growth construct."
+      },
+      "baseline history of UTI": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same baseline UTI-history construct as the reference, and its child variables are alternative codings of that history."
+      }
+    },
+    {
+      "baseline urinary tract abnormality": {
+        "matches": {
+          "Co-morbidities": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite baseline abnormality explicitly includes urinary tract stone and urinary tract structural abnormality, which are constituents of the reference Co-morbidities variable."
+      },
+      "baseline urine pH": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Urine pH is a laboratory measurement that does not match any reference variable by exact name, synonymy, child, or parent relation."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same construct as the reference Sex variable after normalisation."
+      },
+      "baseline alcohol use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Alcohol use is not represented by any reference variable."
+      },
+      "baseline pregnancy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pregnancy status does not match any reference variable."
+      },
+      "baseline bacteriuria": {
+        "matches": {
+          "Urine growth at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline bacteriuria denotes presence of bacteria in urine before study entry, which is the same construct as baseline urine growth despite different measurement wording."
+      },
+      "baseline voiding dysfunction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Voiding dysfunction is not a listed reference variable and is not explicitly a constituent of one."
+      },
+      "baseline estrogen exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Estrogen exposure does not match any reference variable."
+      },
+      "baseline renal function": {
+        "matches": {
+          "Co-morbidities": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite explicitly includes diagnosis of CKD, which is a constituent of the reference Co-morbidities variable."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Weight is not represented by any reference variable."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnic group": "exact"
+        },
+        "unclear": [],
+        "reason": "Ethnicity is an alias-equivalent term for the reference Ethnic group variable."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI is not represented by any reference variable."
+      },
+      "baseline UTI history duration": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Duration of UTI history is related to prior UTIs but is not the same construct as any listed reference variable and is not an explicit child or parent."
+      },
+      "baseline diagnosis of recurrent UTI": {
+        "matches": {
+          "Diagnosis of rUTIs": "synonym"
+        },
+        "unclear": [],
+        "reason": "A baseline diagnosis of recurrent UTI is the same construct as diagnosis of recurrent urinary tract infections at study entry."
+      },
+      "baseline antibiotic type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Antibiotic type at baseline does not match any reference variable."
+      },
+      "baseline menopausal status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Menopausal status is not represented by any reference variable."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status does not match any reference variable."
+      },
+      "baseline asymptomatic bacteriuria": {
+        "matches": {
+          "Urine growth at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Asymptomatic bacteriuria still denotes bacteria present in urine at baseline, matching the reference construct of baseline urine growth."
+      },
+      "previous diagnosis of cystitis": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Past cystitis is related to UTI history but is not the same reference construct and is not explicitly a child or parent of one."
+      },
+      "baseline incontinence product use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Incontinence product use is not represented by any reference variable."
+      },
+      "baseline history of UTI": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Prior history of UTI before baseline is the same underlying construct as UTIs at baseline, regardless of whether recorded as any history, count, or frequency."
+      },
+      "baseline pyelonephritis": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pyelonephritis history is not a listed reference variable and is not explicitly a constituent of one."
+      },
+      "baseline parity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parity does not match any reference variable."
+      },
+      "baseline antibiotic exposure": {
+        "matches": {},
+        "unclear": [
+          "UTI antibiotic exposure / UTIs (at baseline)"
+        ],
+        "reason": "The candidate captures prior antibiotic exposure but does not specify whether this is UTI-related, so its match to the combined reference variable for UTI antibiotic exposure or UTIs is unclear."
+      },
+      "frailty": {
+        "matches": {
+          "Frailty": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same construct as the reference Frailty variable."
+      },
+      "baseline antibiotic resistance and sensitivity": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite antimicrobial susceptibility variable explicitly includes baseline antibiotic resistance, which matches the reference resistance construct."
+      },
+      "baseline previous hospitalisation": {
+        "matches": {},
+        "unclear": [
+          "UTI-related hospitalisation (at baseline)"
+        ],
+        "reason": "The candidate states prior hospitalisation generally and does not specify whether it was UTI-related, so correspondence to the UTI-specific reference variable is unclear."
+      },
+      "baseline immunosuppressive medication exposure": {
+        "matches": {
+          "Immunosuppression": "synonym"
+        },
+        "unclear": [],
+        "reason": "Exposure to immunosuppressive medication is evidence of immunosuppression before baseline, matching the reference construct."
+      },
+      "baseline UTI": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A UTI present at baseline is a form of urinary tract infection before or at study entry, matching the baseline UTI history/exposure construct."
+      },
+      "baseline antibiotic susceptibility": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "parent"
+        },
+        "unclear": [],
+        "reason": "This composite susceptibility variable explicitly includes baseline antibiotic resistance as a child, which matches the reference baseline resistance construct."
+      },
+      "baseline comorbidity": {
+        "matches": {
+          "Co-morbidities": "exact",
+          "Immunosuppression": "parent"
+        },
+        "unclear": [],
+        "reason": "Baseline comorbidity is the same construct as Co-morbidities, and it also explicitly includes diagnosis of immunosuppression as a child constituent."
+      },
+      "baseline antimicrobial susceptibility": {
+        "matches": {},
+        "unclear": [
+          "Evidence of urine antibiotic resistance at study entry"
+        ],
+        "reason": "Antimicrobial susceptibility is related to resistance, but the candidate does not specify urine or resistance evidence specifically, so the pair cannot be decided confidently."
+      },
+      "baseline medical problem count": {
+        "matches": {
+          "Co-morbidities": "synonym"
+        },
+        "unclear": [],
+        "reason": "A count of baseline medical problems is another coding of the same underlying comorbidity construct for the same person."
+      },
+      "baseline social deprivation": {
+        "matches": {
+          "Social deprivation": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same construct as the reference Social deprivation variable at baseline."
+      },
+      "baseline recurrent UTI-related urology consultation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior urology consultation is healthcare utilisation and does not match any listed reference variable."
+      },
+      "baseline daytime urinary frequency": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Urinary frequency is not represented by any reference variable."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same construct as the reference Age variable."
+      },
+      "baseline diagnosis of complicated UTI": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Complicated UTI at baseline is still a urinary tract infection before study entry, matching the baseline UTI construct."
+      },
+      "baseline sexual activity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Sexual activity does not match any reference variable."
+      },
+      "baseline urological reconstruction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Urological reconstruction history is not a listed reference variable and does not explicitly specify one as a constituent."
+      },
+      "baseline living circumstance": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Living circumstance is not represented by any reference variable."
+      },
+      "baseline urinary catheter": {
+        "matches": {
+          "Urinary tract catheterisation": "synonym"
+        },
+        "unclear": [],
+        "reason": "Having a urinary catheter at baseline is the same construct as urinary tract catheterisation before study entry."
+      }
+    },
+    {
+      "previous diagnosis of cystitis": {
+        "matches": {},
+        "unclear": [
+          "UTI antibiotic exposure / UTIs (at baseline)"
+        ],
+        "reason": "Previous cystitis indicates a prior lower UTI episode and may relate to prior UTIs, but it does not clearly correspond to the baseline pre-index UTI history construct as defined in the reference list."
+      },
+      "baseline medical problem count": {
+        "matches": {
+          "Co-morbidities": "synonym"
+        },
+        "unclear": [],
+        "reason": "A baseline count of medical problems is a different coding of the same comorbidity burden construct as recorded comorbid conditions."
+      },
+      "baseline pyelonephritis": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Pyelonephritis is a type of urinary tract infection, so a baseline history or presence of pyelonephritis is a specific measurement of the same pre-index UTI construct."
+      },
+      "frailty": {
+        "matches": {
+          "Frailty": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same frailty construct."
+      },
+      "baseline social deprivation": {
+        "matches": {
+          "Social deprivation": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline social deprivation is the same social deprivation construct as the reference."
+      },
+      "baseline UTI history duration": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Duration of prior UTI history is another way of measuring the same baseline prior-UTI construct."
+      },
+      "baseline UTI": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "A baseline urinary tract infection history/status corresponds to the same construct of UTIs before the index date."
+      },
+      "baseline urinary catheter": {
+        "matches": {
+          "Urinary tract catheterisation": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline urinary catheter presence is the same construct as evidence of urinary catheter use before study entry."
+      },
+      "baseline alcohol use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Alcohol use does not match any reference variable by name, definition, or constituent structure."
+      },
+      "baseline urine pH": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Urine pH is a laboratory measurement distinct from all reference variables."
+      },
+      "baseline diagnosis of complicated UTI": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "Complicated UTI is still a urinary tract infection, so this is a specific form of the same baseline prior-UTI construct."
+      },
+      "baseline urological reconstruction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Prior urological reconstruction is not itself any reference variable and does not explicitly specify a reference constituent."
+      },
+      "baseline previous hospitalisation": {
+        "matches": {},
+        "unclear": [
+          "UTI-related hospitalisation (at baseline)"
+        ],
+        "reason": "The candidate gives prior hospitalisation generally, but it is too vague to determine whether it specifically means UTI-related hospitalisation."
+      },
+      "baseline incontinence product use": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Incontinence product use does not match any reference variable by the allowed rules."
+      },
+      "baseline estrogen exposure": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Estrogen exposure is not represented among the reference variables."
+      },
+      "baseline daytime urinary frequency": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Daytime urinary frequency is a symptom variable not present in the reference dictionary."
+      },
+      "baseline antimicrobial susceptibility": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Baseline antimicrobial susceptibility is another measurement of the same baseline organism drug-response construct, encompassing resistance information before study entry."
+      },
+      "baseline smoking": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Smoking status does not match any reference variable."
+      },
+      "baseline voiding dysfunction": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Voiding dysfunction is not one of the listed reference constructs."
+      },
+      "baseline BMI": {
+        "matches": {},
+        "unclear": [],
+        "reason": "BMI is not represented in the reference variables."
+      },
+      "baseline urinary tract abnormality": {
+        "matches": {
+          "Co-morbidities": "parent"
+        },
+        "unclear": [],
+        "reason": "The candidate is a composite that explicitly includes urinary tract stone and urinary tract structural abnormality, both constituents of the reference comorbidities variable."
+      },
+      "baseline parity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Parity is not represented in the reference dictionary."
+      },
+      "baseline antibiotic type": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Antibiotic type does not match any reference variable by the specified rules."
+      },
+      "baseline antibiotic exposure": {
+        "matches": {},
+        "unclear": [
+          "UTI antibiotic exposure / UTIs (at baseline)"
+        ],
+        "reason": "Prior antibiotic exposure may or may not be UTI-related antibiotic exposure, so the correspondence to the reference baseline UTI-antibiotic/UTI construct is unclear."
+      },
+      "baseline immunosuppressive medication exposure": {
+        "matches": {
+          "Immunosuppression": "synonym"
+        },
+        "unclear": [],
+        "reason": "Exposure to immunosuppressive medication is a way of defining the same immunosuppression status construct before study entry."
+      },
+      "baseline diagnosis of recurrent UTI": {
+        "matches": {
+          "Diagnosis of rUTIs": "exact",
+          "UTI antibiotic exposure / UTIs (at baseline)": "synonym"
+        },
+        "unclear": [],
+        "reason": "It exactly matches recurrent UTI diagnosis and also represents prior UTIs before baseline."
+      },
+      "baseline history of UTI": {
+        "matches": {
+          "UTI antibiotic exposure / UTIs (at baseline)": "exact"
+        },
+        "unclear": [],
+        "reason": "A baseline history of UTI is the same construct as urinary tract infections before the index date."
+      },
+      "baseline antibiotic resistance and sensitivity": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Resistance and sensitivity at baseline are a different coding of the same baseline antimicrobial resistance construct."
+      },
+      "baseline renal function": {
+        "matches": {
+          "Co-morbidities": "parent"
+        },
+        "unclear": [],
+        "reason": "The candidate composite explicitly includes diagnosis of CKD, which is a constituent of the reference comorbidities variable."
+      },
+      "baseline asymptomatic bacteriuria": {
+        "matches": {
+          "Urine growth at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Asymptomatic bacteriuria indicates bacterial presence in urine before study entry, which is the same baseline urine growth construct."
+      },
+      "baseline antibiotic susceptibility": {
+        "matches": {
+          "Evidence of urine antibiotic resistance at study entry": "parent"
+        },
+        "unclear": [],
+        "reason": "The candidate composite explicitly includes baseline antibiotic resistance, which is the same baseline urine resistance construct."
+      },
+      "baseline sexual activity": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Sexual activity is not a reference variable."
+      },
+      "baseline pregnancy": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Pregnancy is not represented among the reference variables."
+      },
+      "baseline recurrent UTI-related urology consultation": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Urology consultation for recurrent UTI is related to care utilization but does not match any reference variable by the allowed rules."
+      },
+      "ethnicity": {
+        "matches": {
+          "Ethnic group": "exact"
+        },
+        "unclear": [],
+        "reason": "Ethnicity is an alias-equivalent name for the ethnic group construct."
+      },
+      "sex": {
+        "matches": {
+          "Sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same sex construct."
+      },
+      "baseline comorbidity": {
+        "matches": {
+          "Co-morbidities": "exact"
+        },
+        "unclear": [],
+        "reason": "Baseline comorbidity is the same comorbidity construct, and its children overlap named constituents such as diabetes and CKD."
+      },
+      "age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference are the same age construct."
+      },
+      "baseline living circumstance": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Living circumstance does not match any reference variable."
+      },
+      "baseline weight": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Weight is not included in the reference dictionary."
+      },
+      "baseline menopausal status": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Menopausal status does not match any listed reference variable."
+      },
+      "baseline bacteriuria": {
+        "matches": {
+          "Urine growth at study entry": "synonym"
+        },
+        "unclear": [],
+        "reason": "Bacteriuria is bacterial growth in urine at baseline, which is the same construct as urine growth before the index date."
+      }
+    }
+  ]
+}

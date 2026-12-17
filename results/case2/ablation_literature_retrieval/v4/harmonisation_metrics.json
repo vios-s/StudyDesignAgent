@@ -1,0 +1,485 @@
+{
+  "judge": {
+    "provider": "elm",
+    "model": "gpt-5.4",
+    "runs": 5,
+    "threshold": 3
+  },
+  "matched": 8,
+  "reference_total": 13,
+  "method_total": 11,
+  "method_harmonised_total": 11,
+  "recall": 0.615,
+  "precision": 0.727,
+  "matched_reference_variables": [
+    "Age",
+    "Child sex",
+    "Birth order",
+    "Maternal age",
+    "Maternal education",
+    "Paternal education",
+    "Household income",
+    "Residence"
+  ],
+  "reference_only": [
+    "Child ethnicity",
+    "Gestational age",
+    "Birth year",
+    "Paternal age",
+    "Cooking fuel"
+  ],
+  "method_only": [
+    "Country of residence",
+    "Household asset-based wealth index",
+    "Maternal vocabulary test score"
+  ],
+  "rows_for_review": 2,
+  "pair_votes": [
+    {
+      "method_variable": "Child sex",
+      "reference_variable": "Child sex",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Household income per capita",
+      "reference_variable": "Household income",
+      "votes": 5,
+      "rules": {
+        "synonym": 4,
+        "exact": 1
+      }
+    },
+    {
+      "method_variable": "Maternal age at childbirth",
+      "reference_variable": "Maternal age",
+      "votes": 5,
+      "rules": {
+        "exact": 3,
+        "synonym": 2
+      }
+    },
+    {
+      "method_variable": "Maternal education",
+      "reference_variable": "Maternal education",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Parity",
+      "reference_variable": "Birth order",
+      "votes": 4,
+      "rules": {
+        "synonym": 4
+      }
+    },
+    {
+      "method_variable": "Paternal education",
+      "reference_variable": "Paternal education",
+      "votes": 5,
+      "rules": {
+        "exact": 5
+      }
+    },
+    {
+      "method_variable": "Urban or rural hukou/residence at birth or early life",
+      "reference_variable": "Residence",
+      "votes": 3,
+      "rules": {
+        "synonym": 3
+      }
+    },
+    {
+      "method_variable": "Youth age",
+      "reference_variable": "Age",
+      "votes": 5,
+      "rules": {
+        "exact": 4,
+        "synonym": 1
+      }
+    }
+  ],
+  "unclear_pairs": [
+    {
+      "method_variable": "Parity",
+      "reference_variable": "Birth order",
+      "runs": 1
+    },
+    {
+      "method_variable": "Urban or rural hukou/residence at birth or early life",
+      "reference_variable": "Residence",
+      "runs": 2
+    }
+  ],
+  "judgements": [
+    {
+      "Youth age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "'Youth age' is the same construct as age at cognitive assessment of the youth."
+      },
+      "Household income per capita": {
+        "matches": {
+          "Household income": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same household income construct, differing only in wording and descriptive detail about socioeconomic position."
+      },
+      "Maternal vocabulary test score": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal cognitive test score does not match any reference variable by exact name, synonymy, child, or parent relation."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and definition as the reference variable."
+      },
+      "Maternal education": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and definition as the reference variable."
+      },
+      "Urban or rural hukou/residence at birth or early life": {
+        "matches": {
+          "Residence": "synonym"
+        },
+        "unclear": [],
+        "reason": "This denotes the same urban-rural residential status construct, despite specifying hukou/residence and an early-life timing."
+      },
+      "Paternal education": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate has the same name and definition as the reference variable."
+      },
+      "Parity": {
+        "matches": {},
+        "unclear": [
+          "Birth order"
+        ],
+        "reason": "Parity is related to birth order but the definition given does not make clear whether it is intended to represent the child's birth order exactly."
+      },
+      "Household asset-based wealth index": {
+        "matches": {},
+        "unclear": [],
+        "reason": "A household wealth index is a different socioeconomic construct from the listed reference variables and does not explicitly include any of them as constituents."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence is not the same construct as the reference urban-rural residence variable and matches none of the other references."
+      },
+      "Maternal age at childbirth": {
+        "matches": {
+          "Maternal age": "exact"
+        },
+        "unclear": [],
+        "reason": "Mother's age at childbirth is the same construct as mother's age at the youth's birth."
+      }
+    },
+    {
+      "Youth age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "'Youth age' is the same construct as age at cognitive assessment of the youth."
+      },
+      "Maternal age at childbirth": {
+        "matches": {
+          "Maternal age": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same variable as mother's age at the youth's birth."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence is not the same as the reference residence variable, which is urban/rural residential location."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference have the same name and definition."
+      },
+      "Urban or rural hukou/residence at birth or early life": {
+        "matches": {},
+        "unclear": [
+          "Residence"
+        ],
+        "reason": "It refers to urban/rural status but uses hukou or early-life residence timing, so it is unclear whether it matches the reference residence measured at cognitive assessment."
+      },
+      "Maternal education": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same educational attainment construct for the mother."
+      },
+      "Paternal education": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same educational attainment construct for the father."
+      },
+      "Household income per capita": {
+        "matches": {
+          "Household income": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same household income construct with slightly different naming and coding detail."
+      },
+      "Parity": {
+        "matches": {
+          "Birth order": "synonym"
+        },
+        "unclear": [],
+        "reason": "Number of children the mother had before the index child was born determines the child's birth order and is the same construct for the index child."
+      },
+      "Maternal vocabulary test score": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal cognitive test score does not match any reference variable."
+      },
+      "Household asset-based wealth index": {
+        "matches": {},
+        "unclear": [],
+        "reason": "A household wealth index based on assets and living conditions does not match any listed reference variable."
+      }
+    },
+    {
+      "Youth age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "'Youth age' is the same construct as reference 'Age' after normalisation, both defined as the youth's age at cognitive assessment."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence does not match any reference variable because none refer to country and reference 'Residence' is specifically urban or rural residence rather than country."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate and reference have the same name and definition for the youth's sex."
+      },
+      "Household income per capita": {
+        "matches": {
+          "Household income": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same household income construct as the reference, differing only in wording and survey-period description."
+      },
+      "Maternal vocabulary test score": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal vocabulary test score is maternal cognitive ability and does not match any listed reference variable."
+      },
+      "Household asset-based wealth index": {
+        "matches": {},
+        "unclear": [],
+        "reason": "A household wealth index based on assets and living conditions is a different construct from all reference variables, including household income and cooking fuel."
+      },
+      "Paternal education": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable for father's educational attainment."
+      },
+      "Maternal age at childbirth": {
+        "matches": {
+          "Maternal age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Mother's age at childbirth is the same construct as mother's age at the youth's birth."
+      },
+      "Urban or rural hukou/residence at birth or early life": {
+        "matches": {
+          "Residence": "synonym"
+        },
+        "unclear": [],
+        "reason": "Urban or rural hukou/residence denotes the same urban-rural residence construct, despite being measured for birth or early life rather than at assessment."
+      },
+      "Maternal education": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate exactly matches the reference variable for mother's educational attainment."
+      },
+      "Parity": {
+        "matches": {
+          "Birth order": "synonym"
+        },
+        "unclear": [],
+        "reason": "Maternal parity before the index child implies the child's birth order as the same underlying construct, expressed as count versus order label."
+      }
+    },
+    {
+      "Maternal age at childbirth": {
+        "matches": {
+          "Maternal age": "exact"
+        },
+        "unclear": [],
+        "reason": "'Maternal age at childbirth' is the same construct as maternal age at the youth's birth after normalising wording."
+      },
+      "Urban or rural hukou/residence at birth or early life": {
+        "matches": {
+          "Residence": "synonym"
+        },
+        "unclear": [],
+        "reason": "This denotes the child's urban versus rural residential status, which is the same residence construct despite using hukou/residence wording and an earlier timing."
+      },
+      "Paternal education": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name exactly matches the reference variable, and the definition is the same construct despite specifying timing before birth."
+      },
+      "Household asset-based wealth index": {
+        "matches": {},
+        "unclear": [],
+        "reason": "This composite household wealth proxy does not equal, synonymise, include, or explicitly contain any listed reference variable."
+      },
+      "Maternal vocabulary test score": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal cognitive test score is a different construct from all reference variables and is not a component or composite of any of them."
+      },
+      "Youth age": {
+        "matches": {
+          "Age": "exact"
+        },
+        "unclear": [],
+        "reason": "'Youth age' is the same variable as age at assessment after normalising the population label."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name exactly matches the reference variable and definition."
+      },
+      "Household income per capita": {
+        "matches": {
+          "Household income": "exact"
+        },
+        "unclear": [],
+        "reason": "This is the same household income construct, with 'per capita' already included in the reference definition."
+      },
+      "Parity": {
+        "matches": {
+          "Birth order": "synonym"
+        },
+        "unclear": [],
+        "reason": "Number of previous children before the index child was born is equivalent to the child's birth order."
+      },
+      "Maternal education": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate name exactly matches the reference variable, and the construct is the same despite specifying timing before birth."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence is not the same construct as the reference urban/rural residence and does not match any other reference variable."
+      }
+    },
+    {
+      "Parity": {
+        "matches": {
+          "Birth order": "synonym"
+        },
+        "unclear": [],
+        "reason": "Parity defined as the number of children the mother had before the index child was born corresponds to the child's birth order construct."
+      },
+      "Child sex": {
+        "matches": {
+          "Child sex": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference after normalisation and has the same definition."
+      },
+      "Urban or rural hukou/residence at birth or early life": {
+        "matches": {},
+        "unclear": [
+          "Residence"
+        ],
+        "reason": "This appears related to residence, but it is unclear whether early-life hukou or residence status should be treated as the same construct as urban or rural residence measured at cognitive assessment."
+      },
+      "Household income per capita": {
+        "matches": {
+          "Household income": "synonym"
+        },
+        "unclear": [],
+        "reason": "This is the same household income construct at the household level, differing only in wording and timing around the survey period versus at assessment."
+      },
+      "Country of residence": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Country of residence is not the same construct as urban or rural household residence and does not match any reference variable."
+      },
+      "Maternal vocabulary test score": {
+        "matches": {},
+        "unclear": [],
+        "reason": "Maternal cognitive test performance is a different construct from all listed reference variables."
+      },
+      "Paternal education": {
+        "matches": {
+          "Paternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference after normalisation and has the same definition."
+      },
+      "Youth age": {
+        "matches": {
+          "Age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Youth age at cognitive assessment is the same construct as the reference age variable."
+      },
+      "Household asset-based wealth index": {
+        "matches": {},
+        "unclear": [],
+        "reason": "A wealth index based on assets and living conditions is a different socioeconomic construct from the listed reference variables and does not explicitly contain any of them as constituents."
+      },
+      "Maternal education": {
+        "matches": {
+          "Maternal education": "exact"
+        },
+        "unclear": [],
+        "reason": "The candidate is the same variable as the reference after normalisation and has the same definition."
+      },
+      "Maternal age at childbirth": {
+        "matches": {
+          "Maternal age": "synonym"
+        },
+        "unclear": [],
+        "reason": "Mother's age at childbirth is the same construct as mother's age at the youth's birth."
+      }
+    }
+  ]
+}

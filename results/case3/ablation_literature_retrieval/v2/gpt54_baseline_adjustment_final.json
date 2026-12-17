@@ -1,0 +1,297 @@
+[
+  {
+    "variable": "age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient age at the start of early ICU care, before the transfusion strategy is implemented",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Age affects transfusion decisions, treatment intensity, and short-term mortality in ICU patients with cardiovascular disease and is routinely recorded in linked Scottish health data.",
+    "supporting_papers": [
+      "32312299",
+      "9971864",
+      "29130845",
+      "40525290"
+    ]
+  },
+  {
+    "variable": "sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient sex recorded before the start of early ICU care",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [],
+    "rationale": "Sex is routinely recorded and may influence baseline hemoglobin, cardiovascular case mix, and mortality risk.",
+    "supporting_papers": [
+      "27481621",
+      "29130845",
+      "40525290"
+    ]
+  },
+  {
+    "variable": "hemoglobin concentration at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "First hemoglobin concentration at or immediately before ICU admission, before exposure classification",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "baseline hemoglobin concentration"
+    ],
+    "rationale": "Admission hemoglobin is the key measured determinant of whether clinicians use a liberal or restrictive transfusion approach and is strongly prognostic for mortality. Laboratory results are expected to be available in DataLoch-linked critical care data.",
+    "supporting_papers": [
+      "27481621",
+      "29130845",
+      "40525290"
+    ]
+  },
+  {
+    "variable": "ICU admission severity score",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Severity score summarizing acute physiological derangement at ICU admission, measured before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "acute illness severity score"
+    ],
+    "rationale": "A recorded ICU severity score such as APACHE-type or similar directly captures pre-exposure acuity that influences both transfusion practice and mortality.",
+    "supporting_papers": [
+      "32312299",
+      "9971864",
+      "40525290"
+    ]
+  },
+  {
+    "variable": "vasopressor use at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Use of vasopressor or inotropic support at or before the start of early ICU care",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "acute illness severity score"
+    ],
+    "rationale": "If a complete severity score is missing for some patients, vasopressor use captures hemodynamic instability, an important determinant of both transfusion decisions and mortality, helping block the same backdoor paths through acute severity.",
+    "supporting_papers": [
+      "32312299",
+      "25270275"
+    ]
+  },
+  {
+    "variable": "mechanical ventilation at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Receipt of invasive mechanical ventilation at or before the start of early ICU care",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "acute illness severity score"
+    ],
+    "rationale": "Mechanical ventilation is commonly recorded in ICU data and captures respiratory failure and overall acuity that affect both exposure and outcome.",
+    "supporting_papers": [
+      "32312299",
+      "9971864",
+      "40525290",
+      "25270275"
+    ]
+  },
+  {
+    "variable": "renal replacement therapy at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Receipt of renal replacement therapy at or before the start of early ICU care",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "acute illness severity score",
+      "chronic kidney disease"
+    ],
+    "rationale": "This is a strong marker of renal dysfunction and critical illness severity, both of which influence transfusion thresholds and mortality; it can partly substitute for unavailable detailed renal measures.",
+    "supporting_papers": [
+      "40525290",
+      "25270275"
+    ]
+  },
+  {
+    "variable": "cardiovascular admission diagnosis",
+    "design_roles": [
+      "confounder",
+      "selection"
+    ],
+    "knowledge_card": "Primary cardiovascular condition associated with the ICU admission, classified before exposure",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "cardiovascular disease subtype",
+      "cardiovascular disease"
+    ],
+    "rationale": "Diagnosis codes identifying acute coronary syndrome, heart failure, cardiogenic shock, arrhythmia, or other cardiovascular disease should be available from linked hospital records. This both defines the cardiovascular disease population and controls confounding by indication across cardiovascular subtypes.",
+    "supporting_papers": [
+      "33497698"
+    ]
+  },
+  {
+    "variable": "history of chronic heart failure",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Documented chronic heart failure before the index ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "chronic heart failure"
+    ],
+    "rationale": "Can be derived from prior inpatient and outpatient diagnosis codes in linked records; chronic heart failure affects anemia tolerance, transfusion decisions, and mortality.",
+    "supporting_papers": [
+      "25270275",
+      "33497698"
+    ]
+  },
+  {
+    "variable": "history of ischemic heart disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Documented prior myocardial infarction, angina, coronary revascularization, or chronic ischemic heart disease before ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "ischemic heart disease"
+    ],
+    "rationale": "Derivable from linked diagnosis and procedure codes; ischemic disease influences clinician concern about anemia and baseline mortality risk.",
+    "supporting_papers": [
+      "25270275",
+      "33497698"
+    ]
+  },
+  {
+    "variable": "history of chronic kidney disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Documented chronic kidney disease before the index ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "chronic kidney disease"
+    ],
+    "rationale": "Derivable from prior coded diagnoses and possibly prior renal laboratory history; CKD is associated with anemia, transfusion exposure, and mortality.",
+    "supporting_papers": [
+      "27481621",
+      "32312299",
+      "29130845",
+      "40525290"
+    ]
+  },
+  {
+    "variable": "history of chronic pulmonary disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Documented chronic pulmonary disease before the index ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "chronic pulmonary disease"
+    ],
+    "rationale": "Derivable from prior diagnosis codes; chronic lung disease affects oxygen reserve, clinician transfusion decisions, and mortality.",
+    "supporting_papers": [
+      "27481621",
+      "29130845"
+    ]
+  },
+  {
+    "variable": "history of diabetes mellitus",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Documented diabetes mellitus before the index ICU admission",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "diabetes mellitus"
+    ],
+    "rationale": "Derivable from prior diagnosis codes and prescribing history; diabetes is a common cardiovascular comorbidity associated with both treatment decisions and mortality.",
+    "supporting_papers": [
+      "27481621",
+      "32312299",
+      "29130845"
+    ]
+  },
+  {
+    "variable": "active bleeding at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Evidence of active bleeding or hemorrhagic shock before or at the start of early ICU care",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [],
+    "replaces": [
+      "pre-ICU bleeding or hemorrhagic shock"
+    ],
+    "rationale": "Can be approximated from diagnosis/procedure codes, transfusion timing, shock codes, and clinical critical care records. Active bleeding strongly drives liberal transfusion and independently increases mortality.",
+    "supporting_papers": [
+      "32312299",
+      "30871608",
+      "25058216",
+      "25270275"
+    ]
+  },
+  {
+    "variable": "RBC transfusion before ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Any red blood cell transfusion administered before the start of ICU care during the index admission",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "pre-ICU RBC transfusion"
+    ],
+    "rationale": "Prior transfusion indicates earlier severity or bleeding and may influence subsequent ICU transfusion strategy and mortality; transfusion events are usually recorded in hospital systems.",
+    "supporting_papers": [
+      "30871608",
+      "25270275"
+    ]
+  },
+  {
+    "variable": "Scotland treatment location",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Indicator that the ICU care in the index episode occurred in Scotland",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [],
+    "replaces": [
+      "Scotland residence or treatment location in Scotland"
+    ],
+    "rationale": "DataLoch is a Scottish regional linked dataset, and treatment location within Scotland should be directly recorded or inferable from provider identifiers.",
+    "supporting_papers": []
+  }
+]

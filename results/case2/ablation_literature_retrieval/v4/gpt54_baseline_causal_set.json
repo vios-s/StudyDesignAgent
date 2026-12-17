@@ -1,0 +1,146 @@
+[
+  {
+    "variable": "Country of residence",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Country in which the youth resides at the time of CFPS sampling",
+    "children": [],
+    "supporting_papers": [
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Youth age",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Age identifying membership in the youth population named in the research question, measured at the time of cognitive assessment",
+    "children": [],
+    "supporting_papers": [
+      "31831094",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Child age at cognitive assessment",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Age of the child or youth when cognitive performance is measured, before or at the time outcome is assessed and not caused by breastfeeding duration",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "19653092",
+      "25749651",
+      "40531703"
+    ]
+  },
+  {
+    "variable": "Child sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Biological sex of the child, determined before breastfeeding begins",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "19653092",
+      "25749651",
+      "29677187",
+      "29794831"
+    ]
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's completed schooling attained before the child's birth",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "19653092",
+      "40531703",
+      "23977075",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Paternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Father's completed schooling attained before the child's birth",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "40531703",
+      "23977075"
+    ]
+  },
+  {
+    "variable": "Household socioeconomic status at or before birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Material or economic resources of the child's household during pregnancy or at birth, before breastfeeding duration is determined",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "40531703",
+      "23977075",
+      "29100140"
+    ]
+  },
+  {
+    "variable": "Maternal age at childbirth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's age when the child was born",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "40531703",
+      "23977075"
+    ]
+  },
+  {
+    "variable": "Parity",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of previous live births the mother had before the index child was born",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "40531703",
+      "31831094"
+    ]
+  },
+  {
+    "variable": "Urban or rural residence at birth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the child was born into an urban or rural household/community, measured before breastfeeding duration is established",
+    "children": [],
+    "supporting_papers": [
+      "19946010",
+      "23977075"
+    ]
+  },
+  {
+    "variable": "Maternal cognitive ability",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Mother's general cognitive ability before the child's birth",
+    "children": [],
+    "supporting_papers": [
+      "19653092",
+      "29100140"
+    ]
+  }
+]

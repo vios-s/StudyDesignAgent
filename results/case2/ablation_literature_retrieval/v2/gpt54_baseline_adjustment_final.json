@@ -1,0 +1,265 @@
+[
+  {
+    "variable": "Age",
+    "design_roles": [
+      "selection",
+      "confounder"
+    ],
+    "knowledge_card": "Age of the child or adolescent at cognitive assessment",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "age",
+        "check": "exists"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Needed both to define youths and to control for strong age-related differences in cognitive test performance.",
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23880156",
+      "24410811"
+    ]
+  },
+  {
+    "variable": "Sex",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Biological sex of the child",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "gender",
+        "check": "exists"
+      },
+      {
+        "field": "sex",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Sex is associated with breastfeeding patterns and cognitive test performance in several cohorts.",
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23880156",
+      "24410811"
+    ]
+  },
+  {
+    "variable": "Gestational age",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Completed weeks of gestation at the child's birth",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "gestational_age",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Preterm birth can affect both breastfeeding duration and later cognition.",
+    "supporting_papers": [
+      "19946010",
+      "23880156",
+      "24410811",
+      "37995276"
+    ]
+  },
+  {
+    "variable": "Birth weight",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Birth weight of the child",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "birth_weight",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Birth size is a common cause of breastfeeding duration and later cognitive performance.",
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23880156",
+      "24410811",
+      "37995276"
+    ]
+  },
+  {
+    "variable": "Maternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Highest educational attainment of the child's mother",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "mother_education",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "A key predictor of both breastfeeding behavior and offspring cognitive outcomes.",
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23880156",
+      "24410811",
+      "19653092",
+      "37995276"
+    ]
+  },
+  {
+    "variable": "Paternal education",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Highest educational attainment of the child's father",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "father_education",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Captures family human capital beyond maternal education and is associated with child cognition and infant feeding context.",
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23977075",
+      "40531703"
+    ]
+  },
+  {
+    "variable": "Household income per capita",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Household economic resources during childhood, measured as household income adjusted for household size at or before the cognitive assessment",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "household_income",
+        "check": "not_found"
+      },
+      {
+        "field": "household_size",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [
+      "Household socioeconomic position"
+    ],
+    "rationale": "CFPS records detailed household income and composition; this is a practical measure of socioeconomic position that blocks the same backdoor paths through family resources.",
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23880156",
+      "24410811",
+      "23977075",
+      "40531703"
+    ]
+  },
+  {
+    "variable": "Maternal age at childbirth",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Age of the child's mother when the child was born",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "mother_age",
+        "check": "not_found"
+      },
+      {
+        "field": "child_age",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Maternal age influences breastfeeding practices and offspring cognitive development; in CFPS it can usually be derived from mother and child ages.",
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23880156",
+      "40531703"
+    ]
+  },
+  {
+    "variable": "Parity",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Number of children previously born to the child's mother before the index child",
+    "children": [],
+    "availability": "derivable",
+    "dataset_fields": [
+      {
+        "field": "birth_order",
+        "check": "not_found"
+      },
+      {
+        "field": "number_of_siblings",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [],
+    "rationale": "Parity affects breastfeeding duration and family resource allocation; CFPS can often approximate it from birth order or sibling roster.",
+    "supporting_papers": [
+      "19946010",
+      "31831094",
+      "37995276"
+    ]
+  },
+  {
+    "variable": "Urban residence",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the child lives in an urban area during childhood or at the time of survey",
+    "children": [],
+    "availability": "available",
+    "dataset_fields": [
+      {
+        "field": "urban",
+        "check": "exists"
+      },
+      {
+        "field": "hukou",
+        "check": "not_found"
+      },
+      {
+        "field": "residence_type",
+        "check": "not_found"
+      }
+    ],
+    "replaces": [
+      "Urban or rural residence in childhood",
+      "Country of residence"
+    ],
+    "rationale": "In CFPS all participants are in China, so country is constant and not needed analytically; urban-rural context is important for breastfeeding norms, schooling, and test performance.",
+    "supporting_papers": [
+      "19946010",
+      "29677187",
+      "23977075"
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "variable": "Cardiovascular disease",
+    "design_roles": [
+      "selection"
+    ],
+    "knowledge_card": "Whether the patient has the cardiovascular disease characteristic defining the target population at or before cohort entry",
+    "children": []
+  },
+  {
+    "variable": "Severity of acute illness at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient acute physiological severity and organ dysfunction status at or before ICU admission, before early ICU transfusion decisions",
+    "children": []
+  },
+  {
+    "variable": "Hemoglobin concentration at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient blood hemoglobin level measured at or before ICU admission, before early ICU transfusion decisions",
+    "children": []
+  },
+  {
+    "variable": "Active bleeding at ICU admission",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient has ongoing hemorrhage or clinically important blood loss at or before ICU admission, before early ICU transfusion decisions",
+    "children": []
+  },
+  {
+    "variable": "Type and severity of cardiovascular disease",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Patient pre-existing or presenting cardiovascular disease subtype and severity known by ICU admission, before early ICU transfusion decisions",
+    "children": []
+  },
+  {
+    "variable": "Recent major surgery or invasive procedure",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Whether the patient underwent major surgery or an invasive procedure shortly before or at ICU admission, before early ICU transfusion decisions",
+    "children": []
+  },
+  {
+    "variable": "Pre-exposure treatment limitation status",
+    "design_roles": [
+      "confounder"
+    ],
+    "knowledge_card": "Presence of treatment ceilings or resuscitation limitations documented before the early ICU transfusion decision",
+    "children": []
+  }
+]

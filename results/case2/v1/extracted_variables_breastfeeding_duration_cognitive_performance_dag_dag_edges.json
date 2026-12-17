@@ -1,0 +1,625 @@
+[
+  {
+    "from": "sex",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Sex influences neurodevelopmental trajectories and average performance patterns on cognitive tests.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "parity",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "More children can dilute parental attention and material resources for each child.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Prematurity affects brain maturation and later neurocognitive development.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Ethnicity can affect language environment, discrimination, and educational opportunity relevant to test performance.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "sex",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Child sex may influence parental feeding practices.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "parity",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Mothers with prior births may have more lactation experience and breastfeed longer.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Ethnic cultural norms can shape infant feeding practices and breastfeeding persistence.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "birth weight",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Restricted fetal growth is associated with altered brain development and lower later cognition.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "parity",
+    "to": "birth order",
+    "score": 1.0,
+    "reason": "Parity determines the child's sequence among maternal births.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "birth order",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Birth order may affect parental attention and language interaction patterns.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "birth order",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Mothers may feed later-born versus first-born children differently because of accumulated experience and competing caregiving demands.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social deprivation",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Deprived environments reduce stimulation and increase chronic stress exposure.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social deprivation",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Deprivation increases practical barriers to continuing breastfeeding.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline social class",
+    "score": 1.0,
+    "reason": "Ethnicity can shape social position through broader social stratification.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline social class",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Social class determines access to educational and developmental resources.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social class",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Socioeconomic position shapes breastfeeding norms, support, and competing demands.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social class",
+    "to": "baseline social deprivation",
+    "score": 1.0,
+    "reason": "Lower social class leads to poorer housing, fewer services, and greater disadvantage.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline residence",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Residence affects schools, services, and environmental stimulation.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline residence",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Urban-rural residence affects breastfeeding support, formula availability, and maternity practices.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline residence",
+    "to": "baseline social deprivation",
+    "score": 1.0,
+    "reason": "Some areas have poorer infrastructure and service access independent of household income.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline residence",
+    "to": "baseline school characteristic",
+    "score": 1.0,
+    "reason": "Residential catchment determines which schools and school resources are available.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline pre-pregnancy BMI",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal metabolic status during pregnancy can affect the fetal neurodevelopmental environment.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline pre-pregnancy BMI",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Maternal obesity or undernutrition may impair lactation and breastfeeding maintenance.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "parity",
+    "score": 1.0,
+    "reason": "Older parents have had more time to accumulate births.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Parental age influences parenting resources and the developmental environment.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Older parents may be more prepared and more likely to follow breastfeeding recommendations.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal mid-upper arm circumference",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Better maternal nutritional status supports fetal brain development.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal mid-upper arm circumference",
+    "to": "birth weight",
+    "score": 1.0,
+    "reason": "Better maternal energy and protein reserves support fetal growth.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal height",
+    "to": "birth weight",
+    "score": 1.0,
+    "reason": "Taller maternal stature supports greater fetal growth through body size and lifelong nutrition.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal education",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal education shapes the child's learning environment and educational support.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal education",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Maternal education affects breastfeeding knowledge, norms, and health literacy, which can influence duration.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal education",
+    "to": "baseline social class",
+    "score": 1.0,
+    "reason": "Maternal education is a major determinant of family socioeconomic position.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal antenatal anxiety score",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Prenatal stress hormones can alter fetal brain development.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline maternal IQ",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Maternal cognitive ability contributes both inherited and environmental influences on child cognition.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline household income",
+    "score": 1.0,
+    "reason": "Ethnicity can influence access to economic opportunity through structural and cultural pathways.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline household income",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Higher income improves nutrition, schooling, and access to learning resources.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household income",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Household resources affect maternity leave options, formula access, and the ability to continue breastfeeding.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline household income",
+    "to": "baseline social class",
+    "score": 1.0,
+    "reason": "Income is a direct component of socioeconomic rank.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline food insecurity",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Inadequate food access worsens nutrition and home stress, impairing cognitive development.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline social deprivation",
+    "to": "baseline food insecurity",
+    "score": 1.0,
+    "reason": "Deprived households have less material access to adequate food.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline father education",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Father's education influences home learning support and educational expectations.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline father education",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "More educated fathers may provide knowledge and support that prolong breastfeeding.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline father education",
+    "to": "baseline social class",
+    "score": 1.0,
+    "reason": "Paternal education contributes to family socioeconomic rank.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline employment status",
+    "to": "cognitive performance",
+    "score": 1.0,
+    "reason": "Employment status influences household resources and family stress, which affect development.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline employment status",
+    "to": "breastfeeding duration",
+    "score": 1.0,
+    "reason": "Employment constraints affect time available for breastfeeding.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "baseline residence",
+    "to": "baseline employment status",
+    "score": 1.0,
+    "reason": "Local labor-market conditions affect whether parents are employed.",
+    "votes": "A→B:0, B→A:5, None:0"
+  },
+  {
+    "from": "baseline employment status",
+    "to": "baseline household income",
+    "score": 1.0,
+    "reason": "Employment generates household earnings.",
+    "votes": "A→B:5, B→A:0, None:0"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Prematurity can disrupt breastfeeding establishment and shorten duration.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "breastfeeding duration",
+    "to": "cognitive performance",
+    "score": 0.8,
+    "reason": "Breastfeeding may support neurodevelopment through nutrition and mother-infant interaction.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "gestational age at birth",
+    "to": "birth weight",
+    "score": 0.8,
+    "reason": "Longer gestation allows more fetal growth before delivery.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "birth weight",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Small or medically fragile infants may have feeding difficulties that shorten breastfeeding duration.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline pre-pregnancy BMI",
+    "to": "gestational age at birth",
+    "score": 0.8,
+    "reason": "Maternal metabolic status before pregnancy affects risk of preterm delivery.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline maternal viral load",
+    "to": "cognitive performance",
+    "score": 0.8,
+    "reason": "Maternal HIV disease severity can affect child neurodevelopment before and after birth.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline maternal education",
+    "to": "baseline social deprivation",
+    "score": 0.8,
+    "reason": "More educated mothers often have better health literacy and service navigation, which lowers deprivation risk.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline maternal antenatal anxiety score",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Antenatal anxiety can hinder breastfeeding establishment and continuation through stress and reduced confidence.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline maternal IQ",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Higher maternal cognitive ability may improve understanding of breastfeeding guidance and persistence.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline household size",
+    "to": "cognitive performance",
+    "score": 0.8,
+    "reason": "Larger households may reduce per-child resources and study space.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline residence",
+    "to": "baseline household income",
+    "score": 0.8,
+    "reason": "Urban/rural or regional location affects labor-market opportunities and wages.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline maternal education",
+    "to": "baseline household income",
+    "score": 0.8,
+    "reason": "Higher maternal schooling tends to improve earning capacity and access to better-paid work, increasing household income.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline head circumference",
+    "to": "cognitive performance",
+    "score": 0.8,
+    "reason": "Larger neonatal head circumference reflects greater early brain growth linked to later cognitive capacity.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline food insecurity",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Household food stress can worsen maternal nutrition and caregiving stress, reducing breastfeeding continuation.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline father education",
+    "to": "baseline social deprivation",
+    "score": 0.8,
+    "reason": "Lower paternal schooling contributes to poorer material circumstances.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline father education",
+    "to": "baseline household income",
+    "score": 0.8,
+    "reason": "Higher paternal education increases earning potential.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline employment status",
+    "to": "baseline social class",
+    "score": 0.8,
+    "reason": "Employment status is a direct component of socioeconomic position.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "baseline maternal education",
+    "to": "baseline employment status",
+    "score": 0.8,
+    "reason": "Maternal schooling influences employability and occupational opportunities.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline father education",
+    "to": "baseline employment status",
+    "score": 0.8,
+    "reason": "Father's education affects access to stable or higher-status work.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline maternal education",
+    "to": "baseline HOME score",
+    "score": 0.8,
+    "reason": "More educated mothers may provide more cognitively stimulating materials and caregiving at home.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline household income",
+    "to": "baseline HOME score",
+    "score": 0.8,
+    "reason": "Greater income allows families to provide more learning materials and stimulation at home.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "baseline father education",
+    "to": "baseline HOME score",
+    "score": 0.8,
+    "reason": "More educated fathers may contribute books, language exposure, and learning support in the home.",
+    "votes": "A→B:0, B→A:4, None:1"
+  },
+  {
+    "from": "Apgar score at 5 minute",
+    "to": "cognitive performance",
+    "score": 0.8,
+    "reason": "Poor neonatal condition can reflect hypoxic-ischemic stress that harms later neurodevelopment.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "Apgar score at 5 minute",
+    "to": "breastfeeding duration",
+    "score": 0.8,
+    "reason": "Poorer neonatal condition can disrupt early feeding and increase mother-infant separation, shortening breastfeeding.",
+    "votes": "A→B:4, B→A:0, None:1"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline social deprivation",
+    "score": 0.6,
+    "reason": "Ethnic inequities affect access to resources and services.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "parity",
+    "to": "baseline sibling count",
+    "score": 0.6,
+    "reason": "More prior live births lead to more siblings in the household.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "birth order",
+    "to": "baseline sibling count",
+    "score": 0.6,
+    "reason": "Later-born children necessarily have more siblings already present.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline school characteristic",
+    "to": "cognitive performance",
+    "score": 0.6,
+    "reason": "School resources, teacher quality, and peer academic environment directly affect cognitive development and test performance.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "ethnicity",
+    "to": "baseline residence",
+    "score": 0.6,
+    "reason": "Ethnic groups may be geographically concentrated through settlement patterns.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline pre-pregnancy BMI",
+    "to": "birth weight",
+    "score": 0.6,
+    "reason": "Maternal nutritional and metabolic status before pregnancy affects fetal growth.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline maternal viral load",
+    "to": "breastfeeding duration",
+    "score": 0.6,
+    "reason": "More severe maternal HIV disease can alter feeding counselling and maternal capacity to continue breastfeeding.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline maternal mid-upper arm circumference",
+    "to": "gestational age at birth",
+    "score": 0.6,
+    "reason": "Poor maternal nutritional status can increase risk of shorter gestation.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline maternal mid-upper arm circumference",
+    "to": "breastfeeding duration",
+    "score": 0.6,
+    "reason": "Better maternal nutritional reserves can support lactation persistence.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline maternal antenatal anxiety score",
+    "to": "gestational age at birth",
+    "score": 0.6,
+    "reason": "Antenatal stress-related neuroendocrine activation can increase risk of earlier delivery.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline household size",
+    "to": "breastfeeding duration",
+    "score": 0.6,
+    "reason": "Larger households may change caregiving burden and feeding practices.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline household income",
+    "to": "baseline social deprivation",
+    "score": 0.6,
+    "reason": "Low income directly worsens material living conditions and asset deprivation.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline household income",
+    "to": "baseline school characteristic",
+    "score": 0.6,
+    "reason": "Higher-income families can access better-resourced schools through fees or residential selection.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline maternal height",
+    "to": "baseline head circumference",
+    "score": 0.6,
+    "reason": "Maternal body size contributes to fetal growth, including neonatal head size.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline household income",
+    "to": "baseline food insecurity",
+    "score": 0.6,
+    "reason": "Lower income reduces the ability to secure enough food.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline employment status",
+    "to": "baseline social deprivation",
+    "score": 0.6,
+    "reason": "Unemployment or unstable work increases material hardship and deprivation.",
+    "votes": "A→B:3, B→A:0, None:2"
+  },
+  {
+    "from": "baseline parental age",
+    "to": "baseline employment status",
+    "score": 0.6,
+    "reason": "Parental age influences labor-force participation and job stability.",
+    "votes": "A→B:0, B→A:3, None:2"
+  },
+  {
+    "from": "baseline education",
+    "to": "cognitive performance",
+    "score": 0.6,
+    "reason": "More schooling builds knowledge, test-taking skills, and learned cognitive abilities.",
+    "votes": "A→B:3, B→A:0, None:2"
+  }
+]
