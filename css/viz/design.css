@@ -1,0 +1,458 @@
+/* css/viz/design.css
+   Real run 5 of 5: a data-access application checklist.
+   Colours are tokens only: --ok found / on the human list, --flag the
+   illustrated gap, --accent the scan and the linked row, neutral for the
+   rest. Every rule is namespaced under the module's mount. */
+
+.viz[data-viz="design"] {
+  --ds-name: 13px;
+  --ds-name-lh: 16px;
+  --ds-field: 12px;
+  --ds-field-lh: 14px;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: var(--space-100);
+  height: 100%;
+  min-height: 0;
+}
+.viz[data-viz="design"][data-size="m"] { --ds-name: 14px; --ds-name-lh: 18px; --ds-field: 12.5px; --ds-field-lh: 16px; }
+.viz[data-viz="design"][data-size="l"] { --ds-name: 15px; --ds-name-lh: 20px; --ds-field: 13px; --ds-field-lh: 17px; }
+
+/* ------------------------------ card ------------------------------ */
+.viz[data-viz="design"] .ds__card {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: var(--space-100);
+  min-height: 0;
+  padding: var(--space-100) var(--space-200) var(--space-200);
+  border: 1px solid var(--stroke-1);
+  border-radius: var(--radius-md);
+  background: var(--surface-1);
+}
+.viz[data-viz="design"] .ds__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-200);
+  padding-bottom: var(--space-75);
+  border-bottom: 1px solid var(--stroke-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.viz[data-viz="design"] .ds__kicker { color: var(--text-muted); }
+
+.viz[data-viz="design"] .ds__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: auto repeat(var(--rows, 12), minmax(0, 1fr));
+  column-gap: var(--space-300);
+  min-height: 0;
+}
+.viz[data-viz="design"] .ds__list { display: contents; list-style: none; }
+.viz[data-viz="design"] .ds__colhead {
+  grid-row: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-75);
+  padding: var(--space-25) 0 var(--space-50);
+  border-bottom: 1px solid var(--stroke-1);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  font-weight: var(--weight-medium);
+  color: var(--text);
+}
+.viz[data-viz="design"] .ds__colhead--conf { grid-column: 1; }
+.viz[data-viz="design"] .ds__colhead--sel { grid-column: 2; }
+.viz[data-viz="design"] .ds__n {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--text-faint);
+}
+.viz[data-viz="design"] .ds-glyph {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: var(--text-muted);
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.viz[data-viz="design"] .ds-glyph circle { fill: var(--text-muted); stroke: none; }
+
+/* ------------------------------ rows ------------------------------ */
+.viz[data-viz="design"] .ds__row {
+  grid-row: var(--gr);
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr);
+  column-gap: var(--space-75);
+  align-items: center;
+  min-width: 0;
+  min-height: 0;
+  padding: 0 var(--space-50);
+  margin: 0 calc(-1 * var(--space-50));
+  border-bottom: 1px solid var(--stroke-1);
+  border-radius: var(--radius);
+  will-change: transform, opacity;
+}
+.viz[data-viz="design"] .ds__list--conf .ds__row { grid-column: 1; }
+.viz[data-viz="design"] .ds__list--sel .ds__row { grid-column: 2; }
+.viz[data-viz="design"] .ds__row.is-scan { background: var(--accent-soft); }
+.viz[data-viz="design"] .ds__row.is-linked { background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.viz[data-viz="design"] .ds__body { display: grid; min-width: 0; }
+.viz[data-viz="design"] .ds__name {
+  overflow: hidden;
+  font-size: var(--ds-name);
+  line-height: var(--ds-name-lh);
+  color: var(--text);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.viz[data-viz="design"] .ds__line { position: relative; display: block; min-width: 0; height: var(--ds-field-lh); }
+.viz[data-viz="design"] .ds__blank {
+  position: absolute;
+  left: 0;
+  right: 28%;
+  bottom: 3px;
+  border-bottom: 1px dashed var(--stroke-2);
+}
+.viz[data-viz="design"] .ds__field {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  font-family: var(--font-mono);
+  font-size: var(--ds-field);
+  line-height: var(--ds-field-lh);
+  color: var(--text-muted);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.viz[data-viz="design"] .ds__field::before { content: attr(data-prefix); color: var(--text-faint); }
+.viz[data-viz="design"] .ds__row--derivable .ds__field { font-family: var(--font-sans); color: var(--ok); }
+.viz[data-viz="design"] .ds__row--derivable .ds__field::before { content: none; }
+/* Largest mounts: the derivable row also shows its catalogue field */
+.viz[data-viz="design"][data-size="l"] .ds__row--derivable .ds__line { height: calc(var(--ds-field-lh) * 2); }
+.viz[data-viz="design"][data-size="l"] .ds__row--derivable .ds__field { white-space: normal; }
+.viz[data-viz="design"][data-size="l"] .ds__row--derivable .ds__field::after {
+  content: attr(data-after);
+  display: block;
+  overflow: hidden;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Marks: square checkbox = found directly; dashed ring = derivable;
+   dashed square in --flag = the illustrated gap */
+.viz[data-viz="design"] .ds-mark { display: block; width: 14px; height: 14px; overflow: visible; }
+.viz[data-viz="design"] .ds-box {
+  fill: none;
+  stroke: var(--mark-faint);
+  stroke-width: 1.2;
+  transition: stroke var(--dur-fast) var(--ease);
+}
+.viz[data-viz="design"] .ds-mark--derivable .ds-box { stroke-dasharray: 2.4 1.9; }
+.viz[data-viz="design"] .ds-tick {
+  fill: none;
+  stroke: var(--ok);
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+}
+.viz[data-viz="design"] .ds__row.is-on .ds-box,
+.viz[data-viz="design"] .ds__legend .ds-box,
+.viz[data-viz="design"] .ds__staterow .ds-box { stroke: var(--ok); }
+.viz[data-viz="design"] .ds__legend .ds-tick,
+.viz[data-viz="design"] .ds__staterow .ds-tick { stroke-dashoffset: 0; }
+.viz[data-viz="design"] .ds-mark--gap .ds-box { stroke: var(--flag); stroke-dasharray: 2.4 1.9; }
+.viz[data-viz="design"] .ds-dash { stroke: var(--flag); stroke-width: 1.6; stroke-linecap: round; }
+
+.viz[data-viz="design"] .ds__scan {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 1px;
+  background: var(--accent);
+  opacity: 0;
+  pointer-events: none;
+}
+.viz[data-viz="design"] .ds__scan::before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  top: -3px;
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-full);
+  background: var(--accent);
+}
+
+/* --------------------------- status zone --------------------------- */
+.viz[data-viz="design"] .ds__zone {
+  grid-column: 2;
+  grid-row: var(--gr);
+  position: relative;
+  min-height: 0;
+}
+.viz[data-viz="design"] .ds__panel {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: var(--space-75);
+  padding-top: var(--space-100);
+  visibility: hidden;
+  opacity: 0;
+}
+.viz[data-viz="design"] .ds__big {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  line-height: 1;
+  color: var(--text-muted);
+}
+.viz[data-viz="design"] .ds__bignum {
+  font-size: var(--text-5xl);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-heading);
+  color: var(--text);
+}
+.viz[data-viz="design"] .ds__sub { font-size: var(--text-xs); line-height: var(--leading-xs); color: var(--text-muted); }
+.viz[data-viz="design"] .ds__counter {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+}
+.viz[data-viz="design"] .ds__legend,
+.viz[data-viz="design"] .ds__staterow {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr);
+  column-gap: var(--space-75);
+  align-items: start;
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.viz[data-viz="design"] .ds__legend .ds-mark,
+.viz[data-viz="design"] .ds__staterow .ds-mark { margin-top: 3px; }
+.viz[data-viz="design"] .ds__statetext { font-weight: var(--weight-medium); }
+
+.viz[data-viz="design"] .ds__ghost {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-50);
+  padding: var(--space-50) var(--space-75) var(--space-75);
+  border: 1px dashed var(--flag);
+  border-radius: var(--radius);
+}
+.viz[data-viz="design"] .ds__ghostrow {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr);
+  column-gap: var(--space-75);
+  align-items: start;
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  color: var(--flag);
+}
+.viz[data-viz="design"] .ds__ghostrow .ds-mark { margin-top: 1px; }
+.viz[data-viz="design"] .ds__state { display: grid; gap: var(--space-25); margin-top: var(--space-50); }
+.viz[data-viz="design"] .ds__statekick {
+  line-height: var(--leading-xs);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.viz[data-viz="design"] .ds__state .ds__sub { padding-left: calc(14px + var(--space-75)); }
+
+.viz[data-viz="design"] .ds__of {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  line-height: 1.1;
+  color: var(--text-muted);
+}
+.viz[data-viz="design"] .ds__of b {
+  font-size: var(--text-3xl);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-heading);
+  color: var(--ok);
+}
+.viz[data-viz="design"] .ds__dots { display: flex; flex-wrap: wrap; gap: 4px; margin-top: var(--space-50); }
+.viz[data-viz="design"] .ds__dot {
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  padding: 0;
+  border: 1.5px solid var(--mark-faint);
+  border-radius: var(--radius-full);
+  background: transparent;
+  cursor: default;
+  transition: background-color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+.viz[data-viz="design"] .ds__dot.is-on { border-color: var(--ok); background: var(--ok); cursor: pointer; }
+.viz[data-viz="design"] .ds__dot.is-linked { outline: 2px solid var(--accent); outline-offset: 2px; }
+.viz[data-viz="design"] .ds__dot:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+/* The hover / focus readout takes the place of the missed names */
+.viz[data-viz="design"] .ds__foot { display: grid; margin-top: var(--space-50); }
+.viz[data-viz="design"] .ds__foot > * { grid-area: 1 / 1; }
+.viz[data-viz="design"] .ds__readout {
+  visibility: hidden;
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  color: var(--text);
+}
+.viz[data-viz="design"] .ds__zone.is-linking .ds__readout { visibility: visible; }
+.viz[data-viz="design"] .ds__zone.is-linking .ds__missed { visibility: hidden; }
+.viz[data-viz="design"] .ds__missed { font-size: var(--text-xs); line-height: var(--leading-xs); color: var(--text-muted); }
+.viz[data-viz="design"] .ds__missedlabel {
+  font-family: var(--font-mono);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.viz[data-viz="design"] .ds__text { min-height: calc(var(--leading-xs) + var(--leading-lg) + var(--leading-sm) * 2 + var(--space-75) * 2); }
+.viz[data-viz="design"] .ds__text .viz-caption { max-width: none; }
+
+/* --------------------------- flow mode ---------------------------
+   Phone stepper: a fixed-height figure (the card), the same at
+   every step and in both languages; one view per step inside the card.
+   The captions list after it belongs to the shell. */
+html:not(.is-deck) .viz[data-viz="design"] { height: auto; grid-template-rows: auto auto; gap: var(--space-200); }
+.viz[data-viz="design"] .ds__fig {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  height: max(300px, min(460px, 56svh));
+  min-width: 0;
+  container-type: inline-size;
+}
+.viz[data-viz="design"] .ds__fig .ds__head { white-space: nowrap; }
+/* Narrow phones: no room for the database name in the card head */
+@container (max-width: 335px) {
+  .viz[data-viz="design"] .ds__fig .ds__db { display: none; }
+}
+.viz[data-viz="design"] .ds__fig .ds__card { padding: var(--space-75) var(--space-200) var(--space-100); gap: var(--space-75); }
+.viz[data-viz="design"] .dsp__body { position: relative; min-height: 0; }
+.viz[data-viz="design"] .dsp__view {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-75);
+  overflow: hidden;
+  visibility: hidden;
+  opacity: 0;
+}
+.viz[data-viz="design"] .dsp__list { display: grid; list-style: none; }
+.viz[data-viz="design"] .dsp__row {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr);
+  column-gap: var(--space-75);
+  align-items: center;
+  min-width: 0;
+  padding: 0 var(--space-50);
+  margin: 0 calc(-1 * var(--space-50));
+  border-bottom: 1px solid var(--stroke-1);
+  border-radius: var(--radius);
+}
+.viz[data-viz="design"] .dsp__row[hidden] { display: none; }
+.viz[data-viz="design"] .dsp__row .ds__name { font-size: var(--text-xs); line-height: var(--leading-xs); }
+.viz[data-viz="design"] .dsp__row--two { padding-block: 2px; }
+.viz[data-viz="design"] .dsp__row--two .ds__name { font-size: 13px; line-height: 16px; }
+.viz[data-viz="design"] .dsp__row--two .ds__line { height: 15px; }
+.viz[data-viz="design"] .dsp__row--two .ds__field { font-size: var(--text-xs); line-height: 15px; }
+.viz[data-viz="design"] .dsp__row--derivable .ds__field { font-family: var(--font-sans); color: var(--ok); }
+.viz[data-viz="design"] .dsp__row.is-on .ds-box { stroke: var(--ok); }
+.viz[data-viz="design"] .dsp__row.is-scan { background: var(--accent-soft); }
+.viz[data-viz="design"] .dsp__more { border-bottom: 0; }
+.viz[data-viz="design"] .dsp__moretext {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.viz[data-viz="design"] .dsp__view--check .dsp__more { padding-block: var(--space-50); }
+.viz[data-viz="design"] .dsp__group { display: grid; min-width: 0; }
+.viz[data-viz="design"] .dsp__group .ds__colhead { padding: 0 0 var(--space-25); }
+.viz[data-viz="design"] .dsp__group + .dsp__group { margin-top: var(--space-50); }
+.viz[data-viz="design"] .dsp__legends { display: grid; gap: var(--space-25); margin-top: auto; }
+.viz[data-viz="design"] .dsp__legends .ds__legend { font-size: var(--text-xs); line-height: var(--leading-xs); }
+.viz[data-viz="design"] .dsp__legends .ds__legend .ds-mark { margin-top: 1px; }
+.viz[data-viz="design"] .ds__state .dsp__legends { margin-top: var(--space-100); }
+.viz[data-viz="design"] .ds__state .dsp__legends .ds-box { stroke: var(--ok); }
+.viz[data-viz="design"] .ds__state .dsp__legends .ds-tick { stroke-dashoffset: 0; }
+.viz[data-viz="design"] .dsp__view--gap { gap: var(--space-200); padding-top: var(--space-75); }
+.viz[data-viz="design"] .dsp__view--gap .ds__ghostrow { font-size: var(--text-sm); line-height: var(--leading-sm); }
+.viz[data-viz="design"] .dsp__view--gap .ds__ghostrow .ds-mark { margin-top: 3px; }
+.viz[data-viz="design"] .dsp__view--gap .ds__state { gap: var(--space-50); margin-top: 0; }
+.viz[data-viz="design"] .dsp__view--gap .ds__staterow { font-size: var(--text-base); line-height: var(--leading-base); }
+.viz[data-viz="design"] .dsp__view--gap .ds__staterow .ds-mark { margin-top: 5px; }
+.viz[data-viz="design"] .dsp__view--gap .ds__sub { font-size: var(--text-sm); line-height: var(--leading-sm); }
+.viz[data-viz="design"] .dsp__view--gap .dsp__legends .ds__legend { font-size: var(--text-sm); line-height: var(--leading-sm); }
+.viz[data-viz="design"] .dsp__view--gap .dsp__legends .ds-mark { margin-top: 3px; }
+.viz[data-viz="design"] .dsp__view--ref { gap: var(--space-100); padding-top: var(--space-100); }
+.viz[data-viz="design"] .dsp__view--ref .ds__of { font-size: var(--text-2xl); }
+.viz[data-viz="design"] .dsp__view--ref .ds__of b { font-size: var(--text-4xl); }
+.viz[data-viz="design"] .dsp__view--ref .ds__sub { font-size: var(--text-sm); line-height: var(--leading-sm); }
+/* one row of dots, whatever the width */
+.viz[data-viz="design"] .dsp__view--ref .ds__dots {
+  display: grid;
+  grid-template-columns: repeat(var(--n, 14), minmax(0, 18px));
+  gap: 4px;
+  margin-top: 0;
+}
+.viz[data-viz="design"] .dsp__view--ref .ds__dot { width: 100%; height: auto; aspect-ratio: 1; }
+.viz[data-viz="design"] .dsp__foot { display: grid; margin-top: var(--space-50); }
+.viz[data-viz="design"] .dsp__foot .ds__readout { font-size: var(--text-sm); line-height: var(--leading-sm); }
+.viz[data-viz="design"] .dsp__foot > * { grid-area: 1 / 1; }
+.viz[data-viz="design"] .dsp__foot.is-linking .ds__readout { visibility: visible; }
+.viz[data-viz="design"] .dsp__foot.is-linking .dsp__missed { visibility: hidden; }
+.viz[data-viz="design"] .dsp__missed .ds__missedlabel { font-size: var(--text-xs); line-height: var(--leading-xs); }
+.viz[data-viz="design"] .dsp__missedlist { display: grid; gap: var(--space-25); margin-top: var(--space-25); list-style: none; }
+.viz[data-viz="design"] .dsp__missedlist li {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  column-gap: var(--space-75);
+  align-items: start;
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+  color: var(--text-muted);
+}
+/* the neutral dot of a missed name, as in the row of dots */
+.viz[data-viz="design"] .dsp__missedlist li::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  margin: 4px 2px 0;
+  border: 1.5px solid var(--mark-faint);
+  border-radius: var(--radius-full);
+  box-sizing: border-box;
+}
+
+/* Larger mounts: the status zone uses the extra height */
+.viz[data-viz="design"][data-size="m"] .ds__bignum { font-size: var(--text-6xl); }
+.viz[data-viz="design"][data-size="m"] .ds__of b { font-size: var(--text-4xl); }
+.viz[data-viz="design"][data-size="l"] .ds__bignum { font-size: var(--text-7xl); }
+.viz[data-viz="design"][data-size="l"] .ds__of { font-size: var(--text-2xl); }
+.viz[data-viz="design"][data-size="l"] .ds__of b { font-size: var(--text-5xl); }
+.viz[data-viz="design"][data-size="l"] .ds__panel { gap: var(--space-100); padding-top: var(--space-300); }
+.viz[data-viz="design"][data-size="l"] :is(.ds__sub, .ds__ghostrow, .ds__missed, .ds__readout) { font-size: var(--text-sm); line-height: var(--leading-sm); }
+.viz[data-viz="design"][data-size="l"] .ds__dots { gap: 6px; }
+.viz[data-viz="design"][data-size="l"] .ds__dot { width: 16px; height: 16px; }

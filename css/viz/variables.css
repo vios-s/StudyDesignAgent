@@ -1,0 +1,180 @@
+/* css/viz/variables.css
+   Walkthrough 3 of 5: mentions → distinct variables → nodes.
+   Colours from tokens only: --accent marks the node in focus in step 3,
+   --ok the node on the final list in step 4, faint tokens everything else. */
+
+.viz[data-viz="variables"] {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: var(--space-200);
+  height: 100%;
+  min-height: 0;
+}
+.viz[data-viz="variables"] .var__stage { position: relative; min-height: 0; }
+.viz[data-viz="variables"] .var__svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.viz[data-viz="variables"] .var__text {
+  min-height: calc(var(--leading-xs) + var(--leading-lg) + var(--leading-sm) * 2 + var(--space-75) * 2);
+}
+
+/* Flow mode (phones): the stage in one box of a fixed height, the
+   same at every step and in both languages; the caption list follows it */
+html:not(.is-deck) .viz[data-viz="variables"] { height: auto; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto; }
+html:not(.is-deck) .viz[data-viz="variables"] > .var__text { min-width: 0; }
+/* the box is short: a smaller counter, a tighter close-up and node card */
+.viz[data-viz="variables"] .var__fig .var__num { font-size: var(--text-4xl); }
+.viz[data-viz="variables"] .var__fig .var__callout { gap: var(--space-75); }
+.viz[data-viz="variables"] .var__fig .var__callout:not(.is-side) .var__children { margin-bottom: var(--space-300); }
+.viz[data-viz="variables"] .var__fig .var__children { gap: var(--space-50); }
+.viz[data-viz="variables"] .var__fig .var__card { gap: var(--space-50); padding: var(--space-75) var(--space-100); }
+.viz[data-viz="variables"] .var__fig {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  height: clamp(300px, 56svh, 460px);
+  min-width: 0;
+}
+html:not(.is-deck) .viz[data-viz="variables"] .var__text { min-height: 0; }
+
+/* Counter */
+.viz[data-viz="variables"] .var__count {
+  position: absolute; left: 0; top: 0;
+  display: grid; gap: var(--space-25);
+}
+.viz[data-viz="variables"] .var__num {
+  font-family: var(--font-mono);
+  font-size: var(--text-5xl);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  min-width: 3.2ch;
+}
+.viz[data-viz="variables"] .var__unit {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--text-muted);
+}
+.viz[data-viz="variables"] .var__papers-label {
+  position: absolute; right: 0; top: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--text-muted);
+}
+
+/* Field */
+.viz[data-viz="variables"] .var__paper {
+  fill: var(--surface-1);
+  stroke: var(--text-faint);
+  stroke-width: 1;
+  stroke-linejoin: round;
+  transition: stroke var(--dur-base) var(--ease);
+}
+.viz[data-viz="variables"] .var__papers.is-quiet .var__paper { stroke: var(--mark-faint); }
+.viz[data-viz="variables"] .var__chip { fill: var(--mark-faint); transition: fill var(--dur-base) var(--ease); }
+.viz[data-viz="variables"] .var__chips.is-focus .var__chip.is-merge { fill: var(--accent); }
+.viz[data-viz="variables"] .var__node {
+  fill: var(--surface-1);
+  stroke: var(--stroke-2);
+  stroke-width: 1;
+  transition: fill var(--dur-base) var(--ease), stroke var(--dur-base) var(--ease);
+}
+.viz[data-viz="variables"] .var__node.is-merge.is-on { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+.viz[data-viz="variables"] .var__node.is-card.is-on { fill: var(--surface-3); stroke: var(--ok); stroke-width: 1.5; }
+.viz[data-viz="variables"] .var__leader { fill: none; stroke: var(--accent); stroke-width: 1; stroke-dasharray: 2 3; }
+.viz[data-viz="variables"] .var__leader.is-card { stroke: var(--ok); }
+.viz[data-viz="variables"] .var__merge-line { fill: none; stroke: var(--accent); stroke-width: 1.25; stroke-linecap: round; }
+
+/* Lower panels: the merge close-up (step 3) and the node card (step 4) */
+.viz[data-viz="variables"] .var__panel { position: absolute; left: 0; visibility: hidden; opacity: 0; }
+
+.viz[data-viz="variables"] .var__callout { display: grid; gap: var(--space-100); justify-items: center; }
+.viz[data-viz="variables"] .var__callout-head,
+.viz[data-viz="variables"] .var__card-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--text-faint);
+}
+.viz[data-viz="variables"] .var__children,
+.viz[data-viz="variables"] .var__card-children {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: var(--space-75);
+  list-style: none; margin: 0; padding: 0;
+}
+.viz[data-viz="variables"] .var__children li,
+.viz[data-viz="variables"] .var__card-children li {
+  padding: var(--space-25) var(--space-75);
+  border: 1px solid var(--stroke-2);
+  border-radius: var(--radius);
+  background: var(--surface-1);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  color: var(--text-muted);
+  transition: border-color var(--dur-base) var(--ease), color var(--dur-base) var(--ease);
+}
+.viz[data-viz="variables"] .var__children li.is-joined { border-color: var(--accent-line); color: var(--text-faint); }
+.viz[data-viz="variables"] .var__callout:not(.is-side) .var__children { margin-bottom: var(--space-500); }
+.viz[data-viz="variables"] .var__callout.is-side {
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: var(--space-700);
+  align-items: center;
+  justify-items: start;
+}
+.viz[data-viz="variables"] .var__callout.is-side .var__callout-head { grid-column: 1 / -1; }
+.viz[data-viz="variables"] .var__callout.is-side .var__children { flex-direction: column; align-items: flex-start; flex-wrap: nowrap; }
+.viz[data-viz="variables"] .var__callout.is-side .var__target { justify-self: stretch; text-align: center; }
+.viz[data-viz="variables"] .var__target {
+  display: grid; justify-items: center; gap: var(--space-25);
+  padding: var(--space-75) var(--space-200);
+  border: 1.5px solid var(--accent);
+  border-radius: var(--radius-md);
+  background: var(--surface-1);
+}
+.viz[data-viz="variables"] .var__role {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--accent);
+}
+.viz[data-viz="variables"] .var__target-name { font-size: var(--text-base); line-height: var(--leading-base); font-weight: var(--weight-medium); color: var(--text); }
+
+.viz[data-viz="variables"] .var__card {
+  display: grid; gap: var(--space-75);
+  padding: var(--space-100) var(--space-200);
+  border: 1px solid var(--stroke-1);
+  border-left: 2px solid var(--ok);
+  border-radius: var(--radius-md);
+  background: var(--surface-1);
+  box-sizing: border-box;
+}
+.viz[data-viz="variables"] .var__final {
+  display: inline-flex; align-items: center; gap: var(--space-50);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--ok);
+}
+.viz[data-viz="variables"] .var__final svg { width: 12px; height: 12px; fill: none; stroke: var(--ok); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.viz[data-viz="variables"] .var__card-name { font-size: var(--text-lg); line-height: var(--leading-lg); font-weight: var(--weight-medium); color: var(--text); }
+.viz[data-viz="variables"] .var__card-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-75) var(--space-200); }
+.viz[data-viz="variables"] .var__card-merged { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-75); }
+.viz[data-viz="variables"] .var__card-def { margin-top: calc(var(--space-50) * -1); }
+.viz[data-viz="variables"] .var__card-def { margin: 0; font-size: var(--text-sm); line-height: var(--leading-sm); color: var(--text-muted); text-wrap: pretty; }
+.viz[data-viz="variables"] .var__card-children { justify-content: flex-start; }
+.viz[data-viz="variables"] .var__card-found {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--text);
+}
+.viz[data-viz="variables"] [hidden] { display: none; }
+
+.reduced-motion .viz[data-viz="variables"] * { transition: none; }

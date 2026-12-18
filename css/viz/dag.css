@@ -1,0 +1,175 @@
+/* css/viz/dag.css
+   Walkthrough 4 of 5: the real cause-and-effect graph.
+   Colours from tokens only: --accent the treatment, the result and their
+   arrow; --ok the nodes on the final list (with a tick); --mark-faint and
+   --stroke-2 everything else. Steps are styled from [data-step] on the root. */
+
+.viz[data-viz="dag"] {
+  --dag-ease: var(--ease);
+  --dag-dur: 700ms;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: var(--space-100);
+  height: 100%;
+  min-height: 0;
+}
+.viz[data-viz="dag"] .dag__stage { position: relative; min-height: 0; }
+.viz[data-viz="dag"] .dag__svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+
+/* Bottom bar: caption | count | legend | quote or final-list key */
+.viz[data-viz="dag"] .dag__bar {
+  display: grid;
+  grid-template-columns: minmax(0, 400px) max-content max-content minmax(0, 1fr);
+  column-gap: var(--space-400);
+  align-items: start;
+}
+.viz[data-viz="dag"] .dag__text { min-height: calc(var(--leading-xs) + var(--leading-lg) + var(--leading-sm) * 2 + var(--space-75) * 2); }
+.viz[data-viz="dag"] .dag__stat { display: grid; gap: var(--space-25); padding-top: var(--space-25); }
+.viz[data-viz="dag"] .dag__num {
+  font-family: var(--font-mono);
+  font-size: var(--text-4xl);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+.viz[data-viz="dag"] .dag__unit,
+.viz[data-viz="dag"] .dag__legend,
+.viz[data-viz="dag"] .dag__quote-label,
+.viz[data-viz="dag"] .dag__quote-edge,
+.viz[data-viz="dag"] .dag__final-key {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  letter-spacing: var(--tracking-mono);
+  color: var(--text-muted);
+}
+.viz[data-viz="dag"] .dag__legend { display: grid; gap: var(--space-50); padding-top: var(--space-50); }
+.viz[data-viz="dag"] .dag__legend-row { display: grid; grid-template-columns: 28px max-content max-content; align-items: center; gap: var(--space-75); }
+.viz[data-viz="dag"] .dag__legend-row svg { width: 28px; height: 8px; overflow: visible; }
+.viz[data-viz="dag"] .dag__legend-row line { stroke: var(--text-faint); stroke-linecap: butt; }
+.viz[data-viz="dag"] .dag__legend-n { color: var(--text-faint); }
+.viz[data-viz="dag"] line.w0 { stroke-width: 1; }
+.viz[data-viz="dag"] line.w1 { stroke-width: 1.6; }
+.viz[data-viz="dag"] line.w2 { stroke-width: 2.3; }
+
+.viz[data-viz="dag"] .dag__slot { display: grid; min-width: 0; padding-top: var(--space-50); }
+.viz[data-viz="dag"] .dag__quote,
+.viz[data-viz="dag"] .dag__final { grid-area: 1 / 1; margin: 0; min-width: 0; max-width: 360px; }
+.viz[data-viz="dag"] .dag__quote {
+  display: grid; gap: var(--space-50);
+  padding-left: var(--space-200);
+  border-left: 2px solid var(--text);
+}
+.viz[data-viz="dag"] .dag__quote blockquote { margin: 0; font-size: var(--text-sm); line-height: var(--leading-sm); color: var(--text); text-wrap: pretty; }
+.viz[data-viz="dag"] .dag__quote-edge { color: var(--text-faint); }
+.viz[data-viz="dag"] .dag__final { display: grid; gap: var(--space-50); }
+.viz[data-viz="dag"] .dag__final p { margin: 0; }
+.viz[data-viz="dag"] .dag__final-key { display: inline-flex; align-items: center; gap: var(--space-75); color: var(--ok); }
+.viz[data-viz="dag"] .dag__final-key svg { width: 16px; height: 16px; }
+.viz[data-viz="dag"] .dag__final-key circle { fill: var(--ok); }
+.viz[data-viz="dag"] .dag__final-key path { fill: none; stroke: var(--bg); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.viz[data-viz="dag"] .dag__final-note { font-size: var(--text-sm); line-height: var(--leading-sm); color: var(--text-muted); text-wrap: pretty; }
+
+/* Step visibility of the bar parts (settled states are 0 or 1) */
+.viz[data-viz="dag"] .dag__legend,
+.viz[data-viz="dag"] .dag__quote,
+.viz[data-viz="dag"] .dag__final { opacity: 0; visibility: hidden; transition: opacity var(--dag-dur) var(--dag-ease), visibility 0s linear var(--dag-dur); }
+.viz[data-viz="dag"][data-step="2"] .dag__legend,
+.viz[data-viz="dag"][data-step="3"] .dag__legend,
+.viz[data-viz="dag"][data-step="2"] .dag__quote,
+.viz[data-viz="dag"][data-step="3"] .dag__final { opacity: 1; visibility: visible; transition: opacity var(--dag-dur) var(--dag-ease) 200ms, visibility 0s; }
+
+/* Arrows */
+.viz[data-viz="dag"] .dag__edge { color: var(--mark-faint); transition: color var(--dag-dur) var(--dag-ease); }
+.viz[data-viz="dag"] .dag__line { fill: none; stroke: currentColor; stroke-width: 1; stroke-linecap: butt; transition: stroke-width var(--dag-dur) var(--dag-ease); }
+.viz[data-viz="dag"] .dag__head { fill: none; stroke: currentColor; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; transition: stroke-width var(--dag-dur) var(--dag-ease); }
+.viz[data-viz="dag"] .dag__edge.is-tr { color: var(--accent); }
+.viz[data-viz="dag"] .dag__edge.is-tr .dag__line { stroke-width: 2; }
+.viz[data-viz="dag"] .dag__edge.is-tr .dag__head { stroke-width: 1.6; }
+/* step 3: width encodes how many rounds agreed */
+.viz[data-viz="dag"]:is([data-step="2"], [data-step="3"]) .dag__edge.w1:not(.is-tr) .dag__line { stroke-width: 1.6; }
+.viz[data-viz="dag"]:is([data-step="2"], [data-step="3"]) .dag__edge.w2:not(.is-tr) .dag__line { stroke-width: 2.3; }
+.viz[data-viz="dag"]:is([data-step="2"], [data-step="3"]) .dag__edge.w1:not(.is-tr) .dag__head { stroke-width: 1.5; }
+.viz[data-viz="dag"]:is([data-step="2"], [data-step="3"]) .dag__edge.w2:not(.is-tr) .dag__head { stroke-width: 1.6; }
+.viz[data-viz="dag"][data-step="2"] .dag__edge.is-quote { color: var(--text); }
+/* step 4: everything steps down by colour; arrows from the list into the
+   treatment or the result stay one tone up */
+.viz[data-viz="dag"][data-step="3"] .dag__edge:not(.is-tr) { color: var(--stroke-2); }
+.viz[data-viz="dag"][data-step="3"] .dag__edge.is-into { color: var(--mark-faint); }
+
+/* Nodes */
+.viz[data-viz="dag"] .dag__node { cursor: default; outline: none; }
+.viz[data-viz="dag"] .dag__hit { fill: transparent; stroke: none; }
+.viz[data-viz="dag"] .dag__dot { fill: var(--surface-2); stroke: var(--text-faint); stroke-width: 1; transition: fill var(--dag-dur) var(--dag-ease), stroke var(--dag-dur) var(--dag-ease); }
+.viz[data-viz="dag"] .dag__node.is-tr .dag__dot { fill: var(--accent); stroke: var(--accent); }
+.viz[data-viz="dag"] .dag__node.is-iso .dag__dot { fill: var(--bg); stroke: var(--mark-faint); }
+.viz[data-viz="dag"] .dag__fin { opacity: 0; transition: opacity var(--dag-dur) var(--dag-ease); }
+.viz[data-viz="dag"] .dag__fin circle { fill: var(--ok); }
+.viz[data-viz="dag"] .dag__fin path { fill: none; stroke: var(--bg); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.viz[data-viz="dag"][data-step="3"] .dag__node.is-final .dag__fin { opacity: 1; }
+.viz[data-viz="dag"][data-step="3"] .dag__node:not(.is-final):not(.is-tr) .dag__dot { fill: var(--bg); stroke: var(--mark-faint); }
+.viz[data-viz="dag"] .dag__node:focus-visible .dag__dot,
+.viz[data-viz="dag"] .dag__node:hover .dag__dot { stroke: var(--accent); stroke-width: 2; }
+
+/* Labels (real text, 12 px and up; plates keep them clear of arrows) */
+.viz[data-viz="dag"] .dag__plate { fill: var(--bg); }
+.viz[data-viz="dag"] .dag__label text,
+.viz[data-viz="dag"] .dag__name { font-family: var(--font-sans); font-size: var(--dag-fs, 12px); fill: var(--text); }
+.viz[data-viz="dag"] .dag__role { font-family: var(--font-sans); font-size: 13px; font-weight: var(--weight-medium); fill: var(--accent); }
+.viz[data-viz="dag"] .dag__name-mono { font-family: var(--font-mono); font-size: var(--dag-fs, 12px); letter-spacing: 0.02em; fill: var(--text-muted); }
+.viz[data-viz="dag"] .dag__label--final { opacity: 0; transition: opacity var(--dag-dur) var(--dag-ease); pointer-events: none; }
+.viz[data-viz="dag"][data-step="3"] .dag__label--final { opacity: 1; transition-delay: 250ms; }
+.viz[data-viz="dag"] .dag__term,
+.viz[data-viz="dag"] .dag__iso-label { font-family: var(--font-mono); font-size: 12px; letter-spacing: var(--tracking-mono); fill: var(--text-faint); }
+.viz[data-viz="dag"] .dag__term { opacity: 0; transition: opacity var(--dag-dur) var(--dag-ease); }
+.viz[data-viz="dag"][data-step="3"] .dag__term { opacity: 1; }
+
+/* Tooltip on hover or keyboard focus */
+.viz[data-viz="dag"] .dag__tip {
+  position: absolute; left: 0; top: 0; z-index: 2;
+  display: grid; gap: var(--space-25);
+  max-width: 260px;
+  padding: var(--space-50) var(--space-75);
+  border: 1px solid var(--stroke-2);
+  border-radius: var(--radius);
+  background: var(--surface-1);
+  pointer-events: none;
+}
+.viz[data-viz="dag"] .dag__tip[hidden] { display: none; }
+.viz[data-viz="dag"] .dag__tip-name { font-size: var(--text-sm); line-height: var(--leading-sm); color: var(--text); }
+.viz[data-viz="dag"] .dag__tip-sub { font-family: var(--font-mono); font-size: var(--text-xs); line-height: var(--leading-xs); letter-spacing: var(--tracking-mono); color: var(--text-muted); }
+
+/* Jumps and reduced motion land settled */
+.viz[data-viz="dag"].is-instant *,
+.reduced-motion .viz[data-viz="dag"] * { transition: none !important; }
+
+/* Flow mode (phones): one box of a fixed height, the same at every step and
+   in both languages: count + rounds legend on top, the landscape graph, the
+   quote (step 3) or the final-list key (step 4) in one reserved slot. The caption list follows the box. Step visibility as in deck. */
+html:not(.is-deck) .viz[data-viz="dag"] { height: auto; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto; gap: var(--space-300); }
+html:not(.is-deck) .viz[data-viz="dag"] > .dag__text { min-width: 0; }
+.viz[data-viz="dag"] .dag__fig {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: var(--space-100);
+  height: clamp(300px, 56svh, 460px);
+  min-width: 0;
+}
+.viz[data-viz="dag"] .dag__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  column-gap: var(--space-200);
+  align-items: start;
+  min-width: 0;
+}
+.viz[data-viz="dag"] .dag__head .dag__stat { padding-top: 0; }
+.viz[data-viz="dag"] .dag__head .dag__num { font-size: var(--text-3xl); }
+.viz[data-viz="dag"] .dag__head .dag__legend { padding-top: 0; gap: var(--space-25); }
+.viz[data-viz="dag"] .dag__head .dag__legend-row { grid-template-columns: 22px max-content max-content; gap: var(--space-50); }
+.viz[data-viz="dag"] .dag__head .dag__legend-row svg { width: 22px; }
+.viz[data-viz="dag"] .dag__fig .dag__slot { padding-top: 0; }
+.viz[data-viz="dag"] .dag__fig .dag__quote,
+.viz[data-viz="dag"] .dag__fig .dag__final { max-width: none; align-self: start; }
+.viz[data-viz="dag"] .dag__fig .dag__quote { gap: var(--space-25); padding-left: var(--space-100); }
+.viz[data-viz="dag"] .dag__fig .dag__final { gap: var(--space-25); }

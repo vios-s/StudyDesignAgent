@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js" data-theme-default="light">
+<head>
+  <!--
+    Study Design Agents (SDA) project page.
+    The visible copy lives in js/strings/en.js and zh.js; the English text is
+    repeated here so crawlers and no-JS readers get real text.
+    BASE URL (provisional, confirm before deploy): every absolute URL below is
+    built from https://vios-s.github.io/StudyDesignAgent/ . Change it in this
+    head (canonical, hreflang, og:url, og:image, twitter:image, JSON-LD),
+    in sitemap.xml and in 404.html (data-site and asset paths).
+  -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Study Design Agents (SDA) | From a research question to an observational study design</title>
+  <meta name="description" content="Study Design Agents (SDA) read the medical literature, map cause and effect, and turn a health question into a checked list of the data a study needs.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Junyu Yan, Feng Chen, Yuyang Xue, Stella Prizeman-Green, Robert Cronshaw, Rishi Ramessur, Damian Machlanski, Junyi Gao, Bruce Guthrie, Ewen M Harrison, Sotirios A Tsaftaris">
+  <meta name="theme-color" content="#0B1117">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://vios-s.github.io/StudyDesignAgent/">
+  <link rel="alternate" hreflang="en" href="https://vios-s.github.io/StudyDesignAgent/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://vios-s.github.io/StudyDesignAgent/?lang=zh">
+  <link rel="alternate" hreflang="x-default" href="https://vios-s.github.io/StudyDesignAgent/">
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Study Design Agents (SDA)">
+  <meta property="og:url" content="https://vios-s.github.io/StudyDesignAgent/">
+  <meta property="og:title" content="Study Design Agents (SDA)">
+  <meta property="og:description" content="Study Design Agents (SDA) read the medical literature, map cause and effect, and turn a health question into a checked list of the data a study needs.">
+  <meta property="og:image" content="https://vios-s.github.io/StudyDesignAgent/assets/img/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Study Design Agents: from a health question to a study design, with the evidence attached">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Study Design Agents (SDA)">
+  <meta name="twitter:description" content="Study Design Agents (SDA) read the medical literature, map cause and effect, and turn a health question into a checked list of the data a study needs.">
+  <meta name="twitter:image" content="https://vios-s.github.io/StudyDesignAgent/assets/img/og.png">
+  <meta name="twitter:image:alt" content="Study Design Agents: from a health question to a study design, with the evidence attached">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Structured data: the eleven authors of the work; no publisher, no
+       funder, no paper date (the paper is not public yet). -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://vios-s.github.io/StudyDesignAgent/",
+  "url": "https://vios-s.github.io/StudyDesignAgent/",
+  "name": "Study Design Agents (SDA) | From a research question to an observational study design",
+  "description": "Study Design Agents (SDA) read the medical literature, map cause and effect, and turn a health question into a checked list of the data a study needs.",
+  "inLanguage": ["en", "zh-Hans"],
+  "mainEntity": {
+    "@type": "SoftwareSourceCode",
+    "name": "Study Design Agents (SDA)",
+    "description": "A team of AI agents that turns a plain-language health research question into an observational study design: it searches and screens the literature, extracts variables, builds a cause-and-effect graph, derives a minimal adjustment set and checks it against a database catalogue.",
+    "codeRepository": "https://github.com/vios-s/StudyDesignAgent",
+    "programmingLanguage": "Python",
+    "inLanguage": "en",
+    "about": ["Observational study design", "Causal inference", "Large language model agents", "Health data research"],
+    "author": [
+      { "@type": "Person", "name": "Junyu Yan", "affiliation": { "@type": "Organization", "name": "University of Edinburgh" } },
+      { "@type": "Person", "name": "Feng Chen", "affiliation": { "@type": "Organization", "name": "University of Edinburgh" } },
+      { "@type": "Person", "name": "Yuyang Xue", "affiliation": { "@type": "Organization", "name": "University of Edinburgh" } },
+      { "@type": "Person", "name": "Stella Prizeman-Green", "affiliation": { "@type": "Organization", "name": "University of Edinburgh" } },
+      { "@type": "Person", "name": "Robert Cronshaw", "affiliation": { "@type": "Organization", "name": "University of Edinburgh" } },
+      { "@type": "Person", "name": "Rishi Ramessur", "affiliation": { "@type": "Organization", "name": "University of Edinburgh" } },
+      { "@type": "Person", "name": "Damian Machlanski", "affiliation": { "@type": "Organization", "name": "University of Edinburgh" } },
+      { "@type": "Person", "name": "Junyi Gao", "affiliation": { "@type": "Organization", "name": "University of Edinburgh" } },
+      { "@type": "Person", "name": "Bruce Guthrie", "affiliation": { "@type": "Organization", "name": "University of Edinburgh" } },
+      { "@type": "Person", "name": "Ewen M Harrison", "affiliation": { "@type": "Organization", "name": "University of Edinburgh" } },
+      { "@type": "Person", "name": "Sotirios A Tsaftaris", "affiliation": { "@type": "Organization", "name": "University of Edinburgh" } }
+    ]
+  }
+}
+  </script>
+
+  <script>
+    /* Runs before first paint: mark JS, pick the language early so Chinese
+       readers never see an English flash, decide deck or flow mode, honour
+       the reduced motion and mode overrides (?rm=0|1, ?mode=deck|flow), and
+       the theme, so the page never flashes the wrong one (?theme=light|dark,
+       then the stored choice, then data-theme-default; auto follows the OS).
+       Storage keys carry a per-site prefix (data-site, else the page's
+       directory). js/store.js reads the prefix written here. */
+    (function () {
+      var d = document.documentElement, q = new URLSearchParams(location.search), lang = q.get('lang');
+      var sp = (d.getAttribute('data-site') || location.pathname.replace(/[^/]*$/, '')) + ':';
+      d.setAttribute('data-store-prefix', sp);
+      var lock = d.hasAttribute('data-theme-lock');
+      var theme = lock ? null : q.get('theme'), def = d.getAttribute('data-theme-default') || 'dark';
+      try { if (!lock && theme !== 'light' && theme !== 'dark') theme = localStorage.getItem(sp + 'theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') theme = def === 'auto' ? (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark') : (def === 'light' ? 'light' : 'dark');
+      d.setAttribute('data-theme', theme);
+      /* keep in step with --bg in css/tokens.css (js/theme.js re-reads it) */
+      var tc = document.querySelector('meta[name="theme-color"]');
+      if (tc) tc.setAttribute('content', theme === 'light' ? '#F4F6F8' : '#0B1117');
+      try { if (lang !== 'en' && lang !== 'zh') lang = localStorage.getItem(sp + 'lang'); } catch (e) {}
+      d.classList.remove('no-js'); d.classList.add('js');
+      if (lang === 'zh') { d.lang = 'zh-Hans'; d.classList.add('i18n-pending'); }
+      var rm = q.get('rm');
+      var stored = null;
+      try { if (rm === '0') localStorage.removeItem(sp + 'motion'); stored = localStorage.getItem(sp + 'motion'); } catch (e) {}
+      if (rm === '1' || (rm !== '0' && stored === 'reduced')) d.classList.add('reduced-motion');
+      else if (stored === null && window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('motion-hint');
+      var mode = q.get('mode');
+      if (mode !== 'deck' && mode !== 'flow') mode = (innerWidth >= 768 && innerHeight >= 560) ? 'deck' : 'flow';
+      d.classList.add(mode === 'deck' ? 'is-deck' : 'is-flow');
+      /* Per-theme photographs: an <img class="photo"> carries data-src-dark
+         and data-src-light and no src, so the browser never requests the
+         other theme's file. pickThemeImages() sets src: inline right after
+         the hero image, and at the end of <body> for the rest; js/theme.js
+         swaps it when the reader toggles. */
+      window.pickThemeImages = function (root) {
+        var light = d.getAttribute('data-theme') === 'light';
+        (root || document).querySelectorAll('img[data-src-dark]:not([src])').forEach(function (i) {
+          i.setAttribute('src', (light && i.getAttribute('data-src-light')) || i.getAttribute('data-src-dark'));
+        });
+      };
+      /* If main.js never boots, fall back to the plain scrolling document */
+      setTimeout(function () { if (!d.classList.contains('booted')) { d.classList.remove('is-deck', 'i18n-pending'); d.classList.add('is-flow', 'no-boot'); } }, 3000);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <!-- One stylesheet per viz module -->
+  <link rel="stylesheet" href="css/viz/confounder.css">
+  <link rel="stylesheet" href="css/viz/pipeline.css">
+  <link rel="stylesheet" href="css/viz/ask.css">
+  <link rel="stylesheet" href="css/viz/funnel.css">
+  <link rel="stylesheet" href="css/viz/variables.css">
+  <link rel="stylesheet" href="css/viz/dag.css">
+  <link rel="stylesheet" href="css/viz/design.css">
+  <link rel="stylesheet" href="css/viz/results.css">
+  <link rel="stylesheet" href="css/viz/ablation.css">
+  <link rel="stylesheet" href="css/viz/checkpoints.css">
+
+  <!-- GSAP core and Observer (UMD builds, fetched by tools/fetch-deps.py) -->
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/Observer.min.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link button-sm" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- ================= Navigation ================= -->
+  <header class="site-nav" data-nav>
+    <nav class="nav" data-i18n-attr="aria-label:nav.label" aria-label="Primary">
+      <a class="nav__brand" href="#top" data-i18n-attr="aria-label:nav.home" aria-label="Back to top">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <circle class="mark__ring" cx="16" cy="16" r="9"/>
+          <g class="mark__orbit"><circle class="mark__dot" cx="16" cy="7" r="2.6"/></g>
+        </svg>
+        <span class="nav__brand-text title-4" data-i18n="nav.brand">Study Design Agents</span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a class="nav__link title-4" href="#question" data-nav-link="why" data-i18n="nav.why">Why it matters</a></li>
+        <li><a class="nav__link title-4" href="#pipeline" data-nav-link="how" data-i18n="nav.how">How it works</a></li>
+        <li><a class="nav__link title-4" href="#ask" data-nav-link="run" data-i18n="nav.run">A real run</a></li>
+        <li><a class="nav__link title-4" href="#results" data-nav-link="results" data-i18n="nav.results">Results</a></li>
+        <li><a class="nav__link title-4" href="#team" data-nav-link="team" data-i18n="nav.team">Team</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false" data-i18n-attr="aria-label:motion.reduce;title:motion.reduce" aria-label="Reduce motion" title="Reduce motion">
+          <svg class="motion-toggle__icon motion-toggle__icon--pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="6" width="3" height="12" rx="1"/><rect x="14" y="6" width="3" height="12" rx="1"/></svg>
+          <svg class="motion-toggle__icon motion-toggle__icon--play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6.5v11a1 1 0 0 0 1.5.86l9-5.5a1 1 0 0 0 0-1.72l-9-5.5A1 1 0 0 0 8 6.5Z"/></svg>
+        </button>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" data-i18n-attr="aria-label:theme.light;title:theme.light" aria-label="Light theme" title="Light theme">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M2.5 12H5M19 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.6A8.5 8.5 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6Z"/></svg>
+        </button>
+        <button class="lang-toggle caption-4 mono" type="button" data-lang-toggle data-i18n-attr="aria-label:nav.langLabel" aria-label="Language: English. Switch to Simplified Chinese">
+          <span data-lang-opt="en">EN</span><span class="lang-toggle__sep" aria-hidden="true" data-contrast="by-design">/</span><span data-lang-opt="zh" lang="zh-Hans">中文</span>
+        </button>
+        <a class="btn btn--primary nav__cta button-sm" href="https://github.com/vios-s/StudyDesignAgent" target="_blank" rel="noopener" data-i18n-attr="aria-label:cta.primaryAria" aria-label="View the code on GitHub (opens in a new tab)">
+          <span data-i18n="cta.nav">Code on GitHub</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle aria-label="Open menu">
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+          <span class="nav__toggle-line" aria-hidden="true"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-menu inert aria-hidden="true">
+    <div class="mobile-menu__inner container">
+      <ul class="mobile-menu__links" role="list">
+        <li><a class="mobile-menu__link heading-4" href="#question" data-nav-link="why" data-i18n="nav.why">Why it matters</a></li>
+        <li><a class="mobile-menu__link heading-4" href="#pipeline" data-nav-link="how" data-i18n="nav.how">How it works</a></li>
+        <li><a class="mobile-menu__link heading-4" href="#ask" data-nav-link="run" data-i18n="nav.run">A real run</a></li>
+        <li><a class="mobile-menu__link heading-4" href="#results" data-nav-link="results" data-i18n="nav.results">Results</a></li>
+        <li><a class="mobile-menu__link heading-4" href="#team" data-nav-link="team" data-i18n="nav.team">Team</a></li>
+      </ul>
+      <div class="mobile-menu__foot">
+        <button class="motion-toggle motion-toggle--labelled" type="button" data-motion-toggle aria-pressed="false" data-i18n-attr="aria-label:motion.reduce;title:motion.reduce" aria-label="Reduce motion" title="Reduce motion">
+          <svg class="motion-toggle__icon motion-toggle__icon--pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="6" width="3" height="12" rx="1"/><rect x="14" y="6" width="3" height="12" rx="1"/></svg>
+          <svg class="motion-toggle__icon motion-toggle__icon--play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6.5v11a1 1 0 0 0 1.5.86l9-5.5a1 1 0 0 0 0-1.72l-9-5.5A1 1 0 0 0 8 6.5Z"/></svg>
+          <span class="caption-4 mono motion-toggle__text" data-i18n="motion.reduce">Reduce motion</span>
+        </button>
+        <button class="theme-toggle theme-toggle--labelled" type="button" data-theme-toggle aria-pressed="false">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M2.5 12H5M19 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.6A8.5 8.5 0 0 1 9.4 4a8.5 8.5 0 1 0 10.6 10.6Z"/></svg>
+          <span class="caption-4 mono" data-i18n="theme.light">Light theme</span>
+        </button>
+        <a class="btn btn--primary button-md" href="https://github.com/vios-s/StudyDesignAgent" target="_blank" rel="noopener" data-i18n-attr="aria-label:cta.primaryAria" aria-label="View the code on GitHub (opens in a new tab)">
+          <span data-i18n="cta.primary">View the code on GitHub</span>
+          <svg class="btn__icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M200 64v104a8 8 0 0 1-16 0V83.31L69.66 197.66a8 8 0 0 1-11.32-11.32L172.69 72H88a8 8 0 0 1 0-16h104a8 8 0 0 1 8 8Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Progress rail and step indicator (deck mode only; built by js/deck.js) -->
+  <nav class="rail" data-rail data-i18n-attr="aria-label:rail.label" aria-label="Panels" hidden>
+    <ol class="rail__list" role="list" data-rail-list></ol>
+    <p class="rail__now caption-4 mono" aria-live="polite"><span class="rail__name" data-rail-name></span><span class="rail__step" data-rail-step></span></p>
+  </nav>
+
+  <main id="main" class="deck" data-deck tabindex="-1">
+
+    <!-- 01 ================= Hero with photograph ================= -->
+    <section id="top" class="panel panel--hero" data-panel data-nav-group="top" data-name-key="panel.top" aria-labelledby="hero-title">
+      <!-- The photograph sits below the headline and right of the text column (scaffold hero); its box starts 16px above the headline's bottom under a fully clear fade, so data-photo-overlay="by-design" tells dev/audit.js that box overlap is intended. dev/hero-probe.js measures the real clearance; data-subject (x0,y0,x1,y1 as fractions of the image) marks the part that must stay in view. -->
+      <div class="hero__media photo-frame" data-photo-overlay="by-design"><img class="photo" width="2400" height="1350" data-src-dark="assets/img/hero-dark.webp" data-src-light="assets/img/hero-light.webp" data-subject="0.42,0.18,0.98,0.88" alt="Illustration: a stack of printed article pages, a small pin-and-thread network model and a clipboard with a column of ticks" data-i18n-attr="alt:img.hero" fetchpriority="high" onerror="this.remove()"><script>pickThemeImages(document.currentScript.parentNode)</script><noscript><img class="photo" width="2400" height="1350" src="assets/img/hero-dark.webp" alt="Illustration: a stack of printed article pages, a small pin-and-thread network model and a clipboard with a column of ticks" onerror="this.remove()"></noscript></div>
+
+      <div class="panel__inner container hero__inner">
+        <p class="hero__eyebrow caption-4 mono upper text-muted" data-enter data-i18n="hero.eyebrow">Research paper · open-source code</p>
+        <h1 id="hero-title" class="hero__title display-1" data-enter data-panel-title>
+          <span class="hero__line" data-i18n-html="hero.title">From a health question to a study design, <em class="accent">with the evidence attached</em></span>
+        </h1>
+        <p class="hero__sub body-7 text-muted" data-enter data-i18n="hero.sub">Study Design Agents (SDA) is a team of AI agents that reads the medical literature, maps cause and effect, and lists the patient data a study needs, before anyone opens a single record.</p>
+        <div class="hero__actions" data-enter>
+          <a class="btn btn--primary button-md" href="https://github.com/vios-s/StudyDesignAgent" target="_blank" rel="noopener" data-i18n-attr="aria-label:cta.primaryAria" aria-label="View the code on GitHub (opens in a new tab)">
+            <span data-i18n="cta.primary">View the code on GitHub</span>
+            <svg class="btn__icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M200 64v104a8 8 0 0 1-16 0V83.31L69.66 197.66a8 8 0 0 1-11.32-11.32L172.69 72H88a8 8 0 0 1 0-16h104a8 8 0 0 1 8 8Z"/></svg>
+          </a>
+          <a class="btn btn--ghost button-md" href="#ask" data-i18n="cta.run">Watch a real run</a>
+        </div>
+        <p class="hero__byline caption-2 text-faint" data-enter data-i18n="hero.byline">Junyu Yan†, Feng Chen†*, Yuyang Xue, Stella Prizeman-Green, Robert Cronshaw, Rishi Ramessur, Damian Machlanski, Junyi Gao, Bruce Guthrie, Ewen M Harrison, Sotirios A Tsaftaris · University of Edinburgh</p>
+      </div>
+
+      <a class="scroll-cue caption-4 mono upper" href="#question">
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+        <span class="scroll-cue__deck" data-i18n="hero.hint">Scroll or press ↓</span>
+        <span class="scroll-cue__flow" data-i18n="hero.scroll">Scroll</span>
+      </a>
+    </section>
+
+    <!-- 02 ================= The reader's question ================= -->
+    <section id="question" class="panel panel--center panel--rq" data-panel data-nav-group="why" data-name-key="panel.question" aria-labelledby="question-title">
+      <div class="panel-photo panel-photo--rq photo-frame" data-photo-overlay="by-design" data-clear-text><img class="photo" width="2400" height="1350" loading="lazy" decoding="async" data-src-dark="assets/img/question-dark.webp" data-src-light="assets/img/question-light.webp" alt="Illustration: a level balance scale holding two matching stacks of folders" data-i18n-attr="alt:img.question" onerror="this.remove()"><noscript><img class="photo" width="2400" height="1350" loading="lazy" decoding="async" src="assets/img/question-dark.webp" alt="Illustration: a level balance scale holding two matching stacks of folders" onerror="this.remove()"></noscript></div>
+      <div class="panel__inner container">
+        <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">02</span><span class="eyebrow" data-i18n="question.eyebrow">The question</span><span class="section-label__rule" aria-hidden="true"></span></div>
+        <h2 id="question-title" class="tagline__text display-1" data-panel-title data-tagline data-i18n-html="question.text">Does this treatment <em class="accent">really</em> cause that result?</h2>
+        <p class="question__body body-7 text-muted" data-enter data-i18n="question.body">Health records can tell us, but only if we compare like with like. That depends on which patient details the study takes into account.</p>
+        <div class="tagline__full" data-enter>
+          <p class="caption-4 mono upper text-faint" data-i18n="question.fullLabel">In full</p>
+          <p class="body-6 text-muted" data-i18n="question.full">Observational studies estimate how exposures affect health from routinely collected data. Many databases are access-controlled, so investigators must justify the variables they need before they get access. Finding a causally informed, minimal variable set and mapping it onto a database is slow, manual work that needs a lot of expertise.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 ================= Why the list matters (confounder, 4 steps) ================= -->
+    <section id="why" class="panel panel--split" data-panel data-nav-group="why" data-name-key="panel.why" aria-labelledby="why-title">
+      <div class="panel__inner container">
+        <div class="panel__text">
+          <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">03</span><span class="eyebrow" data-i18n="why.eyebrow">Why it matters</span><span class="section-label__rule" aria-hidden="true"></span></div>
+          <h2 id="why-title" class="panel-title heading-3" data-enter data-panel-title data-i18n-html="why.heading">Leave one thing out, and the answer <em class="accent">can flip</em></h2>
+          <p class="body-7 text-muted" data-enter data-i18n="why.body">Too few details and the comparison is unfair. Too many and you add bias, and make patients easier to identify.</p>
+          <p class="sr-only" data-i18n="why.summary">Illustration: does a blood-pressure drug lower the risk of stroke? Age affects both who gets the drug and who has a stroke, so it must be accounted for. Blood pressure after treatment is part of how the drug works, so it must be left out. The right list is short: age in, blood pressure after treatment out.</p>
+        </div>
+        <div class="panel__media"><div class="viz" data-viz="confounder"></div></div>
+      </div>
+    </section>
+
+    <!-- 04 ================= The four stages (pipeline, 5 steps) ================= -->
+    <section id="pipeline" class="panel panel--wide" data-panel data-nav-group="how" data-name-key="panel.pipeline" aria-labelledby="pipeline-title">
+      <div class="panel__inner container container--wide">
+        <header class="panel__head">
+          <div class="panel__head-main">
+            <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">04</span><span class="eyebrow" data-i18n="pipeline.eyebrow">How it works</span><span class="section-label__rule" aria-hidden="true"></span></div>
+            <h2 id="pipeline-title" class="panel-title heading-3" data-enter data-panel-title data-i18n-html="pipeline.heading">Four jobs a research team does by hand, <em class="accent">done by agents</em></h2>
+          </div>
+          <p class="body-6 text-muted panel__head-lede" data-enter data-i18n="pipeline.body">You type a question and name a database. Every stage saves its work as a file you can open.</p>
+          <p class="sr-only" data-i18n="pipeline.summary">Four stages run left to right. One: understand the question, check it is about cause and effect, and name who is studied, the treatment and the result. Two: search PubMed two ways, with two reviewer agents screening every paper. Three: pull the variables out of each study and link them into a cause-and-effect graph. Four: take the shortest list that keeps the comparison fair and check each item against the database's catalogue. A person can pause at five checkpoints, edit the saved file and carry on.</p>
+        </header>
+        <div class="panel__media"><div class="viz" data-viz="pipeline"></div></div>
+        <div class="panel__foot">
+          <ul class="chips" role="list" data-show-on-last>
+            <li class="chip caption-1"><span class="chip__dot chip__dot--accent" aria-hidden="true"></span><span data-i18n="pipeline.chip1">Based on published studies</span></li>
+            <li class="chip caption-1"><span class="chip__dot chip__dot--accent" aria-hidden="true"></span><span data-i18n="pipeline.chip2">Built on cause and effect</span></li>
+            <li class="chip caption-1"><span class="chip__dot chip__dot--accent" aria-hidden="true"></span><span data-i18n="pipeline.chip3">Checked against the database</span></li>
+            <li class="chip caption-1"><span class="chip__dot chip__dot--accent" aria-hidden="true"></span><span data-i18n="pipeline.chip4">Open to edit</span></li>
+          </ul>
+          <p class="fine-line caption-2 text-muted" data-enter><span class="fine-line__mark" aria-hidden="true"></span><span data-i18n="honesty.edit">A human can pause and edit after every step.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 ================= Real run 1/5: the question (ask, 3 steps) ================= -->
+    <section id="ask" class="panel panel--split" data-panel data-nav-group="run" data-name-key="panel.ask" aria-labelledby="ask-title">
+      <div class="panel__inner container">
+        <div class="panel__text">
+          <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">05</span><span class="eyebrow" data-i18n="ask.eyebrow">A real run · 1 of 5</span><span class="section-label__rule" aria-hidden="true"></span></div>
+          <h2 id="ask-title" class="panel-title heading-3" data-enter data-panel-title data-i18n-html="ask.heading">It starts with <em class="accent">one sentence</em></h2>
+          <p class="body-7 text-muted" data-enter data-i18n="ask.body">What follows is one published run from the repository. The target database is the SAIL Databank.</p>
+          <p class="sr-only" data-i18n="ask.summary">The run starts from one typed question about prophylactic antibiotic use and antibiotic resistance in women with recurrent urinary tract infections. SDA first checks that it asks whether one thing causes another, then splits it into who is studied, the treatment and the result.</p>
+        </div>
+        <div class="panel__media"><div class="viz" data-viz="ask"></div></div>
+      </div>
+    </section>
+
+    <!-- 06 ================= Real run 2/5: finding the papers (funnel, 4 steps) ================= -->
+    <section id="evidence" class="panel panel--split" data-panel data-nav-group="run" data-name-key="panel.evidence" aria-labelledby="evidence-title">
+      <div class="panel__inner container">
+        <div class="panel__text">
+          <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">06</span><span class="eyebrow" data-i18n="evidence.eyebrow">A real run · 2 of 5</span><span class="section-label__rule" aria-hidden="true"></span></div>
+          <h2 id="evidence-title" class="panel-title heading-3" data-enter data-panel-title data-i18n-html="evidence.heading">2,457 papers in, <em class="accent">18 studies</em> out</h2>
+          <p class="body-7 text-muted" data-enter data-i18n="evidence.body">Two reviewer agents read every abstract, then every full text they can get.</p>
+          <p class="sr-only" data-i18n="evidence.summary">A PubMed search found 2,457 papers. Two reviewer agents screened every abstract, then read every full text that could be found, and 18 studies were kept. Each paper keeps the reviewers' reasons in a table you can audit.</p>
+        </div>
+        <div class="panel__media"><div class="viz" data-viz="funnel"></div></div>
+      </div>
+    </section>
+
+    <!-- 07 ================= Real run 3/5: from mentions to nodes (variables, 4 steps) ================= -->
+    <section id="variables" class="panel panel--split" data-panel data-nav-group="run" data-name-key="panel.variables" aria-labelledby="variables-title">
+      <div class="panel__inner container">
+        <div class="panel__text">
+          <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">07</span><span class="eyebrow" data-i18n="variables.eyebrow">A real run · 3 of 5</span><span class="section-label__rule" aria-hidden="true"></span></div>
+          <h2 id="variables-title" class="panel-title heading-3" data-enter data-panel-title data-i18n-html="variables.heading">355 mentions, grouped into <em class="accent">48 nodes</em></h2>
+          <p class="body-7 text-muted" data-enter data-i18n="variables.body">Different papers name the same thing differently. SDA writes a short definition for each and merges the ones that mean the same.</p>
+          <p class="sr-only" data-i18n="variables.summary">SDA pulled 355 variable mentions out of the 18 studies, merged the ones with the same meaning and grouped related ones under 48 broader nodes. Each node keeps a short definition and the studies it was found in.</p>
+        </div>
+        <div class="panel__media"><div class="viz" data-viz="variables"></div></div>
+      </div>
+    </section>
+
+    <!-- 08 ================= Real run 4/5: the cause-and-effect graph (dag, 4 steps) ================= -->
+    <section id="graph" class="panel panel--wide" data-panel data-nav-group="run" data-name-key="panel.graph" aria-labelledby="graph-title">
+      <div class="panel__inner container container--wide">
+        <header class="panel__head">
+          <div class="panel__head-main">
+            <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">08</span><span class="eyebrow" data-i18n="graph.eyebrow">A real run · 4 of 5</span><span class="section-label__rule" aria-hidden="true"></span></div>
+            <h2 id="graph-title" class="panel-title heading-3" data-enter data-panel-title data-i18n-html="graph.heading">Agents debate <em class="accent">what affects what</em></h2>
+          </div>
+          <p class="body-6 text-muted panel__head-lede" data-enter data-i18n="graph.body">A team of expert agents proposes and reviews every arrow, several times over. An arrow stays only if most rounds agree.</p>
+          <p class="sr-only" data-i18n="graph.summary">The real cause-and-effect graph from the published run: the treatment on the left, the result on the right and the other nodes between them. Expert agents propose arrows from causes to effects over several rounds, and an arrow stays only if most rounds agree. The graph then shows which nodes must be accounted for.</p>
+        </header>
+        <div class="panel__media"><div class="viz" data-viz="dag"></div></div>
+      </div>
+    </section>
+
+    <!-- 09 ================= Real run 5/5: the list, checked (design, 4 steps) ================= -->
+    <section id="design" class="panel panel--split" data-panel data-nav-group="run" data-name-key="panel.design" aria-labelledby="design-title">
+      <div class="panel__inner container">
+        <div class="panel__text">
+          <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">09</span><span class="eyebrow" data-i18n="design.eyebrow">A real run · 5 of 5</span><span class="section-label__rule" aria-hidden="true"></span></div>
+          <h2 id="design-title" class="panel-title heading-3" data-enter data-panel-title data-i18n-html="design.heading">A short list, <em class="accent">checked against the database</em></h2>
+          <p class="body-7 text-muted" data-enter data-i18n="design.body">The result is the list a researcher would put in a data-access application.</p>
+          <p class="sr-only" data-i18n="design.summary">The final list has 18 variables: things that affect both the treatment and the result, plus things that decide who is in the study. Each one was looked up in the SAIL Databank catalogue and all were found, though one had to be worked out from other fields. A published study on the same question chose 14 variables, and this run found 11 of them.</p>
+        </div>
+        <div class="panel__media"><div class="viz" data-viz="design"></div></div>
+      </div>
+    </section>
+
+    <!-- 10 ================= Results: three case studies (results, 4 steps) ================= -->
+    <section id="results" class="panel panel--wide" data-panel data-nav-group="results" data-name-key="panel.results" aria-labelledby="results-title">
+      <div class="panel__inner container container--wide">
+        <header class="panel__head">
+          <div class="panel__head-main">
+            <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">10</span><span class="eyebrow" data-i18n="results.eyebrow">Results</span><span class="section-label__rule" aria-hidden="true"></span></div>
+            <h2 id="results-title" class="panel-title heading-3" data-enter data-panel-title data-i18n-html="results.heading">Closer to human designs than <em class="accent">asking the AI directly</em></h2>
+          </div>
+          <p class="body-6 text-muted panel__head-lede" data-enter data-i18n="results.body">Three questions, three databases, five runs each. The score is the overlap with the list human researchers chose, from 0 to 1.</p>
+          <p class="sr-only" data-i18n="results.summary">Three case studies: preventive antibiotics and resistance, breastfeeding and thinking skills, and blood transfusion in intensive care. In each one, SDA's list overlapped more with the list human researchers chose than the same AI model asked directly. Ethnicity is on all three human lists: SDA found it in almost every run, the direct prompt in none.</p>
+        </header>
+        <div class="panel__media"><div class="viz" data-viz="results"></div></div>
+        <div class="panel__foot">
+          <p class="fine-line caption-2 text-muted" data-show-on-last><span class="fine-line__mark" aria-hidden="true"></span><span data-i18n="results.fine">Human lists are a yardstick, not ground truth: other valid lists can exist.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 ================= Why each part matters (ablation, 4 steps) ================= -->
+    <section id="ablation" class="panel panel--wide" data-panel data-nav-group="results" data-name-key="panel.ablation" aria-labelledby="ablation-title">
+      <div class="panel__inner container container--wide">
+        <header class="panel__head">
+          <div class="panel__head-main">
+            <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">11</span><span class="eyebrow" data-i18n="ablation.eyebrow">Why each part matters</span><span class="section-label__rule" aria-hidden="true"></span></div>
+            <h2 id="ablation-title" class="panel-title heading-3" data-enter data-panel-title data-i18n-html="ablation.heading">Take a part away and <em class="accent">the list gets worse</em></h2>
+          </div>
+          <p class="body-6 text-muted panel__head-lede" data-enter data-i18n="ablation.body">We reran everything with one part removed at a time.</p>
+          <p class="sr-only" data-i18n="ablation.summary">Four versions are compared on the three case studies: the AI model asked directly, the same model handed the same papers, SDA without the cause-and-effect graph, and SDA. Handed the papers alone, the model still misses variables the human lists contain. Without the graph, SDA's list grows far longer than the human list. Full SDA has the highest overlap in every case study.</p>
+        </header>
+        <div class="panel__media"><div class="viz" data-viz="ablation"></div></div>
+      </div>
+    </section>
+
+    <!-- 12 ================= A human can pause and edit (checkpoints, 3 steps) ================= -->
+    <section id="control" class="panel panel--split" data-panel data-nav-group="results" data-name-key="panel.control" aria-labelledby="control-title">
+      <div class="panel__inner container">
+        <div class="panel__text">
+          <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">12</span><span class="eyebrow" data-i18n="control.eyebrow">Human in the loop</span><span class="section-label__rule" aria-hidden="true"></span></div>
+          <h2 id="control-title" class="panel-title heading-3" data-enter data-panel-title data-i18n-html="control.heading">Every step is a file <em class="accent">you can edit</em></h2>
+          <p class="body-7 text-muted" data-enter data-i18n="control.body">Run it start to finish, or pause at five checkpoints. Your edits carry into everything after.</p>
+          <p class="fine-line caption-2 text-muted" data-enter><span class="fine-line__mark" aria-hidden="true"></span><span data-i18n="honesty.edit">A human can pause and edit after every step.</span></p>
+          <p class="sr-only" data-i18n="control.summary">SDA can pause at five checkpoints: after splitting the question into who, treatment and result, after choosing the papers, after building the nodes, after drawing the arrows, and at the final list. An expert opens the saved file, edits it, and the later steps are rebuilt from the edited version.</p>
+        </div>
+        <div class="panel__media"><div class="viz" data-viz="checkpoints"></div></div>
+      </div>
+    </section>
+
+    <!-- 13 ================= Team + call to action ================= -->
+    <section id="team" class="panel panel--team" data-panel data-nav-group="team" data-name-key="panel.team" aria-labelledby="team-title">
+      <div class="panel__inner container">
+        <header class="team__head">
+          <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">13</span><span class="eyebrow" data-i18n="team.eyebrow">The team</span><span class="section-label__rule" aria-hidden="true"></span></div>
+          <h2 id="team-title" class="panel-title heading-3" data-enter data-panel-title data-i18n-html="team.heading"><em class="accent">Authors</em> and affiliations</h2>
+        </header>
+
+        <ul class="authors" role="list" data-enter>
+          <li class="author">
+            <img class="author__photo" src="assets/img/authors/junyu-yan.jpg" width="112" height="112" loading="lazy" decoding="async" alt="Junyu Yan" onerror="this.remove()">
+            <p class="author__name title-4"><a class="author__link" href="https://vios.science/team/junyu" target="_blank" rel="noopener">Junyu Yan</a><sup class="author__sup">1,2,3 †</sup></p>
+          </li>
+          <li class="author">
+            <img class="author__photo" src="assets/img/authors/feng-chen.jpg" width="112" height="112" loading="lazy" decoding="async" alt="Feng Chen" onerror="this.remove()">
+            <p class="author__name title-4"><a class="author__link" href="https://vios.science/team/feng" target="_blank" rel="noopener">Feng Chen</a><sup class="author__sup">1 †*</sup></p>
+          </li>
+          <li class="author">
+            <img class="author__photo" src="assets/img/authors/yuyang-xue.jpg" width="112" height="112" loading="lazy" decoding="async" alt="Yuyang Xue" onerror="this.remove()">
+            <p class="author__name title-4"><a class="author__link" href="https://vios.science/team/yuyang" target="_blank" rel="noopener">Yuyang Xue</a><sup class="author__sup">1,2</sup></p>
+          </li>
+          <li class="author">
+            <img class="author__photo" src="assets/img/authors/stella-prizeman-green.jpg" width="112" height="112" loading="lazy" decoding="async" alt="Stella Prizeman-Green" onerror="this.remove()">
+            <p class="author__name title-4"><a class="author__link" href="https://www.technomoralfutures.uk/our-people-and-staff/stella-prizeman-green" target="_blank" rel="noopener">Stella Prizeman-Green</a><sup class="author__sup">4</sup></p>
+          </li>
+          <li class="author">
+            <img class="author__photo" src="assets/img/authors/robert-cronshaw.jpg" width="112" height="112" loading="lazy" decoding="async" alt="Robert Cronshaw" onerror="this.remove()">
+            <p class="author__name title-4"><a class="author__link" href="https://vios.science/team/robertc" target="_blank" rel="noopener">Robert Cronshaw</a><sup class="author__sup">1</sup></p>
+          </li>
+          <li class="author">
+            <img class="author__photo" src="assets/img/authors/rishi-ramessur.jpg" width="112" height="112" loading="lazy" decoding="async" alt="Rishi Ramessur" onerror="this.remove()">
+            <p class="author__name title-4"><a class="author__link" href="https://www.linkedin.com/in/rishi-ramessur/" target="_blank" rel="noopener">Rishi Ramessur</a><sup class="author__sup">5</sup></p>
+          </li>
+          <li class="author">
+            <img class="author__photo" src="assets/img/authors/damian-machlanski.jpg" width="112" height="112" loading="lazy" decoding="async" alt="Damian Machlanski" onerror="this.remove()">
+            <p class="author__name title-4"><a class="author__link" href="https://vios.science/team/damian" target="_blank" rel="noopener">Damian Machlanski</a><sup class="author__sup">1,2</sup></p>
+          </li>
+          <li class="author">
+            <img class="author__photo" src="assets/img/authors/junyi-gao.jpg" width="112" height="112" loading="lazy" decoding="async" alt="Junyi Gao" onerror="this.remove()">
+            <p class="author__name title-4"><a class="author__link" href="https://vios.science/team/junyi" target="_blank" rel="noopener">Junyi Gao</a><sup class="author__sup">4</sup></p>
+          </li>
+          <li class="author">
+            <img class="author__photo" src="assets/img/authors/bruce-guthrie.jpg" width="112" height="112" loading="lazy" decoding="async" alt="Bruce Guthrie" onerror="this.remove()">
+            <p class="author__name title-4"><a class="author__link" href="https://edwebprofiles.ed.ac.uk/profile/bruce-guthrie" target="_blank" rel="noopener">Bruce Guthrie</a><sup class="author__sup">2,3</sup></p>
+          </li>
+          <li class="author">
+            <img class="author__photo" src="assets/img/authors/ewen-harrison.jpg" width="112" height="112" loading="lazy" decoding="async" alt="Ewen M Harrison" onerror="this.remove()">
+            <p class="author__name title-4"><a class="author__link" href="https://www.ed.ac.uk/surgery/staff/profiles/ewen-harrison" target="_blank" rel="noopener">Ewen M Harrison</a><sup class="author__sup">2,4</sup></p>
+          </li>
+          <li class="author">
+            <img class="author__photo" src="assets/img/authors/sotirios-tsaftaris.jpg" width="112" height="112" loading="lazy" decoding="async" alt="Sotirios A Tsaftaris" onerror="this.remove()">
+            <p class="author__name title-4"><a class="author__link" href="https://vios.science/team/sotos" target="_blank" rel="noopener">Sotirios A Tsaftaris</a><sup class="author__sup">1,2</sup></p>
+          </li>
+        </ul>
+
+        <div class="team__foot" data-enter>
+          <div class="team__affils">
+            <ol class="affils caption-5 text-muted" role="list">
+              <li><span class="affils__n mono" aria-hidden="true">1</span><span data-i18n="team.aff1">Institute for Imaging, Data and Communications (IDCOM), School of Engineering, University of Edinburgh</span></li>
+              <li><span class="affils__n mono" aria-hidden="true">2</span><span data-i18n="team.aff2">Causality in Healthcare AI (CHAI) Hub, Edinburgh</span></li>
+              <li><span class="affils__n mono" aria-hidden="true">3</span><span data-i18n="team.aff3">Advanced Care Research Centre, University of Edinburgh</span></li>
+              <li><span class="affils__n mono" aria-hidden="true">4</span><span data-i18n="team.aff4">Centre for Medical Informatics, University of Edinburgh</span></li>
+              <li><span class="affils__n mono" aria-hidden="true">5</span><span data-i18n="team.aff5">School of Informatics, University of Edinburgh</span></li>
+            </ol>
+            <p class="affils__marks caption-5 text-muted"><span data-i18n="team.equal">† Equal contribution</span><span data-i18n="team.corr">* Correspondence: Feng Chen</span></p>
+            <!-- Institution logos (docs/logos.json): one <li> per institution.
+                 --logo-k scales the drawn height against --logo-h so a wide
+                 lock-up and a compact mark look equally weighted. -->
+            <ul class="logos" role="list">
+              <li class="logos__item"><a class="logos__link" style="--logo-k: 1" href="https://www.ed.ac.uk/" target="_blank" rel="noopener"><img class="logos__img" src="assets/img/logos/university-of-edinburgh-light.svg" width="2662" height="637" loading="lazy" decoding="async" alt="The University of Edinburgh" data-i18n-attr="alt:team.logoEdinburgh" onerror="this.closest('li').remove()"></a></li>
+              <li class="logos__item"><a class="logos__link" style="--logo-k: 1.42" href="https://www.chai.ac.uk/" target="_blank" rel="noopener"><img class="logos__img" src="assets/img/logos/chai-hub-light.png" width="1909" height="1277" loading="lazy" decoding="async" alt="CHAI Hub: Causality in Healthcare AI" data-i18n-attr="alt:team.logoChai" onerror="this.closest('li').remove()"></a></li>
+            </ul>
+          </div>
+          <div class="team__cta">
+            <a class="btn btn--primary button-md" href="https://github.com/vios-s/StudyDesignAgent" target="_blank" rel="noopener" data-i18n-attr="aria-label:cta.primaryAria" aria-label="View the code on GitHub (opens in a new tab)">
+              <span data-i18n="cta.primary">View the code on GitHub</span>
+              <svg class="btn__icon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M200 64v104a8 8 0 0 1-16 0V83.31L69.66 197.66a8 8 0 0 1-11.32-11.32L172.69 72H88a8 8 0 0 1 0-16h104a8 8 0 0 1 8 8Z"/></svg>
+            </a>
+            <div class="cmd">
+              <code class="cmd__line caption-1 mono"><span class="cmd__prompt" aria-hidden="true">$</span> python study_design_camel.py</code>
+              <p class="cmd__note caption-5 text-muted" data-i18n="team.cmdNote">Then type your research question</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14 ================= Sources + footer ================= -->
+    <section id="references" class="panel panel--refs" data-panel data-nav-group="team" data-name-key="panel.references" aria-labelledby="references-title">
+      <div class="panel__inner container">
+        <div class="refs-wrap">
+          <div class="refs-head" data-enter>
+            <div class="section-label caption-4 mono upper" aria-hidden="true"><span class="section-label__index">14</span><span class="section-label__rule"></span></div>
+            <h2 id="references-title" class="heading-4" data-panel-title data-i18n="refs.heading">Sources</h2>
+          </div>
+          <ul class="refs" role="list" data-enter>
+            <li class="ref body-6"><span class="ref__n mono" aria-hidden="true">·</span><span data-i18n-html="refs.code">Code and published results: <a class="link link--inline" href="https://github.com/vios-s/StudyDesignAgent" target="_blank" rel="noopener">github.com/vios-s/StudyDesignAgent</a></span></li>
+            <li class="ref body-6"><span class="ref__n mono" aria-hidden="true">·</span><span data-i18n="refs.databases">Databases named on this page: SAIL Databank; China Family Panel Studies (CFPS); DataLoch</span></li>
+            <li class="ref body-6"><span class="ref__n mono" aria-hidden="true">·</span><span data-i18n="refs.tools">Tools SDA calls: PubMed, MeSH, UMLS, tigramite</span></li>
+          </ul>
+        </div>
+
+        <footer class="site-footer" data-enter>
+          <div class="site-footer__brand">
+            <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+              <circle class="mark__ring" cx="16" cy="16" r="9"/>
+              <circle class="mark__dot" cx="22.36" cy="9.64" r="2.6"/>
+            </svg>
+            <p class="caption-5 text-faint site-footer__disclaimer" data-i18n="footer.disclaimer">Project page for research software from the University of Edinburgh.</p>
+          </div>
+          <div class="site-footer__links">
+            <button class="lang-toggle caption-4 mono" type="button" data-lang-toggle data-i18n-attr="aria-label:nav.langLabel" aria-label="Language: English. Switch to Simplified Chinese">
+              <span data-lang-opt="en">EN</span><span class="lang-toggle__sep" aria-hidden="true" data-contrast="by-design">/</span><span data-lang-opt="zh" lang="zh-Hans">中文</span>
+            </button>
+            <a class="link caption-4 mono upper" href="#top" data-i18n="footer.top">Back to top</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <!-- Every other per-theme photograph gets its src here (see pickThemeImages in <head>) -->
+  <script>pickThemeImages()</script>
+</body>
+</html>

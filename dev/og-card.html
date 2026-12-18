@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>og card source (1200 x 630)</title>
+  <!-- Source of assets/img/og.png. Render (Edge or Chrome, headless):
+       msedge --headless --hide-scrollbars --window-size=1200,630 --screenshot=assets/img/og.png dev/og-card.html -->
+  <link rel="stylesheet" href="../css/tokens.css">
+  <style>
+    html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: var(--bg); }
+    .card { position: relative; width: 1200px; height: 630px; box-sizing: border-box; padding: 64px 72px; color: var(--text); font-family: var(--font-sans); }
+    .card img { position: absolute; right: -70px; bottom: -60px; width: 900px; height: auto; }
+    .eyebrow { font-family: var(--font-mono); font-size: 18px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+    h1 { position: relative; margin: 22px 0 0; font-family: var(--font-display); font-weight: 600; font-size: 84px; line-height: 1; letter-spacing: -0.035em; }
+    p { position: relative; margin: 26px 0 0; max-width: 600px; font-family: var(--font-display); font-weight: 500; font-size: 36px; line-height: 1.15; letter-spacing: -0.02em; }
+    p em { font-style: normal; background: var(--highlight); padding: 0 6px; border-radius: 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .foot { position: absolute; left: 72px; bottom: 56px; font-family: var(--font-mono); font-size: 18px; color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="../assets/img/hero-light.webp" alt="">
+    <div class="eyebrow">Research paper · open-source code</div>
+    <h1>Study Design Agents</h1>
+    <p>From a health question to a study design, <em>with the evidence attached</em></p>
+    <div class="foot">github.com/vios-s/StudyDesignAgent</div>
+  </div>
+</body>
+</html>

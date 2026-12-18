@@ -1,0 +1,146 @@
+// Simplified Chinese strings. Same keys as en.js. Chinese copy budget:
+// heading <= 22 characters; body <= two short sentences. Accent phrases are
+// colour only (never italic). Names of people, databases and tools stay in
+// Latin script. After changing this file, rebuild the heading font subset:
+// python tools/build-cjk-subset.py
+export default {
+  'meta.title': 'Study Design Agents（SDA）｜从研究问题到观察性研究设计',
+  'meta.description': 'Study Design Agents（SDA）阅读医学文献、理清因果关系，把一个健康问题变成研究所需的数据清单，并对照数据库逐项核对。',
+  'meta.ogTitle': 'Study Design Agents（SDA）',
+  'meta.ogImageAlt': 'Study Design Agents：从一个健康问题，到一份有据可查的研究设计',
+
+  'a11y.skip': '跳到正文',
+
+  'nav.label': '主导航',
+  'nav.home': '回到顶部',
+  'nav.brand': 'Study Design Agents',
+  'nav.why': '为什么重要',
+  'nav.how': '工作原理',
+  'nav.run': '真实运行',
+  'nav.results': '结果',
+  'nav.team': '团队',
+  'nav.menuOpen': '打开菜单',
+  'nav.menuClose': '关闭菜单',
+  'nav.langLabel': '语言：简体中文。切换为英文',
+
+  'motion.reduce': '减少动效',
+  'theme.light': '浅色主题',
+
+  'rail.label': '页面导航',
+  'rail.goTo': '跳转到',
+  'team.logoEdinburgh': '爱丁堡大学',
+  'team.logoChai': 'CHAI Hub（Causality in Healthcare AI）',
+  'flow.prev': '上一步',
+  'flow.next': '下一步',
+  'flow.step': '第 {n} 步，共 {count} 步',
+  'panel.top': '概览',
+  'panel.question': '问题',
+  'panel.why': '为什么重要',
+  'panel.pipeline': '工作原理',
+  'panel.ask': '运行 1 · 问题',
+  'panel.evidence': '运行 2 · 论文',
+  'panel.variables': '运行 3 · 变量',
+  'panel.graph': '运行 4 · 因果图',
+  'panel.design': '运行 5 · 清单',
+  'panel.results': '结果',
+  'panel.ablation': '每一环的作用',
+  'panel.control': '人工修改',
+  'panel.team': '团队',
+  'panel.references': '来源',
+
+  'cta.nav': 'GitHub 代码',
+  'cta.primary': '在 GitHub 查看代码',
+  'cta.primaryAria': '在 GitHub 查看代码（在新标签页打开）',
+  'cta.run': '看一次真实运行',
+
+  'hero.eyebrow': '研究论文 · 开源代码',
+  'hero.title': '从一个健康问题，到一份<em class="accent">有据可查</em>的研究设计',
+  'hero.sub': 'Study Design Agents（SDA）是一组 AI 智能体：读医学文献、理清因果关系，在打开任何一条病历之前，就列出研究需要哪些数据。',
+  'hero.byline': 'Junyu Yan†, Feng Chen†*, Yuyang Xue, Stella Prizeman-Green, Robert Cronshaw, Rishi Ramessur, Damian Machlanski, Junyi Gao, Bruce Guthrie, Ewen M Harrison, Sotirios A Tsaftaris · 爱丁堡大学',
+  'hero.hint': '滚动或按 ↓',
+  'hero.scroll': '向下滚动',
+
+  'question.eyebrow': '问题',
+  'question.text': '这个结果，<em class="accent">真的</em>是这种治疗造成的吗？',
+  'question.body': '健康数据能回答这个问题，前提是比较公平，而这取决于研究把哪些患者信息纳入考虑。',
+  'question.fullLabel': '完整表述',
+  'question.full': '观察性研究利用日常积累的数据，估计某种暴露因素对健康的影响。许多数据库访问受限，研究者必须在获得数据之前说明需要哪些变量。要找出一组有因果依据又尽量精简的变量，再逐一对应到数据库字段，目前仍靠人工，费时，也依赖专业经验。',
+
+  'why.eyebrow': '为什么重要',
+  'why.heading': '漏掉一个因素，结论<em class="accent">可能反转</em>',
+  'why.body': '考虑得太少，比较不公平；考虑得太多，又会引入偏差，还让患者更容易被识别。',
+  'why.summary': '示意：一种降压药能降低中风风险吗？年龄既影响谁会用药，也影响谁会中风，所以必须纳入考虑。治疗后的血压是药物起作用的中间环节，所以不能纳入。合适的清单很短：纳入年龄，不纳入治疗后的血压。',
+
+  'pipeline.eyebrow': '工作原理',
+  'pipeline.heading': '研究团队手工做的四件事，<em class="accent">交给智能体</em>',
+  'pipeline.body': '你输入一个问题，指定一个数据库。每个阶段都把结果存成你能打开的文件。',
+  'pipeline.summary': '四个阶段从左到右依次进行。第一，读懂问题：确认它问的是因果，并找出研究对象、治疗和结果。第二，两路检索 PubMed，由两个审稿智能体筛选每一篇论文。第三，从每项研究中提取变量，连成一张因果关系图。第四，选出仍能保证公平比较的最短清单，并对照数据库目录逐项核对。人可以在五个检查点暂停，修改保存的文件后继续。',
+  'pipeline.chip1': '有文献依据',
+  'pipeline.chip2': '懂因果',
+  'pipeline.chip3': '对照数据库核对',
+  'pipeline.chip4': '可人工修改',
+  'honesty.edit': '每一步之后，人都可以暂停并修改。',
+
+  'ask.eyebrow': '一次真实运行 · 1 / 5',
+  'ask.heading': '一切从<em class="accent">一句话</em>开始',
+  'ask.body': '下面是代码仓库里公开的一次运行。目标数据库是 SAIL Databank。',
+  'ask.summary': '这次运行输入的是一句话：预防性使用抗生素，对反复尿路感染女性的抗生素耐药有什么影响。SDA 先确认这是一个因果问题，再把它拆成研究对象、治疗和结果三部分。',
+
+  'evidence.eyebrow': '一次真实运行 · 2 / 5',
+  'evidence.heading': '从 2,457 篇论文中，筛出 <em class="accent">18 项研究</em>',
+  'evidence.body': '两个审稿智能体先读每一篇摘要，再读所有能拿到的全文。',
+  'evidence.summary': 'PubMed 检索找到 2,457 篇论文。两个审稿智能体筛读了每一篇摘要，再读所有能拿到的全文，最终留下 18 项研究。每篇论文都保留审稿理由，记录在一张可以核查的表格里。',
+
+  'variables.eyebrow': '一次真实运行 · 3 / 5',
+  'variables.heading': '355 处提及，归并成 <em class="accent">48 个节点</em>',
+  'variables.body': '不同论文对同一件事叫法不同。SDA 为每个变量写一段简短定义，把含义相同的合并。',
+  'variables.summary': 'SDA 从 18 项研究中提取出 355 处变量提及，合并含义相同的，再把相关的归入 48 个更概括的节点。每个节点都保留简短定义和出处研究。',
+
+  'graph.eyebrow': '一次真实运行 · 4 / 5',
+  'graph.heading': '智能体讨论：<em class="accent">谁影响谁</em>',
+  'graph.body': '一组专家智能体反复提出并审查每一条箭头。多数轮次同意，箭头才保留。',
+  'graph.summary': '这是公开运行中真实的因果关系图：治疗在左，结果在右，其余节点在中间。专家智能体分多轮提出从原因指向结果的箭头，只有多数轮次同意的箭头才保留。最后，这张图指出哪些节点必须纳入考虑。',
+
+  'design.eyebrow': '一次真实运行 · 5 / 5',
+  'design.heading': '一份短清单，<em class="accent">逐项对照数据库</em>',
+  'design.body': '最后得到的，就是研究者写进数据申请里的那份清单。',
+  'design.summary': '最终清单有 18 个变量：既有同时影响治疗和结果的因素，也有决定谁进入研究的因素。每一项都在 SAIL Databank 的目录里查过，全部找到，其中一项可由其他字段推算。一项针对同一问题的已发表研究选了 14 个变量，这次运行找到了其中 11 个。',
+
+  'results.eyebrow': '结果',
+  'results.heading': '比<em class="accent">直接问 AI</em>，更接近人类研究者的设计',
+  'results.body': '三个问题、三个数据库，各运行五次。分数是与人类研究者清单的重合度，从 0 到 1。',
+  'results.summary': '三个案例：预防性抗生素与耐药、母乳喂养与认知能力、重症监护中的输血。在每个案例中，SDA 的清单与人类研究者清单的重合度，都高于直接问同一个 AI 模型的结果。三份人类清单都包含族裔：SDA 几乎每次都找到了，直接提问一次也没有。',
+  'results.fine': '人类清单只是参照，并非唯一正确答案。',
+
+  'ablation.eyebrow': '每一环的作用',
+  'ablation.heading': '拿掉任何一环，<em class="accent">清单都会变差</em>',
+  'ablation.body': '我们每次拿掉一个环节，把所有实验重跑了一遍。',
+  'ablation.summary': '在三个案例上比较四个版本：直接问同一个 AI 模型、给它同样的论文、去掉因果图的 SDA，以及完整的 SDA。只给论文，模型仍会漏掉人类清单里的变量；去掉因果图，SDA 的清单会比人类清单长得多。完整的 SDA 在每个案例中重合度都最高。',
+
+  'control.eyebrow': '人工修改',
+  'control.heading': '每一步都留下<em class="accent">你能改</em>的文件',
+  'control.body': '可以一口气跑完，也可以在五个检查点暂停。你的修改会带入后面所有步骤。',
+  'control.summary': 'SDA 可以在五个检查点暂停：拆分出研究对象、治疗和结果之后，选定论文之后，建好节点之后，画好箭头之后，以及最终清单。专家打开保存的文件直接修改，后面的步骤按改过的版本重新计算。',
+
+  'team.eyebrow': '团队',
+  'team.heading': '<em class="accent">作者</em>与单位',
+  'team.aff1': '爱丁堡大学工程学院 Institute for Imaging, Data and Communications（IDCOM）',
+  'team.aff2': 'Causality in Healthcare AI（CHAI）Hub，爱丁堡',
+  'team.aff3': '爱丁堡大学 Advanced Care Research Centre',
+  'team.aff4': '爱丁堡大学 Centre for Medical Informatics',
+  'team.aff5': '爱丁堡大学信息学院',
+  'team.equal': '† 同等贡献',
+  'team.corr': '* 通讯作者：Feng Chen',
+  'team.cmdNote': '然后输入你的研究问题',
+
+  'refs.heading': '来源',
+  'refs.code': '代码与公开结果：<a class="link link--inline" href="https://github.com/vios-s/StudyDesignAgent" target="_blank" rel="noopener">github.com/vios-s/StudyDesignAgent</a>',
+  'refs.databases': '本页提到的数据库：SAIL Databank；China Family Panel Studies（CFPS）；DataLoch',
+  'refs.tools': 'SDA 调用的工具：PubMed、MeSH、UMLS、tigramite',
+
+  'footer.disclaimer': '爱丁堡大学研究软件的项目页面。',
+  'footer.top': '回到顶部',
+
+  'img.hero': '示意图：一叠打印的论文、一个用图钉和细线搭成的小网络模型，以及一块列着一排对勾的写字板',
+  'img.question': '示意图：一架保持平衡的天平，两边托着两叠相同的文件夹',
+};

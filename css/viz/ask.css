@@ -1,0 +1,235 @@
+/* css/viz/ask.css · panel `ask` (real run 1 of 5)
+   Every rule is namespaced under the module's mount; colours are tokens.
+   --accent marks the three parts of the question (the thing in focus),
+   --ok the "causal question" check. */
+
+.viz[data-viz="ask"] {
+  container-type: inline-size;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: var(--space-200);
+  height: 100%;
+  min-height: 0;
+  /* --ask-k (set from JS, 1 to 1.4) scales type with the mount:
+     536x592 → 1.06, 560x740 → 1.12, 640x920 → 1.28 */
+  --ask-k: 1;
+  --ask-q: calc(15.5px * var(--ask-k));
+  --ask-body: calc(13.5px * var(--ask-k));
+  --ask-small: calc(12px * var(--ask-k));
+}
+.viz[data-viz="ask"] .ask__stage {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: calc(20px * var(--ask-k));
+  min-height: 0;
+}
+
+/* ---------- Terminal-style card ---------- */
+.viz[data-viz="ask"] .ask__term {
+  border: 1px solid var(--stroke-2);
+  border-radius: var(--radius-md);
+  background: var(--surface-1);
+  overflow: hidden;
+}
+.viz[data-viz="ask"] .ask__bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-75);
+  padding: var(--space-75) var(--space-200);
+  border-bottom: 1px solid var(--stroke-1);
+  font-family: var(--font-mono);
+  font-size: var(--ask-small);
+  line-height: 1.4;
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.viz[data-viz="ask"] .ask__bar-dot {
+  width: 7px; height: 7px;
+  border-radius: var(--radius-full);
+  background: var(--accent);
+}
+.viz[data-viz="ask"] .ask__q {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: var(--space-100);
+  padding: var(--space-200) var(--space-200) var(--space-75);
+  font-family: var(--font-mono);
+  font-size: var(--ask-q);
+  line-height: 1.6;
+  color: var(--text);
+}
+.viz[data-viz="ask"] .ask__prompt { color: var(--accent); font-weight: var(--weight-medium); }
+.viz[data-viz="ask"] .ask__text { min-width: 0; overflow-wrap: break-word; }
+.viz[data-viz="ask"] .ask__rest { visibility: hidden; }
+.viz[data-viz="ask"] .ask__seg--mark {
+  border-radius: var(--radius-sm);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.28em;
+  text-decoration-color: var(--accent);
+  transition: background-color 0.5s var(--ease);
+}
+.viz[data-viz="ask"] .ask__seg--mark.is-marked {
+  background-color: var(--accent-soft);
+  text-decoration-line: underline;
+}
+/* Caret: an empty inline (no line-break opportunity) with a drawn bar */
+.viz[data-viz="ask"] .ask__caret { position: relative; }
+.viz[data-viz="ask"] .ask__caret::after {
+  content: "";
+  position: absolute;
+  left: 1px;
+  bottom: -0.25em;
+  width: 2px;
+  height: 1.2em;
+  background: var(--accent);
+}
+.viz[data-viz="ask"].is-blink .ask__caret::after { animation: ask-blink 1.1s steps(1, end) infinite; }
+@keyframes ask-blink { 50% { opacity: 0; } }
+html.reduced-motion .viz[data-viz="ask"] .ask__caret::after { animation: none; }
+
+.viz[data-viz="ask"] .ask__db {
+  padding: 0 var(--space-200) var(--space-200) calc(var(--space-200) + 1ch + var(--space-100));
+  font-family: var(--font-mono);
+  font-size: var(--ask-small);
+  line-height: 1.5;
+  letter-spacing: var(--tracking-mono);
+  color: var(--text-faint);
+}
+.viz[data-viz="ask"] .ask__db-name { color: var(--text-muted); }
+
+.viz[data-viz="ask"] .ask__check {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--space-75);
+  row-gap: var(--space-25);
+  padding: var(--space-100) var(--space-200);
+  border-top: 1px solid var(--stroke-1);
+  font-size: var(--ask-body);
+  line-height: 1.4;
+}
+.viz[data-viz="ask"] .ask__tick { width: 1.15em; height: 1.15em; flex: none; }
+.viz[data-viz="ask"] .ask__tick circle { fill: none; stroke: var(--ok); stroke-width: 1.5; }
+.viz[data-viz="ask"] .ask__tick path { fill: none; stroke: var(--ok); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.viz[data-viz="ask"] .ask__check-label { color: var(--ok); font-weight: var(--weight-medium); }
+.viz[data-viz="ask"] .ask__check-note { color: var(--text-faint); font-size: var(--ask-small); }
+
+/* ---------- Three cards: who, treatment, result ---------- */
+.viz[data-viz="ask"] .ask__cards {
+  display: grid;
+  gap: var(--space-100);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.viz[data-viz="ask"] .ask__card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(6.5rem, 26%) minmax(0, 1fr);
+  column-gap: var(--space-200);
+  align-items: start;
+  padding: var(--space-100) var(--space-200);
+}
+.viz[data-viz="ask"] .ask__card-frame {
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--stroke-2);
+  border-left: 2px solid var(--accent);
+  border-radius: var(--radius-md);
+  background: var(--surface-1);
+}
+.viz[data-viz="ask"] .ask__card-head,
+.viz[data-viz="ask"] .ask__card-body { position: relative; z-index: 1; display: grid; gap: var(--space-25); min-width: 0; }
+.viz[data-viz="ask"] .ask__label {
+  font-size: var(--ask-body);
+  line-height: 1.5;
+  font-weight: var(--weight-medium);
+  color: var(--text);
+}
+.viz[data-viz="ask"] .ask__termname {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: var(--tracking-mono);
+  color: var(--text-faint);
+}
+/* The phrase looks exactly like the marked span it lifts out of */
+.viz[data-viz="ask"] .ask__phrase {
+  justify-self: start;
+  font-family: var(--font-mono);
+  font-size: var(--ask-q);
+  line-height: 1.6;
+  color: var(--text);
+  /* opaque under the tint, so a phrase in flight never shows text through */
+  background: linear-gradient(var(--accent-soft), var(--accent-soft)), var(--surface-1);
+  border-radius: var(--radius-sm);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.28em;
+  text-decoration-color: var(--accent);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  will-change: transform;
+}
+.viz[data-viz="ask"] .ask__gloss {
+  font-size: var(--ask-small);
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
+/* ---------- Deck: cards never squeezed; snug spacing when the stage is short ----------
+   is-snug-1 / is-snug-2 are set from JS (deck only) when the question card
+   and the three part cards do not fit the stage at their natural size. */
+html.is-deck .viz[data-viz="ask"] .ask__stage > * { flex: none; }
+html.is-deck .viz[data-viz="ask"].is-snug-1 .ask__stage { gap: calc(12px * var(--ask-k)); }
+html.is-deck .viz[data-viz="ask"].is-snug-1 .ask__q { padding-top: var(--space-100); padding-bottom: var(--space-50); line-height: 1.5; }
+html.is-deck .viz[data-viz="ask"].is-snug-1 .ask__db { padding-bottom: var(--space-100); }
+html.is-deck .viz[data-viz="ask"].is-snug-1 .ask__check { padding-top: var(--space-75); padding-bottom: var(--space-75); }
+html.is-deck .viz[data-viz="ask"].is-snug-1 .ask__cards { gap: var(--space-75); }
+html.is-deck .viz[data-viz="ask"].is-snug-1 .ask__card { padding-top: var(--space-75); padding-bottom: var(--space-75); }
+html.is-deck .viz[data-viz="ask"].is-snug-2 .ask__check-note { display: none; }
+
+/* ---------- Flow mode (phone): one box of fixed height, then the captions ----------
+   Everything but the caption list sits in .ask__fig (flow only), the same
+   height at every step and in both languages: min(460px, 56svh), at least
+   300 px. The list (ol.viz-steps, styled by the shell) is the last child. */
+html:not(.is-deck) .viz[data-viz="ask"] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-200);
+  height: auto;
+  --ask-q: 13.5px;
+  --ask-body: 13px;
+  --ask-small: 12px;
+}
+.viz[data-viz="ask"] .ask__fig {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-75);
+  height: max(300px, min(460px, 56svh));
+  min-width: 0;
+  overflow-x: clip;
+}
+.viz[data-viz="ask"] .ask__fig .ask__stage { flex: 1 1 auto; justify-content: flex-start; gap: var(--space-100); }
+.viz[data-viz="ask"] .ask__fig .ask__stage > * { flex: none; }
+.viz[data-viz="ask"] .ask__fig .ask__db { display: none; }
+.viz[data-viz="ask"] .ask__fig .ask__bar { padding: var(--space-50) var(--space-100); }
+.viz[data-viz="ask"] .ask__fig .ask__q { padding: var(--space-75) var(--space-100); line-height: 1.5; column-gap: var(--space-75); }
+.viz[data-viz="ask"] .ask__fig .ask__check { padding: var(--space-75) var(--space-100); }
+.viz[data-viz="ask"] .ask__fig .ask__cards { gap: var(--space-75); }
+.viz[data-viz="ask"] .ask__fig .ask__card { padding: var(--space-75) var(--space-100); }
+.viz[data-viz="ask"] .ask__fig .ask__phrase { line-height: 1.45; }
+/* Dropped in this order when the box is short (set from JS, flow only) */
+.viz[data-viz="ask"].is-tight-1 .ask__check-note,
+.viz[data-viz="ask"].is-tight-2 .ask__gloss,
+.viz[data-viz="ask"].is-tight-3 .ask__bar { display: none; }
+@container (max-width: 420px) {
+  .viz[data-viz="ask"] .ask__card { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-50); }
+  .viz[data-viz="ask"] .ask__card-head { grid-auto-flow: column; justify-content: start; align-items: baseline; column-gap: var(--space-100); }
+  .viz[data-viz="ask"] .ask__fig .ask__card { row-gap: var(--space-25); }
+  .viz[data-viz="ask"] .ask__fig .ask__card-body { gap: 0; }
+}

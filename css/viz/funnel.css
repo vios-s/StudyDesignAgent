@@ -1,0 +1,216 @@
+/* css/viz/funnel.css · panel `evidence` (real run 2 of 5)
+   Every rule is namespaced under the module's mount; colours are tokens.
+   Marks: neutral paper --text-faint; kept --ok (full mark, ring when final);
+   left out --mark-faint (thin hairline: shape as well as colour);
+   no full text: hollow outline, neutral. --danger is not used here. */
+
+.viz[data-viz="funnel"] {
+  container-type: inline-size;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  gap: var(--space-100);
+  height: 100%;
+  min-height: 0;
+  --fn-num: clamp(32px, 7.5cqi, 48px);
+  --fn-body: clamp(13px, 2.5cqi, 15px);
+  --fn-small: clamp(12px, 2.25cqi, 14px);
+}
+
+/* ---------- Counter and the per-step slot beside it ---------- */
+.viz[data-viz="funnel"] .fn__head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: end;
+  column-gap: var(--space-300);
+}
+.viz[data-viz="funnel"] .fn__count { display: grid; gap: var(--space-25); min-width: 0; }
+.viz[data-viz="funnel"] .fn__num {
+  font-family: var(--font-mono);
+  font-size: var(--fn-num);
+  line-height: 1;
+  font-weight: var(--weight-medium);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  /* width of "0,000" so the slot beside it never shifts */
+  min-width: 5.2ch;
+}
+.viz[data-viz="funnel"] .fn__unit {
+  font-size: var(--fn-body);
+  line-height: 1.4;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.viz[data-viz="funnel"] .fn__slot { display: grid; justify-items: end; min-width: 0; }
+.viz[data-viz="funnel"] .fn__slot > * { grid-area: 1 / 1; min-width: 0; }
+.viz[data-viz="funnel"] .fn__routes { display: grid; gap: var(--space-50); justify-items: end; text-align: right; }
+.viz[data-viz="funnel"] .fn__routes-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.viz[data-viz="funnel"] .fn__route-list { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-75); list-style: none; margin: 0; padding: 0; }
+.viz[data-viz="funnel"] .fn__route {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-50);
+  padding: var(--space-50) var(--space-100);
+  border: 1px solid var(--stroke-2);
+  border-radius: var(--radius-md);
+  background: var(--surface-1);
+  font-size: var(--fn-small);
+  line-height: 1.35;
+  color: var(--text);
+}
+.viz[data-viz="funnel"] .fn__route svg { width: 12px; height: 12px; flex: none; }
+.viz[data-viz="funnel"] .fn__route path { fill: none; stroke: var(--text-faint); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
+
+.viz[data-viz="funnel"] .fn__reviewers { display: grid; gap: var(--space-50); justify-items: end; text-align: right; }
+.viz[data-viz="funnel"] .fn__badges { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-75); }
+.viz[data-viz="funnel"] .fn__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-75);
+  padding: var(--space-25) var(--space-100) var(--space-25) var(--space-25);
+  border: 1px solid var(--stroke-2);
+  border-radius: var(--radius-full);
+  background: var(--surface-1);
+  font-size: var(--fn-small);
+  line-height: 1.35;
+  color: var(--text);
+}
+.viz[data-viz="funnel"] .fn__badge-dot {
+  display: inline-grid;
+  place-items: center;
+  width: 1.6em; height: 1.6em;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--accent);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--accent);
+}
+.viz[data-viz="funnel"] .fn__rule { font-size: var(--fn-small); line-height: 1.4; color: var(--text-muted); }
+
+/* ---------- Field of marks ---------- */
+.viz[data-viz="funnel"] .fn__field { position: relative; min-height: 0; }
+.viz[data-viz="funnel"] .fn__svgwrap { position: absolute; inset: 0; }
+.viz[data-viz="funnel"] .fn__svgwrap svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.viz[data-viz="funnel"] .fn__m { stroke: none; }
+.viz[data-viz="funnel"] .fn__m--paper { fill: var(--mark-faint); }
+.viz[data-viz="funnel"] .fn__m--ok { fill: var(--ok); }
+.viz[data-viz="funnel"] .fn__m--out { fill: var(--mark-faint); }
+.viz[data-viz="funnel"] .fn__m--hollow { fill: none; stroke: var(--text-faint); stroke-width: 1; }
+.viz[data-viz="funnel"] .fn__m--ring { fill: none; stroke: var(--ok); stroke-width: 1.25; }
+.viz[data-viz="funnel"] .fn__sweep { stroke: var(--accent); stroke-width: 1.5; opacity: 0; }
+
+/* ---------- Study list (step 4), over the lower part of the field ---------- */
+.viz[data-viz="funnel"] .fn__studies {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  display: grid;
+  gap: var(--space-75);
+  padding: var(--space-100) var(--space-200);
+  border: 1px solid var(--stroke-2);
+  border-radius: var(--radius-md);
+  background: var(--surface-1);
+  opacity: 0;
+  visibility: hidden;
+}
+.viz[data-viz="funnel"] .fn__studies-head {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.viz[data-viz="funnel"] .fn__rows { display: grid; gap: var(--space-50); list-style: none; margin: 0; padding: 0; }
+.viz[data-viz="funnel"] .fn__row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  align-items: center;
+  column-gap: var(--space-100);
+  padding: var(--space-50) 0;
+  border-top: 1px solid var(--stroke-1);
+  font-size: var(--fn-small);
+  line-height: 1.4;
+}
+.viz[data-viz="funnel"] .fn__row-mark { width: 10px; height: 12px; }
+.viz[data-viz="funnel"] .fn__row-mark rect { fill: var(--ok); }
+.viz[data-viz="funnel"] .fn__row-title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text); }
+.viz[data-viz="funnel"] .fn__row-year { font-family: var(--font-mono); font-size: 12px; letter-spacing: var(--tracking-mono); color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.viz[data-viz="funnel"] .fn__row-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-50);
+  font-size: 12px;
+  color: var(--ok);
+  white-space: nowrap;
+}
+.viz[data-viz="funnel"] .fn__row-tag svg { width: 12px; height: 12px; }
+.viz[data-viz="funnel"] .fn__row-tag path { fill: none; stroke: var(--ok); stroke-width: 1.1; stroke-linejoin: round; stroke-linecap: round; }
+
+/* ---------- Legend ---------- */
+.viz[data-viz="funnel"] .fn__legend {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--space-200);
+  row-gap: var(--space-25);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+.viz[data-viz="funnel"] .fn__legend li { display: inline-flex; align-items: center; gap: var(--space-50); }
+.viz[data-viz="funnel"] .fn__legend svg { width: 10px; height: 12px; flex: none; }
+.viz[data-viz="funnel"] .fn__sw--paper { fill: var(--mark-faint); }
+.viz[data-viz="funnel"] .fn__sw--ok { fill: var(--ok); }
+.viz[data-viz="funnel"] .fn__sw--out { fill: var(--mark-faint); }
+.viz[data-viz="funnel"] .fn__sw--hollow { fill: none; stroke: var(--text-faint); stroke-width: 1; }
+
+.viz[data-viz="funnel"] .fn__caption { min-height: calc(var(--leading-xs) + var(--leading-lg) + var(--leading-sm) * 2 + var(--space-75) * 2); }
+
+/* ---------- Flow mode (phone): one box of fixed height, then the captions ----------
+   Everything but the caption list sits in .fn__fig (flow only), the same
+   height at every step and in both languages: min(460px, 56svh), at least
+   300 px. The head has a fixed height so the field (1fr) never changes size
+   between steps. The list (ol.viz-steps, styled by the shell) is the last child. */
+html:not(.is-deck) .viz[data-viz="funnel"] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-200);
+  height: auto;
+  --fn-num: 30px;
+  --fn-body: 13px;
+  --fn-small: 12px;
+}
+.viz[data-viz="funnel"] .fn__fig {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: var(--space-75);
+  height: max(300px, min(460px, 56svh));
+  min-width: 0;
+}
+.viz[data-viz="funnel"] .fn__fig .fn__head {
+  height: 84px;
+  align-items: start;
+  column-gap: var(--space-200);
+}
+.viz[data-viz="funnel"] .fn__fig .fn__count { max-width: 9.5em; }
+.viz[data-viz="funnel"] .fn__fig .fn__unit { white-space: normal; }
+.viz[data-viz="funnel"] .fn__fig .fn__route { padding: var(--space-25) var(--space-75); }
+.viz[data-viz="funnel"] .fn__fig .fn__route-list { flex-direction: column; align-items: flex-end; gap: var(--space-50); }
+.viz[data-viz="funnel"] .fn__fig .fn__routes { gap: var(--space-25); }
+.viz[data-viz="funnel"] .fn__fig .fn__studies { padding: var(--space-75) var(--space-100); gap: var(--space-50); }
+.viz[data-viz="funnel"] .fn__fig .fn__rows { gap: 0; }
+.viz[data-viz="funnel"] .fn__fig .fn__row { padding: var(--space-25) 0; }
+.viz[data-viz="funnel"] .fn__fig .fn__legend { column-gap: var(--space-100); }
+@container (max-width: 460px) {
+  .viz[data-viz="funnel"] .fn__row { grid-template-columns: auto minmax(0, 1fr) auto; row-gap: var(--space-25); }
+  .viz[data-viz="funnel"] .fn__row-tag { grid-column: 2 / -1; }
+}

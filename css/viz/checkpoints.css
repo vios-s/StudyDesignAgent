@@ -1,0 +1,77 @@
+/* css/viz/checkpoints.css · panel `control`
+   Colour meaning (brief 2b): --accent the pause marks in focus (step 1),
+   --fix changed by a human expert and everything rebuilt from that change.
+   Tokens only. */
+
+.viz[data-viz="checkpoints"] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: var(--space-100);
+  height: 100%;
+  min-height: 0;
+}
+.viz[data-viz="checkpoints"] .ck__top { display: flex; justify-content: flex-end; }
+.viz[data-viz="checkpoints"] .ck__stage { position: relative; min-height: 0; }
+.viz[data-viz="checkpoints"] .ck__stage svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.viz[data-viz="checkpoints"] .ck__text { min-height: calc(var(--leading-xs) + var(--leading-lg) + var(--leading-sm) * 2 + var(--space-75) * 2); }
+
+.viz[data-viz="checkpoints"] .ck__fig { display: contents; }
+
+/* Flow mode (phone stepper, brief 9b): a fixed figure box, the same height
+   at every step and in both languages; the caption list follows it */
+html:not(.is-deck) .viz[data-viz="checkpoints"] { display: block; height: auto; }
+html:not(.is-deck) .viz[data-viz="checkpoints"] .ck__fig {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: var(--space-50);
+  height: clamp(300px, min(460px, 56svh), 460px);
+  margin-bottom: var(--space-75);
+}
+html:not(.is-deck) .viz[data-viz="checkpoints"] .ck__text { min-height: 0; }
+
+/* Spine, tiles and stage glyphs */
+.viz[data-viz="checkpoints"] .ck__spine { stroke: var(--stroke-2); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.viz[data-viz="checkpoints"] .ck__fixspine { stroke: var(--fix); stroke-width: 2px; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.viz[data-viz="checkpoints"] .ck__head { fill: var(--fix); }
+.viz[data-viz="checkpoints"] .ck__tile { fill: var(--surface-1); stroke: var(--stroke-2); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.viz[data-viz="checkpoints"] .ck__glyph { fill: none; stroke: var(--text-muted); stroke-width: 1.5px; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.viz[data-viz="checkpoints"] .ck__stage-g.is-fix .ck__tile { stroke: var(--fix); stroke-width: 1.5px; }
+.viz[data-viz="checkpoints"] .ck__stage-g.is-fix .ck__glyph { stroke: var(--fix); }
+.viz[data-viz="checkpoints"] .ck__num { fill: var(--text-faint); font-family: var(--font-mono); }
+.viz[data-viz="checkpoints"] .ck__name { fill: var(--text); font-family: var(--font-sans); font-weight: var(--weight-medium); }
+
+/* Pause marks */
+.viz[data-viz="checkpoints"] .ck__mark { fill: var(--bg); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.viz[data-viz="checkpoints"] .ck__bars { fill: none; stroke-width: 2px; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.viz[data-viz="checkpoints"] .ck__plabel { fill: var(--text-muted); font-family: var(--font-sans); }
+.viz[data-viz="checkpoints"] .is-focus .ck__mark,
+.viz[data-viz="checkpoints"] .is-focus .ck__bars { stroke: var(--accent); }
+.viz[data-viz="checkpoints"] .is-rest .ck__mark,
+.viz[data-viz="checkpoints"] .is-rest .ck__bars { stroke: var(--mark-faint); }
+.viz[data-viz="checkpoints"] .is-fix .ck__mark,
+.viz[data-viz="checkpoints"] .is-fix .ck__bars { stroke: var(--fix); }
+.viz[data-viz="checkpoints"] .ck__pulse { fill: none; stroke: var(--accent); stroke-width: 1.5px; vector-effect: non-scaling-stroke; opacity: 0; }
+.viz[data-viz="checkpoints"] .ck__stage-g .ck__pulse,
+.viz[data-viz="checkpoints"] .is-fix .ck__pulse { stroke: var(--fix); }
+.viz[data-viz="checkpoints"] .is-focus .ck__pulse { stroke: var(--accent); }
+
+/* File card */
+.viz[data-viz="checkpoints"] .ck__cardrect { fill: var(--surface-1); stroke: var(--stroke-1); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.viz[data-viz="checkpoints"] .ck__rule { stroke: var(--stroke-1); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.viz[data-viz="checkpoints"] .ck__fileicon { fill: none; stroke: var(--text-muted); stroke-width: 1.25px; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.viz[data-viz="checkpoints"] .ck__file { fill: var(--text-muted); font-family: var(--font-mono); letter-spacing: 0.04em; }
+.viz[data-viz="checkpoints"] .ck__row { fill: var(--text); font-family: var(--font-sans); }
+.viz[data-viz="checkpoints"] .ck__row--fix { fill: var(--fix); }
+.viz[data-viz="checkpoints"] .ck__strike { stroke: var(--fix); stroke-width: 1.5px; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.viz[data-viz="checkpoints"] .ck__marker { fill: var(--fix); font-family: var(--font-mono); font-weight: var(--weight-semibold); }
+.viz[data-viz="checkpoints"] .ck__editbar { stroke: var(--fix); stroke-width: 2px; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.viz[data-viz="checkpoints"] .ck__caret { stroke: var(--fix); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.viz[data-viz="checkpoints"] .ck__link { fill: none; stroke: var(--fix); stroke-width: 1.5px; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+
+/* State labels: edited, rebuilt */
+.viz[data-viz="checkpoints"] .ck__icon { fill: none; stroke: var(--fix); stroke-width: 1.5px; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.viz[data-viz="checkpoints"] .ck__state { fill: var(--fix); font-family: var(--font-sans); font-weight: var(--weight-medium); }
+
+.viz[data-viz="checkpoints"] .ck__halo { fill: none; stroke-width: 1.5px; vector-effect: non-scaling-stroke; opacity: 0; pointer-events: none; }
+.viz[data-viz="checkpoints"] .ck__halo.is-focus { stroke: var(--accent); }
+.viz[data-viz="checkpoints"] .ck__halo.is-fix { stroke: var(--fix); }
