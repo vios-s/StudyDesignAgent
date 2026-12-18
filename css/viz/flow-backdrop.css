@@ -1,0 +1,74 @@
+/* css/viz/flow-backdrop.css
+   The page's living backdrop (js/viz/flow-backdrop.js): a generated
+   cause-and-effect graph in the graph panel's vocabulary. Decorative only.
+
+   Deck: one layer in main.deck, behind every panel (panels are transparent;
+   a panel's own photograph covers it). Flow (phones): the layer moves into
+   the hero, behind its photograph and text.
+
+   Colours: --mark-faint for nodes and arrows, --accent for the travelling
+   pulses (the thing in focus). The veil is a wash of --bg-veil (the page
+   background at 94/95 percent) with feathered edges, inside this layer, so
+   it only ever covers the backdrop, never a figure. */
+
+.viz.viz--backdrop[data-viz="flow-backdrop"] {
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  --hf-edge: 0.7;   /* arrow strength in open space */
+  --hf-node: 0.9;
+  --hf-pulse: 0.9;
+}
+[data-theme="dark"] .viz[data-viz="flow-backdrop"] {
+  --hf-edge: 0.75;
+  --hf-node: 0.9;
+  --hf-pulse: 0.85;
+}
+.panel--hero > .viz[data-viz="flow-backdrop"] { z-index: -3; } /* flow: behind the photograph */
+
+.viz[data-viz="flow-backdrop"] .hf__svg {
+  position: absolute; inset: 0; width: 100%; height: 100%; display: block; overflow: visible;
+  opacity: var(--hf-show, 1);
+  transition: opacity 900ms var(--ease);
+}
+
+.viz[data-viz="flow-backdrop"] .hf__edge { opacity: calc(var(--hf-edge) * var(--hf-fade, 1)); }
+.viz[data-viz="flow-backdrop"] .hf__line { fill: none; stroke: var(--mark-faint); stroke-width: 1; stroke-linecap: butt; }
+.viz[data-viz="flow-backdrop"] .hf__head { fill: none; stroke: var(--mark-faint); stroke-width: 1.15; stroke-linecap: round; stroke-linejoin: round; }
+
+.viz[data-viz="flow-backdrop"] .hf__node { opacity: var(--hf-node); }
+.viz[data-viz="flow-backdrop"] .hf__dot { fill: var(--bg); stroke: var(--mark-faint); stroke-width: 1; transition: stroke 900ms var(--ease), fill 900ms var(--ease); }
+.viz[data-viz="flow-backdrop"] .hf__node.is-lit .hf__dot { stroke: var(--accent); fill: var(--accent-soft); transition-duration: 300ms; }
+
+.viz[data-viz="flow-backdrop"] .hf__pulse { opacity: calc(var(--hf-pulse) * var(--hf-pw, 0)); }
+.viz[data-viz="flow-backdrop"] .hf__comet { fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; }
+.viz[data-viz="flow-backdrop"] .hf__comet--tail { stroke-width: 1.25; opacity: 0.35; }
+
+/* The veil over each panel's central content: feathered on all four sides
+   by its own mask, so there is no visible edge or box */
+.viz[data-viz="flow-backdrop"] .hf__veil {
+  position: absolute;
+  left: 0; top: 0; width: 0; height: 0;
+  opacity: 0;
+  background: var(--bg-veil);
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, var(--mask) 56px, var(--mask) calc(100% - 56px), transparent),
+    linear-gradient(to bottom, transparent, var(--mask) 56px, var(--mask) calc(100% - 56px), transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent, var(--mask) 56px, var(--mask) calc(100% - 56px), transparent),
+    linear-gradient(to bottom, transparent, var(--mask) 56px, var(--mask) calc(100% - 56px), transparent);
+  mask-composite: intersect;
+  transition: left 800ms var(--ease), top 800ms var(--ease), width 800ms var(--ease), height 800ms var(--ease), opacity 800ms var(--ease);
+}
+
+/* Motion off: one composed frame, one chain picked out in the accent */
+.viz[data-viz="flow-backdrop"].is-static .hf__edge.is-chain .hf__line,
+.viz[data-viz="flow-backdrop"].is-static .hf__edge.is-chain .hf__head { stroke: var(--accent); }
+.reduced-motion .viz[data-viz="flow-backdrop"] * { transition: none !important; }
+
+/* Phones: lighter still */
+@media (max-width: 767.98px) {
+  .viz.viz--backdrop[data-viz="flow-backdrop"] { --hf-edge: 0.5; --hf-node: 0.7; --hf-pulse: 0.75; }
+  [data-theme="dark"] .viz[data-viz="flow-backdrop"] { --hf-edge: 0.55; --hf-node: 0.7; --hf-pulse: 0.75; }
+}

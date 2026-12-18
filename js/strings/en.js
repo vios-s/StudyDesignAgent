@@ -65,6 +65,10 @@ export default {
   'question.eyebrow': 'The question',
   'question.text': 'Does this treatment <em class="accent">really</em> cause that result?',
   'question.body': 'Health records can tell us, but only if we compare like with like. That depends on which patient details the study takes into account.',
+  'question.casesLabel': 'Three real questions SDA has worked on',
+  'question.caseA': 'Do antibiotics taken to prevent repeat urine infections lead to resistance?',
+  'question.caseB': 'Does breastfeeding for longer help children think better as they grow up?',
+  'question.caseC': 'Does giving blood more freely in intensive care save more lives?',
   'question.fullLabel': 'In full',
   'question.full': 'Observational studies estimate how exposures affect health from routinely collected data. Many databases are access-controlled, so investigators must justify the variables they need before they get access. Finding a causally informed, minimal variable set and mapping it onto a database is slow, manual work that needs a lot of expertise.',
 

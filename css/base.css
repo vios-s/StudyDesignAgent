@@ -824,22 +824,6 @@ html.is-deck body {
 /* Panel level photographs (rq, collaboration) */
 .panel-photo { position: absolute; z-index: -1; }
 
-/* .panel--rq: picture in the right and lower part, question top left on the page background */
-.panel-photo--rq {
-  right: 0;
-  bottom: 0;
-  width: 72%;
-  height: 74%;
-  -webkit-mask-image:
-    linear-gradient(90deg, transparent 0%, var(--mask) 42%),
-    linear-gradient(to bottom, transparent 0%, var(--mask) 38%);
-  -webkit-mask-composite: source-in;
-  mask-image:
-    linear-gradient(90deg, transparent 0%, var(--mask) 42%),
-    linear-gradient(to bottom, transparent 0%, var(--mask) 38%);
-  mask-composite: intersect;
-}
-.panel-photo--rq .photo { object-position: 70% 60%; }
 /* data-clear-text: the photograph stays transparent over the panel's text
    and 24px around it, then fades in over 64px. js/main.js
    (initPhotoClearance) measures the text's ink inside the frame and sets
@@ -858,10 +842,60 @@ html.is-deck body {
     linear-gradient(to bottom, transparent var(--clear-y, 0px), var(--mask) calc(var(--clear-y, 0px) + 64px));
   mask-composite: add;
 }
-.is-deck .panel--rq .panel__inner { align-content: start; }
-.panel--rq:not(:has(.panel-photo img)) .panel__inner { align-content: center; }
-.tagline__full { display: grid; gap: var(--space-100); max-width: var(--measure); margin-top: var(--space-200); }
-.is-deck .panel--rq .tagline__text { max-width: 900px; }
+/* .panel--rq: two halves. Left, the question, its body line and three real
+   questions from the published runs (case colours --hue-a/b/c as in the
+   results panel); right, the scales photograph as the subject, with the
+   "In full" paragraph under it. Flow mode: text, "In full", photograph. */
+.rq__text { display: grid; gap: var(--space-300); align-content: center; justify-items: start; min-width: 0; }
+.rq__text > * { max-width: var(--measure); }
+.rq__text > .section-label { max-width: none; width: 100%; }
+.panel--rq .tagline__text { max-width: 16ch; }
+:lang(zh) .panel--rq .tagline__text { max-width: 12em; }
+/* A phrase the line must not split (这种治疗 in the Chinese heading) */
+.tagline__text .keep { white-space: nowrap; }
+.rq__cases { display: grid; gap: var(--space-100); margin-top: var(--space-100); }
+.rq__list { display: grid; gap: var(--space-75); list-style: none; }
+.rq__case { display: grid; grid-template-columns: 8px minmax(0, 1fr); column-gap: var(--space-100); align-items: start; color: var(--text); }
+.rq__mark { width: 8px; height: 8px; margin-top: 0.62em; border-radius: 2px; background: var(--hue-a); }
+.rq__case--b .rq__mark { background: var(--hue-b); }
+.rq__case--c .rq__mark { background: var(--hue-c); }
+.tagline__full { display: grid; gap: var(--space-50); max-width: var(--measure); margin-top: var(--space-200); }
+/* The photograph is cropped to the scales: the right 66 percent of the
+   2400 x 1350 image at full height (the subject sits at x 45 to 98 percent,
+   both themes), so the whole scales always shows; the frame is the crop's
+   aspect and the image covers it, anchored right, soft edges into the page
+   background. No part of the image box lies outside the frame. */
+.rq__photo {
+  position: relative;
+  width: min(100%, calc(56vh * 1584 / 1350));
+  aspect-ratio: 1584 / 1350;
+  justify-self: center;
+  -webkit-mask-image:
+    linear-gradient(90deg, transparent 0%, var(--mask) 14%, var(--mask) 97.5%, transparent 100%),
+    linear-gradient(to bottom, transparent 20%, var(--mask) 34%, var(--mask) 94%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(90deg, transparent 0%, var(--mask) 14%, var(--mask) 97.5%, transparent 100%),
+    linear-gradient(to bottom, transparent 20%, var(--mask) 34%, var(--mask) 94%, transparent 100%);
+  mask-composite: intersect;
+}
+.rq__photo .photo { width: 100%; height: 100%; object-fit: cover; object-position: 100% 50%; }
+@media (min-width: 768px) {
+  .is-deck .panel--rq .panel__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas: "text photo" "text full";
+    grid-template-rows: auto auto;
+    column-gap: var(--space-700);
+    row-gap: var(--space-200);
+    align-content: center;
+    align-items: center;
+  }
+  .is-deck .panel--rq .rq__text { grid-area: text; }
+  .is-deck .panel--rq .rq__photo { grid-area: photo; align-self: end; }
+  .is-deck .panel--rq .tagline__full { grid-area: full; align-self: start; margin-top: 0; }
+  .is-deck .panel--rq:not(:has(.rq__photo img)) .panel__inner { grid-template-areas: "text full"; grid-template-rows: auto; }
+}
+html:not(.is-deck) .rq__photo { max-width: 560px; margin-top: var(--space-200); }
 
 /* .panel--collab: picture full bleed across the lower half, text above */
 .panel-photo--closing {

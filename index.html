@@ -133,6 +133,7 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <!-- One stylesheet per viz module -->
+  <link rel="stylesheet" href="css/viz/flow-backdrop.css">
   <link rel="stylesheet" href="css/viz/confounder.css">
   <link rel="stylesheet" href="css/viz/pipeline.css">
   <link rel="stylesheet" href="css/viz/ask.css">
@@ -228,6 +229,9 @@
 
   <main id="main" class="deck" data-deck tabindex="-1">
 
+    <!-- Living backdrop behind every panel: a generated cause-and-effect graph flowing left to right (js/viz/flow-backdrop.js). Decorative; veiled over each panel's central content; on phones it moves into the hero. -->
+    <div class="viz viz--backdrop" data-viz="flow-backdrop" aria-hidden="true"></div>
+
     <!-- 01 ================= Hero with photograph ================= -->
     <section id="top" class="panel panel--hero" data-panel data-nav-group="top" data-name-key="panel.top" aria-labelledby="hero-title">
       <!-- The photograph sits below the headline and right of the text column (scaffold hero); its box starts 16px above the headline's bottom under a fully clear fade, so data-photo-overlay="by-design" tells dev/audit.js that box overlap is intended. dev/hero-probe.js measures the real clearance; data-subject (x0,y0,x1,y1 as fractions of the image) marks the part that must stay in view. -->
@@ -258,15 +262,25 @@
 
     <!-- 02 ================= The reader's question ================= -->
     <section id="question" class="panel panel--center panel--rq" data-panel data-nav-group="why" data-name-key="panel.question" aria-labelledby="question-title">
-      <div class="panel-photo panel-photo--rq photo-frame" data-photo-overlay="by-design" data-clear-text><img class="photo" width="2400" height="1350" loading="lazy" decoding="async" data-src-dark="assets/img/question-dark.webp" data-src-light="assets/img/question-light.webp" alt="Illustration: a level balance scale holding two matching stacks of folders" data-i18n-attr="alt:img.question" onerror="this.remove()"><noscript><img class="photo" width="2400" height="1350" loading="lazy" decoding="async" src="assets/img/question-dark.webp" alt="Illustration: a level balance scale holding two matching stacks of folders" onerror="this.remove()"></noscript></div>
-      <div class="panel__inner container">
-        <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">02</span><span class="eyebrow" data-i18n="question.eyebrow">The question</span><span class="section-label__rule" aria-hidden="true"></span></div>
-        <h2 id="question-title" class="tagline__text display-1" data-panel-title data-tagline data-i18n-html="question.text">Does this treatment <em class="accent">really</em> cause that result?</h2>
-        <p class="question__body body-7 text-muted" data-enter data-i18n="question.body">Health records can tell us, but only if we compare like with like. That depends on which patient details the study takes into account.</p>
+      <div class="panel__inner container container--wide">
+        <div class="rq__text">
+          <div class="section-label caption-4 mono upper" data-enter><span class="section-label__index" aria-hidden="true">02</span><span class="eyebrow" data-i18n="question.eyebrow">The question</span><span class="section-label__rule" aria-hidden="true"></span></div>
+          <h2 id="question-title" class="tagline__text display-1" data-panel-title data-tagline data-i18n-html="question.text">Does this treatment <em class="accent">really</em> cause that result?</h2>
+          <p class="question__body body-7 text-muted" data-enter data-i18n="question.body">Health records can tell us, but only if we compare like with like. That depends on which patient details the study takes into account.</p>
+          <div class="rq__cases" data-enter>
+            <p class="caption-4 mono upper text-faint" data-i18n="question.casesLabel">Three real questions SDA has worked on</p>
+            <ul class="rq__list" role="list">
+              <li class="rq__case rq__case--a"><span class="rq__mark" aria-hidden="true"></span><span class="body-6" data-i18n="question.caseA">Do antibiotics taken to prevent repeat urine infections lead to resistance?</span></li>
+              <li class="rq__case rq__case--b"><span class="rq__mark" aria-hidden="true"></span><span class="body-6" data-i18n="question.caseB">Does breastfeeding for longer help children think better as they grow up?</span></li>
+              <li class="rq__case rq__case--c"><span class="rq__mark" aria-hidden="true"></span><span class="body-6" data-i18n="question.caseC">Does giving blood more freely in intensive care save more lives?</span></li>
+            </ul>
+          </div>
+        </div>
         <div class="tagline__full" data-enter>
           <p class="caption-4 mono upper text-faint" data-i18n="question.fullLabel">In full</p>
-          <p class="body-6 text-muted" data-i18n="question.full">Observational studies estimate how exposures affect health from routinely collected data. Many databases are access-controlled, so investigators must justify the variables they need before they get access. Finding a causally informed, minimal variable set and mapping it onto a database is slow, manual work that needs a lot of expertise.</p>
+          <p class="caption-2 text-muted" data-i18n="question.full">Observational studies estimate how exposures affect health from routinely collected data. Many databases are access-controlled, so investigators must justify the variables they need before they get access. Finding a causally informed, minimal variable set and mapping it onto a database is slow, manual work that needs a lot of expertise.</p>
         </div>
+        <div class="rq__photo photo-frame"><img class="photo" width="2400" height="1350" loading="lazy" decoding="async" data-src-dark="assets/img/question-dark.webp" data-src-light="assets/img/question-light.webp" alt="Illustration: a level balance scale holding two matching stacks of folders" data-i18n-attr="alt:img.question" onerror="this.remove()"><noscript><img class="photo" width="2400" height="1350" loading="lazy" decoding="async" src="assets/img/question-dark.webp" alt="Illustration: a level balance scale holding two matching stacks of folders" onerror="this.remove()"></noscript></div>
       </div>
     </section>
 

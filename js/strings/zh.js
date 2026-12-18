@@ -61,8 +61,12 @@ export default {
   'hero.scroll': '向下滚动',
 
   'question.eyebrow': '问题',
-  'question.text': '这个结果，<em class="accent">真的</em>是这种治疗造成的吗？',
+  'question.text': '这个结果，<em class="accent">真的</em>是<span class="keep">这种治疗</span>造成的吗？',
   'question.body': '健康数据能回答这个问题，前提是比较公平，而这取决于研究把哪些患者信息纳入考虑。',
+  'question.casesLabel': 'SDA 处理过的三个真实问题',
+  'question.caseA': '为预防反复尿路感染而服用抗生素，会导致耐药吗？',
+  'question.caseB': '母乳喂养的时间更长，孩子长大后认知能力会更好吗？',
+  'question.caseC': '在重症监护中，放宽输血标准，能救回更多人吗？',
   'question.fullLabel': '完整表述',
   'question.full': '观察性研究利用日常积累的数据，估计某种暴露因素对健康的影响。许多数据库访问受限，研究者必须在获得数据之前说明需要哪些变量。要找出一组有因果依据又尽量精简的变量，再逐一对应到数据库字段，目前仍靠人工，费时，也依赖专业经验。',
 
